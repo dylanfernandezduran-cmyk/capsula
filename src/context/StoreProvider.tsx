@@ -11,6 +11,7 @@ import {
 } from "react";
 import type { CartItem, OrderCustomer, StoredOrder } from "@/lib/types";
 import { getProduct } from "@/lib/products";
+import { ORDER_ID_PREFIX } from "@/lib/site";
 
 const FAV_KEY = "capsula:favs";
 const CART_KEY = "capsula:cart";
@@ -138,7 +139,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
 
   const placeOrder = useCallback(
     (customer: OrderCustomer): StoredOrder => {
-      const id = `CAP-${Date.now().toString(36).toUpperCase()}`;
+      const id = `${ORDER_ID_PREFIX}-${Date.now().toString(36).toUpperCase()}`;
       const order: StoredOrder = {
         id,
         createdAt: new Date().toISOString(),

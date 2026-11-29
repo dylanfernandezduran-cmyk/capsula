@@ -1,5 +1,7 @@
 /** Wordmark and site strings — swap SITE_NAME when a commercial name is chosen. */
-export const SITE_NAME = "Cápsula";
+export const SITE_NAME = "ICONIC CLUB";
+
+export const ORDER_ID_PREFIX = "IC";
 
 export const SITE_TAGLINE =
   "Prendas auténticas para un ritmo quieto.";

@@ -113,7 +113,7 @@ export function Header() {
 
           <Link
             href="/"
-            className="wordmark absolute left-1/2 -translate-x-1/2 text-[1.35rem] md:text-[1.7rem] leading-none"
+            className="wordmark absolute left-1/2 -translate-x-1/2 whitespace-nowrap text-[1.05rem] md:text-[1.35rem] leading-none"
           >
             {SITE_NAME}
           </Link>
