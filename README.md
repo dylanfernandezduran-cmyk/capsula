@@ -3,7 +3,7 @@
 Lookbook independiente de prendas auténticas **Alo Yoga** y **lululemon**.  
 No es la tienda oficial de ninguna de las dos marcas, ni está afiliado, autorizado o respaldado por ellas. Las fotografías y los nombres de estilo son oficiales de cada marca, usados para identificar mercancía auténtica de reventa. Los precios son de esta casa, no de las marcas.
 
-**Sitio:** https://dylanfernandezduran-cmyk.github.io/iconic-club/
+**Sitio:** https://iconic-club.github.io/
 
 El checkout es una prueba: no cobra y no pide datos de tarjeta. Envío y devoluciones: por confirmar.
 
@@ -36,21 +36,21 @@ Niveles por categoría, no precios de lista de las marcas. Los 6 estilos origina
 - **Por actividad** asigna una sola etiqueta curatorial por prenda (prioridad tennis > pilates > gym > everyday). No es una clasificación oficial de las marcas. Las reglas están en `src/lib/activities.ts`.
 - **Lookbook / Shop the look** (ruta `/pasarela`) usa solo fotografías oficiales del inventario. Los puntos interactivos apuntan únicamente a prendas identificables que existen en el catálogo. No hay descuentos inventados: “Añadir el look” suma los precios listados.
 
-## Video de portada
+## Portada
 
-«Two Female Tennis Player Standing at Court», cottonbro studio, [Pexels nº 5741120](https://www.pexels.com/video/two-female-tennis-player-standing-at-court-5741120/), licencia Pexels (uso libre, crédito en el pie).
+La portada usa una fotografía fija del estudio de pilates (arcos iluminados), no un video.
 
 ## Dirección de diseño
 
-Rediseño editorial (marfil, chocolate, rosa empolvado y vino; tipografía Cormorant Garamond y Outfit). El wordmark vive en `src/lib/site.ts` (`SITE_NAME`) y se puede sustituir cuando haya un nombre comercial. El video de portada de tennis se conserva. Se respeta `prefers-reduced-motion`.
+Rediseño editorial (marfil, chocolate, rosa empolvado y vino; tipografía Cormorant Garamond y Outfit). El wordmark vive en `src/lib/site.ts` (`SITE_NAME`) y se puede sustituir cuando haya un nombre comercial. Se respeta `prefers-reduced-motion`.
 
 ## Desarrollo
 
-Next.js (export estático) + React + TypeScript + Tailwind, con GSAP, Motion y Lenis. `basePath` `/iconic-club` para GitHub Pages.
+Next.js (export estático) + React + TypeScript + Tailwind, con GSAP, Motion y Lenis. Export estático en la raíz de GitHub Pages (`https://iconic-club.github.io/`).
 
 ```bash
 pnpm install
-pnpm dev     # http://localhost:3000/iconic-club/
+pnpm dev     # http://localhost:3000/
 pnpm build   # sale en out/
 ```
 
