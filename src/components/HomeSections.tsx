@@ -22,7 +22,7 @@ export function Manifesto() {
           por las propias marcas, reunidas aquí con independencia y cuidado.
         </p>
         <p className="mt-6 max-w-lg text-sm text-mute leading-relaxed">
-          No somos Alo Yoga ni lululemon, ni estamos afiliados a ellas. Los
+          No somos las marcas que verás en el lookbook, ni estamos afiliados a ellas. Los
           precios son de esta casa. El checkout es una prueba: no se realiza
           ningún cobro ni se piden datos de tarjeta.
         </p>
@@ -117,6 +117,63 @@ export function BrandCollections() {
             </div>
           </Link>
         ))}
+      </div>
+    </section>
+  );
+}
+
+export function MoreBrands() {
+  const brands: { brand: "Fear of God ESSENTIALS" | "UGG" | "Gymshark"; href: string; name: string; dek: string }[] = [
+    {
+      brand: "Fear of God ESSENTIALS",
+      href: "/coleccion/essentials",
+      name: "ESSENTIALS",
+      dek: "Sudaderas y pantalones. Fotografía oficial de fearofgod.com.",
+    },
+    {
+      brand: "UGG",
+      href: "/coleccion/ugg",
+      name: "UGG",
+      dek: "Botas y pantuflas de mujer. Fotografía oficial de la marca.",
+    },
+    {
+      brand: "Gymshark",
+      href: "/coleccion/gymshark",
+      name: "Gymshark",
+      dek: "Leggings y sudaderas de mujer. Fotografía oficial de gymshark.com.",
+    },
+  ];
+  return (
+    <section className="px-5 md:px-8 py-16 md:py-20">
+      <div className="flex items-end justify-between mb-8">
+        <h2 className="display text-2xl md:text-3xl">Más marcas</h2>
+        <p className="editorial text-sm text-mute hidden md:block max-w-xs text-right">
+          Nuevas casas en el lookbook, con la misma regla: fotografía oficial, sin afiliación.
+        </p>
+      </div>
+      <div className="grid md:grid-cols-3 gap-4 md:gap-6">
+        {brands.map((b) => {
+          const items = productsByBrand(b.brand);
+          const cover = items[0];
+          const img = cover?.colors[0]?.imgs[0];
+          return (
+            <Link key={b.brand} href={b.href} className="group block">
+              <div className="relative aspect-[4/5] overflow-hidden bg-rose-pale">
+                {img && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={asset(`/images/${img}`)}
+                    alt=""
+                    className="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-[1.04]"
+                    loading="lazy"
+                  />
+                )}
+              </div>
+              <p className="display text-lg md:text-xl mt-3">{b.name}</p>
+              <p className="text-xs text-mute mt-1">{items.length} estilos · {b.dek}</p>
+            </Link>
+          );
+        })}
       </div>
     </section>
   );

@@ -18,7 +18,7 @@ export function productsByCategory(category: string): Product[] {
   return products.filter((p) => p.category === category);
 }
 
-export const BRANDS = ["Alo Yoga", "lululemon"] as const;
+export const BRANDS = ["Alo Yoga", "lululemon", "Fear of God ESSENTIALS", "UGG", "Gymshark"] as const;
 
 export const CATEGORIES: { id: string; label: string }[] = [
   { id: "leggings", label: "Leggings" },
@@ -32,6 +32,8 @@ export const CATEGORIES: { id: string; label: string }[] = [
   { id: "sets", label: "Conjuntos" },
   { id: "gorras", label: "Gorras" },
   { id: "accesorios", label: "Accesorios" },
+  { id: "boots", label: "Botas" },
+  { id: "slippers", label: "Pantuflas" },
 ];
 
 /** Original six styles kept first in the inventory and priced at $1,500. */
@@ -98,8 +100,8 @@ export function colorFamily(name: string): string {
     return "Claros";
   if (/(rosa|pink|rose|ombr|mauve|plum|magenta)/.test(n)) return "Rosas";
   if (/(azul|blue|navy|azure|moonshadow|california)/.test(n)) return "Azules";
-  if (/(verde|green|olive|olivo|sage|bamboo|dune grass|camo)/.test(n)) return "Verdes";
-  if (/(rojo|red|mahogany|brown|brown)/.test(n)) return "Cálidos";
+  if (/(verde|green|olive|olivo|sage|bamboo|dune grass|camo|clover|oregano)/.test(n)) return "Verdes";
+  if (/(rojo|red|mahogany|brown|chestnut|hickory|caribou)/.test(n)) return "Cálidos";
   return "Otros";
 }
 

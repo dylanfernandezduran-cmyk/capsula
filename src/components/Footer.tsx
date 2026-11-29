@@ -8,10 +8,10 @@ export function Footer() {
         <div className="md:col-span-6">
           <p className="wordmark text-3xl md:text-4xl">{SITE_NAME}</p>
           <p className="editorial text-lg md:text-xl mt-6 max-w-md leading-snug">
-            Un lookbook independiente de prendas auténticas Alo Yoga y lululemon.
+            Un lookbook independiente de prendas auténticas de las marcas de la casa.
           </p>
           <p className="mt-6 max-w-md text-sm text-mute leading-relaxed">
-            Esta no es la tienda oficial de ninguna de las dos marcas, ni está
+            Esta no es la tienda oficial de ninguna de las marcas, ni está
             afiliada, autorizada o respaldada por ellas. Las fotografías y los
             nombres de estilo son oficiales de cada marca, usados para identificar
             mercancía auténtica de reventa. Los precios son de esta casa, no de

@@ -1,6 +1,6 @@
 # ICONIC CLUB
 
-Lookbook independiente de prendas auténticas **Alo Yoga** y **lululemon**.  
+Lookbook independiente de prendas auténticas **Alo Yoga**, **lululemon**, **Fear of God ESSENTIALS**, **UGG** y **Gymshark**.  
 No es la tienda oficial de ninguna de las dos marcas, ni está afiliado, autorizado o respaldado por ellas. Las fotografías y los nombres de estilo son oficiales de cada marca, usados para identificar mercancía auténtica de reventa. Los precios son de esta casa, no de las marcas.
 
 **Sitio:** https://iconic-club.github.io/

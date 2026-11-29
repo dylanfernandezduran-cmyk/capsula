@@ -24,7 +24,7 @@ const bodoni = Bodoni_Moda({
 
 export const metadata: Metadata = {
   title: {
-    default: `${SITE_NAME} · prendas auténticas Alo Yoga y lululemon`,
+    default: `${SITE_NAME} · prendas auténticas de las marcas del lookbook`,
     template: `%s · ${SITE_NAME}`,
   },
   description: `${SITE_TAGLINE} Tienda independiente de reventa, no afiliada a las marcas. El checkout es una prueba: no se realiza ningún cobro.`,

@@ -8,6 +8,7 @@ export function money(n: number): string {
 
 export function sizesFor(category: string): string[] {
   if (category === "gorras" || category === "accesorios") return ["Unitalla"];
+  if (category === "boots" || category === "slippers") return ["US 5", "US 6", "US 7", "US 8", "US 9", "US 10"];
   return ["XS", "S", "M", "L", "XL"];
 }
 

@@ -2,6 +2,7 @@ import { Hero } from "@/components/Hero";
 import {
   ActivitySection,
   BrandCollections,
+  MoreBrands,
   EdicionSection,
   IconosSection,
   InventoryNote,
@@ -18,6 +19,7 @@ export default function HomePage() {
       <IconosSection />
       <LookCampaign />
       <BrandCollections />
+      <MoreBrands />
       <EdicionSection />
       <MoodboardSection />
       <ActivitySection />

@@ -34,6 +34,27 @@ export function allCollections(): Collection[] {
       items: productsByBrand("lululemon"),
     },
     {
+      slug: "essentials",
+      title: "Fear of God ESSENTIALS",
+      eyebrow: "La casa",
+      dek: "Sudaderas y pantalones Fear of God ESSENTIALS con fotografía oficial de fearofgod.com. Esta casa no está afiliada a Fear of God ni a ESSENTIALS.",
+      items: productsByBrand("Fear of God ESSENTIALS"),
+    },
+    {
+      slug: "ugg",
+      title: "UGG",
+      eyebrow: "La casa",
+      dek: "Botas y pantuflas de mujer UGG con fotografía oficial de la marca. Esta casa no está afiliada a UGG.",
+      items: productsByBrand("UGG"),
+    },
+    {
+      slug: "gymshark",
+      title: "Gymshark",
+      eyebrow: "La casa",
+      dek: "Leggings y sudaderas de mujer Gymshark con fotografía oficial de gymshark.com. Esta casa no está afiliada a Gymshark.",
+      items: productsByBrand("Gymshark"),
+    },
+    {
       slug: "iconos",
       title: "Iconos",
       eyebrow: "Selección",

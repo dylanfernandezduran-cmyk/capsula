@@ -4,7 +4,7 @@ import { products } from "@/lib/products";
 
 export const metadata: Metadata = {
   title: "Tienda",
-  description: `Selección de ${products.length} estilos auténticos Alo Yoga y lululemon. Tienda independiente, no afiliada a las marcas.`,
+  description: `Selección de ${products.length} estilos auténticos de las marcas de la casa. Tienda independiente, no afiliada a las marcas.`,
 };
 
 export default function TiendaPage() {
