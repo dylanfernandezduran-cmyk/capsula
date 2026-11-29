@@ -5,6 +5,7 @@ import { useState } from "react";
 import type { Product } from "@/lib/types";
 import { asset } from "@/lib/paths";
 import { money } from "@/lib/format";
+import { isOnPhoto } from "@/lib/products";
 import { useStore } from "@/context/StoreProvider";
 import { ColorSwatches } from "./ColorSwatches";
 import { IconHeart } from "./icons";
@@ -36,7 +37,8 @@ export function ProductCard({
       <Link href={`/producto/${product.id}`} className="block">
         <div
           className={clsx(
-            "relative overflow-hidden bg-rose-pale",
+            "relative overflow-hidden",
+            isOnPhoto(product) ? "bg-[#f5f5f5]" : "bg-rose-pale",
             large ? "aspect-[3/4] md:min-h-[640px]" : "aspect-[3/4]",
           )}
         >
@@ -46,9 +48,12 @@ export function ProductCard({
               src={asset(`/images/${primary}`)}
               alt={`${product.name} — ${way?.n ?? ""}`}
               width={600}
-              height={800}
+              height={isOnPhoto(product) ? 600 : 800}
               loading={priority ? "eager" : "lazy"}
-              className="absolute inset-0 h-full w-full object-cover transition-opacity duration-700 group-hover:opacity-0"
+              className={clsx(
+                "absolute inset-0 h-full w-full transition-opacity duration-700 group-hover:opacity-0",
+                isOnPhoto(product) ? "object-contain p-5 md:p-7" : "object-cover",
+              )}
             />
           )}
           {(hover ?? primary) && (
@@ -57,9 +62,12 @@ export function ProductCard({
               src={asset(`/images/${hover ?? primary}`)}
               alt=""
               width={600}
-              height={800}
+              height={isOnPhoto(product) ? 600 : 800}
               loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700 group-hover:opacity-100"
+              className={clsx(
+                "absolute inset-0 h-full w-full opacity-0 transition-opacity duration-700 group-hover:opacity-100",
+                isOnPhoto(product) ? "object-contain p-5 md:p-7" : "object-cover",
+              )}
             />
           )}
         </div>

@@ -6,6 +6,7 @@ import Lenis from "lenis";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { StoreProvider } from "@/context/StoreProvider";
+import { GenderProvider } from "@/context/GenderProvider";
 
 function MotionRoot({ children }: { children: ReactNode }) {
   const path = usePathname();
@@ -103,7 +104,9 @@ function MotionRoot({ children }: { children: ReactNode }) {
 export function Providers({ children }: { children: ReactNode }) {
   return (
     <StoreProvider>
-      <MotionRoot>{children}</MotionRoot>
+      <GenderProvider>
+        <MotionRoot>{children}</MotionRoot>
+      </GenderProvider>
     </StoreProvider>
   );
 }

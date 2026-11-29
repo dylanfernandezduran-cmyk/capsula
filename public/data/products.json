@@ -33,7 +33,8 @@
           "scuba-navy-1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "define-jacket",
@@ -55,7 +56,8 @@
           "define-black-4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "groove-flare",
@@ -132,7 +134,8 @@
           "groove-flare--legacy-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "swiftly-ss",
@@ -154,7 +157,8 @@
           "swiftly-ombre-4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "accolade-crew",
@@ -412,7 +416,8 @@
           "accolade-crew--moonshadow-blue--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "origin-track",
@@ -464,7 +469,8 @@
           "origin-track-navy-black-4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "7-8-high-waist-airlift-legging",
@@ -693,7 +699,8 @@
           "7-8-high-waist-airlift-legging--pink-wild-rose--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-airlift-legging",
@@ -855,7 +862,8 @@
           "high-waist-airlift-legging--pink-wild-rose--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-suit-up-legging",
@@ -921,7 +929,8 @@
           "airlift-high-waist-suit-up-legging--bamboo-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-7-8-line-up-legging",
@@ -999,7 +1008,8 @@
           "airlift-high-waist-7-8-line-up-legging--java-brown--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-heart-throb-legging",
@@ -1085,7 +1095,8 @@
           "airbrush-high-waist-heart-throb-legging--winter-frost-white--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-7-8-heart-throb-legging",
@@ -1190,7 +1201,8 @@
           "airbrush-high-waist-7-8-heart-throb-legging--azure-blue-white--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-7-8-better-together-legging",
@@ -1249,7 +1261,8 @@
           "airbrush-high-waist-7-8-better-together-legging--sun-kissed-brown-black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-airbrush-legging",
@@ -1343,7 +1356,8 @@
           "high-waist-airbrush-legging--frosted-pearl--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "7-8-high-waist-airbrush-legging",
@@ -1424,7 +1438,8 @@
           "7-8-high-waist-airbrush-legging--bamboo-green--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-high-waist-legging",
@@ -1509,7 +1524,8 @@
           "alo-softsculpt-high-waist-legging--olive-tree--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-high-waist-7-8-legging",
@@ -1573,7 +1589,8 @@
           "alo-softsculpt-high-waist-7-8-legging--summer-romance-red--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-define-legging",
@@ -1660,7 +1677,8 @@
           "alo-softsculpt-define-legging--bamboo-green--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-7-8-define-legging",
@@ -1743,7 +1761,8 @@
           "alo-softsculpt-7-8-define-legging--bamboo-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-bootcut-legging-short",
@@ -1782,7 +1801,8 @@
           "airbrush-high-waist-bootcut-legging-short--ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-foldover-flare-legging-regular",
@@ -1865,7 +1885,8 @@
           "alo-softsculpt-foldover-flare-legging-regular--navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-7-8-highlight-legging",
@@ -1931,7 +1952,8 @@
           "alosoft-high-waist-7-8-highlight-legging--pink-marshmallow-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-intrigue-bra",
@@ -1979,7 +2001,8 @@
           "airlift-intrigue-bra--bamboo-green--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-heart-throb-bra",
@@ -2023,7 +2046,8 @@
           "airbrush-heart-throb-bra--white-black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-suit-up-bra",
@@ -2059,7 +2083,8 @@
           "airlift-suit-up-bra--espresso--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-line-up-bra",
@@ -2095,7 +2120,8 @@
           "airlift-line-up-bra--midnight-green--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-better-together-bra",
@@ -2123,7 +2149,8 @@
           "airbrush-better-together-bra--navy-white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "splendor-bra",
@@ -2167,7 +2194,8 @@
           "splendor-bra--white-black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-precision-bra",
@@ -2211,7 +2239,8 @@
           "alo-softsculpt-precision-bra--midnight-green--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-advantage-racerback-bra",
@@ -2255,7 +2284,8 @@
           "airlift-advantage-racerback-bra--light-provence-blue--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-real-bra-tank",
@@ -2275,7 +2305,8 @@
           "airbrush-real-bra-tank--navy--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "aspire-tank",
@@ -2319,7 +2350,8 @@
           "aspire-tank--white-black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-crop-finesse-short-sleeve",
@@ -2355,7 +2387,8 @@
           "alosoft-crop-finesse-short-sleeve--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-finesse-long-sleeve",
@@ -2383,7 +2416,8 @@
           "alosoft-finesse-long-sleeve--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-finesse-tee",
@@ -2403,7 +2437,8 @@
           "alosoft-finesse-tee--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "seamless-ribbed-favorite-bra-tank",
@@ -2439,7 +2474,8 @@
           "seamless-ribbed-favorite-bra-tank--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "goddess-ribbed-go-to-tank",
@@ -2467,7 +2503,8 @@
           "goddess-ribbed-go-to-tank--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "all-day-tank",
@@ -2495,7 +2532,8 @@
           "all-day-tank--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "all-day-short-sleeve",
@@ -2523,7 +2561,8 @@
           "all-day-short-sleeve--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "timeless-tee",
@@ -2543,7 +2582,8 @@
           "timeless-tee--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ribbed-en-pointe-tank",
@@ -2571,7 +2611,8 @@
           "ribbed-en-pointe-tank--espresso--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "accolade-hoodie",
@@ -2650,7 +2691,8 @@
           "accolade-hoodie--white--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "accolade-full-zip-hoodie",
@@ -2719,7 +2761,8 @@
           "accolade-full-zip-hoodie--java-brown--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "accolade-1-4-zip-pullover",
@@ -2843,7 +2886,8 @@
           "accolade-1-4-zip-pullover--moonshadow-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "accolade-straight-leg-sweatpant",
@@ -2887,7 +2931,8 @@
           "accolade-straight-leg-sweatpant--navy--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "accolade-sweatpant",
@@ -2931,7 +2976,8 @@
           "accolade-sweatpant--athletic-heather-grey--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "accolade-short",
@@ -2975,7 +3021,8 @@
           "accolade-short--dune-grass--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-serenity-coverup",
@@ -3109,7 +3156,8 @@
           "cropped-serenity-coverup--midnight-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sway-full-zip-hoodie",
@@ -3187,7 +3235,8 @@
           "sway-full-zip-hoodie--java-brown--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "suit-up-trouser-regular",
@@ -3231,7 +3280,8 @@
           "suit-up-trouser-regular--white-black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "muse-mid-rise-straight-leg-pant",
@@ -3259,7 +3309,8 @@
           "muse-mid-rise-straight-leg-pant--ivory--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "match-point-short",
@@ -3295,7 +3346,8 @@
           "match-point-short--navy--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "match-point-tennis-skirt",
@@ -3323,7 +3375,8 @@
           "match-point-tennis-skirt--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sherpa-edge-shacket",
@@ -3371,7 +3424,8 @@
           "sherpa-edge-shacket--ivory--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-corset-full-zip-jacket",
@@ -3419,7 +3473,8 @@
           "airbrush-corset-full-zip-jacket--frosted-pearl--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "foxy-puffer-jacket",
@@ -3458,7 +3513,8 @@
           "foxy-puffer-jacket--ivory--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "aspen-love-puffer-jacket",
@@ -3506,7 +3562,8 @@
           "aspen-love-puffer-jacket--winter-frost--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-sincere-fitted-jacket",
@@ -3554,7 +3611,8 @@
           "alosoft-sincere-fitted-jacket--navy--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-fan-favorite-full-zip-jacket",
@@ -3602,7 +3660,8 @@
           "cropped-fan-favorite-full-zip-jacket--vintage-pink--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "performance-off-duty-cap",
@@ -3646,7 +3705,8 @@
           "performance-off-duty-cap--dune-grass--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "off-duty-cap",
@@ -3690,7 +3750,8 @@
           "off-duty-cap--frosted-pearl--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "district-trucker-hat",
@@ -3734,7 +3795,8 @@
           "district-trucker-hat--espresso--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "washed-off-duty-cap",
@@ -3778,7 +3840,8 @@
           "washed-off-duty-cap--sand-dollar--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-solar-visor",
@@ -3822,7 +3885,8 @@
           "airlift-solar-visor--gravel--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "notable-beanie",
@@ -3866,7 +3930,8 @@
           "notable-beanie--candy-heart-pink--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "satin-off-duty-cap",
@@ -3910,7 +3975,8 @@
           "satin-off-duty-cap--java-brown--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "90-s-claw-clip",
@@ -3954,7 +4020,8 @@
           "90-s-claw-clip--olive-tree-clear--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "unisex-half-crew-throwback-sock",
@@ -3997,7 +4064,8 @@
           "unisex-half-crew-throwback-sock--athletic-heather-grey-white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "performance-conquer-headband",
@@ -4041,7 +4109,8 @@
           "performance-conquer-headband--white--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "serenity-wide-leg-sweatpant",
@@ -4085,7 +4154,8 @@
           "serenity-wide-leg-sweatpant--deep-gravel--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "suit-up-trouser-long",
@@ -4121,7 +4191,8 @@
           "suit-up-trouser-long--navy--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sway-bootcut-sweatpant",
@@ -4157,7 +4228,8 @@
           "sway-bootcut-sweatpant--deep-gravel--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sherpa-avenue-full-zip-jacket",
@@ -4196,7 +4268,8 @@
           "sherpa-avenue-full-zip-jacket--frosted-pearl--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "polar-fleece-retreat-full-zip-jacket",
@@ -4235,7 +4308,8 @@
           "polar-fleece-retreat-full-zip-jacket--ivory--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-1-2-zip-rapid-pullover",
@@ -4277,7 +4351,8 @@
           "alosoft-1-2-zip-rapid-pullover--midnight-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "muse-polo-cover-up",
@@ -4315,7 +4390,8 @@
           "muse-polo-cover-up--deep-gravel--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "mantra-wide-leg-sweatpant-regular",
@@ -4351,7 +4427,8 @@
           "mantra-wide-leg-sweatpant-regular--ivory--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-precision-1-4-zip-long-sleeve",
@@ -4395,7 +4472,8 @@
           "alo-softsculpt-precision-1-4-zip-long-sleeve--navy--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-dreamscape-trouser-regular",
@@ -4423,7 +4501,8 @@
           "high-waist-dreamscape-trouser-regular--navy--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "stride-running-belt",
@@ -4443,7 +4522,8 @@
           "stride-running-belt--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "utility-mat-bag",
@@ -4463,7 +4543,8 @@
           "utility-mat-bag--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-airlift-intrigue",
@@ -4507,7 +4588,8 @@
     "set_pieces": [
       "Airlift Intrigue Bra",
       "7/8 High-Waist Airlift Legging"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-airbrush-heart-throb",
@@ -4560,7 +4642,8 @@
     "set_pieces": [
       "Airbrush Heart Throb Bra",
       "Airbrush High-Waist Heart Throb Legging"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-airbrush-better-together",
@@ -4595,7 +4678,8 @@
     "set_pieces": [
       "Airbrush Better Together Bra",
       "Airbrush High-Waist 7/8 Better Together Legging"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-airlift-suit-up",
@@ -4639,7 +4723,8 @@
     "set_pieces": [
       "Airlift Suit Up Bra",
       "Airlift High-Waist Suit Up Legging"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-airlift-line-up",
@@ -4683,7 +4768,8 @@
     "set_pieces": [
       "Airlift Line Up Bra",
       "Airlift High-Waist 7/8 Line Up Legging"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-softsculpt-precision",
@@ -4727,7 +4813,8 @@
     "set_pieces": [
       "ALO Softsculpt Precision Bra",
       "ALO Softsculpt High-Waist Legging"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-accolade-hoodie",
@@ -4771,7 +4858,8 @@
     "set_pieces": [
       "Accolade Hoodie",
       "Accolade Sweatpant"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-accolade-crew",
@@ -4806,7 +4894,8 @@
     "set_pieces": [
       "Accolade Crew Neck Pullover",
       "Accolade Straight Leg Sweatpant"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-accolade-1-4-zip",
@@ -4841,7 +4930,8 @@
     "set_pieces": [
       "Accolade 1/4 Zip Pullover",
       "Accolade Straight Leg Sweatpant"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "conjunto-alosoft-finesse",
@@ -4867,7 +4957,8 @@
     "set_pieces": [
       "Alosoft Crop Finesse Short Sleeve",
       "Alosoft High-Waist 7/8 Highlight Legging"
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "5-airlift-energy-short",
@@ -4911,7 +5002,8 @@
           "5-airlift-energy-short--midnight-green--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "5-seamless-ribbed-favorite-short",
@@ -4939,7 +5031,8 @@
           "5-seamless-ribbed-favorite-short--navy--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "3-high-waist-airlift-short",
@@ -4967,7 +5060,8 @@
           "3-high-waist-airlift-short--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "3-airbrush-high-waist-aura-short",
@@ -4995,7 +5089,8 @@
           "3-airbrush-high-waist-aura-short--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "pointelle-sweater-be-mine-hot-short",
@@ -5023,7 +5118,8 @@
           "pointelle-sweater-be-mine-hot-short--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-pant-25",
@@ -5188,7 +5284,8 @@
           "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-pant-28",
@@ -5582,7 +5679,8 @@
           "align-pant-28--bleu-nuit--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-short-6",
@@ -5604,7 +5702,8 @@
           "align-short-6--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-tank",
@@ -5626,7 +5725,8 @@
           "align-tank--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-train-25",
@@ -5714,7 +5814,8 @@
           "wunder-train-25--steel-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-train-pockets-25",
@@ -5934,7 +6035,8 @@
           "wunder-train-pockets-25--bleu-nuit--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "energy-bra",
@@ -5956,7 +6058,8 @@
           "energy-bra--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "energy-longline",
@@ -5978,7 +6081,8 @@
           "energy-longline--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "like-a-cloud-bra",
@@ -6000,7 +6104,8 @@
           "like-a-cloud-bra--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "like-a-cloud-longline",
@@ -6022,7 +6127,8 @@
           "like-a-cloud-longline--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "flow-y-bra",
@@ -6044,7 +6150,8 @@
           "flow-y-bra--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "everywhere-belt-bag",
@@ -6066,7 +6173,8 @@
           "everywhere-belt-bag--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "everywhere-belt-bag-2l",
@@ -6088,7 +6196,8 @@
           "everywhere-belt-bag-2l--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "hotty-hot-4",
@@ -6110,7 +6219,8 @@
           "hotty-hot-4--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "hotty-hot-25",
@@ -6132,7 +6242,8 @@
           "hotty-hot-25--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "track-that-5",
@@ -6154,7 +6265,8 @@
           "track-that-5--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-half-zip",
@@ -6176,7 +6288,8 @@
           "scuba-half-zip--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-evolve-fz",
@@ -6286,7 +6399,8 @@
           "scuba-evolve-fz--heathered-cypress-forest--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-evolve-os-fz",
@@ -6363,7 +6477,8 @@
           "scuba-evolve-os-fz--heathered-core-medium-grey--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-jogger",
@@ -6385,7 +6500,8 @@
           "scuba-jogger--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "dance-studio-jogger",
@@ -6407,7 +6523,8 @@
           "dance-studio-jogger--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "swiftly-ls",
@@ -6429,7 +6546,8 @@
           "swiftly-ls--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "always-effortless",
@@ -6451,7 +6569,8 @@
           "always-effortless--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-puff",
@@ -6473,7 +6592,8 @@
           "wunder-puff--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ebb-to-street",
@@ -6495,7 +6615,8 @@
           "ebb-to-street--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "softstreme-crop-crew",
@@ -6517,7 +6638,8 @@
           "softstreme-crop-crew--c0--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "fast-and-free-hat",
@@ -6538,7 +6660,8 @@
           "fast-and-free-hat--c0--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "1-4-zip-go-time-pullover",
@@ -6593,7 +6716,8 @@
           "1-4-zip-go-time-pullover--satsuma-breeze--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-precision-1-4-zip-long-sleeve-2",
@@ -6709,7 +6833,8 @@
           "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "affection-cardigan",
@@ -6743,7 +6868,8 @@
           "affection-cardigan--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-winter-warm-1-4-zip-long-sleeve",
@@ -6766,7 +6892,8 @@
           "airlift-winter-warm-1-4-zip-long-sleeve--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alolux-cropped-me-time-cardigan",
@@ -6788,7 +6915,8 @@
           "alolux-cropped-me-time-cardigan--athletic-heather-grey--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-finesse-full-zip-fitted-hoodie",
@@ -6832,7 +6960,8 @@
           "alosoft-finesse-full-zip-fitted-hoodie--pink-marshmallow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "axis-hooded-pullover",
@@ -6864,7 +6993,8 @@
           "axis-hooded-pullover--monument--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "bae-hoodie",
@@ -6907,7 +7037,8 @@
           "bae-hoodie--athletic-heather-grey--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve",
@@ -6984,7 +7115,8 @@
           "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--candy-heart-pink--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cable-knit-winter-bliss-cardigan",
@@ -7017,7 +7149,8 @@
           "cable-knit-winter-bliss-cardigan--ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cable-knit-winter-bliss-hoodie",
@@ -7092,7 +7225,8 @@
           "cable-knit-winter-bliss-hoodie--white-heather--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-embrace-pullover",
@@ -7146,7 +7280,8 @@
           "cashmere-embrace-pullover--frosted-pink--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-northstar-long-cardigan",
@@ -7168,7 +7303,8 @@
           "cashmere-northstar-long-cardigan--alpine-cocoa-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-northstar-polo",
@@ -7231,7 +7367,8 @@
           "cashmere-northstar-polo--frosted-pink--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-plush-waffle-1-4-zip-pullover",
@@ -7275,7 +7412,8 @@
           "cashmere-plush-waffle-1-4-zip-pullover--ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-plush-waffle-cardigan",
@@ -7307,7 +7445,8 @@
           "cashmere-plush-waffle-cardigan--mushroom-heather--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-plush-waffle-full-zip-hoodie",
@@ -7362,7 +7501,8 @@
           "cashmere-plush-waffle-full-zip-hoodie--macadamia-blush--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-plush-waffle-turtleneck-pullover",
@@ -7404,7 +7544,8 @@
           "cashmere-plush-waffle-turtleneck-pullover--espresso--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-ribbed-dearest-cover-up",
@@ -7446,7 +7587,8 @@
           "cashmere-ribbed-dearest-cover-up--gravel--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-superfine-knit-hoodie",
@@ -7498,7 +7640,8 @@
           "cashmere-superfine-knit-hoodie--espresso--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-wool-cropped-harmony-turtleneck",
@@ -7531,7 +7674,8 @@
           "cashmere-wool-cropped-harmony-turtleneck--espresso--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-wool-cropped-rugby-polo",
@@ -7564,7 +7708,8 @@
           "cashmere-wool-cropped-rugby-polo--moonshadow-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-wool-full-length-rugby-polo",
@@ -7587,7 +7732,8 @@
           "cashmere-wool-full-length-rugby-polo--espresso--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-wool-harmony-cardigan",
@@ -7631,7 +7777,8 @@
           "cashmere-wool-harmony-cardigan--midnight-green--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-wool-harmony-full-zip-jacket",
@@ -7676,7 +7823,8 @@
           "cashmere-wool-harmony-full-zip-jacket--java-brown-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "chill-crew-neck-pullover",
@@ -7729,7 +7877,8 @@
           "chill-crew-neck-pullover--olive-tree--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "chill-hoodie",
@@ -7772,7 +7921,8 @@
           "chill-hoodie--navy--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "chill-vintage-wash-hoodie",
@@ -7804,7 +7954,8 @@
           "chill-vintage-wash-hoodie--black-wash--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "chunky-knit-rewind-hoodie",
@@ -7859,7 +8010,8 @@
           "chunky-knit-rewind-hoodie--rich-bordeaux-multi--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cotton-rib-parallel-sweater",
@@ -7901,7 +8053,8 @@
           "cotton-rib-parallel-sweater--bone--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-1-4-zip-alumni-pullover",
@@ -7978,7 +8131,8 @@
           "cropped-1-4-zip-alumni-pullover--pink-marshmallow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-accolade-crewneck",
@@ -8109,7 +8263,8 @@
           "cropped-accolade-crewneck--light-provence-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-alobreezy-full-zip-cover-up",
@@ -8154,7 +8309,8 @@
           "cropped-alobreezy-full-zip-cover-up--sunshine--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-mountain-peak-full-zip-hoodie",
@@ -8197,7 +8353,8 @@
           "cropped-mountain-peak-full-zip-hoodie--bamboo-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-sway-crew-neck-pullover",
@@ -8252,7 +8409,8 @@
           "cropped-sway-crew-neck-pullover--white-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "double-take-hoodie",
@@ -8318,7 +8476,8 @@
           "double-take-hoodie--white-heather--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "double-take-long-sleeve-1-4-zip",
@@ -8372,7 +8531,8 @@
           "double-take-long-sleeve-1-4-zip--monument--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "extreme-cropped-pullover",
@@ -8394,7 +8554,8 @@
           "extreme-cropped-pullover--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "hazy-mock-neck-pullover",
@@ -8471,7 +8632,8 @@
           "hazy-mock-neck-pullover--deep-gravel--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "light-weight-takeaway-track-pullover",
@@ -8544,7 +8706,8 @@
           "light-weight-takeaway-track-pullover--java-brown--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "make-waves-crew-neck-pullover",
@@ -8598,7 +8761,8 @@
           "make-waves-crew-neck-pullover--dark-heather-grey-tonal--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "make-waves-hoodie",
@@ -8681,7 +8845,8 @@
           "make-waves-hoodie--navy-tonal--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "mantra-mock-neck-pullover",
@@ -8725,7 +8890,8 @@
           "mantra-mock-neck-pullover--deep-gravel--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "marl-sweater-rewind-full-zip-hoodie",
@@ -8759,7 +8925,8 @@
           "marl-sweater-rewind-full-zip-hoodie--frosted-pearl-marl--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "micro-chenille-cropped-v-neck-coverup",
@@ -8793,7 +8960,8 @@
           "micro-chenille-cropped-v-neck-coverup--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "mini-cable-sweater-cardigan",
@@ -8869,7 +9037,8 @@
           "mini-cable-sweater-cardigan--midnight-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "muse-crew-neck-pullover",
@@ -8936,7 +9105,8 @@
           "muse-crew-neck-pullover--deep-gravel--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "muse-hoodie",
@@ -9002,7 +9172,8 @@
           "muse-hoodie--athletic-heather-grey--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "pinstripe-hoodie",
@@ -9047,7 +9218,8 @@
           "pinstripe-hoodie--bone-pinstripe--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "pointelle-sweater-be-mine-cardigan",
@@ -9102,7 +9274,8 @@
           "pointelle-sweater-be-mine-cardigan--semi-sheer-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "polar-fleece-retreat-cover-up",
@@ -9168,7 +9341,8 @@
           "polar-fleece-retreat-cover-up--white-heather-grey--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "renown-heavy-weight-crew-neck-pullover",
@@ -9211,7 +9385,8 @@
           "renown-heavy-weight-crew-neck-pullover--bone--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "renown-heavy-weight-full-zip-hoodie",
@@ -9243,7 +9418,8 @@
           "renown-heavy-weight-full-zip-hoodie--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "renown-heavy-weight-hoodie",
@@ -9285,7 +9461,8 @@
           "renown-heavy-weight-hoodie--frosted-pearl--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ribbed-cropped-whisper-cardigan",
@@ -9360,7 +9537,8 @@
           "ribbed-cropped-whisper-cardigan--midnight-green--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scholar-hooded-sweater",
@@ -9422,7 +9600,8 @@
           "scholar-hooded-sweater--gravel--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "seamless-cable-knit-full-zip-hooded-jacket",
@@ -9455,7 +9634,8 @@
           "seamless-cable-knit-full-zip-hooded-jacket--black-heather--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sheer-cashmere-cropped-cardigan",
@@ -9519,7 +9699,8 @@
           "sheer-cashmere-cropped-cardigan--pink-wild-rose--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sheer-cashmere-long-cardigan",
@@ -9595,7 +9776,8 @@
           "sheer-cashmere-long-cardigan--sun-kissed-brown--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "silk-cashmere-heatwave-long-cardigan",
@@ -9629,7 +9811,8 @@
           "silk-cashmere-heatwave-long-cardigan--sandy-beige--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "snuggle-up-sweater-shawl",
@@ -9662,7 +9845,8 @@
           "snuggle-up-sweater-shawl--ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "soho-pullover",
@@ -9705,7 +9889,8 @@
           "soho-pullover--athletic-heather-grey--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "supernatural-sweater-cardigan",
@@ -9771,7 +9956,8 @@
           "supernatural-sweater-cardigan--bright-red--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sway-game-day-rugby-coverup",
@@ -9793,7 +9979,8 @@
           "sway-game-day-rugby-coverup--navy-ivory--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sweater-knit-crossover-long-sleeve",
@@ -9859,7 +10046,8 @@
           "sweater-knit-crossover-long-sleeve--frosted-pearl--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sweater-knit-unwind-long-sleeve",
@@ -9912,7 +10100,8 @@
           "sweater-knit-unwind-long-sleeve--rich-bordeaux--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sweater-sunlit-cardigan",
@@ -9957,7 +10146,8 @@
           "sweater-sunlit-cardigan--summer-romance-red--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "sweet-escape-zip-up-hoodie",
@@ -10012,7 +10202,8 @@
           "sweet-escape-zip-up-hoodie--vintage-pink--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "take-it-easy-long-sleeve-henley-pullover",
@@ -10035,7 +10226,8 @@
           "take-it-easy-long-sleeve-henley-pullover--white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "tennis-club-sweater-knit-cardigan",
@@ -10089,7 +10281,8 @@
           "tennis-club-sweater-knit-cardigan--emerald-isle-ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "triumph-restore-crew-neck-sweatshirt",
@@ -10121,7 +10314,8 @@
           "triumph-restore-crew-neck-sweatshirt--grey-triblend--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "triumph-restore-hoodie",
@@ -10166,7 +10360,8 @@
           "triumph-restore-hoodie--bone--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "unisex-wool-cashmere-new-class-crewneck-sweater",
@@ -10229,7 +10424,8 @@
           "unisex-wool-cashmere-new-class-crewneck-sweater--rich-bordeaux--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "waffle-chenille-edition-hoodie",
@@ -10274,7 +10470,8 @@
           "waffle-chenille-edition-hoodie--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "waffle-weekend-escape-mock-neck-long-sleeve",
@@ -10318,7 +10515,8 @@
           "waffle-weekend-escape-mock-neck-long-sleeve--frosted-pearl--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-cropped-new-class-crewneck-sweater",
@@ -10392,7 +10590,8 @@
           "wool-cashmere-cropped-new-class-crewneck-sweater--bamboo-green--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-cropped-new-class-turtleneck-sweater",
@@ -10436,7 +10635,8 @@
           "wool-cashmere-cropped-new-class-turtleneck-sweater--chai-latte--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-cropped-new-class-v-neck-sweater",
@@ -10477,7 +10677,8 @@
           "wool-cashmere-cropped-new-class-v-neck-sweater--platinum-grey--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-new-class-1-4-zip-pullover",
@@ -10522,7 +10723,8 @@
           "wool-cashmere-new-class-1-4-zip-pullover--oatmeal-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-new-class-cropped-cardigan",
@@ -10595,7 +10797,8 @@
           "wool-cashmere-new-class-cropped-cardigan--moonshadow-blue--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-new-class-full-zip-hoodie",
@@ -10662,7 +10865,8 @@
           "wool-cashmere-new-class-full-zip-hoodie--white-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-new-class-hoodie",
@@ -10736,7 +10940,8 @@
           "wool-cashmere-new-class-hoodie--java-brown--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-new-class-oversized-v-neck-sweater",
@@ -10789,7 +10994,8 @@
           "wool-cashmere-new-class-oversized-v-neck-sweater--deep-gravel--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-new-class-tie-cardigan",
@@ -10834,7 +11040,8 @@
           "wool-cashmere-new-class-tie-cardigan--vintage-pink--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-ribbed-noble-crewneck-sweater",
@@ -10889,7 +11096,8 @@
           "wool-cashmere-ribbed-noble-crewneck-sweater--pink-marshmallow--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-cashmere-ribbed-noble-full-zip-hoodie",
@@ -10954,7 +11162,8 @@
           "wool-cashmere-ribbed-noble-full-zip-hoodie--azure-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "16-high-waist-airbrush-capri",
@@ -10998,7 +11207,8 @@
           "16-high-waist-airbrush-capri--emerald-isle--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "16-high-waist-airlift-capri",
@@ -11031,7 +11241,8 @@
           "16-high-waist-airlift-capri--dune-grass--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "7-8-high-waist-alosoft-heart-throb-legging",
@@ -11065,7 +11276,8 @@
           "7-8-high-waist-alosoft-heart-throb-legging--oatmeal-heather-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-foldover-flare-legging-short",
@@ -11150,7 +11362,8 @@
           "alo-softsculpt-foldover-flare-legging-short--navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-high-waist-7-8-superset-legging",
@@ -11183,7 +11396,8 @@
           "alo-softsculpt-high-waist-7-8-superset-legging--azure-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-high-waist-amp-it-up-capri",
@@ -11205,7 +11419,8 @@
           "alo-softsculpt-high-waist-amp-it-up-capri--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-high-waist-amp-it-up-legging",
@@ -11250,7 +11465,8 @@
           "alo-softsculpt-high-waist-amp-it-up-legging--moonshadow-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-high-waist-bootcut-legging-regular",
@@ -11273,7 +11489,8 @@
           "alo-softsculpt-high-waist-bootcut-legging-regular--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-high-waist-bootcut-legging-short",
@@ -11307,7 +11524,8 @@
           "alo-softsculpt-high-waist-bootcut-legging-short--green-olive--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-low-rise-foldover-capri",
@@ -11337,7 +11555,8 @@
           "alo-softsculpt-low-rise-foldover-capri--summer-romance-red--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alo-softsculpt-shoreline-capri",
@@ -11359,7 +11578,8 @@
           "alo-softsculpt-shoreline-capri--paradise-pink--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-bootcut-legging-regular",
@@ -11404,7 +11624,8 @@
           "airbrush-high-waist-bootcut-legging-regular--ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-fast-track-legging",
@@ -11448,7 +11669,8 @@
           "airbrush-high-waist-fast-track-legging--vintage-pink-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-flare-legging-long",
@@ -11470,7 +11692,8 @@
           "airbrush-high-waist-flare-legging-long--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-race-pace-7-8-legging",
@@ -11504,7 +11727,8 @@
           "airbrush-high-waist-race-pace-7-8-legging--clover-green-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-race-pace-capri",
@@ -11526,7 +11750,8 @@
           "airbrush-high-waist-race-pace-capri--light-provence-blue-white--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-low-rise-7-8-legging",
@@ -11549,7 +11774,8 @@
           "airbrush-low-rise-7-8-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-low-rise-flare-legging-regular",
@@ -11583,7 +11809,8 @@
           "airbrush-low-rise-flare-legging-regular--espresso--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-low-rise-legging",
@@ -11606,7 +11833,8 @@
           "airbrush-low-rise-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-mid-rise-7-8-legging",
@@ -11638,7 +11866,8 @@
           "airbrush-mid-rise-7-8-legging--california-blue--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-mid-rise-legging",
@@ -11661,7 +11890,8 @@
           "airbrush-mid-rise-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-winter-warm-high-waist-nocturne-legging",
@@ -11695,7 +11925,8 @@
           "airbrush-winter-warm-high-waist-nocturne-legging--navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-charger-7-8-legging",
@@ -11740,7 +11971,8 @@
           "airlift-high-waist-charger-7-8-legging--bright-red-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-7-8-fine-line-legging",
@@ -11783,7 +12015,8 @@
           "airlift-high-waist-7-8-fine-line-legging--navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-7-8-horizon-legging",
@@ -11827,7 +12060,8 @@
           "airlift-high-waist-7-8-horizon-legging--gravel--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-7-8-lotus-legging",
@@ -11860,7 +12094,8 @@
           "airlift-high-waist-7-8-lotus-legging--bamboo-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-7-8-rebel-legging",
@@ -11916,7 +12151,8 @@
           "airlift-high-waist-7-8-rebel-legging--rich-bordeaux--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-7-8-speedwork-legging",
@@ -11961,7 +12197,8 @@
           "airlift-high-waist-7-8-speedwork-legging--navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-7-8-techlux-legging",
@@ -11995,7 +12232,8 @@
           "airlift-high-waist-7-8-techlux-legging--rich-bordeaux--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-alignment-legging",
@@ -12029,7 +12267,8 @@
           "airlift-high-waist-alignment-legging--vintage-pink-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-devoted-stirrup-legging",
@@ -12062,7 +12301,8 @@
           "airlift-high-waist-devoted-stirrup-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-enamored-legging",
@@ -12095,7 +12335,8 @@
           "airlift-high-waist-enamored-legging--deep-gravel--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-evolve-legging",
@@ -12128,7 +12369,8 @@
           "airlift-high-waist-evolve-legging--olive-tree--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-haven-legging",
@@ -12151,7 +12393,8 @@
           "airlift-high-waist-haven-legging--anthracite-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-ignite-7-8-legging",
@@ -12174,7 +12417,8 @@
           "airlift-high-waist-ignite-7-8-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-light-speed-legging",
@@ -12218,7 +12462,8 @@
           "airlift-high-waist-light-speed-legging--lunar-grey--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-line-up-capri",
@@ -12250,7 +12495,8 @@
           "airlift-high-waist-line-up-capri--navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-love-language-stirrup-legging",
@@ -12282,7 +12528,8 @@
           "airlift-high-waist-love-language-stirrup-legging--candy-heart-pink--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-skyglow-legging",
@@ -12316,7 +12563,8 @@
           "airlift-high-waist-skyglow-legging--emerald-isle--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-sleek-capri",
@@ -12349,7 +12597,8 @@
           "airlift-high-waist-sleek-capri--navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-sleek-legging",
@@ -12403,7 +12652,8 @@
           "airlift-high-waist-sleek-legging--brownstone--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-superstar-legging",
@@ -12435,7 +12685,8 @@
           "airlift-high-waist-superstar-legging--espresso--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-top-notch-legging",
@@ -12468,7 +12719,8 @@
           "airlift-high-waist-top-notch-legging--navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-trifecta-legging",
@@ -12511,7 +12763,8 @@
           "airlift-high-waist-trifecta-legging--california-blue-white--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-line-up-mirage-7-8-legging",
@@ -12533,7 +12786,8 @@
           "airlift-line-up-mirage-7-8-legging--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-mesh-high-waist-cherish-legging",
@@ -12556,7 +12810,8 @@
           "airlift-mesh-high-waist-cherish-legging--vintage-pink--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-mesh-high-waist-darling-stirrup-legging",
@@ -12579,7 +12834,8 @@
           "airlift-mesh-high-waist-darling-stirrup-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-mesh-high-waist-divine-legging",
@@ -12601,7 +12857,8 @@
           "airlift-mesh-high-waist-divine-legging--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-mesh-high-waist-just-right-capri",
@@ -12624,7 +12881,8 @@
           "airlift-mesh-high-waist-just-right-capri--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-plaid-high-waist-sleek-legging",
@@ -12647,7 +12905,8 @@
           "airlift-plaid-high-waist-sleek-legging--black-plaid--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-polka-dot-high-waist-iconic-90-s-capri",
@@ -12681,7 +12940,8 @@
           "airlift-polka-dot-high-waist-iconic-90-s-capri--espresso-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-strength-extreme-high-waist-7-8-legging",
@@ -12703,7 +12963,8 @@
           "airlift-strength-extreme-high-waist-7-8-legging--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-winter-warm-high-waist-legging",
@@ -12784,7 +13045,8 @@
           "airlift-winter-warm-high-waist-legging--midnight-green--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-7-8-better-together-legging",
@@ -12806,7 +13068,8 @@
           "alosoft-high-waist-7-8-better-together-legging--athletic-heather-grey-white--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-7-8-relay-legging",
@@ -12851,7 +13114,8 @@
           "alosoft-high-waist-7-8-relay-legging--satsuma-breeze-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-heart-throb-legging",
@@ -12885,7 +13149,8 @@
           "alosoft-high-waist-heart-throb-legging--oatmeal-heather-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-iconic-90-s-capri",
@@ -12949,7 +13214,8 @@
           "alosoft-high-waist-iconic-90-s-capri--vintage-athletic-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-intuition-capri",
@@ -12993,7 +13259,8 @@
           "alosoft-high-waist-intuition-capri--pink-marshmallow-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-sunray-legging",
@@ -13014,7 +13281,8 @@
           "alosoft-high-waist-sunray-legging--black-white--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-low-rise-daydream-bootcut-legging",
@@ -13047,7 +13315,8 @@
           "alosoft-low-rise-daydream-bootcut-legging--midnight-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cashmere-high-waist-eternity-legging",
@@ -13080,7 +13349,8 @@
           "cashmere-high-waist-eternity-legging--java-brown-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-airbrush-capri",
@@ -13113,7 +13383,8 @@
           "high-waist-airbrush-capri--white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-airlift-capri",
@@ -13134,7 +13405,8 @@
           "high-waist-airlift-capri--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-alosoft-lounge-legging",
@@ -13166,7 +13438,8 @@
           "high-waist-alosoft-lounge-legging--athletic-heather-grey--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "mini-cable-high-waist-sweater-legging",
@@ -13199,7 +13472,8 @@
           "mini-cable-high-waist-sweater-legging--midnight-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "seamless-cable-knit-high-waist-legging",
@@ -13233,7 +13507,8 @@
           "seamless-cable-knit-high-waist-legging--black-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "seamless-high-waist-two-tone-rib-legging",
@@ -13315,7 +13590,8 @@
           "seamless-high-waist-two-tone-rib-legging--java-brown--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "seamless-modal-ribbed-high-waist-7-8-legging",
@@ -13349,7 +13625,8 @@
           "seamless-modal-ribbed-high-waist-7-8-legging--dune-grass--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "becalm-oversized-sweatshirt",
@@ -13394,7 +13671,8 @@
           "becalm-oversized-sweatshirt--dusty-diamond--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "brushed-softstreme-half-zip",
@@ -13483,7 +13761,8 @@
           "brushed-softstreme-half-zip--sweet-sorbet--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cold-weather-running-thermal-half-zip",
@@ -13517,7 +13796,8 @@
           "cold-weather-running-thermal-half-zip--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cotton-fleece-relaxed-fit-half-zip-slnsh-collection",
@@ -13551,7 +13831,8 @@
           "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--nomad-sheer-oak--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cross-chill-casual-hoodie",
@@ -13596,7 +13877,8 @@
           "cross-chill-casual-hoodie--light-ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "define-cropped-half-zip-velvety-knit",
@@ -13619,7 +13901,8 @@
           "define-cropped-half-zip-velvety-knit--ink-black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "faded-french-terry-full-zip-hoodie-slnsh-collection",
@@ -13653,7 +13936,8 @@
           "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-gold-mine--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "hold-tight-micro-rib-cardigan",
@@ -13687,7 +13971,8 @@
           "hold-tight-micro-rib-cardigan--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "it-s-rulu-cropped-half-zip",
@@ -13710,7 +13995,8 @@
           "it-s-rulu-cropped-half-zip--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "it-s-rulu-cropped-half-zip-reflective-effect",
@@ -13733,7 +14019,8 @@
           "it-s-rulu-cropped-half-zip-reflective-effect--million-dot-reflective-heathered-black-silver-reflective--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "it-s-rulu-cropped-half-zip-waffle",
@@ -13756,7 +14043,8 @@
           "it-s-rulu-cropped-half-zip-waffle--sassy-sage--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "lightweight-softstreme-full-zip-hoodie",
@@ -13823,7 +14111,8 @@
           "lightweight-softstreme-full-zip-hoodie--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-cropped-funnel-neck-half-zip-waffle",
@@ -13868,7 +14157,8 @@
           "scuba-cropped-funnel-neck-half-zip-waffle--heathered-light-ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-evolve-half-zip-hoodie-special-edition",
@@ -13902,7 +14192,8 @@
           "scuba-evolve-half-zip-hoodie-special-edition--black-gold-gold--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-evolve-oversized-full-zip-hoodie-special-edition",
@@ -13936,7 +14227,8 @@
           "scuba-evolve-oversized-full-zip-hoodie-special-edition--black-gold-gold--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-evolve-oversized-half-zip-funnel-neck",
@@ -13970,7 +14262,8 @@
           "scuba-evolve-oversized-half-zip-funnel-neck--perfect-plumful-gold--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scuba-evolve-oversized-half-zip-hoodie",
@@ -14103,7 +14396,8 @@
           "scuba-evolve-oversized-half-zip-hoodie--perfect-plumful-gold--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "seersucker-wovenair-funnel-neck-half-zip",
@@ -14137,7 +14431,8 @@
           "seersucker-wovenair-funnel-neck-half-zip--white-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "smooth-spacer-oversized-full-zip",
@@ -14204,7 +14499,8 @@
           "smooth-spacer-oversized-full-zip--spruce-shadow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "smooth-spacer-relaxed-collared-half-zip",
@@ -14271,7 +14567,8 @@
           "smooth-spacer-relaxed-collared-half-zip--cranberry-brown--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "softstreme-crewneck-oversized-pullover",
@@ -14294,7 +14591,8 @@
           "softstreme-crewneck-oversized-pullover--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "softstreme-full-zip-hoodie",
@@ -14372,7 +14670,8 @@
           "softstreme-full-zip-hoodie--sand-dollar--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "women-s-big-cozy-half-zip",
@@ -14417,7 +14716,8 @@
           "women-s-big-cozy-half-zip--sand-dollar--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "women-s-big-cozy-hoodie",
@@ -14440,7 +14740,8 @@
           "women-s-big-cozy-hoodie--sand-dollar--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "women-s-steady-state-superloft-crew",
@@ -14507,7 +14808,8 @@
           "women-s-steady-state-superloft-crew--mahogany-muse--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "women-s-steady-state-superloft-full-zip-hoodie",
@@ -14629,7 +14931,8 @@
           "women-s-steady-state-superloft-full-zip-hoodie--rocket-red--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "women-s-steady-state-superloft-hoodie",
@@ -14663,7 +14966,8 @@
           "women-s-steady-state-superloft-hoodie--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "women-s-steady-state-superloft-oversized-crew",
@@ -14686,7 +14990,8 @@
           "women-s-steady-state-superloft-oversized-crew--heathered-core-ultra-light-grey--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "women-s-steady-state-superloft-oversized-funnel-neck-half-zip",
@@ -14731,7 +15036,8 @@
           "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "x-geoff-mcfetridge-women-s-big-cozy-full-zip-hoodie",
@@ -14754,7 +15060,8 @@
           "x-geoff-mcfetridge-women-s-big-cozy-full-zip-hoodie--olive-brown--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cold-weather-running-thermal-tight-29",
@@ -14788,7 +15095,8 @@
           "cold-weather-running-thermal-tight-29--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "everlux-mid-rise-tight-28-slnsh-collection",
@@ -14811,7 +15119,8 @@
           "everlux-mid-rise-tight-28-slnsh-collection--from-afar-black-sable-verbena--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "fast-and-free-6-pocket-high-rise-crop-23-updated-design",
@@ -14867,7 +15176,8 @@
           "fast-and-free-6-pocket-high-rise-crop-23-updated-design--sassy-sage--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "fast-and-free-6-pocket-high-rise-tight-25-updated-design",
@@ -15033,7 +15343,8 @@
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--perfect-plumful--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "fast-and-free-6-pocket-high-rise-tight-28-updated-design",
@@ -15166,7 +15477,8 @@
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--bleu-nuit--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "fast-and-free-6-pocket-thermal-tight-28-updated-design",
@@ -15244,7 +15556,8 @@
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--spruce-shadow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "fast-and-free-high-rise-6-pocket-thermal-tight-25",
@@ -15267,7 +15580,8 @@
           "fast-and-free-high-rise-6-pocket-thermal-tight-25--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "fast-and-free-high-rise-thermal-tight-28-5-pocket",
@@ -15312,7 +15626,8 @@
           "fast-and-free-high-rise-thermal-tight-28-5-pocket--burgundy-bay--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "get-low-high-rise-training-tight-25",
@@ -15445,7 +15760,8 @@
           "get-low-high-rise-training-tight-25--cypress-forest-grey-sage--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "groove-high-rise-tight-25-stripe-trim",
@@ -15489,7 +15805,8 @@
           "groove-high-rise-tight-25-stripe-trim--cypress-forest-burgundy-bay--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "groove-high-rise-wide-leg-pant-regular",
@@ -15600,7 +15917,8 @@
           "groove-high-rise-wide-leg-pant-regular--bleu-nuit--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "groove-low-rise-relaxed-cinch-pant-regular",
@@ -15689,7 +16007,8 @@
           "groove-low-rise-relaxed-cinch-pant-regular--bleu-nuit--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "groove-no-line-high-rise-flared-pant",
@@ -15734,7 +16053,8 @@
           "groove-no-line-high-rise-flared-pant--true-navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "groove-nulu-high-rise-flared-pant-regular",
@@ -15889,7 +16209,8 @@
           "groove-nulu-high-rise-flared-pant-regular--spruce-shadow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "groove-nulu-high-rise-flared-pant-short",
@@ -16066,7 +16387,8 @@
           "groove-nulu-high-rise-flared-pant-short--cypress-forest--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "groove-nulu-high-rise-flared-pant-tall",
@@ -16100,7 +16422,8 @@
           "groove-nulu-high-rise-flared-pant-tall--true-navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "license-to-train-high-rise-tight-25-panelled",
@@ -16145,7 +16468,8 @@
           "license-to-train-high-rise-tight-25-panelled--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "no-line-high-rise-running-tight-25",
@@ -16168,7 +16492,8 @@
           "no-line-high-rise-running-tight-25--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "nulu-and-mesh-no-line-high-rise-studio-tight-25",
@@ -16191,7 +16516,8 @@
           "nulu-and-mesh-no-line-high-rise-studio-tight-25--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "paisley-lace-overlay-tight-25",
@@ -16225,7 +16551,8 @@
           "paisley-lace-overlay-tight-25--black-plum--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "seamless-high-rise-training-tight-28-slnsh-collection",
@@ -16248,7 +16575,8 @@
           "seamless-high-rise-training-tight-28-slnsh-collection--black-crest--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "swift-speed-brushed-tight-28-reflective-tape",
@@ -16271,7 +16599,8 @@
           "swift-speed-brushed-tight-28-reflective-tape--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "swift-speed-high-rise-tight-25",
@@ -16437,7 +16766,8 @@
           "swift-speed-high-rise-tight-25--riverside--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "swift-speed-high-rise-tight-28",
@@ -16460,7 +16790,8 @@
           "swift-speed-high-rise-tight-28--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ultralu-colourblock-high-rise-tight-25",
@@ -16483,7 +16814,8 @@
           "ultralu-colourblock-high-rise-tight-25--black-spruce-shadow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ultralu-contour-seam-high-rise-tight",
@@ -16506,7 +16838,8 @@
           "ultralu-contour-seam-high-rise-tight--onyx-grey--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "waffle-knit-high-rise-base-layer-tight-28",
@@ -16529,7 +16862,8 @@
           "waffle-knit-high-rise-base-layer-tight-28--heathered-twilight-rose--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wool-blend-base-layer-tight-28",
@@ -16574,7 +16908,8 @@
           "wool-blend-base-layer-tight-28--light-ivory-black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-train-contour-fit-high-rise-tight-25",
@@ -16608,7 +16943,8 @@
           "wunder-train-contour-fit-high-rise-tight-25--true-navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-train-high-rise-crop-23",
@@ -16663,7 +16999,8 @@
           "wunder-train-high-rise-crop-23--clubhouse-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-train-high-rise-tight-28",
@@ -16785,7 +17122,8 @@
           "wunder-train-high-rise-tight-28--steel-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-train-no-line-high-rise-tight-25",
@@ -16995,7 +17333,8 @@
           "wunder-train-no-line-high-rise-tight-25--spruce-shadow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-train-no-line-high-rise-tight-28",
@@ -17227,7 +17566,8 @@
           "wunder-train-no-line-high-rise-tight-28--spruce-shadow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-train-no-line-piped-high-rise-tight-25",
@@ -17261,7 +17601,8 @@
           "wunder-train-no-line-piped-high-rise-tight-25--black-light-ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-under-luxtreme-high-rise-tight-25",
@@ -17284,7 +17625,8 @@
           "wunder-under-luxtreme-high-rise-tight-25--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-under-smoothcover-high-rise-tight-25",
@@ -17351,7 +17693,8 @@
           "wunder-under-smoothcover-high-rise-tight-25--burgundy-bay--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "wunder-under-smoothcover-high-rise-tight-28",
@@ -17396,7 +17739,8 @@
           "wunder-under-smoothcover-high-rise-tight-28--garnet--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-no-line-high-rise-crop-17",
@@ -17419,7 +17763,8 @@
           "align-no-line-high-rise-crop-17--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-no-line-high-rise-crop-21",
@@ -17453,7 +17798,8 @@
           "align-no-line-high-rise-crop-21--true-navy--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-no-line-high-rise-pant-25",
@@ -17696,7 +18042,8 @@
           "align-no-line-high-rise-pant-25--cypress-forest--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-no-line-high-rise-pant-28",
@@ -17906,7 +18253,8 @@
           "align-no-line-high-rise-pant-28--shallot--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-no-line-high-rise-pant-with-pockets-25",
@@ -18017,7 +18365,8 @@
           "align-no-line-high-rise-pant-with-pockets-25--fuchsia-taffy-tone--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-foldover-relaxed-jogger-regular",
@@ -18117,7 +18466,8 @@
           "align-foldover-relaxed-jogger-regular--pinecone--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-high-rise-crop-17",
@@ -18184,7 +18534,8 @@
           "align-high-rise-crop-17--butter-cream--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-high-rise-crop-21",
@@ -18306,7 +18657,8 @@
           "align-high-rise-crop-21--beach-ball-blue--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-high-rise-crop-23",
@@ -18581,7 +18933,8 @@
           "align-high-rise-crop-23--spruce-shadow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-high-rise-pant-25",
@@ -18857,7 +19210,8 @@
           "align-high-rise-pant-25--spruce-shadow--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-high-rise-pant-31",
@@ -18924,7 +19278,8 @@
           "align-high-rise-pant-31--willow-leaf--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-high-rise-pant-with-pockets-25",
@@ -19055,7 +19410,8 @@
           "align-high-rise-pant-with-pockets-25--lotus-lavender--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-palazzo-pant-regular",
@@ -19155,7 +19511,8 @@
           "align-palazzo-pant-regular--bleu-nuit--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-satin-panel-tight-25",
@@ -19189,7 +19546,8 @@
           "align-satin-panel-tight-25--pinecone-pecan-pie--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "align-super-high-rise-pant-28",
@@ -19322,7 +19680,8 @@
           "align-super-high-rise-pant-28--cranberry-brown--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "glow-up-super-high-rise-crop-23",
@@ -19367,7 +19726,8 @@
           "glow-up-super-high-rise-crop-23--pool-party--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "glow-up-super-high-rise-tight-25",
@@ -19478,7 +19838,8 @@
           "glow-up-super-high-rise-tight-25--burgundy-bay--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "glow-up-super-high-rise-tight-25-pipe-detail",
@@ -19501,7 +19862,8 @@
           "glow-up-super-high-rise-tight-25-pipe-detail--true-navy-light-ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "glow-up-super-high-rise-tight-28",
@@ -19590,7 +19952,8 @@
           "glow-up-super-high-rise-tight-28--tidewater-teal--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "x-geoff-mcfetridge-fast-and-free-6-pocket-tight-28-updated",
@@ -19613,7 +19976,8 @@
           "x-geoff-mcfetridge-fast-and-free-6-pocket-tight-28-updated--olive-brown--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-afterglow-pullover",
@@ -19635,7 +19999,8 @@
           "cropped-afterglow-pullover--winter-ivy--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "cropped-alobreezy-full-zip-hoodie",
@@ -19658,7 +20023,8 @@
           "cropped-alobreezy-full-zip-hoodie--spruce-green--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "domain-rib-knit-crew-sweater",
@@ -19691,7 +20057,8 @@
           "domain-rib-knit-crew-sweater--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "marl-sweater-1-4-zip-pullover",
@@ -19724,7 +20091,8 @@
           "marl-sweater-1-4-zip-pullover--mushroom-marl--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "micro-waffle-fast-break-hoodie",
@@ -19747,7 +20115,8 @@
           "micro-waffle-fast-break-hoodie--athletic-heather-grey--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "scholar-cardigan-sweater",
@@ -19780,7 +20149,8 @@
           "scholar-cardigan-sweater--espresso--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "snuggle-up-sweater-cropped-cardigan",
@@ -19802,7 +20172,8 @@
           "snuggle-up-sweater-cropped-cardigan--bright-red--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "winter-magic-cashmere-turtleneck",
@@ -19825,7 +20196,8 @@
           "winter-magic-cashmere-turtleneck--ivory--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airbrush-high-waist-highlight-goddess-legging",
@@ -19848,7 +20220,8 @@
           "airbrush-high-waist-highlight-goddess-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-elongated-legging",
@@ -19871,7 +20244,8 @@
           "airlift-high-waist-elongated-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-glimmer-houndstooth-legging",
@@ -19893,7 +20267,8 @@
           "airlift-high-waist-glimmer-houndstooth-legging--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-mesh-infatuation-legging",
@@ -19937,7 +20312,8 @@
           "airlift-high-waist-mesh-infatuation-legging--ivory--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-high-waist-super-sleek-contrast-capri",
@@ -19960,7 +20336,8 @@
           "airlift-high-waist-super-sleek-contrast-capri--black-white--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-mesh-high-waist-divine-capri",
@@ -19983,7 +20360,8 @@
           "airlift-mesh-high-waist-divine-capri--smoky-quartz--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-mesh-line-up-high-waist-legging",
@@ -20006,7 +20384,8 @@
           "airlift-mesh-line-up-high-waist-legging--black--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "airlift-winter-warm-high-waist-supermoto-legging",
@@ -20028,7 +20407,8 @@
           "airlift-winter-warm-high-waist-supermoto-legging--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-head-start-legging",
@@ -20050,7 +20430,8 @@
           "alosoft-high-waist-head-start-legging--toasted-almond--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "alosoft-high-waist-spotlight-legging",
@@ -20072,7 +20453,8 @@
           "alosoft-high-waist-spotlight-legging--black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-camo-vapor-legging",
@@ -20094,7 +20476,8 @@
           "high-waist-camo-vapor-legging--black-camouflage--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-euphoria-legging",
@@ -20116,7 +20499,8 @@
           "high-waist-euphoria-legging--navy--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "high-waist-goddess-legging",
@@ -20138,7 +20522,8 @@
           "high-waist-goddess-legging--black-black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "moto-legging",
@@ -20160,7 +20545,8 @@
           "moto-legging--black-black-glossy--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "pointelle-sweater-high-waist-be-mine-legging",
@@ -20183,7 +20569,8 @@
           "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-embossed-fw26-cropped-hoodie",
@@ -20206,7 +20593,8 @@
           "essentials-womens-embossed-fw26-cropped-hoodie--ash-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-embossed-fw26-cropped-zip-up-hoodie",
@@ -20238,7 +20626,8 @@
           "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--warm-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-embossed-fw26-modern-cropped-hoodie",
@@ -20260,7 +20649,8 @@
           "essentials-womens-embossed-fw26-modern-cropped-hoodie--warm-heather--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-essentials-fw26-classic-hoodie",
@@ -20294,7 +20684,8 @@
           "essentials-womens-essentials-fw26-classic-hoodie--warm-heather--5.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-essentials-fw26-classic-zip-up-hoodie",
@@ -20324,7 +20715,8 @@
           "essentials-womens-essentials-fw26-classic-zip-up-hoodie--warm-heather--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-fever-classic-hoodie",
@@ -20345,7 +20737,8 @@
           "essentials-womens-fever-classic-hoodie--midnight-navy-concrete-heather--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-liberty-classic-hoodie",
@@ -20366,7 +20759,8 @@
           "essentials-womens-liberty-classic-hoodie--heather-stone-aqua-sea--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-modern-cropped-hoodie",
@@ -20415,7 +20809,8 @@
           "essentials-womens-modern-cropped-hoodie--ink-black--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-modern-cropped-zip-hoodie",
@@ -20454,7 +20849,8 @@
           "essentials-womens-modern-cropped-zip-hoodie--ink-black--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-signature-ss26-classic-hoodie",
@@ -20475,7 +20871,8 @@
           "essentials-womens-signature-ss26-classic-hoodie--concrete-heather--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-wnba-classic-hoodie",
@@ -20496,7 +20893,8 @@
           "essentials-womens-wnba-classic-hoodie--vintage-black-orange--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-classic-fleece-sweatpant",
@@ -20527,7 +20925,8 @@
           "essentials-womens-classic-fleece-sweatpant--washed-iron-grey--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-essentials-fw26-classic-sweatpant",
@@ -20556,7 +20955,8 @@
           "essentials-womens-essentials-fw26-classic-sweatpant--warm-heather--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-low-rise-sweatpant",
@@ -20605,7 +21005,8 @@
           "essentials-womens-low-rise-sweatpant--ink-black--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-signature-ss26-classic-flare-sweatpant",
@@ -20626,7 +21027,8 @@
           "essentials-womens-signature-ss26-classic-flare-sweatpant--oatmeal-heather--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-signature-vintage-sweatpant",
@@ -20648,7 +21050,8 @@
           "essentials-womens-signature-vintage-sweatpant--vintage-black--4.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "essentials-womens-slim-sweatpant",
@@ -20688,7 +21091,8 @@
           "essentials-womens-slim-sweatpant--ink-black--3.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ugg-classic-mini-ii",
@@ -20749,7 +21153,8 @@
           "ugg-classic-mini-ii--stormy-grey-white-pepper--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ugg-classic-ultra-mini",
@@ -20796,7 +21201,8 @@
           "ugg-classic-ultra-mini--caribou--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ugg-tasman-ii",
@@ -20822,7 +21228,8 @@
           "ugg-tasman-ii--black--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "ugg-tazz-ii",
@@ -20862,7 +21269,8 @@
           "ugg-tazz-ii--dense-smoke-wood-violet--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-everyday-seamless-leggings",
@@ -20898,7 +21306,8 @@
           "gymshark-everyday-seamless-leggings--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-training-straight-leg-regular-leggings",
@@ -20918,7 +21327,8 @@
           "gymshark-training-straight-leg-regular-leggings--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-whitney-high-rise-mini-flares-regular",
@@ -20953,7 +21363,8 @@
           "gymshark-whitney-high-rise-mini-flares-regular--heavy-blue--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-soft-sculpt-leggings",
@@ -20973,7 +21384,8 @@
           "gymshark-soft-sculpt-leggings--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-whitney-high-rise-regular-leggings",
@@ -21009,7 +21421,8 @@
           "gymshark-whitney-high-rise-regular-leggings--espresso-brown--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-everyday-seamless-flared-leggings",
@@ -21037,7 +21450,8 @@
           "gymshark-everyday-seamless-flared-leggings--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-training-oversized-boxy-sweatshirt",
@@ -21065,7 +21479,8 @@
           "gymshark-training-oversized-boxy-sweatshirt--cherry-purple--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-whitney-mid-rise-leggings",
@@ -21085,7 +21500,8 @@
           "gymshark-whitney-mid-rise-leggings--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-conditioning-club-hoodie",
@@ -21113,7 +21529,8 @@
           "gymshark-conditioning-club-hoodie--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-lift-seamless-2-0-mid-rise-leggings",
@@ -21141,7 +21558,8 @@
           "gymshark-lift-seamless-2-0-mid-rise-leggings--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-edge-leggings",
@@ -21161,7 +21579,8 @@
           "gymshark-edge-leggings--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-vital-regular-leggings",
@@ -21189,7 +21608,8 @@
           "gymshark-vital-regular-leggings--rich-espresso-brown-marl--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-whitney-mid-rise-mini-flares-regular",
@@ -21209,7 +21629,8 @@
           "gymshark-whitney-mid-rise-mini-flares-regular--black--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-whitney-high-rise-pocket-leggings",
@@ -21229,7 +21650,8 @@
           "gymshark-whitney-high-rise-pocket-leggings--espresso-brown--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-cottonmove-flared-leggings",
@@ -21249,7 +21671,8 @@
           "gymshark-cottonmove-flared-leggings--oat-marl--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-cosy-luxe-hoodie",
@@ -21269,7 +21692,8 @@
           "gymshark-cosy-luxe-hoodie--soft-grey-marl--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "gymshark-power-washed-cropped-full-zip-hoodie",
@@ -21289,7 +21713,8 @@
           "gymshark-power-washed-cropped-full-zip-hoodie--black-wash--2.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloud-6",
@@ -21329,7 +21754,8 @@
           "on-cloud-6--oyster-biscuit--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloudnova-2",
@@ -21348,7 +21774,8 @@
           "on-cloudnova-2--ivory-maroon--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloud-x-5",
@@ -21367,7 +21794,8 @@
           "on-cloud-x-5--pearl-oyster--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloud-x-4",
@@ -21386,7 +21814,8 @@
           "on-cloud-x-4--ivory-nimbus--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloudswift-4",
@@ -21405,7 +21834,8 @@
           "on-cloudswift-4--pearl-ore--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloudtilt",
@@ -21431,7 +21861,8 @@
           "on-cloudtilt--biscuit-ivory--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloudmonster-3",
@@ -21457,7 +21888,8 @@
           "on-cloudmonster-3--ivory-camellia--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloudrunner-3",
@@ -21476,7 +21908,8 @@
           "on-cloudrunner-3--oyster-camellia--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloud-6-versa",
@@ -21495,7 +21928,8 @@
           "on-cloud-6-versa--ivory-camellia--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloud-x-tempo",
@@ -21514,7 +21948,8 @@
           "on-cloud-x-tempo--ivory-ice--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloud-6-waterproof",
@@ -21540,7 +21975,8 @@
           "on-cloud-6-waterproof--ash-sable--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloud-6-geo-waterproof",
@@ -21559,7 +21995,8 @@
           "on-cloud-6-geo-waterproof--black-tyrian--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloud-6-coast",
@@ -21578,7 +22015,8 @@
           "on-cloud-6-coast--dustrose-ox--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloudmonster-3-hyper",
@@ -21597,7 +22035,8 @@
           "on-cloudmonster-3-hyper--ivory-flurry--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloudtilt-remix",
@@ -21616,7 +22055,8 @@
           "on-cloudtilt-remix--black-ivory--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   },
   {
     "id": "on-cloudtilt-moon",
@@ -21635,6 +22075,7 @@
           "on-cloudtilt-moon--white-frost--1.webp"
         ]
       }
-    ]
+    ],
+    "gender": "mujer"
   }
 ]

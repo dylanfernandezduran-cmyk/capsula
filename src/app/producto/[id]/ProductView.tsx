@@ -10,7 +10,7 @@ import { ColorSwatches } from "@/components/ColorSwatches";
 import { IconExternal, IconHeart } from "@/components/icons";
 import { ProductCard } from "@/components/ProductCard";
 import { Medidas } from "@/components/Medidas";
-import { products } from "@/lib/products";
+import { isOnPhoto, products } from "@/lib/products";
 import { activityOf, ACTIVITIES } from "@/lib/activities";
 import clsx from "clsx";
 
@@ -40,7 +40,7 @@ export function ProductView({ product }: { product: Product }) {
   return (
     <div className="page-enter pt-16">
       <div className="grid lg:grid-cols-12 gap-8 lg:gap-0">
-        <div className="lg:col-span-7 bg-rose-pale">
+        <div className={clsx("lg:col-span-7", isOnPhoto(product) ? "bg-[#f5f5f5]" : "bg-rose-pale")}>
           <button
             type="button"
             className="relative aspect-[4/5] lg:aspect-auto lg:min-h-[88vh] overflow-hidden w-full block"
@@ -54,7 +54,10 @@ export function ProductView({ product }: { product: Product }) {
                 src={asset(`/images/${current}`)}
                 alt={`${product.name} — ${way?.n ?? ""}`}
                 decoding="async"
-                className="h-full w-full object-cover reveal-media is-in"
+                className={clsx(
+                  "h-full w-full reveal-media is-in",
+                  isOnPhoto(product) ? "object-contain p-6 md:p-10 lg:p-14" : "object-cover",
+                )}
               />
             )}
             {imgs.length > 1 && (
@@ -76,7 +79,7 @@ export function ProductView({ product }: { product: Product }) {
                     )}
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={asset(`/images/${img}`)} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
+                    <img src={asset(`/images/${img}`)} alt="" loading="lazy" decoding="async" className={clsx("h-full w-full", isOnPhoto(product) ? "object-contain bg-[#f5f5f5] p-1" : "object-cover")} />
                   </button>
                 </li>
               ))}

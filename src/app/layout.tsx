@@ -4,6 +4,7 @@ import { Providers } from "@/components/Providers";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CartDrawer } from "@/components/CartDrawer";
+import { GenderGate } from "@/components/GenderGate";
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 import "./globals.css";
 
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="es-MX" className={`${inter.variable} ${bodoni.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-ivory text-chocolate">
         <Providers>
+          <GenderGate />
           <Header />
           <CartDrawer />
           <main className="flex-1">{children}</main>

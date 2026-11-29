@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { asset } from "@/lib/paths";
 import { ACTIVITIES, productsForActivity } from "@/lib/activities";
-import { ICONOS_COLOR, iconos, laEdicion, productsByBrand, products } from "@/lib/products";
+import { ICONOS_COLOR, iconos, isOnPhoto, laEdicion, productsByBrand, products } from "@/lib/products";
 import { ProductCard } from "./ProductCard";
 import { Moodboard } from "./Moodboard";
 
@@ -164,13 +164,13 @@ export function MoreBrands() {
           const img = cover?.colors[0]?.imgs[0];
           return (
             <Link key={b.brand} href={b.href} className="group block">
-              <div className="relative aspect-[4/5] overflow-hidden bg-rose-pale">
+              <div className={`relative aspect-[4/5] overflow-hidden ${cover && isOnPhoto(cover) ? "bg-[#f5f5f5]" : "bg-rose-pale"}`}>
                 {img && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={asset(`/images/${img}`)}
                     alt=""
-                    className="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-[1.04]"
+                    className={`h-full w-full transition-transform duration-1000 group-hover:scale-[1.04] ${cover && isOnPhoto(cover) ? "object-contain p-6" : "object-cover"}`}
                     loading="lazy"
                   />
                 )}

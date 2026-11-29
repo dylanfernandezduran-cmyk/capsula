@@ -1,7 +1,20 @@
 import data from "@/data/products.json";
-import type { Product } from "./types";
+import type { Gender, Product } from "./types";
 
 export const products = data as Product[];
+
+export function genderOf(product: Product): Gender {
+  return product.gender ?? "mujer";
+}
+
+export function productsFor(gender: Gender): Product[] {
+  return products.filter((p) => genderOf(p) === gender);
+}
+
+export function isOnPhoto(product: Pick<Product, "brand">): boolean {
+  return product.brand === "On";
+}
+
 
 export const byId = new Map(products.map((p) => [p.id, p]));
 

@@ -3,8 +3,9 @@
 import { FormEvent, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import clsx from "clsx";
 import { useStore } from "@/context/StoreProvider";
-import { getProduct } from "@/lib/products";
+import { isOnPhoto, getProduct } from "@/lib/products";
 import { asset } from "@/lib/paths";
 import { money } from "@/lib/format";
 import type { OrderCustomer } from "@/lib/types";
@@ -91,7 +92,7 @@ export default function CheckoutPage() {
                       <img
                         src={asset(`/images/${img}`)}
                         alt=""
-                        className="h-20 w-16 object-cover bg-rose-pale/40"
+                        className={clsx("h-20 w-16", isOnPhoto(p) ? "object-contain bg-[#f5f5f5] p-1" : "object-cover bg-rose-pale/40")}
                       />
                     )}
                     <div className="min-w-0 flex-1 text-sm">

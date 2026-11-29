@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { useStore } from "@/context/StoreProvider";
-import { getProduct } from "@/lib/products";
+import { getProduct, isOnPhoto } from "@/lib/products";
+import clsx from "clsx";
 import { asset } from "@/lib/paths";
 import { money } from "@/lib/format";
 import { IconClose, IconMinus, IconPlus } from "./icons";
@@ -72,14 +73,14 @@ export function CartDrawer() {
                         <Link
                           href={`/producto/${p.id}`}
                           onClick={() => setCartOpen(false)}
-                          className="relative h-28 w-24 shrink-0 overflow-hidden bg-rose-pale/40"
+                          className={clsx("relative h-28 w-24 shrink-0 overflow-hidden", p && isOnPhoto(p) ? "bg-[#f5f5f5]" : "bg-rose-pale/40")}
                         >
                           {img && (
                             // eslint-disable-next-line @next/next/no-img-element
                             <img
                               src={asset(`/images/${img}`)}
                               alt=""
-                              className="h-full w-full object-cover"
+                              className={clsx("h-full w-full", p && isOnPhoto(p) ? "object-contain p-1.5" : "object-cover")}
                             />
                           )}
                         </Link>

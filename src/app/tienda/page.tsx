@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CatalogClient } from "./CatalogClient";
+import { ForWomen } from "@/components/ForWomen";
 import { products } from "@/lib/products";
 
 export const metadata: Metadata = {
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
 
 export default function TiendaPage() {
   return (
+    <ForWomen>
     <div className="page-enter pt-20 md:pt-24">
       <header className="px-5 md:px-8 pb-5 md:pb-6 md:flex md:items-end md:justify-between md:gap-8">
         <div>
@@ -20,5 +22,6 @@ export default function TiendaPage() {
       </header>
       <CatalogClient />
     </div>
+    </ForWomen>
   );
 }

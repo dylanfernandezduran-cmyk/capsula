@@ -1,3 +1,5 @@
+export type Gender = "mujer" | "hombre";
+
 export type Colorway = {
   n: string;
   hex: string;
@@ -10,6 +12,7 @@ export type Product = {
   brand: "Alo Yoga" | "lululemon" | string;
   category: string;
   categoryLabel: string;
+  gender: Gender;
   price: number;
   desc: string;
   official: string;

@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { useStore } from "@/context/StoreProvider";
 import { IconBag, IconClose, IconHeart, IconMenu } from "./icons";
+import { GenderToggle } from "./GenderToggle";
 import {
   MEGA_COLLECTIONS,
   MEGA_SHOP,
@@ -119,6 +120,7 @@ export function Header() {
           </Link>
 
           <div className="flex items-center justify-end gap-4 min-w-[40%] md:min-w-0">
+            <GenderToggle className="hidden md:flex mr-1" />
             <Link href="/favoritos" className="relative nav-link hidden sm:inline" aria-label="Favoritos">
               Favoritos
               {favs.length > 0 && (
@@ -164,12 +166,18 @@ export function Header() {
                 <div className="col-span-9 grid grid-cols-2 gap-4">
                   {(mega === "tienda" ? MEGA_SHOP : MEGA_COLLECTIONS).map((item) => (
                     <Link key={item.href} href={item.href} className="group block">
-                      <div className="relative aspect-[4/5] overflow-hidden bg-rose-pale">
+                      <div className={clsx(
+                        "relative aspect-[4/5] overflow-hidden",
+                        item.img.startsWith("on-") ? "bg-[#f5f5f5]" : "bg-rose-pale",
+                      )}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                           src={asset(`/images/${item.img}`)}
                           alt=""
-                          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                          className={clsx(
+                            "h-full w-full transition-transform duration-700 group-hover:scale-[1.03]",
+                            item.img.startsWith("on-") ? "object-contain p-6" : "object-cover",
+                          )}
                         />
                       </div>
                       <p className="display text-sm mt-3">{item.label}</p>
@@ -193,6 +201,7 @@ export function Header() {
             data-menu-panel
           >
             <div className="pt-24 px-5 pb-16 flex flex-col gap-1">
+              <GenderToggle className="mb-8" />
               <Link href="/tienda" className="display text-4xl py-2">
                 Tienda
               </Link>
