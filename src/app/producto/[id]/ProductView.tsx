@@ -9,6 +9,7 @@ import { useStore } from "@/context/StoreProvider";
 import { ColorSwatches } from "@/components/ColorSwatches";
 import { IconExternal, IconHeart } from "@/components/icons";
 import { ProductCard } from "@/components/ProductCard";
+import { Medidas } from "@/components/Medidas";
 import { products } from "@/lib/products";
 import { activityOf, ACTIVITIES } from "@/lib/activities";
 import clsx from "clsx";
@@ -155,13 +156,16 @@ export function ProductView({ product }: { product: Product }) {
                 </dd>
               </div>
             )}
-            {product.set_pieces && (
+          </dl>
+          <Medidas product={product} />
+          {product.set_pieces && (
+            <dl className="text-sm">
               <div className="flex justify-between border-b border-line py-2 gap-4">
                 <dt className="text-mute shrink-0">El conjunto incluye</dt>
                 <dd className="text-right">{product.set_pieces.join(" · ")}</dd>
               </div>
-            )}
-          </dl>
+            </dl>
+          )}
 
           <p className="mt-8 text-[12px] text-mute leading-relaxed">
             Fotografía y nombre oficiales de {product.brand}. Esta casa no está
