@@ -25,7 +25,7 @@ export function Hero() {
     <section className="relative h-dvh min-h-[640px] overflow-hidden bg-ink text-paper">
       <video
         ref={videoRef}
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full object-cover object-center"
         poster={asset("/video/hero-poster.jpg")}
         muted
         loop
@@ -34,6 +34,17 @@ export function Hero() {
         preload="metadata"
         aria-hidden="true"
       >
+        <source
+          src={asset("/video/hero-mobile.webm")}
+          type="video/webm"
+          media="(max-width: 767px)"
+        />
+        <source
+          src={asset("/video/hero-mobile.mp4")}
+          type="video/mp4"
+          media="(max-width: 767px)"
+        />
+        <source src={asset("/video/hero.webm")} type="video/webm" />
         <source src={asset("/video/hero.mp4")} type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-b from-ink/35 via-ink/15 to-ink/55" />

@@ -38,7 +38,7 @@ Niveles por categoría, no precios de lista de las marcas. Los 6 estilos origina
 
 ## Video de portada
 
-«Women Exercising in a Studio», MART PRODUCTION, [Pexels nº 7318738](https://www.pexels.com/video/women-exercising-in-a-studio-7318738/), licencia Pexels (uso libre, crédito en el pie).
+«Two Female Tennis Player Standing at Court», cottonbro studio, [Pexels nº 5741120](https://www.pexels.com/video/two-female-tennis-player-standing-at-court-5741120/), licencia Pexels (uso libre, crédito en el pie).
 
 ## Referencia de diseño (Meridian Runway)
 

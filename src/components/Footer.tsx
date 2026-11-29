@@ -29,9 +29,9 @@ export function Footer() {
         <div className="md:col-span-3 text-sm text-mute leading-relaxed">
           <p className="hud text-[11px] tracking-[0.14em] text-ink mb-3">Video</p>
           <p>
-            El video de portada es «Women Exercising in a Studio» de MART
-            PRODUCTION, Pexels nº 7318738, bajo licencia Pexels (uso libre,
-            crédito incluido).
+            El video de portada es «Two Female Tennis Player Standing at
+            Court» de cottonbro studio, Pexels nº 5741120, bajo licencia
+            Pexels (uso libre, crédito incluido).
           </p>
         </div>
       </div>
