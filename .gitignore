@@ -1,2 +1,8 @@
 shots/
+shots-v2/
 .DS_Store
+node_modules/
+.next/
+out/
+.turbo/
+*.log
