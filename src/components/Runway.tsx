@@ -132,7 +132,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
         </div>
       )}
 
-      {standalone && (
+      {standalone && mode !== "look" && (
         <div className="px-5 md:px-10 pb-8">
           <p className="label text-mute">Shop the look</p>
           <h1 className="display italic text-6xl md:text-8xl mt-3">El lookbook.</h1>
@@ -147,7 +147,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
         <div
           className={clsx(
             "relative overflow-hidden bg-rose-pale/50 text-chocolate",
-            standalone ? "min-h-[70vh] lg:min-h-[calc(100dvh-11rem)]" : "min-h-[72vh] lg:min-h-[82vh]",
+            standalone ? "min-h-[70vh] lg:min-h-[calc(100dvh-6.5rem)]" : "min-h-[72vh] lg:min-h-[82vh]",
           )}
           onClick={() => {
             if (mode === "look" && zoom !== null) setZoom(null);
