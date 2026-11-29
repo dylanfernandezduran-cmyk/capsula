@@ -42,7 +42,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
     setSizes((prev) => {
       const next = { ...prev };
       for (const { product } of pieces) {
-        if (!next[product.id]) next[product.id] = sizesFor(product.category)[0];
+        if (!next[product.id]) next[product.id] = sizesFor(product.category, product.brand)[0];
       }
       return next;
     });
@@ -96,7 +96,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
     addToCart({
       id: product.id,
       color,
-      size: sizes[product.id] ?? sizesFor(product.category)[0],
+      size: sizes[product.id] ?? sizesFor(product.category, product.brand)[0],
       qty: 1,
     });
   }
@@ -106,7 +106,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
       pieces.map(({ product, pin }) => ({
         id: product.id,
         color: pin.color,
-        size: sizes[product.id] ?? sizesFor(product.category)[0],
+        size: sizes[product.id] ?? sizesFor(product.category, product.brand)[0],
         qty: 1,
       })),
     );
@@ -302,7 +302,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
             {pieces.map(({ pin, product }) => {
               const way = product.colors.find((c) => c.n === pin.color) ?? product.colors[0];
               const img = way?.imgs[0];
-              const opts = sizesFor(product.category);
+              const opts = sizesFor(product.category, product.brand);
               return (
                 <li key={product.id} className="flex items-center gap-3 px-5 py-4">
                   <Link

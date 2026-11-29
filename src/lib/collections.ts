@@ -55,6 +55,13 @@ export function allCollections(): Collection[] {
       items: productsByBrand("Gymshark"),
     },
     {
+      slug: "on",
+      title: "On",
+      eyebrow: "La casa",
+      dek: "Tenis Cloud de mujer On con fotografía oficial de on.com. Esta casa no está afiliada a On.",
+      items: productsByBrand("On"),
+    },
+    {
       slug: "iconos",
       title: "Iconos",
       eyebrow: "Selección",

@@ -18,7 +18,7 @@ export function productsByCategory(category: string): Product[] {
   return products.filter((p) => p.category === category);
 }
 
-export const BRANDS = ["Alo Yoga", "lululemon", "Fear of God ESSENTIALS", "UGG", "Gymshark"] as const;
+export const BRANDS = ["Alo Yoga", "lululemon", "Fear of God ESSENTIALS", "UGG", "Gymshark", "On"] as const;
 
 export const CATEGORIES: { id: string; label: string }[] = [
   { id: "leggings", label: "Leggings" },
@@ -34,6 +34,7 @@ export const CATEGORIES: { id: string; label: string }[] = [
   { id: "accesorios", label: "Accesorios" },
   { id: "boots", label: "Botas" },
   { id: "slippers", label: "Pantuflas" },
+  { id: "sneakers", label: "Tenis" },
 ];
 
 /** Original six styles kept first in the inventory and priced at $1,500. */

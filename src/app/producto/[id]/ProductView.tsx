@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Product } from "@/lib/types";
 import { asset } from "@/lib/paths";
-import { money, sizesFor } from "@/lib/format";
+import { money, sizeHeading, sizesFor } from "@/lib/format";
 import { useStore } from "@/context/StoreProvider";
 import { ColorSwatches } from "@/components/ColorSwatches";
 import { IconExternal, IconHeart } from "@/components/icons";
@@ -16,13 +16,13 @@ import clsx from "clsx";
 export function ProductView({ product }: { product: Product }) {
   const { addToCart, toggleFav, isFav } = useStore();
   const [color, setColor] = useState(product.colors[0]?.n ?? "");
-  const [size, setSize] = useState(sizesFor(product.category)[0]);
+  const [size, setSize] = useState(sizesFor(product.category, product.brand)[0]);
   const [shot, setShot] = useState(0);
   const way = product.colors.find((c) => c.n === color) ?? product.colors[0];
   const imgs = way?.imgs ?? [];
   const current = imgs[Math.min(shot, Math.max(0, imgs.length - 1))];
   const fav = isFav(product.id);
-  const sizes = sizesFor(product.category);
+  const sizes = sizesFor(product.category, product.brand);
   const activity = activityOf(product);
   const activityMeta = ACTIVITIES.find((a) => a.slug === activity);
 
@@ -104,7 +104,7 @@ export function ProductView({ product }: { product: Product }) {
           </div>
 
           <div className="mt-8">
-            <p className="label text-mute mb-3">Talla</p>
+            <p className="label text-mute mb-3">{sizeHeading(product.category, product.brand)}</p>
             <div className="flex flex-wrap gap-4">
               {sizes.map((s) => (
                 <button

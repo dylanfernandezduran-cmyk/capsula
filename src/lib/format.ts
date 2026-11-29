@@ -6,12 +6,35 @@ export function money(n: number): string {
   }).format(n);
 }
 
-export function sizesFor(category: string): string[] {
+export const UGG_MX_SIZES = [
+  "22", "22.5", "23", "23.5", "24", "24.5", "25", "25.5",
+  "26", "26.5", "27", "27.5", "28", "28.5", "29",
+] as const;
+
+export const US_FOOTWEAR_SIZES = ["US 5", "US 6", "US 7", "US 8", "US 9", "US 10"] as const;
+
+export function sizesFor(category: string, brand?: string): string[] {
   if (category === "gorras" || category === "accesorios") return ["Unitalla"];
-  if (category === "boots" || category === "slippers") return ["US 5", "US 6", "US 7", "US 8", "US 9", "US 10"];
+  if (brand === "UGG") return [...UGG_MX_SIZES];
+  if (category === "boots" || category === "slippers" || category === "sneakers") {
+    return [...US_FOOTWEAR_SIZES];
+  }
   return ["XS", "S", "M", "L", "XL"];
+}
+
+export function sizeHeading(category: string, brand?: string): string {
+  return brand === "UGG" ? "Talla MX" : "Talla";
 }
 
 export function isUnitalla(category: string): boolean {
   return category === "gorras" || category === "accesorios";
+}
+
+export function isMxFootwear(category: string, brand?: string): boolean {
+  return brand === "UGG";
+}
+
+export function isUsFootwear(category: string, brand?: string): boolean {
+  if (brand === "UGG") return false;
+  return category === "boots" || category === "slippers" || category === "sneakers";
 }
