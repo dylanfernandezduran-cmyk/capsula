@@ -113,7 +113,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
   return (
     <section
       id="pasarela"
-      className={clsx("bg-ivory", standalone ? "pt-32 md:pt-36 pb-0" : "py-0")}
+      className={clsx("bg-ivory", standalone ? (mode === "look" ? "pt-24 md:pt-[5.75rem] pb-0" : "pt-32 md:pt-36 pb-0") : "py-0")}
     >
       {!standalone && (
         <div className="px-5 md:px-10 pt-20 md:pt-28 pb-10 md:grid md:grid-cols-12 md:items-end md:gap-8">
@@ -147,7 +147,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
         <div
           className={clsx(
             "relative overflow-hidden bg-rose-pale/50 text-chocolate",
-            standalone ? "min-h-[70vh] lg:min-h-[calc(100dvh-6.5rem)]" : "min-h-[72vh] lg:min-h-[82vh]",
+            standalone ? (mode === "look" ? "min-h-[70vh] lg:min-h-[calc(100dvh-5.75rem)]" : "min-h-[70vh] lg:min-h-[calc(100dvh-11rem)]") : "min-h-[72vh] lg:min-h-[82vh]",
           )}
           onClick={() => {
             if (mode === "look" && zoom !== null) setZoom(null);
