@@ -255,6 +255,16 @@ header[data-on-media="false"] .header-bar {
 }
 
 /* Home hero campaign title — Bodoni Moda, no uppercase transform */
+.hero-line-1,
+.hero-line-2 {
+  transform: translateY(100%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-line-1,
+  .hero-line-2 {
+    transform: none;
+  }
+}
 .hero-line-1 {
   font-family: var(--font-bodoni), "Bodoni Moda", "Times New Roman", serif;
   font-weight: 400;

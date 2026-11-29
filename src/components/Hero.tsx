@@ -31,15 +31,21 @@ export function Hero() {
       return;
     }
 
-    gsap.set([a, b], { yPercent: 100 });
-    const tw = gsap.to([a, b], {
-      yPercent: 0,
-      duration: 1.2,
-      stagger: 0.15,
-      ease: "power3.out",
+    const ctx = gsap.context(() => {
+      gsap.fromTo(
+        [a, b],
+        { yPercent: 100 },
+        {
+          yPercent: 0,
+          duration: 1.2,
+          stagger: 0.15,
+          ease: "power3.out",
+          overwrite: true,
+        },
+      );
     });
     return () => {
-      tw.kill();
+      ctx.revert();
     };
   }, []);
 
@@ -77,12 +83,12 @@ export function Hero() {
       <div className="relative z-10 flex h-full flex-col items-center justify-end px-5 pb-[18vh] md:pb-[16vh] text-center">
         <h1 className="flex flex-col items-center text-[#FAF9F6]">
           <span className="overflow-hidden block">
-            <span ref={line1Ref} className="hero-line-1 block" style={{ transform: "translateY(100%)" }}>
+            <span ref={line1Ref} className="hero-line-1 block">
               Made to be
             </span>
           </span>
           <span className="overflow-hidden block -mt-1 md:-mt-2">
-            <span ref={line2Ref} className="hero-line-2 block" style={{ transform: "translateY(100%)" }}>
+            <span ref={line2Ref} className="hero-line-2 block">
               Iconic.
             </span>
           </span>
