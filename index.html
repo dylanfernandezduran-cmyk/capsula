@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F5F3">
+<title>Cápsula — prendas seleccionadas</title>
+<meta name="description" content="Cápsula de prendas femeninas. Tienda demo, sin checkout. Fotos de producto de los sitios oficiales de cada marca, como referencia visual.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F5F3; --ink:#111111; --muted:#6f6c68; --line:#e4e1dc;
+    --paper:#ffffff; --ease:cubic-bezier(.65,0,.2,1);
+    --font:"Inter",-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+    --pad: clamp(16px, 4vw, 48px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
+  body{min-height:100vh;min-height:100dvh;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+  button,select,a{font:inherit;color:inherit}
+  img{display:block;max-width:100%;user-select:none;-webkit-user-drag:none}
+  a{text-decoration:none}
+
+  header{
+    position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+    padding:calc(12px + env(safe-area-inset-top)) var(--pad) 12px;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);
+    border-bottom:1px solid transparent;
+  }
+  header.scrolled{border-bottom-color:var(--line)}
+  .nav-left{display:flex;gap:22px;align-items:center}
+  .nav-link{background:none;border:0;cursor:pointer;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;padding:8px 0;color:var(--muted)}
+  .nav-link:hover,.nav-link[aria-current="page"]{color:var(--ink)}
+  .bag{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 12px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+  .bag b{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:999px;background:var(--ink);color:#fff;font-size:11px;padding:0 6px}
+  .bag.bump b{animation:bump .5s var(--ease)}
+  @keyframes bump{40%{transform:scale(1.3)}}
+
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;min-height:calc(100dvh - 72px);align-items:stretch}
+  .hero-visual{background:#eceae6;overflow:hidden;min-height:420px}
+  .hero-visual img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+  .hero-copy{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(28px,6vw,72px) var(--pad) clamp(36px,7vw,80px)}
+  .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:18px}
+  .hero-copy h1{font-size:clamp(40px,6.4vw,84px);line-height:.95;letter-spacing:-.05em;font-weight:600;max-width:9ch}
+  .hero-copy h1 span{color:var(--muted)}
+  .hero-copy p{margin-top:20px;font-size:15px;line-height:1.5;color:var(--muted);max-width:32ch}
+  .hero-cta{margin-top:28px;align-self:flex-start;border:0;background:var(--ink);color:#fff;border-radius:999px;padding:14px 22px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;cursor:pointer}
+  .hero-cta:hover{background:#262626}
+
+  .shop{padding:8px var(--pad) 80px;scroll-margin-top:72px}
+  .shop-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;padding:28px 0 22px}
+  .shop-head h2{font-size:clamp(22px,3vw,32px);letter-spacing:-.03em;font-weight:600}
+  .filters{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;color:var(--muted)}
+  .chip[aria-pressed="true"],.chip:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px) clamp(12px,1.8vw,24px)}
+  .card{background:none;border:0;padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:10px}
+  .card-img{background:#eceae6;aspect-ratio:4/5;overflow:hidden;border-radius:4px}
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+  @media (hover:hover){ .card:hover .card-img img{transform:scale(1.04)} }
+  .card-meta{display:flex;flex-direction:column;gap:3px;padding:0 2px 8px}
+  .card-brand{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .card-name{font-size:14px;letter-spacing:-.01em;font-weight:500;line-height:1.3}
+  .card-price{font-size:13px;color:#333}
+
+  /* detail */
+  .detail{display:none;grid-template-columns:minmax(0,1.15fr) minmax(300px,420px);gap:clamp(20px,4vw,64px);align-items:start;padding:12px var(--pad) 80px}
+  body.is-detail .hero, body.is-detail .shop{display:none}
+  body.is-detail .detail{display:grid}
+  .gallery{display:flex;flex-direction:column;gap:10px}
+  .main-shot{background:#eceae6;border-radius:8px;overflow:hidden;aspect-ratio:4/5}
+  .main-shot img{width:100%;height:100%;object-fit:cover}
+  .thumbs{display:flex;flex-wrap:wrap;gap:8px}
+  .thumbs button{width:68px;height:84px;padding:0;border:1px solid transparent;border-radius:6px;overflow:hidden;cursor:pointer;background:#eceae6}
+  .thumbs button[aria-current="true"]{border-color:var(--ink)}
+  .thumbs img{width:100%;height:100%;object-fit:cover}
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px;position:sticky;top:84px}
+  .back{display:inline-flex;align-items:center;gap:6px;border:0;background:none;color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;margin-bottom:18px}
+  .back:hover{color:var(--ink)}
+  .p-brand{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .p-name{font-size:28px;letter-spacing:-.03em;font-weight:600;line-height:1.15}
+  .p-price{font-size:18px;margin-top:8px;color:#333}
+  .p-desc{font-size:14px;line-height:1.55;color:var(--muted);margin-top:14px}
+  .label{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin:24px 0 10px;display:flex;justify-content:space-between}
+  .label span{font-weight:400;color:var(--muted);letter-spacing:.04em;text-transform:none}
+  .swatches{display:flex;flex-wrap:wrap;gap:10px}
+  .sw{width:34px;height:34px;border-radius:50%;border:1px solid rgba(0,0,0,.15);cursor:pointer;display:grid;place-items:center;transition:box-shadow .2s,transform .2s;padding:0}
+  .sw:hover{transform:scale(1.08)}
+  .sw[aria-checked="true"]{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--ink)}
+  .sw svg{width:16px;height:16px;opacity:0}
+  .sw[aria-checked="true"] svg{opacity:1}
+  .select{position:relative}
+  .select select{appearance:none;-webkit-appearance:none;width:100%;border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px 40px 14px 14px;font-size:16px;cursor:pointer}
+  .select::after{content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+  .add{margin-top:24px;width:100%;border:0;border-radius:12px;background:var(--ink);color:#fff;padding:17px;font-size:15px;font-weight:600;letter-spacing:.02em;cursor:pointer}
+  .add:hover{background:#262626}
+  .add:active{transform:scale(.98)}
+  .official{display:block;margin-top:16px;text-align:center;font-size:12px;letter-spacing:.04em;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+  .official:hover{color:var(--ink)}
+  .fine{font-size:11px;color:var(--muted);margin-top:14px;text-align:center;line-height:1.45}
+
+  .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;
+    background:var(--ink);color:#fff;border-radius:999px;padding:12px 18px;font-size:14px;z-index:50;white-space:nowrap;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);transition:opacity .3s,transform .35s var(--ease)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  footer{text-align:center;font-size:11px;color:#8a8680;padding:0 var(--pad) calc(24px + env(safe-area-inset-bottom));line-height:1.6;max-width:52ch;margin:0 auto}
+
+  @media (max-width:900px){
+    .hero{grid-template-columns:1fr;min-height:auto}
+    .hero-visual{min-height:62vw;max-height:70vh}
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .detail{grid-template-columns:1fr;padding-bottom:48px}
+    .panel{position:static;padding:22px;border-radius:20px}
+    .p-name{font-size:24px}
+    .main-shot{max-height:70vh}
+  }
+  @media (max-width:420px){
+    .card-name{font-size:13px}
+    .thumbs button{width:58px;height:72px}
+  }
+</style>
+</head>
+<body>
+<header id="top">
+  <nav class="nav-left" aria-label="Principal">
+    <button class="nav-link" type="button" id="navHome" aria-current="page">Inicio</button>
+    <button class="nav-link" type="button" id="navShop">Tienda</button>
+  </nav>
+  <button class="bag" id="bag" type="button" aria-label="Bolsa"><span class="txt">Bolsa</span><b id="bagCount">0</b></button>
+</header>
+
+<section class="hero" id="hero" aria-label="Portada">
+  <div class="hero-visual">
+    <img src="images/scuba-blue-4.webp" alt="Sudadera funnel-neck oversized en azul" width="800" height="960">
+  </div>
+  <div class="hero-copy">
+    <p class="eyebrow">Cápsula de temporada</p>
+    <h1>Hecho para <span>moverse.</span></h1>
+    <p>Una selección corta de estilos que identificamos con claridad. Fotos oficiales de cada marca, en un espacio propio.</p>
+    <button class="hero-cta" type="button" id="heroCta">Ver la tienda</button>
+  </div>
+</section>
+
+<section class="shop" id="shop" aria-label="Tienda">
+  <div class="shop-head">
+    <h2>La selección</h2>
+    <div class="filters" id="filters" role="toolbar" aria-label="Filtrar por tipo"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="detail" id="detail" aria-label="Detalle del producto" hidden>
+  <div class="gallery">
+    <div class="main-shot"><img id="heroImg" alt="" width="900" height="1080"></div>
+    <div class="thumbs" id="thumbs"></div>
+  </div>
+  <div class="panel">
+    <button class="back" id="back" type="button">&larr; Volver a la tienda</button>
+    <div class="p-brand" id="pBrand"></div>
+    <h2 class="p-name" id="pName"></h2>
+    <div class="p-price" id="pPrice"></div>
+    <p class="p-desc" id="pDesc"></p>
+    <div class="label">Color <span id="pColor"></span></div>
+    <div class="swatches" id="swatches" role="radiogroup" aria-label="Color"></div>
+    <div class="label">Talla</div>
+    <div class="select">
+      <select id="size" aria-label="Talla">
+        <option>S</option><option selected>M</option><option>L</option><option>XL</option>
+      </select>
+    </div>
+    <button class="add" id="add" type="button">Agregar a la bolsa</button>
+    <a class="official" id="official" href="#" target="_blank" rel="noopener noreferrer">Ver en sitio oficial</a>
+    <p class="fine">Tienda demo · no hay checkout real. Las fotos vienen del sitio oficial de la marca.</p>
+  </div>
+</section>
+
+<footer>Tienda demo, sin checkout y sin marca propia. Las fotografías de producto se tomaron de los sitios oficiales de lululemon y Alo Yoga, como referencia visual. Este sitio no es una tienda oficial de esas marcas.</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const PRODUCTS = [
+    {
+      id:"scuba-funnel",
+      name:"Scuba Oversized Funnel-Neck Half Zip",
+      brand:"lululemon",
+      category:"hoodies",
+      categoryLabel:"Sudaderas",
+      price:1500,
+      desc:"Sudadera oversized de largo a la cintura, con cuello funnel, medio cierre, bolsa canguro y aberturas para el pulgar.",
+      official:"https://shop.lululemon.com/p/scuba-oversized-funnel-neck-shirt/nlv10imrju",
+      colors:[
+        {n:"Negro", hex:"#161616", imgs:["scuba-black-1.webp"]},
+        {n:"Azul eléctrico", hex:"#1E3CC4", imgs:["scuba-blue-1.webp","scuba-blue-2.webp","scuba-blue-3.webp","scuba-blue-4.webp"]},
+        {n:"Navy", hex:"#1A2744", imgs:["scuba-navy-1.webp"]}
+      ]
+    },
+    {
+      id:"define-jacket",
+      name:"Define Jacket Luon",
+      brand:"lululemon",
+      category:"jackets",
+      categoryLabel:"Chaquetas",
+      price:1500,
+      desc:"Chaqueta slim de largo a la cadera, con costuras princess, cuello alto, bolsillos con cierre y Cuffins™ en las mangas.",
+      official:"https://shop.lululemon.com/p/define-jacket/vd1eldejjq",
+      colors:[
+        {n:"Negro", hex:"#111111", imgs:["define-black-1.webp","define-black-2.webp","define-black-3.webp","define-black-4.webp"]}
+      ]
+    },
+    {
+      id:"groove-flare",
+      name:"Groove Nulu Super-High-Rise Flared Pant",
+      brand:"lululemon",
+      category:"pants",
+      categoryLabel:"Pantalones",
+      price:1500,
+      desc:"Pantalón flare de tiro super alto en Nulu™. Ajusta del talle a la rodilla y abre hacia el ruedo, con un largo que roza el piso.",
+      official:"https://shop.lululemon.com/p/groove-pant-flare-nulu/u4c6ed2r2r",
+      colors:[
+        {n:"Negro", hex:"#111111", imgs:["groove-black-1.webp","groove-black-2.webp","groove-black-3.webp","groove-black-4.webp"]}
+      ]
+    },
+    {
+      id:"swiftly-ss",
+      name:"Swiftly Tech Short-Sleeve Shirt 2.0",
+      brand:"lululemon",
+      category:"tops",
+      categoryLabel:"Tops",
+      price:1500,
+      desc:"Playera slim de largo a la cadera, construida en tejido seamless con zonas de respiración y mangas raglán.",
+      official:"https://shop.lululemon.com/p/swiftly-tech-ss-2/mk2tfs8tj9",
+      colors:[
+        {n:"Ombré rosa", hex:"#F3A0B6", imgs:["swiftly-ombre-1.webp","swiftly-ombre-2.webp","swiftly-ombre-3.webp","swiftly-ombre-4.webp"]}
+      ]
+    },
+    {
+      id:"accolade-crew",
+      name:"Accolade Crew Neck Pullover",
+      brand:"Alo Yoga",
+      category:"hoodies",
+      categoryLabel:"Sudaderas",
+      price:1500,
+      desc:"Sudadera crew relajada, con logo bordado pequeño al pecho, puños y ruedo de rib. El básico de felpa de Alo.",
+      official:"https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-vintage-pink",
+      colors:[
+        {n:"Vintage Pink", hex:"#E5C1C4", imgs:["accolade-crew-vintage-pink-1.webp","accolade-crew-vintage-pink-2.webp","accolade-crew-vintage-pink-3.webp","accolade-crew-vintage-pink-4.webp"]},
+        {n:"Oat Milk", hex:"#E8D9C0", imgs:["accolade-crew-oat-milk-1.webp","accolade-crew-oat-milk-2.webp","accolade-crew-oat-milk-3.webp","accolade-crew-oat-milk-4.webp"]},
+        {n:"Azure Blue", hex:"#6F8BA8", imgs:["accolade-crew-azure-blue-1.webp","accolade-crew-azure-blue-2.webp","accolade-crew-azure-blue-3.webp","accolade-crew-azure-blue-4.webp"]},
+        {n:"Negro", hex:"#161616", imgs:["accolade-crew-black-1.webp","accolade-crew-black-2.webp","accolade-crew-black-3.webp","accolade-crew-black-4.webp"]},
+        {n:"Blanco", hex:"#F4F4F2", imgs:["accolade-crew-white-1.webp","accolade-crew-white-2.webp","accolade-crew-white-3.webp","accolade-crew-white-4.webp"]},
+        {n:"Java Brown", hex:"#5A3D30", imgs:["accolade-crew-java-brown-1.webp","accolade-crew-java-brown-2.webp","accolade-crew-java-brown-3.webp","accolade-crew-java-brown-4.webp"]}
+      ]
+    },
+    {
+      id:"origin-track",
+      name:"High-Waist Origin Wide Leg Track Pant",
+      brand:"Alo Yoga",
+      category:"pants",
+      categoryLabel:"Pantalones",
+      price:1500,
+      desc:"Pantalón wide-leg de tiro alto en tejido tipo track, con pretina elástica y caída recta y ligera.",
+      official:"https://www.aloyoga.com/products/w54204r-high-waist-origin-wide-leg-track-pant-ivory",
+      colors:[
+        {n:"Ivory", hex:"#EFEBE3", imgs:["origin-track-ivory-1.webp","origin-track-ivory-2.webp","origin-track-ivory-3.webp","origin-track-ivory-4.webp"]},
+        {n:"Negro", hex:"#171717", imgs:["origin-track-black-1.webp","origin-track-black-2.webp","origin-track-black-3.webp","origin-track-black-4.webp"]},
+        {n:"Charcoal Green", hex:"#4A5346", imgs:["origin-track-charcoal-green-1.webp","origin-track-charcoal-green-2.webp","origin-track-charcoal-green-3.webp","origin-track-charcoal-green-4.webp"]},
+        {n:"Navy / Black", hex:"#1B2433", imgs:["origin-track-navy-black-1.webp","origin-track-navy-black-2.webp","origin-track-navy-black-3.webp","origin-track-navy-black-4.webp"]}
+      ]
+    }
+  ];
+
+  const FILTERS = [
+    {id:"all", label:"Todas"},
+    {id:"hoodies", label:"Sudaderas"},
+    {id:"jackets", label:"Chaquetas"},
+    {id:"pants", label:"Pantalones"},
+    {id:"tops", label:"Tops"}
+  ];
+
+  const $ = id => document.getElementById(id);
+  const src = k => `images/${k}`;
+  const fmt = n => `$${n.toLocaleString("es-MX")} MXN`;
+  const lum = hex => { const n=parseInt(hex.slice(1),16); return (0.299*(n>>16)+0.587*((n>>8)&255)+0.114*(n&255))/255; };
+
+  const grid = $("grid"), filtersEl = $("filters");
+  let filter = "all", current = -1, colorIdx = 0, shotIdx = 0, count = 0, toastTimer;
+
+  FILTERS.forEach(f => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.type = "button"; b.textContent = f.label;
+    b.setAttribute("aria-pressed", f.id === "all");
+    b.addEventListener("click", () => {
+      filter = f.id;
+      [...filtersEl.children].forEach((el,i) => el.setAttribute("aria-pressed", FILTERS[i].id === filter));
+      renderGrid();
+    });
+    filtersEl.appendChild(b);
+  });
+
+  function renderGrid(){
+    const list = PRODUCTS.filter(p => filter === "all" || p.category === filter);
+    grid.innerHTML = "";
+    list.forEach(p => {
+      const i = PRODUCTS.indexOf(p);
+      const img = p.colors[p.sel || 0].imgs[0];
+      const b = document.createElement("button");
+      b.className = "card"; b.type = "button";
+      b.setAttribute("aria-label", `${p.name}, ${fmt(p.price)}`);
+      b.innerHTML = `<div class="card-img"><img src="${src(img)}" alt="${p.name}" width="600" height="750" loading="lazy"></div>
+        <div class="card-meta"><div class="card-brand">${p.brand}</div><div class="card-name">${p.name}</div><div class="card-price">${fmt(p.price)}</div></div>`;
+      b.addEventListener("click", () => open(i));
+      grid.appendChild(b);
+    });
+  }
+
+  function open(i, fromPop){
+    current = i; colorIdx = PRODUCTS[i].sel || 0; shotIdx = 0;
+    fillPanel();
+    document.body.classList.add("is-detail");
+    $("detail").hidden = false;
+    $("navHome").removeAttribute("aria-current");
+    window.scrollTo(0, 0);
+    const p = PRODUCTS[i];
+    document.title = `${p.name} — cápsula`;
+    if (!fromPop && location.hash !== "#" + p.id) history.pushState({p:p.id}, "", "#" + p.id);
+  }
+
+  function close(fromPop){
+    document.body.classList.remove("is-detail");
+    $("detail").hidden = true;
+    $("navHome").setAttribute("aria-current","page");
+    current = -1;
+    document.title = "Cápsula — prendas seleccionadas";
+    if (!fromPop && location.hash) history.pushState({}, "", location.pathname + location.search);
+  }
+
+  function fillPanel(){
+    const p = PRODUCTS[current];
+    $("pBrand").textContent = p.brand;
+    $("pName").textContent = p.name;
+    $("pPrice").textContent = fmt(p.price);
+    $("pDesc").textContent = p.desc;
+    $("size").value = "M";
+    $("official").href = p.official;
+    renderSwatches();
+    renderShots();
+  }
+
+  function renderSwatches(){
+    const p = PRODUCTS[current];
+    const box = $("swatches"); box.innerHTML = "";
+    p.colors.forEach((c, k) => {
+      const s = document.createElement("button");
+      s.type="button"; s.className="sw"; s.style.background=c.hex;
+      s.setAttribute("role","radio"); s.setAttribute("aria-label", c.n);
+      s.setAttribute("aria-checked", k===colorIdx);
+      const tick = lum(c.hex) > .6 ? "#111" : "#fff";
+      s.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="${tick}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
+      s.addEventListener("click", () => setColor(k));
+      box.appendChild(s);
+    });
+    $("pColor").textContent = p.colors[colorIdx].n;
+  }
+
+  function setColor(k){
+    if (current < 0) return;
+    colorIdx = k; shotIdx = 0; PRODUCTS[current].sel = k;
+    [...$("swatches").children].forEach((s,j) => s.setAttribute("aria-checked", j===k));
+    $("pColor").textContent = PRODUCTS[current].colors[k].n;
+    renderShots();
+  }
+
+  function renderShots(){
+    const p = PRODUCTS[current];
+    const imgs = p.colors[colorIdx].imgs;
+    if (shotIdx >= imgs.length) shotIdx = 0;
+    const main = $("heroImg");
+    main.src = src(imgs[shotIdx]);
+    main.alt = `${p.name} — ${p.colors[colorIdx].n}`;
+    const box = $("thumbs"); box.innerHTML = "";
+    if (imgs.length < 2) return;
+    imgs.forEach((k, i) => {
+      const b = document.createElement("button");
+      b.type="button"; b.setAttribute("aria-current", i===shotIdx);
+      b.innerHTML = `<img src="${src(k)}" alt="Vista ${i+1}">`;
+      b.addEventListener("click", () => { shotIdx = i; renderShots(); });
+      box.appendChild(b);
+    });
+  }
+
+  function goHome(){ if (document.body.classList.contains("is-detail")) close(); window.scrollTo({top:0, behavior:"smooth"}); }
+  function goShop(){ if (document.body.classList.contains("is-detail")) close(); $("shop").scrollIntoView({behavior:"smooth", block:"start"}); }
+
+  $("navHome").addEventListener("click", goHome);
+  $("navShop").addEventListener("click", goShop);
+  $("heroCta").addEventListener("click", goShop);
+  $("back").addEventListener("click", () => close());
+  addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+  addEventListener("popstate", () => {
+    if (document.body.classList.contains("is-detail")) close(true);
+    else {
+      const k = PRODUCTS.findIndex(p => "#" + p.id === location.hash);
+      if (k >= 0) open(k, true);
+    }
+  });
+
+  $("add").addEventListener("click", () => {
+    const p = PRODUCTS[current]; if (!p) return;
+    count++; $("bagCount").textContent = count;
+    const bag = $("bag"); bag.classList.remove("bump"); void bag.offsetWidth; bag.classList.add("bump");
+    showToast(`Añadiste ${p.name} · ${p.colors[colorIdx].n} · ${$("size").value}`);
+  });
+  $("bag").addEventListener("click", () => {
+    showToast(count ? `${count} ${count===1?"prenda":"prendas"} en tu bolsa · demo, sin checkout` : "Tu bolsa está vacía");
+  });
+  function showToast(msg){
+    const t = $("toast"); t.textContent = msg; t.classList.add("show");
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
+  }
+
+  addEventListener("scroll", () => { $("top").classList.toggle("scrolled", scrollY > 8); }, {passive:true});
+
+  renderGrid();
+  addEventListener("load", () => {
+    const k = PRODUCTS.findIndex(p => "#" + p.id === location.hash);
+    if (k >= 0) open(k, true);
+  });
+})();
+</script>
+</body>
+</html>
