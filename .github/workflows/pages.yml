@@ -29,7 +29,7 @@ jobs:
       - name: Build
         run: pnpm build
         env:
-          NEXT_PUBLIC_BASE_PATH: /capsula
+          NEXT_PUBLIC_BASE_PATH: /iconic-club
       - name: Add nojekyll
         run: touch out/.nojekyll
       - name: Deploy to gh-pages

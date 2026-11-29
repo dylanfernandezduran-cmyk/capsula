@@ -3,7 +3,7 @@
 Lookbook independiente de prendas auténticas **Alo Yoga** y **lululemon**.  
 No es la tienda oficial de ninguna de las dos marcas, ni está afiliado, autorizado o respaldado por ellas. Las fotografías y los nombres de estilo son oficiales de cada marca, usados para identificar mercancía auténtica de reventa. Los precios son de esta casa, no de las marcas.
 
-**Sitio:** https://dylanfernandezduran-cmyk.github.io/capsula/
+**Sitio:** https://dylanfernandezduran-cmyk.github.io/iconic-club/
 
 El checkout es una prueba: no cobra y no pide datos de tarjeta. Envío y devoluciones: por confirmar.
 
@@ -46,11 +46,11 @@ Rediseño editorial (marfil, chocolate, rosa empolvado y vino; tipografía Cormo
 
 ## Desarrollo
 
-Next.js (export estático) + React + TypeScript + Tailwind, con GSAP, Motion y Lenis. `basePath` `/capsula` para GitHub Pages.
+Next.js (export estático) + React + TypeScript + Tailwind, con GSAP, Motion y Lenis. `basePath` `/iconic-club` para GitHub Pages.
 
 ```bash
 pnpm install
-pnpm dev     # http://localhost:3000/capsula/
+pnpm dev     # http://localhost:3000/iconic-club/
 pnpm build   # sale en out/
 ```
 

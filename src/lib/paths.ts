@@ -1,4 +1,4 @@
-export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/capsula";
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/iconic-club";
 
 /** Prefix a public asset or in-app href with the GitHub Pages basePath. */
 export function asset(path: string): string {
