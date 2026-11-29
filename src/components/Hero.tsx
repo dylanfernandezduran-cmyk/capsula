@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { asset } from "@/lib/paths";
 import Link from "next/link";
 import gsap from "gsap";
@@ -10,7 +10,7 @@ export function Hero() {
   const line1Ref = useRef<HTMLSpanElement>(null);
   const line2Ref = useRef<HTMLSpanElement>(null);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const v = videoRef.current;
     if (v) {
@@ -34,13 +34,15 @@ export function Hero() {
     const ctx = gsap.context(() => {
       gsap.fromTo(
         [a, b],
-        { yPercent: 100 },
+        { y: 0, yPercent: 100 },
         {
+          y: 0,
           yPercent: 0,
           duration: 1.2,
           stagger: 0.15,
           ease: "power3.out",
           overwrite: true,
+          immediateRender: true,
         },
       );
     });
