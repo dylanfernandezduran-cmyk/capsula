@@ -6,4 +6,6 @@ Las fotos de producto se tomaron de los sitios oficiales de lululemon y Alo Yoga
 
 Ver [MATCHES.md](MATCHES.md) para las correspondencias y lo que se omitió.
 
-Abrir `index.html` o servir la carpeta con cualquier servidor estático (por ejemplo GitHub Pages).
+Sitio en vivo: https://dylanfernandezduran-cmyk.github.io/capsula/
+
+Abrir `index.html` o servir la carpeta con cualquier servidor estático.
