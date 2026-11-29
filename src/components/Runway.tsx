@@ -23,7 +23,6 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
   const [mode, setMode] = useState<Mode>("stage");
   const [zoom, setZoom] = useState<number | null>(null);
   const [playing, setPlaying] = useState(true);
-  const [narrow, setNarrow] = useState(false);
   const look = LOOKS[index];
   const { addToCart, addMany } = useStore();
 
@@ -49,20 +48,10 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
     });
   }, [pieces]);
 
-  useEffect(() => {
-    const on = () => setNarrow(window.innerWidth < 1024);
-    on();
-    window.addEventListener("resize", on);
-    return () => window.removeEventListener("resize", on);
+  const go = useCallback((dir: number) => {
+    setZoom(null);
+    setIndex((i) => (i + dir + LOOKS.length) % LOOKS.length);
   }, []);
-
-  const go = useCallback(
-    (dir: number) => {
-      setZoom(null);
-      setIndex((i) => (i + dir + LOOKS.length) % LOOKS.length);
-    },
-    [],
-  );
 
   const enterLook = useCallback((i?: number) => {
     if (typeof i === "number") setIndex(i);
@@ -78,7 +67,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
 
   useEffect(() => {
     if (!playing || mode !== "stage" || reduced()) return;
-    const t = window.setInterval(() => go(1), 5200);
+    const t = window.setInterval(() => go(1), 5600);
     return () => window.clearInterval(t);
   }, [playing, mode, go]);
 
@@ -96,10 +85,9 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
     return () => window.removeEventListener("keydown", onKey);
   }, [go, zoom, mode, exitLook, enterLook]);
 
-  const scale = zoom === null ? 1 : narrow ? 2 : 2.3;
+  const scale = zoom === null ? 1 : 2.15;
   const pin = zoom !== null ? look.pins[zoom] : null;
   const origin = pin ? `${pin.x}% ${pin.y}%` : "50% 50%";
-
   const lookTotal = pieces.reduce((n, { product }) => n + product.price, 0);
 
   function addPiece(product: Product, color: string) {
@@ -125,105 +113,70 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
   return (
     <section
       id="pasarela"
-      className={clsx("bg-ivory", standalone ? "pt-16 md:pt-[4.25rem] pb-0" : "py-0")}
+      className={clsx("bg-ivory", standalone ? "pt-24 md:pt-28 pb-0" : "py-0")}
     >
       {!standalone && (
-        <div className="px-5 md:px-8 pt-20 md:pt-28 pb-8 flex items-end justify-between gap-6">
-          <div>
-            <p className="hud tracking-[0.16em] text-mute">Shop the look</p>
-            <h2 className="display text-5xl md:text-7xl mt-2">La línea.</h2>
+        <div className="px-5 md:px-10 pt-20 md:pt-28 pb-10 md:grid md:grid-cols-12 md:items-end md:gap-8">
+          <div className="md:col-span-7">
+            <p className="label text-mute">Shop the look</p>
+            <h2 className="display italic text-5xl md:text-7xl mt-3">El lookbook.</h2>
           </div>
-          <Link href="/pasarela" className="hidden md:inline hud tracking-[0.16em]">
-            Abrir pasarela →
-          </Link>
+          <div className="md:col-span-5 mt-4 md:mt-0 md:text-right">
+            <p className="editorial italic text-mute">
+              Seis composiciones con fotografía oficial. Entra y señala una prenda.
+            </p>
+            <Link href="/pasarela" className="inline-block mt-4 label tracking-[0.16em] hover:text-wine">
+              Abrir el lookbook
+            </Link>
+          </div>
         </div>
       )}
 
-      <div className="grid lg:grid-cols-[minmax(0,1fr)_360px] border-y border-line">
-        {/* Stage */}
+      {standalone && (
+        <div className="px-5 md:px-10 pb-8">
+          <p className="label text-mute">Shop the look</p>
+          <h1 className="display italic text-6xl md:text-8xl mt-3">El lookbook.</h1>
+          <p className="editorial italic mt-4 text-mute max-w-xl">
+            Seis composiciones con fotografía oficial. Entra y señala una prenda
+            para verla de cerca.
+          </p>
+        </div>
+      )}
+
+      <div className="grid lg:grid-cols-[minmax(0,1.4fr)_minmax(280px,0.8fr)] gap-0 lg:gap-0">
         <div
           className={clsx(
-            "relative brackets stage-floor overflow-hidden text-on-stage",
-            standalone
-              ? "h-[calc(100dvh-4.25rem)] min-h-[620px]"
-              : "min-h-[78vh] lg:min-h-[86vh]",
+            "relative overflow-hidden bg-rose-pale/50 text-chocolate",
+            standalone ? "min-h-[70vh] lg:min-h-[calc(100dvh-11rem)]" : "min-h-[72vh] lg:min-h-[82vh]",
           )}
           onClick={() => {
             if (mode === "look" && zoom !== null) setZoom(null);
           }}
         >
-          <div className="stage-grid absolute inset-0" />
-
           {mode === "stage" && (
             <>
-              <div className="absolute top-8 left-8 right-8 z-20 flex justify-between gap-6 pointer-events-none">
-                <div className="max-w-md">
-                  <span className="inline-flex hud tracking-[0.16em] border border-white/30 rounded-full px-2.5 py-0.5 text-[10px]">
-                    En sala
-                  </span>
-                  <h3 className="display text-[12vw] lg:text-[7vw] mt-4 text-white">LA LÍNEA.</h3>
-                  <p className="mt-3 text-sm text-on-stage-mute max-w-xs leading-relaxed">
-                    Seis looks con fotografía oficial. Entra al look y toca un pin
-                    para ver la prenda.
-                  </p>
-                </div>
-                <div className="hidden md:block text-right hud text-[9px] text-on-stage-mute tracking-[0.12em] whitespace-pre leading-relaxed">
-                  {`ATELIER // LOOKBOOK.SYS
-RENDER : STUDIO_SLATE
-
-{ look : "${look.code}/${String(LOOKS.length).padStart(2, "0")}",
-  name : "${look.name}",
-  status : "en_sala" }`}
-                </div>
+              <button
+                type="button"
+                aria-label={`Entrar al look ${look.name}`}
+                onClick={() => enterLook()}
+                className="absolute inset-0 z-10"
+              >
+                <LookSpread look={look} />
+              </button>
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 p-6 md:p-10 bg-gradient-to-t from-ivory/90 via-ivory/40 to-transparent">
+                <p className="label text-mute">Look {index + 1} de {LOOKS.length}</p>
+                <p className="display italic text-5xl md:text-7xl mt-2">{look.name}</p>
+                <p className="editorial italic mt-2 text-chocolate/80 max-w-md">{look.dek}</p>
               </div>
-
-              <div className="absolute inset-x-0 top-28 bottom-16 md:top-36">
-                {LOOKS.map((l, i) => {
-                  const offset = i - index;
-                  const abs = Math.abs(offset);
-                  const x = offset * (narrow ? 42 : 22);
-                  const recede = abs === 0 ? 0 : 18 + abs * 10;
-                  const s = abs === 0 ? 1 : Math.max(0.78, 0.94 - abs * 0.06);
-                  return (
-                    <button
-                      key={l.id}
-                      type="button"
-                      aria-label={`Look ${l.code} ${l.name}`}
-                      onClick={() => (abs === 0 ? enterLook(i) : setIndex(i))}
-                      className="absolute left-1/2 bottom-0 origin-bottom flex items-end justify-center"
-                      style={{
-                        height: narrow ? "88%" : "94%",
-                        width: narrow ? "70%" : "34%",
-                        maxWidth: 460,
-                        transform: `translateX(calc(-50% + ${x}vw)) translateY(${recede}px) scale(${s})`,
-                        zIndex: 10 - abs,
-                        filter: abs === 0 ? "none" : `blur(${Math.min(7, abs * 3)}px)`,
-                        opacity: abs > 3 ? 0 : abs === 0 ? 1 : 0.78,
-                        transition: reduced()
-                          ? "none"
-                          : "transform 0.8s cubic-bezier(0.22,1,0.36,1), filter 0.8s ease, opacity 0.8s ease",
-                      }}
-                    >
-                      <LookFigure look={l} fill />
-                    </button>
-                  );
-                })}
-              </div>
-
-              <p className="absolute bottom-20 right-8 hidden md:block hud text-[9px] text-on-stage-mute tracking-[0.12em]">
-                X 50.0 / Y 100.0
-                <br />
-                AXIS : CENTER
-              </p>
             </>
           )}
 
           {mode === "look" && (
             <div className="absolute inset-0 flex flex-col">
-              <div className="relative z-20 flex items-start justify-between p-6 md:p-8 pointer-events-none">
+              <div className="relative z-20 flex items-start justify-between p-5 md:p-8 pointer-events-none">
                 <div>
-                  <p className="hud tracking-[0.16em] text-on-stage-mute">Look {look.code}</p>
-                  <p className="display text-3xl md:text-5xl mt-1 text-white">{look.name}</p>
+                  <p className="label text-mute">En el look</p>
+                  <p className="display italic text-4xl md:text-6xl mt-1">{look.name}</p>
                 </div>
                 <button
                   type="button"
@@ -232,7 +185,7 @@ RENDER : STUDIO_SLATE
                     e.stopPropagation();
                     exitLook();
                   }}
-                  className="pointer-events-auto grid h-10 w-10 place-items-center rounded-full border border-white/40 text-white"
+                  className="pointer-events-auto grid h-11 w-11 place-items-center border border-chocolate/20 bg-ivory/80"
                 >
                   <IconClose size={18} />
                 </button>
@@ -240,69 +193,65 @@ RENDER : STUDIO_SLATE
 
               <div className="relative flex-1 overflow-hidden">
                 <div
-                  className="absolute inset-0 flex items-end justify-center"
+                  className="absolute inset-0"
                   style={{
                     transform: `scale(${scale})`,
                     transformOrigin: origin,
                     transition: reduced()
                       ? "none"
-                      : "transform 0.85s cubic-bezier(0.22, 1, 0.36, 1)",
+                      : "transform 0.9s cubic-bezier(0.22, 1, 0.36, 1)",
                   }}
                 >
-                  <div className="relative h-[92%] w-auto max-w-[min(92%,420px)]">
-                    <LookFigure look={look} fill />
-                    {look.pins.map((p, i) => {
-                      const product = getProduct(p.productId);
-                      const active = zoom === i;
-                      return (
-                        <button
-                          key={p.productId}
-                          type="button"
-                          aria-label={product?.name ?? `Prenda ${i + 1}`}
-                          className={clsx("pin absolute -translate-x-1/2 -translate-y-1/2 z-10", active && "is-active")}
-                          style={{ left: `${p.x}%`, top: `${p.y}%` }}
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            setZoom(active ? null : i);
-                          }}
-                        >
-                          {i + 1}
-                          {active && product && (
-                            <span className="absolute left-full ml-2 top-1/2 -translate-y-1/2 whitespace-nowrap bg-paper text-ink px-2.5 py-1 text-[11px] font-sans tracking-normal normal-case rounded-sm">
-                              {product.name}
-                            </span>
-                          )}
-                        </button>
-                      );
-                    })}
-                  </div>
+                  <LookSpread look={look} cover />
+                  {look.pins.map((p, i) => {
+                    const product = getProduct(p.productId);
+                    const active = zoom === i;
+                    return (
+                      <button
+                        key={p.productId}
+                        type="button"
+                        aria-label={product?.name ?? `Prenda ${i + 1}`}
+                        className={clsx("spot absolute -translate-x-1/2 -translate-y-1/2 z-10", active && "is-active")}
+                        style={{ left: `${p.x}%`, top: `${p.y}%` }}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setZoom(active ? null : i);
+                        }}
+                      >
+                        <span className="sr-only">{i + 1}</span>
+                        {active && product && (
+                          <span className="absolute left-full ml-3 top-1/2 -translate-y-1/2 whitespace-nowrap bg-ivory text-chocolate px-3 py-1.5 text-[13px] shadow-none border border-chocolate/10">
+                            {product.name}
+                          </span>
+                        )}
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
 
-              <p className="relative z-10 pb-20 pt-2 text-center hud text-[9px] tracking-[0.16em] text-on-stage-mute">
-                {zoom === null ? "Toca un pin para ver la prenda" : "Toca a un lado para alejar"}
+              <p className="relative z-10 px-5 pb-20 pt-3 text-center text-xs text-mute">
+                {zoom === null ? "Señala un punto para ver la prenda" : "Toca a un lado para alejar"}
               </p>
             </div>
           )}
 
-          {/* Look ticker */}
-          <div className="absolute inset-x-0 bottom-0 z-30 flex items-center gap-3 px-4 md:px-6 py-3 text-on-stage">
+          <div className="absolute inset-x-0 bottom-0 z-30 flex items-center gap-3 px-4 md:px-6 py-3 bg-ivory/90 backdrop-blur-sm border-t border-line">
             <button type="button" aria-label="Look anterior" onClick={() => go(-1)} className="p-1">
               <IconArrowLeft size={18} />
             </button>
-            <ol className="flex flex-1 items-center gap-4 overflow-x-auto rail hud text-[10px] tracking-[0.14em]">
+            <ol className="flex flex-1 items-center gap-5 overflow-x-auto rail text-[12px]">
               {LOOKS.map((l, i) => (
                 <li key={l.id}>
                   <button
                     type="button"
                     onClick={() => setIndex(i)}
                     className={clsx(
-                      "flex items-center gap-2 pb-1 border-b",
-                      i === index ? "border-white text-white" : "border-transparent text-white/50",
+                      "editorial italic text-lg md:text-xl pb-0.5 border-b",
+                      i === index ? "border-wine text-wine" : "border-transparent text-mute",
                     )}
                   >
-                    <span>{l.code}</span>
-                    {i === index && <span className="hidden sm:inline">{l.name}</span>}
+                    {l.name}
                   </button>
                 </li>
               ))}
@@ -323,14 +272,13 @@ RENDER : STUDIO_SLATE
           </div>
         </div>
 
-        {/* In this look */}
         <aside className="bg-paper border-t lg:border-t-0 lg:border-l border-line flex flex-col min-h-[320px]">
-          <div className="px-6 py-5 border-b border-line">
-            <p className="hud tracking-[0.16em]">En este look</p>
-            <p className="mt-1 text-sm text-mute">{look.dek}</p>
+          <div className="px-6 py-6 border-b border-line">
+            <p className="label text-mute">En este look</p>
+            <p className="editorial italic text-xl mt-2">{look.dek}</p>
           </div>
           <ul className="flex-1 divide-y divide-line">
-            {pieces.map(({ pin, product }, i) => {
+            {pieces.map(({ pin, product }) => {
               const way = product.colors.find((c) => c.n === pin.color) ?? product.colors[0];
               const img = way?.imgs[0];
               const opts = sizesFor(product.category);
@@ -338,7 +286,7 @@ RENDER : STUDIO_SLATE
                 <li key={product.id} className="flex items-center gap-3 px-5 py-4">
                   <Link
                     href={`/producto/${product.id}`}
-                    className="relative h-20 w-16 shrink-0 overflow-hidden bg-sand/30"
+                    className="relative h-20 w-16 shrink-0 overflow-hidden bg-rose-pale/40"
                   >
                     {img && (
                       // eslint-disable-next-line @next/next/no-img-element
@@ -348,10 +296,9 @@ RENDER : STUDIO_SLATE
                         className="h-full w-full object-cover"
                       />
                     )}
-                    <span className="pin absolute top-1 left-1 h-5 w-5 text-[9px]">{i + 1}</span>
                   </Link>
                   <div className="min-w-0 flex-1">
-                    <p className="hud text-[9px] tracking-[0.14em] text-mute">{pin.color}</p>
+                    <p className="text-[11px] text-mute">{pin.color}</p>
                     <Link href={`/producto/${product.id}`} className="block text-sm leading-snug mt-0.5">
                       {product.name}
                     </Link>
@@ -359,7 +306,7 @@ RENDER : STUDIO_SLATE
                     <label className="mt-2 flex items-center gap-2 text-[11px] text-mute">
                       Talla
                       <select
-                        className="bg-transparent border-b border-line text-ink"
+                        className="bg-transparent border-b border-line text-chocolate"
                         value={sizes[product.id] ?? opts[0]}
                         onChange={(e) =>
                           setSizes((s) => ({ ...s, [product.id]: e.target.value }))
@@ -374,7 +321,7 @@ RENDER : STUDIO_SLATE
                   <button
                     type="button"
                     aria-label={`Añadir ${product.name}`}
-                    className="grid h-9 w-9 place-items-center border border-line shrink-0"
+                    className="grid h-9 w-9 place-items-center border border-line shrink-0 hover:border-wine hover:text-wine"
                     onClick={() => addPiece(product, pin.color)}
                   >
                     <IconPlus size={16} />
@@ -388,8 +335,7 @@ RENDER : STUDIO_SLATE
               <div>
                 <p className="text-sm">Añadir el look</p>
                 <p className="text-[11px] text-mute leading-relaxed max-w-[16rem]">
-                  Suma de las prendas identificadas en este look, al precio listado.
-                  Sin descuento.
+                  Suma de las prendas identificadas, al precio listado. Sin descuento.
                 </p>
               </div>
               <p className="text-sm shrink-0">{money(lookTotal)}</p>
@@ -402,7 +348,7 @@ RENDER : STUDIO_SLATE
               <button
                 type="button"
                 onClick={() => enterLook()}
-                className="mt-3 w-full hud tracking-[0.14em] text-[11px] text-mute"
+                className="mt-3 w-full label tracking-[0.14em] text-[11px] text-mute hover:text-wine"
               >
                 Entrar al look
               </button>
@@ -414,24 +360,17 @@ RENDER : STUDIO_SLATE
   );
 }
 
-function LookFigure({ look, fill = false }: { look: Look; fill?: boolean }) {
+function LookSpread({ look, cover = false }: { look: Look; cover?: boolean }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={asset(`/images/${look.image}`)}
-      alt={`Look ${look.code} ${look.name}`}
-      className={clsx(
-        fill ? "h-full w-auto max-w-full object-contain mx-auto" : "w-full h-auto object-contain",
-      )}
-      style={{
-        filter: "contrast(1.02)",
-        maskImage:
-          "linear-gradient(to bottom, transparent 0%, black 5%, black 96%, transparent 100%), linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%)",
-        WebkitMaskImage:
-          "linear-gradient(to bottom, transparent 0%, black 5%, black 96%, transparent 100%), linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%)",
-        maskComposite: "intersect",
-        WebkitMaskComposite: "source-in",
-      }}
+      alt={`Look ${look.name}`}
+      className={
+        cover
+          ? "absolute inset-0 h-full w-full object-cover"
+          : "absolute inset-0 h-full w-full object-cover object-center"
+      }
       draggable={false}
     />
   );

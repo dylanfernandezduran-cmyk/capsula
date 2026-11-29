@@ -17,22 +17,22 @@ function ConfirmInner() {
 
   if (!order) {
     return (
-      <div className="page-enter pt-28 px-5 md:px-8 min-h-[60vh]">
-        <h1 className="display text-5xl">No encontramos ese pedido.</h1>
+      <div className="page-enter pt-28 px-5 md:px-10 min-h-[60vh]">
+        <h1 className="display italic text-5xl">No encontramos ese pedido.</h1>
         <p className="mt-4 text-mute text-sm">
           Las confirmaciones viven solo en este navegador.
         </p>
-        <Link href="/tienda" className="inline-block mt-6 hud tracking-[0.16em]">
-          Volver a la tienda →
+        <Link href="/tienda" className="inline-block mt-6 label tracking-[0.16em] hover:text-wine">
+          Volver a la tienda
         </Link>
       </div>
     );
   }
 
   return (
-    <div className="page-enter pt-24 md:pt-28 px-5 md:px-8 pb-24 max-w-2xl">
-      <p className="hud tracking-[0.16em] text-mute">Demostración</p>
-      <h1 className="display text-6xl md:text-7xl mt-2">Pedido registrado.</h1>
+    <div className="page-enter pt-28 md:pt-32 px-5 md:px-10 pb-24 max-w-2xl">
+      <p className="label text-mute">Pedido de prueba</p>
+      <h1 className="display italic text-6xl md:text-7xl mt-3">Pedido registrado.</h1>
       <p className="mt-6 text-sm text-mute leading-relaxed">
         No se realizó ningún cobro. Este es un resumen local, con el número{" "}
         <span className="text-ink">{order.id}</span>. No pedimos ni almacenamos
@@ -67,11 +67,11 @@ function ConfirmInner() {
         })}
       </ul>
       <div className="mt-6 pt-4 border-t border-line flex justify-between">
-        <span className="hud tracking-[0.14em]">Total</span>
+        <span>Total</span>
         <span>{money(order.total)}</span>
       </div>
-      <Link href="/" className="inline-block mt-10 hud tracking-[0.16em]">
-        Volver al lookbook →
+      <Link href="/" className="inline-block mt-10 label tracking-[0.16em] hover:text-wine">
+        Volver al inicio
       </Link>
     </div>
   );

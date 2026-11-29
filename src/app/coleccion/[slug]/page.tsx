@@ -28,14 +28,14 @@ export default async function CollectionPage({
   if (!c) notFound();
 
   return (
-    <div className="page-enter pt-24 md:pt-28 px-5 md:px-8 pb-24">
-      <p className="hud tracking-[0.16em] text-mute">{c.eyebrow}</p>
-      <h1 className="display text-6xl md:text-8xl mt-2">{c.title}.</h1>
+    <div className="page-enter pt-28 md:pt-32 px-5 md:px-10 pb-24">
+      <p className="label text-mute">{c.eyebrow}</p>
+      <h1 className="display italic text-6xl md:text-8xl mt-3">{c.title}.</h1>
       <p className="editorial italic mt-4 text-mute max-w-xl">{c.dek}</p>
-      <p className="hud tracking-[0.14em] text-mute mt-8 mb-8">
+      <p className="text-sm text-mute mt-8 mb-8">
         {c.items.length} {c.items.length === 1 ? "estilo" : "estilos"}
       </p>
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-12">
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-5 gap-y-12">
         {c.items.map((p, i) => (
           <ProductCard key={p.id} product={p} priority={i < 8} />
         ))}

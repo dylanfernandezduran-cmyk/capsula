@@ -39,12 +39,13 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="page-enter pt-24 md:pt-28 px-5 md:px-8 pb-24">
-      <p className="hud tracking-[0.16em] text-mute">Pedido de demostración</p>
-      <h1 className="display text-6xl md:text-8xl mt-2">Checkout.</h1>
+    <div className="page-enter pt-28 md:pt-32 px-5 md:px-10 pb-24">
+      <p className="label text-mute">Pedido de prueba</p>
+      <h1 className="display italic text-6xl md:text-8xl mt-3">El pedido.</h1>
       <p className="mt-4 max-w-xl text-sm text-mute leading-relaxed">
-        Flujo de prueba: no se realiza ningún cobro y no pedimos datos de
-        tarjeta. El resumen se guarda solo en este navegador.
+        Este es un flujo de prueba: no se realiza ningún cobro y no pedimos
+        datos de tarjeta. El resumen se guarda solo en este navegador.
+        Envío y devoluciones: por confirmar.
       </p>
 
       <form onSubmit={onSubmit} className="mt-12 grid lg:grid-cols-12 gap-12">
@@ -55,21 +56,21 @@ export default function CheckoutPage() {
           <Field name="city" label="Ciudad" required autoComplete="address-level2" />
           <Field name="address" label="Dirección (opcional)" autoComplete="street-address" />
           <label className="block">
-            <span className="hud tracking-[0.14em] text-mute">Notas</span>
+            <span className="label text-mute">Notas</span>
             <textarea
               name="notes"
               rows={4}
-              className="mt-2 w-full bg-transparent border-b border-line py-2 text-sm outline-none focus:border-ink resize-none"
+              className="mt-2 w-full bg-transparent border-b border-line py-2 text-sm outline-none focus:border-chocolate resize-none"
             />
           </label>
           {error && <p className="text-sm text-rose">{error}</p>}
           <button type="submit" className="btn-ink h-12 w-full md:w-auto md:px-12 mt-2">
-            Confirmar demostración
+            Confirmar el pedido de prueba
           </button>
         </div>
 
         <aside className="lg:col-span-5 border border-line p-6 h-fit">
-          <p className="hud tracking-[0.16em] mb-5">Resumen</p>
+          <p className="label mb-5">Resumen</p>
           {!ready || cart.length === 0 ? (
             <p className="text-sm text-mute">
               El bolso está vacío.{" "}
@@ -90,7 +91,7 @@ export default function CheckoutPage() {
                       <img
                         src={asset(`/images/${img}`)}
                         alt=""
-                        className="h-20 w-16 object-cover bg-sand/30"
+                        className="h-20 w-16 object-cover bg-rose-pale/40"
                       />
                     )}
                     <div className="min-w-0 flex-1 text-sm">
@@ -106,7 +107,7 @@ export default function CheckoutPage() {
             </ul>
           )}
           <div className="mt-6 pt-4 border-t border-line flex justify-between text-sm">
-            <span className="hud tracking-[0.14em]">Total</span>
+            <span>Total</span>
             <span>{money(cartTotal)}</span>
           </div>
         </aside>
@@ -130,13 +131,13 @@ function Field({
 }) {
   return (
     <label className="block">
-      <span className="hud tracking-[0.14em] text-mute">{label}</span>
+      <span className="label text-mute">{label}</span>
       <input
         name={name}
         type={type}
         required={required}
         autoComplete={autoComplete}
-        className="mt-2 w-full bg-transparent border-b border-line py-2 text-sm outline-none focus:border-ink"
+        className="mt-2 w-full bg-transparent border-b border-line py-2 text-sm outline-none focus:border-chocolate"
       />
     </label>
   );

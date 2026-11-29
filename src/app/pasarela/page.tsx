@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { Runway } from "@/components/Runway";
 
 export const metadata: Metadata = {
-  title: "Pasarela",
+  title: "Lookbook",
   description:
-    "Looks armados con fotografías oficiales. Toca un pin para ver la prenda. Lookbook independiente.",
+    "Looks armados con fotografías oficiales. Señala un punto para ver la prenda. Lookbook independiente.",
 };
 
 export default function PasarelaPage() {

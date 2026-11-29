@@ -37,19 +37,25 @@ export function ProductView({ product }: { product: Product }) {
   }
 
   return (
-    <div className="page-enter pt-20 md:pt-24">
+    <div className="page-enter pt-24 md:pt-28">
       <div className="grid lg:grid-cols-12 gap-8 lg:gap-0">
-        <div className="lg:col-span-7 bg-sand/20">
-          <div className="relative aspect-[4/5] lg:aspect-auto lg:min-h-[85vh] overflow-hidden">
+        <div className="lg:col-span-7 bg-rose-pale/30">
+          <button
+            type="button"
+            className="relative aspect-[4/5] lg:aspect-auto lg:min-h-[88vh] overflow-hidden w-full block"
+            onClick={() => setShot((s) => (imgs.length ? (s + 1) % imgs.length : s))}
+            aria-label="Ver la siguiente fotografía"
+          >
             {current && (
               // eslint-disable-next-line @next/next/no-img-element
               <img
+                key={current}
                 src={asset(`/images/${current}`)}
                 alt={`${product.name} — ${way?.n ?? ""}`}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover reveal-media is-in"
               />
             )}
-          </div>
+          </button>
           {imgs.length > 1 && (
             <ul className="flex gap-2 p-3 overflow-x-auto rail">
               {imgs.map((img, i) => (
@@ -59,7 +65,7 @@ export function ProductView({ product }: { product: Product }) {
                     onClick={() => setShot(i)}
                     className={clsx(
                       "h-20 w-16 overflow-hidden border",
-                      i === shot ? "border-ink" : "border-transparent",
+                      i === shot ? "border-wine" : "border-transparent",
                     )}
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -71,14 +77,14 @@ export function ProductView({ product }: { product: Product }) {
           )}
         </div>
 
-        <div className="lg:col-span-5 px-5 md:px-10 pb-16 lg:pt-16 lg:sticky lg:top-20 self-start">
-          <p className="hud tracking-[0.16em] text-mute">{product.brand}</p>
-          <h1 className="display text-4xl md:text-5xl mt-3 leading-[0.95]">{product.name}</h1>
+        <div className="lg:col-span-5 px-5 md:px-10 pb-16 lg:pt-10 lg:sticky lg:top-28 self-start">
+          <p className="label text-mute">{product.brand}</p>
+          <h1 className="display italic text-4xl md:text-6xl mt-3 leading-[0.95]">{product.name}</h1>
           <p className="mt-4 text-lg">{money(product.price)}</p>
           <p className="mt-6 text-sm leading-relaxed text-mute max-w-md">{product.desc}</p>
 
           <div className="mt-8">
-            <p className="hud tracking-[0.14em] text-mute mb-3">
+            <p className="label text-mute mb-3">
               Color · {way?.n}
             </p>
             <ColorSwatches
@@ -92,7 +98,7 @@ export function ProductView({ product }: { product: Product }) {
           </div>
 
           <div className="mt-8">
-            <p className="hud tracking-[0.14em] text-mute mb-3">Talla</p>
+            <p className="label text-mute mb-3">Talla</p>
             <div className="flex flex-wrap gap-2">
               {sizes.map((s) => (
                 <button
@@ -101,7 +107,7 @@ export function ProductView({ product }: { product: Product }) {
                   onClick={() => setSize(s)}
                   className={clsx(
                     "h-10 min-w-12 px-3 border text-sm",
-                    size === s ? "border-ink bg-ink text-paper" : "border-line",
+                    size === s ? "border-chocolate bg-chocolate text-ivory" : "border-line",
                   )}
                 >
                   {s}
@@ -122,7 +128,7 @@ export function ProductView({ product }: { product: Product }) {
               aria-label={fav ? "Quitar de favoritos" : "Añadir a favoritos"}
               aria-pressed={fav}
               onClick={() => toggleFav(product.id)}
-              className="grid h-12 w-12 place-items-center border border-line"
+              className={clsx("grid h-12 w-12 place-items-center border border-line", fav && "text-wine border-wine")}
             >
               <IconHeart filled={fav} />
             </button>
@@ -152,8 +158,8 @@ export function ProductView({ product }: { product: Product }) {
           </dl>
 
           <p className="mt-8 text-[12px] text-mute leading-relaxed">
-            Fotografía y nombre oficiales de {product.brand}. Este lookbook no está
-            afiliado a la marca.{" "}
+            Fotografía y nombre oficiales de {product.brand}. Esta casa no está
+            afiliada a la marca.{" "}
             <a
               href={product.official}
               target="_blank"
@@ -177,13 +183,20 @@ export function ProductView({ product }: { product: Product }) {
               </>
             )}
           </p>
+
+          <div className="mt-8 text-[12px] text-mute leading-relaxed border-t border-line pt-6">
+            <p className="label text-chocolate mb-2">Condiciones</p>
+            <p>Envío: por confirmar.</p>
+            <p>Devoluciones: por confirmar.</p>
+            <p className="mt-2">El checkout es una prueba: no se realiza ningún cobro.</p>
+          </div>
         </div>
       </div>
 
       {related.length > 0 && (
-        <section className="px-5 md:px-8 py-20 border-t border-line">
-          <p className="hud tracking-[0.16em] text-mute">También en sala</p>
-          <h2 className="display text-4xl md:text-6xl mt-2 mb-10">Cerca de esta pieza.</h2>
+        <section className="px-5 md:px-10 py-20 border-t border-line">
+          <p className="label text-mute">Junto a esta pieza</p>
+          <h2 className="display italic text-4xl md:text-6xl mt-3 mb-10">Cerca de ella.</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {related.map((p) => (
               <ProductCard key={p.id} product={p} />

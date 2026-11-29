@@ -31,7 +31,7 @@ export function ColorSwatches({
               className={clsx(
                 "rounded-full border transition-transform",
                 size === "sm" ? "h-3.5 w-3.5" : "h-5 w-5",
-                active ? "border-ink scale-110" : "border-black/20",
+                active ? "border-chocolate scale-110" : "border-chocolate/25",
               )}
               style={{ background: c.hex }}
             />

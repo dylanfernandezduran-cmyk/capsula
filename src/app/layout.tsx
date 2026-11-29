@@ -1,47 +1,41 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, Inter_Tight, Newsreader } from "next/font/google";
+import { Cormorant_Garamond, Outfit } from "next/font/google";
 import { Providers } from "@/components/Providers";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CartDrawer } from "@/components/CartDrawer";
+import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 import "./globals.css";
 
-const sans = Inter_Tight({
+const sans = Outfit({
   subsets: ["latin"],
   variable: "--font-sans",
   display: "swap",
 });
 
-const serif = Newsreader({
+const serif = Cormorant_Garamond({
   subsets: ["latin"],
+  weight: ["400", "500", "600"],
   style: ["normal", "italic"],
   variable: "--font-serif",
   display: "swap",
 });
 
-const mono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-mono",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   title: {
-    default: "Lookbook · prendas auténticas Alo Yoga y lululemon",
-    template: "%s · Lookbook",
+    default: `${SITE_NAME} · prendas auténticas Alo Yoga y lululemon`,
+    template: `%s · ${SITE_NAME}`,
   },
-  description:
-    "Lookbook independiente de reventa de prendas auténticas Alo Yoga y lululemon. No afiliado a las marcas. Demostración, sin cobro.",
+  description: `${SITE_TAGLINE} Tienda independiente de reventa, no afiliada a las marcas. El checkout es una prueba: no se realiza ningún cobro.`,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="es-MX"
-      className={`${sans.variable} ${serif.variable} ${mono.variable} h-full antialiased`}
+      className={`${sans.variable} ${serif.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-ivory text-ink">
+      <body className="min-h-full flex flex-col bg-ivory text-chocolate">
         <Providers>
           <Header />
           <CartDrawer />

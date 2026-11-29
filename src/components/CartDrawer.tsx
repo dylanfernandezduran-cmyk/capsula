@@ -41,14 +41,14 @@ export function CartDrawer() {
           <motion.aside
             role="dialog"
             aria-label="Bolso"
-            className="fixed top-0 right-0 z-[70] flex h-dvh w-full max-w-md flex-col bg-paper text-ink shadow-none"
+            className="fixed top-0 right-0 z-[70] flex h-dvh w-full max-w-md flex-col bg-paper text-chocolate"
             initial={{ x: "100%" }}
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
-            transition={{ type: "spring", stiffness: 280, damping: 34 }}
+            transition={{ type: "spring", stiffness: 260, damping: 32 }}
           >
             <div className="flex items-center justify-between px-6 h-16 border-b border-line">
-              <p className="hud tracking-[0.16em]">Bolso</p>
+              <p className="editorial italic text-2xl">El bolso</p>
               <button type="button" onClick={() => setCartOpen(false)} aria-label="Cerrar">
                 <IconClose />
               </button>
@@ -56,7 +56,7 @@ export function CartDrawer() {
 
             <div className="flex-1 overflow-y-auto px-6 py-6">
               {cart.length === 0 ? (
-                <p className="editorial text-2xl text-mute">El bolso está vacío.</p>
+                <p className="editorial italic text-2xl text-mute">Todavía no hay piezas aquí.</p>
               ) : (
                 <ul className="flex flex-col gap-6">
                   {cart.map((item) => {
@@ -69,7 +69,7 @@ export function CartDrawer() {
                         <Link
                           href={`/producto/${p.id}`}
                           onClick={() => setCartOpen(false)}
-                          className="relative h-28 w-24 shrink-0 overflow-hidden bg-sand/40"
+                          className="relative h-28 w-24 shrink-0 overflow-hidden bg-rose-pale/40"
                         >
                           {img && (
                             // eslint-disable-next-line @next/next/no-img-element
@@ -81,7 +81,7 @@ export function CartDrawer() {
                           )}
                         </Link>
                         <div className="min-w-0 flex-1">
-                          <p className="hud text-[10px] text-mute tracking-[0.14em]">{p.brand}</p>
+                          <p className="label text-[10px] text-mute">{p.brand}</p>
                           <Link
                             href={`/producto/${p.id}`}
                             onClick={() => setCartOpen(false)}
@@ -101,7 +101,7 @@ export function CartDrawer() {
                               >
                                 <IconMinus size={14} />
                               </button>
-                              <span className="hud text-[11px] w-4 text-center">{item.qty}</span>
+                              <span className="text-[12px] w-4 text-center">{item.qty}</span>
                               <button
                                 type="button"
                                 aria-label="Añadir uno"
@@ -114,7 +114,7 @@ export function CartDrawer() {
                           </div>
                           <button
                             type="button"
-                            className="mt-2 hud text-[10px] tracking-[0.12em] text-mute"
+                            className="mt-2 text-[11px] tracking-[0.08em] uppercase text-mute hover:text-wine"
                             onClick={() => remove(item)}
                           >
                             Quitar
@@ -129,18 +129,18 @@ export function CartDrawer() {
 
             <div className="border-t border-line px-6 py-5">
               <div className="flex justify-between text-sm mb-4">
-                <span className="hud tracking-[0.14em]">Total</span>
+                <span>Total</span>
                 <span>{money(cartTotal)}</span>
               </div>
               <p className="text-[11px] text-mute mb-4 leading-relaxed">
-                Demostración · el pedido no se cobra y no pedimos datos de tarjeta.
+                Pedido de prueba · no se realiza ningún cobro y no pedimos datos de tarjeta.
               </p>
               <Link
                 href="/checkout"
                 onClick={() => setCartOpen(false)}
                 className="btn-ink flex h-12 items-center justify-center gap-3 w-full"
               >
-                Ir a checkout
+                Continuar al pedido
               </Link>
             </div>
           </motion.aside>

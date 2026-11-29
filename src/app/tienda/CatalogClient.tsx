@@ -57,7 +57,7 @@ export function CatalogClient({
     family === "all" ? uniqueColors : uniqueColors.filter((n) => colorFamily(n) === family);
 
   return (
-    <div className="px-5 md:px-8 pb-24">
+    <div className="px-5 md:px-10 pb-24">
       <div className="relative mb-8 max-w-lg">
         <IconSearch className="absolute left-0 top-1/2 -translate-y-1/2 text-mute" size={18} />
         <input
@@ -65,7 +65,7 @@ export function CatalogClient({
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Buscar un estilo"
-          className="w-full bg-transparent border-b border-line py-3 pl-8 pr-3 text-sm outline-none focus:border-ink"
+          className="w-full bg-transparent border-b border-line py-3 pl-8 pr-3 text-sm outline-none focus:border-chocolate"
         />
       </div>
 
@@ -161,7 +161,7 @@ export function CatalogClient({
         </FilterRow>
       </div>
 
-      <p className="hud tracking-[0.14em] text-mute mb-6">
+      <p className="text-sm text-mute mb-6">
         {list.length} {list.length === 1 ? "estilo" : "estilos"}
       </p>
 
@@ -183,7 +183,7 @@ export function CatalogClient({
 function FilterRow({ label, children }: { label: string; children: ReactNode }) {
   return (
     <div className="flex gap-4">
-      <p className="hud tracking-[0.14em] text-mute w-20 shrink-0 pt-1.5">{label}</p>
+      <p className="label text-mute w-20 shrink-0 pt-1.5">{label}</p>
       <div className="flex flex-wrap gap-2">{children}</div>
     </div>
   );
@@ -203,8 +203,8 @@ function Chip({
       type="button"
       onClick={onClick}
       className={clsx(
-        "h-8 px-3 hud text-[10px] tracking-[0.12em] border transition-colors",
-        active ? "bg-ink text-paper border-ink" : "border-line text-ink hover:border-ink",
+        "h-8 px-3 text-[11px] tracking-[0.08em] border transition-colors",
+        active ? "bg-chocolate text-ivory border-chocolate" : "border-line text-chocolate hover:border-chocolate",
       )}
     >
       {children}

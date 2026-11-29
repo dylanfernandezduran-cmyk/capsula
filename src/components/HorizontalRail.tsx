@@ -21,19 +21,19 @@ export function HorizontalRail({
 }) {
   return (
     <section className="py-20 md:py-28">
-      <div className="px-5 md:px-8 flex items-end justify-between gap-6 mb-8">
+      <div className="px-5 md:px-10 flex items-end justify-between gap-6 mb-10">
         <div>
-          <p className="hud tracking-[0.16em] text-mute">{eyebrow}</p>
-          <h2 className="display text-5xl md:text-7xl mt-2">{title}</h2>
+          <p className="label text-mute">{eyebrow}</p>
+          <h2 className="display italic text-5xl md:text-7xl mt-3">{title}</h2>
           {dek && <p className="editorial italic mt-4 text-mute max-w-md">{dek}</p>}
         </div>
         {to && (
-          <Link href={to} className="hidden md:inline hud tracking-[0.16em]">
-            {cta} →
+          <Link href={to} className="hidden md:inline label tracking-[0.16em] hover:text-wine">
+            {cta}
           </Link>
         )}
       </div>
-      <div className="rail flex gap-4 md:gap-6 overflow-x-auto px-5 md:px-8 snap-x snap-mandatory pb-4">
+      <div className="rail flex gap-5 md:gap-7 overflow-x-auto px-5 md:px-10 snap-x snap-mandatory pb-4">
         {products.map((p, i) => (
           <div key={p.id} className="snap-start">
             <ProductCard product={p} priority={i < 3} variant="rail" />
@@ -41,9 +41,9 @@ export function HorizontalRail({
         ))}
       </div>
       {to && (
-        <div className="px-5 md:px-8 mt-6 md:hidden">
-          <Link href={to} className="hud tracking-[0.16em]">
-            {cta} →
+        <div className="px-5 md:px-10 mt-6 md:hidden">
+          <Link href={to} className="label tracking-[0.16em] hover:text-wine">
+            {cta}
           </Link>
         </div>
       )}
