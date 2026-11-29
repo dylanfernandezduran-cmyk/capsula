@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Bodoni_Moda, Inter } from "next/font/google";
 import { Providers } from "@/components/Providers";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -14,6 +14,14 @@ const inter = Inter({
   display: "swap",
 });
 
+const bodoni = Bodoni_Moda({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-bodoni",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: {
     default: `${SITE_NAME} · prendas auténticas Alo Yoga y lululemon`,
@@ -24,7 +32,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es-MX" className={`${inter.variable} h-full antialiased`}>
+    <html lang="es-MX" className={`${inter.variable} ${bodoni.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-ivory text-chocolate">
         <Providers>
           <Header />

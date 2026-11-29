@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { asset } from "@/lib/paths";
 import { ACTIVITIES, productsForActivity } from "@/lib/activities";
-import { iconos, laEdicion, productsByBrand, products } from "@/lib/products";
+import { ICONOS_COLOR, iconos, laEdicion, productsByBrand, products } from "@/lib/products";
 import { ProductCard } from "./ProductCard";
 import { Moodboard } from "./Moodboard";
 
@@ -43,7 +43,7 @@ export function IconosSection() {
       </div>
       <div className="grid grid-cols-2 md:grid-cols-4 gap-x-3 gap-y-10 md:gap-x-5">
         {list.map((p, i) => (
-          <ProductCard key={p.id} product={p} priority={i < 4} />
+          <ProductCard key={p.id} product={p} priority={i < 4} initialColor={ICONOS_COLOR[p.id]} />
         ))}
       </div>
     </section>

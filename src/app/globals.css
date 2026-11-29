@@ -253,3 +253,48 @@ header[data-solid="true"] .header-bar,
 header[data-on-media="false"] .header-bar {
   background: var(--ivory);
 }
+
+/* Home hero campaign title — Bodoni Moda, no uppercase transform */
+.hero-line-1 {
+  font-family: var(--font-bodoni), "Bodoni Moda", "Times New Roman", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(32px, 5.5vw, 72px);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  text-transform: none;
+  font-synthesis: none;
+  color: #faf9f6;
+}
+.hero-line-2 {
+  font-family: var(--font-bodoni), "Bodoni Moda", "Times New Roman", serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(76px, 13vw, 160px);
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+  text-transform: none;
+  font-synthesis: none;
+  color: #faf9f6;
+}
+.hero-kicker {
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  font-weight: 400;
+  font-size: clamp(14px, 1.5vw, 18px);
+  letter-spacing: 0.01em;
+  color: #faf9f6;
+}
+.hero-cta {
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #faf9f6;
+  border-bottom: 1px solid rgba(250, 249, 246, 0.85);
+  padding-bottom: 3px;
+  transition: opacity 0.25s ease, border-color 0.25s ease;
+}
+.hero-cta:hover {
+  opacity: 0.7;
+}

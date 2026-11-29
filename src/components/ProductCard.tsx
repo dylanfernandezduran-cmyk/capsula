@@ -15,14 +15,16 @@ export function ProductCard({
   priority = false,
   variant = "grid",
   large = false,
+  initialColor,
 }: {
   product: Product;
   priority?: boolean;
   variant?: "grid" | "rail";
   large?: boolean;
+  initialColor?: string;
 }) {
   const { toggleFav, isFav } = useStore();
-  const [color, setColor] = useState(product.colors[0]?.n);
+  const [color, setColor] = useState(initialColor ?? product.colors[0]?.n);
   const [pop, setPop] = useState(false);
   const way = product.colors.find((c) => c.n === color) ?? product.colors[0];
   const primary = way?.imgs[0];

@@ -3,25 +3,48 @@
 import { useEffect, useRef } from "react";
 import { asset } from "@/lib/paths";
 import Link from "next/link";
+import gsap from "gsap";
 
 export function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const line1Ref = useRef<HTMLSpanElement>(null);
+  const line2Ref = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const v = videoRef.current;
-    if (!v) return;
+    if (v) {
+      if (reduce) {
+        v.pause();
+        v.removeAttribute("autoplay");
+      } else {
+        v.play().catch(() => {});
+      }
+    }
+
+    const a = line1Ref.current;
+    const b = line2Ref.current;
+    if (!a || !b) return;
+
     if (reduce) {
-      v.pause();
-      v.removeAttribute("autoplay");
+      gsap.set([a, b], { yPercent: 0 });
       return;
     }
-    const play = () => v.play().catch(() => {});
-    play();
+
+    gsap.set([a, b], { yPercent: 100 });
+    const tw = gsap.to([a, b], {
+      yPercent: 0,
+      duration: 1.2,
+      stagger: 0.15,
+      ease: "power3.out",
+    });
+    return () => {
+      tw.kill();
+    };
   }, []);
 
   return (
-    <section className="relative h-dvh min-h-[640px] overflow-hidden bg-chocolate text-ivory">
+    <section className="relative h-dvh min-h-[640px] overflow-hidden bg-chocolate text-[#FAF9F6]">
       <div className="absolute inset-0 overflow-hidden">
         <video
           ref={videoRef}
@@ -49,25 +72,31 @@ export function Hero() {
           <source src={asset("/video/hero.mp4")} type="video/mp4" />
         </video>
       </div>
-      <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/20" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/15" />
 
-      <div className="relative z-10 flex h-full flex-col justify-end px-5 md:px-8 pb-10 md:pb-12">
-        <div className="max-w-xl text-center md:text-left mx-auto md:mx-0" data-reveal>
-          <h1 className="display text-[12vw] md:text-6xl lg:text-7xl leading-[0.9]">
-            Moverse con calma
-          </h1>
-          <p className="editorial mt-4 md:mt-5 text-[15px] md:text-lg text-ivory/90 max-w-md mx-auto md:mx-0">
-            Prendas auténticas de estudio, pensadas para el bienestar y el ritmo
-            de cada día.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-6 justify-center md:justify-start">
-            <Link href="/tienda" className="nav-link border-b border-current pb-0.5">
-              Tienda
-            </Link>
-            <Link href="/pasarela" className="nav-link border-b border-current pb-0.5">
-              Lookbook
-            </Link>
-          </div>
+      <div className="relative z-10 flex h-full flex-col items-center justify-end px-5 pb-[18vh] md:pb-[16vh] text-center">
+        <h1 className="flex flex-col items-center text-[#FAF9F6]">
+          <span className="overflow-hidden block">
+            <span ref={line1Ref} className="hero-line-1 block" style={{ transform: "translateY(100%)" }}>
+              Made to be
+            </span>
+          </span>
+          <span className="overflow-hidden block -mt-1 md:-mt-2">
+            <span ref={line2Ref} className="hero-line-2 block" style={{ transform: "translateY(100%)" }}>
+              Iconic.
+            </span>
+          </span>
+        </h1>
+        <p className="hero-kicker mt-6 md:mt-8 max-w-md">
+          Tus marcas favoritas. Tu mejor versión.
+        </p>
+        <div className="mt-7 flex flex-wrap items-center justify-center gap-8">
+          <Link href="/tienda" className="hero-cta">
+            Shop now
+          </Link>
+          <Link href="/pasarela" className="hero-cta">
+            Lookbook
+          </Link>
         </div>
       </div>
     </section>

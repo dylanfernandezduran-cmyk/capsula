@@ -49,8 +49,20 @@ export const ORIGINAL_SIX = [
  * The original six, plus a handful of widely recognized studio / everyday pieces
  * already in the official-photo inventory.
  */
+/** Preferred color shown on the Iconos rail / collection (black for the Accolade pullovers). */
+export const ICONOS_COLOR: Record<string, string> = {
+  "accolade-crew": "Negro",
+  "accolade-1-4-zip-pullover": "Black",
+};
+
 export const ICONOS_IDS = [
-  ...ORIGINAL_SIX,
+  "accolade-crew",
+  "define-jacket",
+  "groove-flare",
+  "accolade-1-4-zip-pullover",
+  "scuba-funnel",
+  "swiftly-ss",
+  "origin-track",
   "align-pant-25",
   "energy-bra",
   "everywhere-belt-bag",

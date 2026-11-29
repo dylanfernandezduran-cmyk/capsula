@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { allCollections, getCollection } from "@/lib/collections";
 import { ProductCard } from "@/components/ProductCard";
+import { ICONOS_COLOR } from "@/lib/products";
 
 export function generateStaticParams() {
   return allCollections().map((c) => ({ slug: c.slug }));
@@ -36,7 +37,7 @@ export default async function CollectionPage({
       </p>
       <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-5 gap-y-12">
         {c.items.map((p, i) => (
-          <ProductCard key={p.id} product={p} priority={i < 8} />
+          <ProductCard key={p.id} product={p} priority={i < 8} initialColor={c.slug === "iconos" ? ICONOS_COLOR[p.id] : undefined} />
         ))}
       </div>
     </div>
