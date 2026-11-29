@@ -92,7 +92,13 @@ export function ProductCard({
       </div>
       {product.colors.length > 1 && (
         <div className="mt-2">
-          <ColorSwatches colors={product.colors} value={color} onChange={setColor} size="sm" />
+          <ColorSwatches
+            colors={product.colors}
+            value={color}
+            onChange={setColor}
+            size="sm"
+            moreHref={`/producto/${product.id}`}
+          />
         </div>
       )}
     </article>

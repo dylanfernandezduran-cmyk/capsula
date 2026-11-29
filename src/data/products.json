@@ -19614,5 +19614,575 @@
         ]
       }
     ]
+  },
+  {
+    "id": "cropped-afterglow-pullover",
+    "name": "Cropped Afterglow Pullover",
+    "brand": "Alo Yoga",
+    "category": "hoodies",
+    "categoryLabel": "Sudaderas",
+    "price": 1800,
+    "desc": "From workout class to dinner and drinks, the Cropped Afterglow Pullover has got you covered. With its waist-grazing silhouette and slightly reflective fabrication, it’s a quick way to look chic on the go. We’ll never say no to a matching tracksuit—pair it with the Afterglow Wide Leg Track Pant for an effortlessly cool look.",
+    "official": "https://www.aloyoga.com/es-mx/products/w3874r-cropped-afterglow-pullover-winter-ivy",
+    "colors": [
+      {
+        "n": "Winter Ivy",
+        "hex": "#888888",
+        "imgs": [
+          "cropped-afterglow-pullover--winter-ivy--1.webp",
+          "cropped-afterglow-pullover--winter-ivy--2.webp",
+          "cropped-afterglow-pullover--winter-ivy--3.webp",
+          "cropped-afterglow-pullover--winter-ivy--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cropped-alobreezy-full-zip-hoodie",
+    "name": "Cropped AloBreezy Full-Zip Hoodie",
+    "brand": "Alo Yoga",
+    "category": "hoodies",
+    "categoryLabel": "Sudaderas",
+    "price": 1800,
+    "desc": "Easy, effortless, and ultra-chic—what more could you want? The Cropped AloBreezy Full-Zip Hoodie features monochrome satin piping and is made from a stretchy, comfortable material that you’ll never want to take off. Whether you’re wearing it on a travel day or wearing it on a morning coffee run, this is the style you need.",
+    "official": "https://www.aloyoga.com/es-mx/products/w3923r-cropped-breezy-full-zip-hoodie-spruce-green",
+    "colors": [
+      {
+        "n": "Spruce Green",
+        "hex": "#888888",
+        "imgs": [
+          "cropped-alobreezy-full-zip-hoodie--spruce-green--1.webp",
+          "cropped-alobreezy-full-zip-hoodie--spruce-green--2.webp",
+          "cropped-alobreezy-full-zip-hoodie--spruce-green--3.webp",
+          "cropped-alobreezy-full-zip-hoodie--spruce-green--4.webp",
+          "cropped-alobreezy-full-zip-hoodie--spruce-green--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "domain-rib-knit-crew-sweater",
+    "name": "Domain Rib Knit Crew Sweater",
+    "brand": "Alo Yoga",
+    "category": "hoodies",
+    "categoryLabel": "Sudaderas",
+    "price": 1800,
+    "desc": "Meet the must-have sweater of the season. The classic silhouette of the Domain Crew Sweater makes it the perfect style to wear. Pair it with the matching sweatpant for an easy look or with any of your favorite bottoms for the perfect cold-weather fit.",
+    "official": "https://www.aloyoga.com/es-mx/products/m3271r-domain-rib-knit-crew-sweater-black-womens",
+    "colors": [
+      {
+        "n": "Bluestone",
+        "hex": "#888888",
+        "imgs": [
+          "domain-rib-knit-crew-sweater--bluestone--1.webp",
+          "domain-rib-knit-crew-sweater--bluestone--2.webp",
+          "domain-rib-knit-crew-sweater--bluestone--3.webp",
+          "domain-rib-knit-crew-sweater--bluestone--4.webp"
+        ]
+      },
+      {
+        "n": "Black",
+        "hex": "#161616",
+        "imgs": [
+          "domain-rib-knit-crew-sweater--black--1.webp",
+          "domain-rib-knit-crew-sweater--black--2.webp",
+          "domain-rib-knit-crew-sweater--black--3.webp",
+          "domain-rib-knit-crew-sweater--black--4.webp",
+          "domain-rib-knit-crew-sweater--black--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marl-sweater-1-4-zip-pullover",
+    "name": "Marl Sweater 1/4 Zip Pullover",
+    "brand": "Alo Yoga",
+    "category": "hoodies",
+    "categoryLabel": "Sudaderas",
+    "price": 1800,
+    "desc": "Elevate your layering game with the Marl Sweater 1/4 Zip Pullover. Designed with a boxy cropped fit and a soft marl texture, this piece is the perfect combination of cozy and chic. It also features an exaggerated collar, making it your go-to style for pre- or post-workout layering. Pair it with your favorite bottoms for an always-elevated look.",
+    "official": "https://www.aloyoga.com/es-mx/products/w3901r-marl-sweater-1-4-zip-pullover-black-marl",
+    "colors": [
+      {
+        "n": "Black Marl",
+        "hex": "#161616",
+        "imgs": [
+          "marl-sweater-1-4-zip-pullover--black-marl--1.webp",
+          "marl-sweater-1-4-zip-pullover--black-marl--2.webp",
+          "marl-sweater-1-4-zip-pullover--black-marl--3.webp",
+          "marl-sweater-1-4-zip-pullover--black-marl--4.webp"
+        ]
+      },
+      {
+        "n": "Mushroom Marl",
+        "hex": "#888888",
+        "imgs": [
+          "marl-sweater-1-4-zip-pullover--mushroom-marl--1.webp",
+          "marl-sweater-1-4-zip-pullover--mushroom-marl--2.webp",
+          "marl-sweater-1-4-zip-pullover--mushroom-marl--3.webp",
+          "marl-sweater-1-4-zip-pullover--mushroom-marl--4.webp",
+          "marl-sweater-1-4-zip-pullover--mushroom-marl--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-waffle-fast-break-hoodie",
+    "name": "Micro Waffle Fast Break Hoodie",
+    "brand": "Alo Yoga",
+    "category": "hoodies",
+    "categoryLabel": "Sudaderas",
+    "price": 1800,
+    "desc": "So chill — but still versatile enough to handle your day-to-day. The Micro Waffle Fast Break Hoodie is made of a soft, thermal-like fabric that wears well all day. A drawstring hood, kangaroo pocket & cuffs at the bottom band and sleeves make this a perfect solo or layered player. Breathable, warming micro waffle knit Kangaroo pocket & drawstring hood Designed & uniquely fit for every size.",
+    "official": "https://www.aloyoga.com/es-mx/products/m3164r-micro-waffle-fast-break-hoodie-athletic-heather-grey-womans",
+    "colors": [
+      {
+        "n": "Athletic Heather Grey",
+        "hex": "#9A9A9A",
+        "imgs": [
+          "micro-waffle-fast-break-hoodie--athletic-heather-grey--1.webp",
+          "micro-waffle-fast-break-hoodie--athletic-heather-grey--2.webp",
+          "micro-waffle-fast-break-hoodie--athletic-heather-grey--3.webp",
+          "micro-waffle-fast-break-hoodie--athletic-heather-grey--4.webp",
+          "micro-waffle-fast-break-hoodie--athletic-heather-grey--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scholar-cardigan-sweater",
+    "name": "Scholar Cardigan Sweater",
+    "brand": "Alo Yoga",
+    "category": "hoodies",
+    "categoryLabel": "Sudaderas",
+    "price": 1800,
+    "desc": "A classic piece you’ll wear constantly, the Scholar is knit from a soft, heavyweight cotton blend with just-right drape. It has an oversized fit, a four-button front, dropped shoulders and cozy ribbed cuffs. Wear it as a throw-on-and-go layer with your favorite workout sets, or style it with trousers and heeled boots for a dressed-up dinner date.",
+    "official": "https://www.aloyoga.com/es-mx/products/m3227r-scholar-cardigan-sweater-ivory-womens",
+    "colors": [
+      {
+        "n": "Ivory",
+        "hex": "#F5F0E6",
+        "imgs": [
+          "scholar-cardigan-sweater--ivory--1.webp",
+          "scholar-cardigan-sweater--ivory--2.webp",
+          "scholar-cardigan-sweater--ivory--3.webp",
+          "scholar-cardigan-sweater--ivory--4.webp"
+        ]
+      },
+      {
+        "n": "Espresso",
+        "hex": "#3C2A21",
+        "imgs": [
+          "scholar-cardigan-sweater--espresso--1.webp",
+          "scholar-cardigan-sweater--espresso--2.webp",
+          "scholar-cardigan-sweater--espresso--3.webp",
+          "scholar-cardigan-sweater--espresso--4.webp",
+          "scholar-cardigan-sweater--espresso--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "snuggle-up-sweater-cropped-cardigan",
+    "name": "Snuggle Up Sweater Cropped Cardigan",
+    "brand": "Alo Yoga",
+    "category": "hoodies",
+    "categoryLabel": "Sudaderas",
+    "price": 1800,
+    "desc": "Been looking for the perfect cardigan? We have it for you. Meet the Snuggle Up Cropped Cardgian. Its made of the cozy fabric you know and love and has a slightly cropped fit that everyone loves. Pair it back to the other pieces in the Snuggle Up collection for an ultra-cozy look.",
+    "official": "https://www.aloyoga.com/es-mx/products/w3850r-snuggle-up-sweater-cropped-cardigan-bright-red",
+    "colors": [
+      {
+        "n": "Bright Red",
+        "hex": "#888888",
+        "imgs": [
+          "snuggle-up-sweater-cropped-cardigan--bright-red--1.webp",
+          "snuggle-up-sweater-cropped-cardigan--bright-red--2.webp",
+          "snuggle-up-sweater-cropped-cardigan--bright-red--3.webp",
+          "snuggle-up-sweater-cropped-cardigan--bright-red--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "winter-magic-cashmere-turtleneck",
+    "name": "Winter Magic Cashmere Turtleneck",
+    "brand": "Alo Yoga",
+    "category": "hoodies",
+    "categoryLabel": "Sudaderas",
+    "price": 1800,
+    "desc": "You’ll never need to sacrifice style for comfort with the Winter Magic Cashmere Turtleneck. Fit to pair with the matching pants or the Courchevel Silk Slip Dress alike, this quintessential knit is a winter wardrobe essential. It’s the perfect base layer for any alpine outfit that will keep you warm and luxe every time you wear it.",
+    "official": "https://www.aloyoga.com/es-mx/products/w3921p-winter-magic-cashmere-turtleneck-ivory",
+    "colors": [
+      {
+        "n": "Ivory",
+        "hex": "#F5F0E6",
+        "imgs": [
+          "winter-magic-cashmere-turtleneck--ivory--1.webp",
+          "winter-magic-cashmere-turtleneck--ivory--2.webp",
+          "winter-magic-cashmere-turtleneck--ivory--3.webp",
+          "winter-magic-cashmere-turtleneck--ivory--4.webp",
+          "winter-magic-cashmere-turtleneck--ivory--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airbrush-high-waist-highlight-goddess-legging",
+    "name": "Airbrush High-Waist Highlight Goddess Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "There are so many ways to wear our classic, bestselling Goddess Legging—all of them perfect for the studio or street. Made from our signature Airbrush performance fabric, this style has medium compression that keeps you comfortable through all your moves and cool ribbed bottoms that can be scrunched or worn long. Pair it with your favorite sports bra or a cropped sweatshirt, and you’re set for.",
+    "official": "https://www.aloyoga.com/es-mx/products/w51207r-airbrush-high-waist-highlight-goddess-legging-black",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#161616",
+        "imgs": [
+          "airbrush-high-waist-highlight-goddess-legging--black--1.webp",
+          "airbrush-high-waist-highlight-goddess-legging--black--2.webp",
+          "airbrush-high-waist-highlight-goddess-legging--black--3.webp",
+          "airbrush-high-waist-highlight-goddess-legging--black--4.webp",
+          "airbrush-high-waist-highlight-goddess-legging--black--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airlift-high-waist-elongated-legging",
+    "name": "Airlift High-Waist Elongated Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "The Airlift High-Waist Elongated Legging is a twist on your favorite fabric. Made from our signature high-compression performance fabric, this style features a slightly flared open hem that falls over your foot as an ultra-chic touch. It’s one of those pieces where the silhouette does the styling for you. Pair it with your favorite Airlift Bra or oversized sweatshirt, and you’re good to go.",
+    "official": "https://www.aloyoga.com/es-mx/products/w51311r-airlift-high-waist-elongated-legging-black",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#161616",
+        "imgs": [
+          "airlift-high-waist-elongated-legging--black--1.webp",
+          "airlift-high-waist-elongated-legging--black--2.webp",
+          "airlift-high-waist-elongated-legging--black--3.webp",
+          "airlift-high-waist-elongated-legging--black--4.webp",
+          "airlift-high-waist-elongated-legging--black--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airlift-high-waist-glimmer-houndstooth-legging",
+    "name": "Airlift High-Waist Glimmer Houndstooth Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "Make big moves in a workout-to-wear-out ready statement legging. With a tonal houndstooth print, foil overlay and sculpting, high-waisted fit, the Airlift High-Waist Glimmer Houndstooth Legging is a fave for any practice and perfect for street. A light-catching allover glimmer detail really makes this pair pop! Pair it with the matching bra and a cool oversized jacket. Signature Airlift in an.",
+    "official": "https://www.aloyoga.com/es-mx/products/w51251r-airlift-high-waist-glimmer-houndstooth-legging-black",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#161616",
+        "imgs": [
+          "airlift-high-waist-glimmer-houndstooth-legging--black--1.webp",
+          "airlift-high-waist-glimmer-houndstooth-legging--black--2.webp",
+          "airlift-high-waist-glimmer-houndstooth-legging--black--3.webp",
+          "airlift-high-waist-glimmer-houndstooth-legging--black--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airlift-high-waist-mesh-infatuation-legging",
+    "name": "Airlift High-Waist Mesh Infatuation Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "Engineered for performance, styled for precision. The Airlift High-Waist Mesh Infatuation Legging features sheer mesh panels that shape, define, and breathe with your every move. Made from our signature high-compression Airlift performance fabric, this style sculpts and supports from studio to street. Pair it with the Mesh Infatuation Bra for a clean, high-impact look.",
+    "official": "https://www.aloyoga.com/es-mx/products/w54305r-airlift-high-waist-mesh-infatuation-legging-black",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#161616",
+        "imgs": [
+          "airlift-high-waist-mesh-infatuation-legging--black--1.webp",
+          "airlift-high-waist-mesh-infatuation-legging--black--2.webp",
+          "airlift-high-waist-mesh-infatuation-legging--black--3.webp",
+          "airlift-high-waist-mesh-infatuation-legging--black--4.webp",
+          "airlift-high-waist-mesh-infatuation-legging--black--5.webp"
+        ]
+      },
+      {
+        "n": "Brownstone",
+        "hex": "#888888",
+        "imgs": [
+          "airlift-high-waist-mesh-infatuation-legging--brownstone--1.webp",
+          "airlift-high-waist-mesh-infatuation-legging--brownstone--2.webp",
+          "airlift-high-waist-mesh-infatuation-legging--brownstone--3.webp",
+          "airlift-high-waist-mesh-infatuation-legging--brownstone--4.webp",
+          "airlift-high-waist-mesh-infatuation-legging--brownstone--5.webp"
+        ]
+      },
+      {
+        "n": "Ivory",
+        "hex": "#F5F0E6",
+        "imgs": [
+          "airlift-high-waist-mesh-infatuation-legging--ivory--1.webp",
+          "airlift-high-waist-mesh-infatuation-legging--ivory--2.webp",
+          "airlift-high-waist-mesh-infatuation-legging--ivory--3.webp",
+          "airlift-high-waist-mesh-infatuation-legging--ivory--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airlift-high-waist-super-sleek-contrast-capri",
+    "name": "Airlift High-Waist Super Sleek Contrast Capri",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "We’re leaning into capris right now. The Airlift Super Sleek Contrast Capri was made for sweat-inducing workouts, chic coffee runs, and everything in between. Made from our signature Airlift fabric, this high-compression style features a bonded waistband and no front seam for a snug and sleek look. Pair it with the Super Sleek Bra for an easy and effortless fit.",
+    "official": "https://www.aloyoga.com/es-mx/products/w54232r-airlift-high-waist-super-sleek-contrast-capri-black-white",
+    "colors": [
+      {
+        "n": "Black/White",
+        "hex": "#161616",
+        "imgs": [
+          "airlift-high-waist-super-sleek-contrast-capri--black-white--1.webp",
+          "airlift-high-waist-super-sleek-contrast-capri--black-white--2.webp",
+          "airlift-high-waist-super-sleek-contrast-capri--black-white--3.webp",
+          "airlift-high-waist-super-sleek-contrast-capri--black-white--4.webp",
+          "airlift-high-waist-super-sleek-contrast-capri--black-white--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airlift-mesh-high-waist-divine-capri",
+    "name": "Airlift Mesh High-Waist Divine Capri",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "The 90s are so back. The Airlift Mesh Divine Capri is a throwback style with a modern twist, featuring an adjustable ruched waistband that’s lined with a subtle touch of mesh. Made of our signature high-compression Airlift performance fabric, this style is perfect for barre and beyond. For an always sleek look, pair it with the Airlift Mesh Divine Bra.",
+    "official": "https://www.aloyoga.com/es-mx/products/w54175r-airlift-mesh-high-waist-divine-capri-smoky-quartz",
+    "colors": [
+      {
+        "n": "Smoky Quartz",
+        "hex": "#888888",
+        "imgs": [
+          "airlift-mesh-high-waist-divine-capri--smoky-quartz--1.webp",
+          "airlift-mesh-high-waist-divine-capri--smoky-quartz--2.webp",
+          "airlift-mesh-high-waist-divine-capri--smoky-quartz--3.webp",
+          "airlift-mesh-high-waist-divine-capri--smoky-quartz--4.webp",
+          "airlift-mesh-high-waist-divine-capri--smoky-quartz--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airlift-mesh-line-up-high-waist-legging",
+    "name": "Airlift Mesh Line Up High-Waist Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "A fresh take on our favorite legging. The Airlift Mesh Line Up Legging is everything you know and love about the Line Up, but with a fun twist. This style shows just the right amount of skin thanks to mesh panels that run from the thighs to the ankles. They’re made from our signature Airlift fabric for a sculpting, lifted fit with a slightly shiny finish and feature a flocked waistband you’re.",
+    "official": "https://www.aloyoga.com/es-mx/products/w51367r-airlift-mesh-line-up-high-waist-legging-black",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#161616",
+        "imgs": [
+          "airlift-mesh-line-up-high-waist-legging--black--1.webp",
+          "airlift-mesh-line-up-high-waist-legging--black--2.webp",
+          "airlift-mesh-line-up-high-waist-legging--black--3.webp",
+          "airlift-mesh-line-up-high-waist-legging--black--4.webp",
+          "airlift-mesh-line-up-high-waist-legging--black--5.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "airlift-winter-warm-high-waist-supermoto-legging",
+    "name": "Airlift Winter Warm High-Waist Supermoto Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "The Airlift Winter Warm Supermoto Legging is made from our signature high compression Airlift performance fabric, but features a cozy interior with a brushed fleece lining that keeps you warm for winter sports or après ski hangs. This style also features faux leather panels for an edgy addition to any look. Pair it with the matching Supermoto Tank for a cool head-to-toe look.",
+    "official": "https://www.aloyoga.com/es-mx/products/w51334r-airlift-winter-warm-high-waist-supermoto-legging-black",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#161616",
+        "imgs": [
+          "airlift-winter-warm-high-waist-supermoto-legging--black--1.webp",
+          "airlift-winter-warm-high-waist-supermoto-legging--black--2.webp",
+          "airlift-winter-warm-high-waist-supermoto-legging--black--3.webp",
+          "airlift-winter-warm-high-waist-supermoto-legging--black--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alosoft-high-waist-head-start-legging",
+    "name": "Alosoft High-Waist Head Start Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "A subtle nod to the ’80s, these leggings have coolly contrasting ribbed panels and bikini bottom seaming. We love the high-rise, full-length fit and the stretchy elastic waistband with a tonal ALO logo. And they’re done in Alosoft—our coziest fabric with a buttery feel and a brushed finish. Complete the look with the matching Alosoft Head Start Bra.",
+    "official": "https://www.aloyoga.com/es-mx/products/w51384r-alosoft-high-waist-head-start-legging-toasted-almond",
+    "colors": [
+      {
+        "n": "Toasted Almond",
+        "hex": "#888888",
+        "imgs": [
+          "alosoft-high-waist-head-start-legging--toasted-almond--1.webp",
+          "alosoft-high-waist-head-start-legging--toasted-almond--2.webp",
+          "alosoft-high-waist-head-start-legging--toasted-almond--3.webp",
+          "alosoft-high-waist-head-start-legging--toasted-almond--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alosoft-high-waist-spotlight-legging",
+    "name": "Alosoft High-Waist Spotlight Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "Leggings fit for a ballerina. The Alosoft Spotlight Legging is made from our signature Alosoft fabric and features adjustable ribbon strap details that add a playful twist that’s fit for any studio. They’re lightweight, breathable, and look good as you move through flows. Pair it with the Alosoft Spotlight Bra for a look that’s sure to wow.",
+    "official": "https://www.aloyoga.com/es-mx/products/w51420r-alosoft-high-waist-spotlight-legging-black",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#161616",
+        "imgs": [
+          "alosoft-high-waist-spotlight-legging--black--1.webp",
+          "alosoft-high-waist-spotlight-legging--black--2.webp",
+          "alosoft-high-waist-spotlight-legging--black--3.webp",
+          "alosoft-high-waist-spotlight-legging--black--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "high-waist-camo-vapor-legging",
+    "name": "High-Waist Camo Vapor Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "The Vapor Camo Legging is reporting for duty. Made from our ultra-sleek and breathable performance fabric, this style is matte, buttery-soft, and perfect for everyday. Throw them on for a hot yoga class or wear them while you’re running errands—the style possibilities are endless. Pair it with a slouchy, cropped tee or your favorite sweatshirt for a cool all-day look.",
+    "official": "https://www.aloyoga.com/es-mx/products/w5635r-high-waist-camo-vapor-legging-black-camouflage",
+    "colors": [
+      {
+        "n": "Black Camouflage",
+        "hex": "#2A2A2A",
+        "imgs": [
+          "high-waist-camo-vapor-legging--black-camouflage--1.webp",
+          "high-waist-camo-vapor-legging--black-camouflage--2.webp",
+          "high-waist-camo-vapor-legging--black-camouflage--3.webp",
+          "high-waist-camo-vapor-legging--black-camouflage--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "high-waist-euphoria-legging",
+    "name": "High-Waist Euphoria Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "Done in a semi-sheer, pointelle knit, the Euphoria Legging is sure to be the prettiest pair in your closet. This style features a body-hugging fit and a high-rise, boxer-style waistband that keeps you in place. Wear it with tonal underwear (the coverage is up to you) and add a button-down or a pointelle cardigan on top to complete the ultra-sweet look.",
+    "official": "https://www.aloyoga.com/es-mx/products/w51349r-high-waist-euphoria-legging-navy",
+    "colors": [
+      {
+        "n": "Navy",
+        "hex": "#1A2744",
+        "imgs": [
+          "high-waist-euphoria-legging--navy--1.webp",
+          "high-waist-euphoria-legging--navy--2.webp",
+          "high-waist-euphoria-legging--navy--3.webp",
+          "high-waist-euphoria-legging--navy--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "high-waist-goddess-legging",
+    "name": "High-Waist Goddess Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "So many ways to wear our classic, bestselling High-Waist Goddess Legging — all of them so good for studio or street. Sculpting, smoothing Airbrush performance fabric wicks away sweat to keep you comfortable all through your flow and cool ribbed bottoms can be scrunched or worn long. We love it with a cropped sweatshirt or a statement bra top. Sculpts, lifts & smooths! Alo-exclusive, patented.",
+    "official": "https://www.aloyoga.com/es-mx/products/w5525r-high-waist-goddess-legging-black-black",
+    "colors": [
+      {
+        "n": "Black/Black",
+        "hex": "#161616",
+        "imgs": [
+          "high-waist-goddess-legging--black-black--1.webp",
+          "high-waist-goddess-legging--black-black--2.webp",
+          "high-waist-goddess-legging--black-black--3.webp",
+          "high-waist-goddess-legging--black-black--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moto-legging",
+    "name": "Moto Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "The iconic Moto Legging is the true studio-to-street essential. Made from our signature medium-compression Airbrush performance fabric, this style has a moto-inspired quilted stitching with a glossy finish and cool mesh details. It’s the perfect combination of edgy and chic and was made to go from mat to matcha with ease.",
+    "official": "https://www.aloyoga.com/es-mx/products/w5434r-moto-legging-black-black-glossy",
+    "colors": [
+      {
+        "n": "Black/Black Glossy",
+        "hex": "#161616",
+        "imgs": [
+          "moto-legging--black-black-glossy--1.webp",
+          "moto-legging--black-black-glossy--2.webp",
+          "moto-legging--black-black-glossy--3.webp",
+          "moto-legging--black-black-glossy--4.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pointelle-sweater-high-waist-be-mine-legging",
+    "name": "Pointelle Sweater High-Waist Be Mine Legging",
+    "brand": "Alo Yoga",
+    "category": "leggings",
+    "categoryLabel": "Leggings",
+    "price": 1500,
+    "desc": "The legging you reach for on slower days. The Pointelle Sweater Be Mine Legging has an intentionally sheer design and chic detailing that adds a bit of texture and dimension to any look. With its cozy sweater feel, this is the piece you’ll want to cozy up with all season long. Pair it with the matching bra and cardigan for an easy & elevated look you’ll never want to take off.",
+    "official": "https://www.aloyoga.com/es-mx/products/w54190r-pointelle-sweater-high-waist-be-mine-legging-light-ash-heather",
+    "colors": [
+      {
+        "n": "Light Grey Heather",
+        "hex": "#888888",
+        "imgs": [
+          "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--1.webp",
+          "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--2.webp",
+          "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--3.webp",
+          "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--4.webp",
+          "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--5.webp"
+        ]
+      }
+    ]
   }
 ]
