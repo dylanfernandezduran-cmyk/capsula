@@ -121,10 +121,10 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
         <div className="px-5 md:px-10 pt-20 md:pt-28 pb-10 md:grid md:grid-cols-12 md:items-end md:gap-8">
           <div className="md:col-span-7">
             <p className="label text-mute">Shop the look</p>
-            <h2 className="display italic text-5xl md:text-7xl mt-3">El lookbook.</h2>
+            <h2 className="display text-3xl md:text-5xl mt-2">El lookbook</h2>
           </div>
           <div className="md:col-span-5 mt-4 md:mt-0 md:text-right">
-            <p className="editorial italic text-mute">
+            <p className="editorial text-mute">
               Seis composiciones con fotografía oficial. Entra y señala una prenda.
             </p>
             <Link href="/pasarela" className="inline-block mt-4 label tracking-[0.16em] hover:text-wine">
@@ -137,8 +137,8 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
       {standalone && mode !== "look" && (
         <div className="px-5 md:px-10 pb-8">
           <p className="label text-mute">Shop the look</p>
-          <h1 className="display italic text-6xl md:text-8xl mt-3">El lookbook.</h1>
-          <p className="editorial italic mt-4 text-mute max-w-xl">
+          <h1 className="display text-3xl md:text-5xl mt-2">El lookbook</h1>
+          <p className="editorial mt-4 text-mute max-w-xl">
             Seis composiciones con fotografía oficial. Entra y señala una prenda
             para verla de cerca.
           </p>
@@ -165,10 +165,10 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
               >
                 <LookSpread look={look} />
               </button>
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 p-6 md:p-10 bg-gradient-to-t from-ivory/90 via-ivory/40 to-transparent">
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 z-20 p-6 md:p-10 bg-gradient-to-t from-black/60 via-black/10 to-transparent text-ivory">
                 <p className="label text-mute">Look {index + 1} de {LOOKS.length}</p>
-                <p className="display italic text-5xl md:text-7xl mt-2">{look.name}</p>
-                <p className="editorial italic mt-2 text-chocolate/80 max-w-md">{look.dek}</p>
+                <p className="display text-4xl md:text-6xl mt-2">{look.name}</p>
+                <p className="editorial mt-2 text-ivory/90 max-w-md">{look.dek}</p>
               </div>
             </>
           )}
@@ -178,7 +178,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
               <div className="relative z-20 flex items-start justify-between p-5 md:p-8 pointer-events-none">
                 <div>
                   <p className="label text-mute">En el look</p>
-                  <p className="display italic text-4xl md:text-6xl mt-1">{look.name}</p>
+                  <p className="display text-3xl md:text-5xl mt-1">{look.name}</p>
                 </div>
                 <button
                   type="button"
@@ -241,7 +241,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
                       <p className="label text-mute">{pin.color}</p>
                       <Link
                         href={`/producto/${zoomProduct.id}`}
-                        className="editorial italic text-xl leading-snug mt-1 block hover:text-wine"
+                        className="display text-lg leading-snug mt-1 block hover:text-wine"
                       >
                         {zoomProduct.name}
                       </Link>
@@ -268,7 +268,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
                     type="button"
                     onClick={() => setIndex(i)}
                     className={clsx(
-                      "editorial italic text-lg md:text-xl pb-0.5 border-b",
+                      "display text-sm md:text-base pb-0.5 border-b",
                       i === index ? "border-wine text-wine" : "border-transparent text-mute",
                     )}
                   >
@@ -296,7 +296,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
         <aside className="bg-paper border-t lg:border-t-0 lg:border-l border-line flex flex-col min-h-[320px]">
           <div className="px-6 py-6 border-b border-line">
             <p className="label text-mute">En este look</p>
-            <p className="editorial italic text-xl mt-2">{look.dek}</p>
+            <p className="editorial text-lg mt-2">{look.dek}</p>
           </div>
           <ul className="flex-1 divide-y divide-line">
             {pieces.map(({ pin, product }) => {

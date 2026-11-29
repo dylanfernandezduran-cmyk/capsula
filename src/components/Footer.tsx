@@ -4,10 +4,10 @@ import { NAV, NAV_COLLECTIONS, SITE_NAME } from "@/lib/site";
 export function Footer() {
   return (
     <footer className="border-t border-line bg-ivory text-chocolate">
-      <div className="grid gap-12 px-5 md:px-8 py-20 md:py-28 md:grid-cols-12">
+      <div className="grid gap-12 px-5 md:px-8 py-16 md:py-24 md:grid-cols-12">
         <div className="md:col-span-6">
-          <p className="wordmark text-4xl md:text-5xl">{SITE_NAME}</p>
-          <p className="editorial italic text-2xl md:text-3xl mt-6 max-w-md leading-snug">
+          <p className="wordmark text-3xl md:text-4xl">{SITE_NAME}</p>
+          <p className="editorial text-lg md:text-xl mt-6 max-w-md leading-snug">
             Un lookbook independiente de prendas auténticas Alo Yoga y lululemon.
           </p>
           <p className="mt-6 max-w-md text-sm text-mute leading-relaxed">
@@ -18,14 +18,14 @@ export function Footer() {
             las marcas.
           </p>
         </div>
-        <div className="md:col-span-3 flex flex-col gap-2 text-sm">
+        <div className="md:col-span-3 flex flex-col gap-2">
           {NAV.map((l) => (
-            <Link key={l.href} href={l.href} className="hover:text-wine">
+            <Link key={l.href} href={l.href} className="nav-link hover:opacity-50">
               {l.label}
             </Link>
           ))}
           {NAV_COLLECTIONS.map((l) => (
-            <Link key={l.href} href={l.href} className="hover:text-wine">
+            <Link key={l.href} href={l.href} className="nav-link hover:opacity-50">
               {l.label}
             </Link>
           ))}
@@ -33,7 +33,7 @@ export function Footer() {
         <div className="md:col-span-3 text-sm text-mute leading-relaxed space-y-6">
           <div>
             <p className="label text-chocolate mb-3">Condiciones</p>
-            <ul className="space-y-1">
+            <ul className="space-y-1 editorial">
               <li>Envío: por confirmar.</li>
               <li>Devoluciones: por confirmar.</li>
               <li>El checkout es una prueba: no se realiza ningún cobro ni se piden datos de tarjeta.</li>
@@ -48,7 +48,7 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <div className="border-t border-line px-5 md:px-8 py-5 flex flex-col md:flex-row gap-2 md:items-center md:justify-between text-[11px] tracking-[0.12em] uppercase text-mute">
+      <div className="border-t border-line px-5 md:px-8 py-4 flex flex-col md:flex-row gap-2 md:items-center md:justify-between label text-mute">
         <span>Pedido de prueba · no se realiza ningún cobro</span>
         <span>Ciudad de México</span>
       </div>

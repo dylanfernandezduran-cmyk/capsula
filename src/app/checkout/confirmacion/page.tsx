@@ -17,8 +17,8 @@ function ConfirmInner() {
 
   if (!order) {
     return (
-      <div className="page-enter pt-28 px-5 md:px-10 min-h-[60vh]">
-        <h1 className="display italic text-5xl">No encontramos ese pedido.</h1>
+      <div className="page-enter pt-20 px-5 md:px-8 min-h-[60vh]">
+        <h1 className="display text-3xl md:text-4xl">No encontramos ese pedido.</h1>
         <p className="mt-4 text-mute text-sm">
           Las confirmaciones viven solo en este navegador.
         </p>
@@ -30,9 +30,9 @@ function ConfirmInner() {
   }
 
   return (
-    <div className="page-enter pt-28 md:pt-32 px-5 md:px-10 pb-24 max-w-2xl">
+    <div className="page-enter pt-20 md:pt-24 px-5 md:px-8 pb-24 max-w-2xl">
       <p className="label text-mute">Pedido de prueba</p>
-      <h1 className="display italic text-6xl md:text-7xl mt-3">Pedido registrado.</h1>
+      <h1 className="display text-3xl md:text-5xl mt-3">Pedido registrado.</h1>
       <p className="mt-6 text-sm text-mute leading-relaxed">
         No se realizó ningún cobro. Este es un resumen local, con el número{" "}
         <span className="text-ink">{order.id}</span>. No pedimos ni almacenamos

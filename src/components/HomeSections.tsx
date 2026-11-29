@@ -2,8 +2,8 @@ import Link from "next/link";
 import { asset } from "@/lib/paths";
 import { ACTIVITIES, productsForActivity } from "@/lib/activities";
 import { iconos, laEdicion, productsByBrand, products } from "@/lib/products";
-import { HorizontalRail } from "./HorizontalRail";
 import { ProductCard } from "./ProductCard";
+import { Moodboard } from "./Moodboard";
 
 const ACTIVITY_IMG: Record<string, string> = {
   pilates: "align-pant-25--c0--1.webp",
@@ -14,14 +14,14 @@ const ACTIVITY_IMG: Record<string, string> = {
 
 export function Manifesto() {
   return (
-    <section className="px-5 md:px-10 py-28 md:py-40 grid md:grid-cols-12 gap-10">
-      <p className="label text-mute md:col-span-3 md:pt-3">Una nota</p>
+    <section className="px-5 md:px-8 py-16 md:py-24 grid md:grid-cols-12 gap-8 border-t border-line">
+      <p className="label text-mute md:col-span-3">Una nota</p>
       <div className="md:col-span-8 md:col-start-5" data-reveal>
-        <p className="editorial italic text-3xl md:text-5xl leading-[1.15] max-w-3xl">
+        <p className="editorial text-xl md:text-3xl leading-snug max-w-3xl">
           Un lujo que se siente en la piel: prendas auténticas, fotografiadas
           por las propias marcas, reunidas aquí con independencia y cuidado.
         </p>
-        <p className="mt-8 max-w-lg text-sm text-mute leading-relaxed">
+        <p className="mt-6 max-w-lg text-sm text-mute leading-relaxed">
           No somos Alo Yoga ni lululemon, ni estamos afiliados a ellas. Los
           precios son de esta casa. El checkout es una prueba: no se realiza
           ningún cobro ni se piden datos de tarjeta.
@@ -32,33 +32,43 @@ export function Manifesto() {
 }
 
 export function IconosSection() {
-  const list = iconos();
-  const featured = list[0];
-  const rest = list.slice(1, 7);
+  const list = iconos().slice(0, 4);
   return (
-    <section className="px-5 md:px-10 py-20 md:py-28">
-      <div className="flex items-end justify-between mb-12">
-        <div>
-          <p className="label text-mute">Selección</p>
-          <h2 className="display italic text-5xl md:text-7xl mt-3">Iconos.</h2>
-          <p className="editorial mt-4 text-mute max-w-md">
-            Piezas que vuelven, una y otra vez. Una curaduría nuestra — no un
-            ranking de ventas.
-          </p>
-        </div>
-        <Link href="/coleccion/iconos" className="hidden md:inline label tracking-[0.16em] hover:text-wine">
+    <section className="px-5 md:px-8 py-16 md:py-20">
+      <div className="flex items-end justify-between mb-8">
+        <h2 className="display text-2xl md:text-3xl">Iconos</h2>
+        <Link href="/coleccion/iconos" className="nav-link border-b border-current pb-0.5">
           Ver iconos
         </Link>
       </div>
-      <div className="grid md:grid-cols-12 gap-6 md:gap-8">
-        <div className="md:col-span-7 md:row-span-2">
-          {featured && <ProductCard product={featured} priority large />}
-        </div>
-        <div className="md:col-span-5 grid grid-cols-2 gap-5 md:gap-6">
-          {rest.map((p) => (
-            <ProductCard key={p.id} product={p} />
-          ))}
-        </div>
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-x-3 gap-y-10 md:gap-x-5">
+        {list.map((p, i) => (
+          <ProductCard key={p.id} product={p} priority={i < 4} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function LookCampaign() {
+  return (
+    <section className="relative min-h-[72vw] md:min-h-[85vh] overflow-hidden bg-rose-pale text-ivory">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={asset("/images/scuba-black-1.webp")}
+        alt=""
+        className="absolute inset-0 h-full w-full object-cover reveal-media"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 p-5 md:p-10 max-w-xl">
+        <h2 className="display text-3xl md:text-5xl">El lookbook</h2>
+        <p className="editorial mt-3 text-ivory/90 max-w-md">
+          Seis composiciones con fotografía oficial. Entra y señala una prenda
+          para verla de cerca.
+        </p>
+        <Link href="/pasarela" className="nav-link inline-block mt-5 border-b border-current pb-0.5">
+          Entrar
+        </Link>
       </div>
     </section>
   );
@@ -70,43 +80,40 @@ export function BrandCollections() {
   const aloCount = productsByBrand("Alo Yoga").length;
   const luluCount = productsByBrand("lululemon").length;
   return (
-    <section className="py-20 md:py-28">
-      <div className="px-5 md:px-10 mb-12">
-        <p className="label text-mute">Por casa</p>
-        <h2 className="display italic text-5xl md:text-7xl mt-3">Las dos casas.</h2>
-      </div>
-      <div className="grid md:grid-cols-2 gap-3 md:gap-4 px-5 md:px-10">
+    <section>
+      <div className="grid md:grid-cols-2">
         {[
           {
             href: "/coleccion/alo",
             name: "Alo Yoga",
-            count: aloCount,
+            dek: `${aloCount} estilos. Una casa, leída desde aquí.`,
             img: alo?.colors[0]?.imgs[0],
           },
           {
             href: "/coleccion/lululemon",
             name: "lululemon",
-            count: luluCount,
+            dek: `${luluCount} estilos. La otra casa, con la misma independencia.`,
             img: lulu?.colors[0]?.imgs[0],
           },
         ].map((c) => (
           <Link
             key={c.href}
             href={c.href}
-            className="relative min-h-[72vw] md:min-h-[760px] overflow-hidden group bg-rose-pale"
+            className="relative min-h-[90vw] md:min-h-[80vh] overflow-hidden group bg-rose-pale text-ivory"
           >
             {c.img && (
               // eslint-disable-next-line @next/next/no-img-element
               <img
                 src={asset(`/images/${c.img}`)}
                 alt=""
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-[1.04] reveal-media"
+                className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-[1.03] reveal-media"
               />
             )}
-            <div className="absolute inset-0 bg-gradient-to-t from-chocolate/60 via-chocolate/10 to-transparent" />
-            <div className="absolute inset-x-0 bottom-0 p-8 md:p-10 text-ivory">
-              <p className="label tracking-[0.16em] text-ivory/75">{c.count} estilos</p>
-              <h3 className="display italic text-5xl md:text-7xl mt-2">{c.name}</h3>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 p-5 md:p-8">
+              <h3 className="display text-3xl md:text-4xl">{c.name}</h3>
+              <p className="editorial mt-2 text-ivory/90 max-w-sm">{c.dek}</p>
+              <span className="nav-link inline-block mt-4 border-b border-current pb-0.5">Ver</span>
             </div>
           </Link>
         ))}
@@ -117,23 +124,20 @@ export function BrandCollections() {
 
 export function ActivitySection() {
   return (
-    <section className="px-5 md:px-10 py-20 md:py-28">
-      <div className="mb-12 md:grid md:grid-cols-12 md:gap-8 md:items-end">
-        <div className="md:col-span-7">
-          <p className="label text-mute">El ritual</p>
-          <h2 className="display italic text-5xl md:text-7xl mt-3">Según el día.</h2>
-        </div>
-        <p className="editorial italic mt-4 md:mt-0 md:col-span-5 text-mute">
-          Una etiqueta nuestra por prenda — no una clasificación oficial de las marcas.
+    <section className="px-5 md:px-8 py-16 md:py-20">
+      <div className="flex items-end justify-between mb-8">
+        <h2 className="display text-2xl md:text-3xl">Según el día</h2>
+        <p className="editorial text-sm text-mute hidden md:block max-w-xs text-right">
+          Una etiqueta nuestra — no una clasificación oficial de las marcas.
         </p>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-5">
         {ACTIVITIES.map((a) => {
           const img = ACTIVITY_IMG[a.slug];
           const n = productsForActivity(a.slug).length;
           return (
             <Link key={a.slug} href={`/coleccion/${a.slug}`} className="group block">
-              <div className="relative aspect-[3/4] overflow-hidden bg-rose-pale/40">
+              <div className="relative aspect-[3/4] overflow-hidden bg-rose-pale">
                 {img && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
@@ -144,10 +148,8 @@ export function ActivitySection() {
                   />
                 )}
               </div>
-              <p className="display italic text-2xl md:text-4xl mt-4">{a.label}</p>
-              <p className="text-xs text-mute mt-1 leading-relaxed">
-                {n} estilos. {a.dek}
-              </p>
+              <p className="display text-lg md:text-xl mt-3">{a.label}</p>
+              <p className="text-xs text-mute mt-1">{n} estilos</p>
             </Link>
           );
         })}
@@ -157,15 +159,26 @@ export function ActivitySection() {
 }
 
 export function EdicionSection() {
+  const list = laEdicion().slice(0, 4);
   return (
-    <HorizontalRail
-      eyebrow="En la casa"
-      title="La edición."
-      dek="Estilos añadidos después de la cápsula inicial. No es un calendario de novedades: no tenemos fechas de lanzamiento."
-      products={laEdicion().slice(0, 16)}
-      href="/coleccion/edicion"
-    />
+    <section className="px-5 md:px-8 py-16 md:py-20">
+      <div className="flex items-end justify-between mb-8">
+        <h2 className="display text-2xl md:text-3xl">La edición</h2>
+        <Link href="/coleccion/edicion" className="nav-link border-b border-current pb-0.5">
+          Ver la edición
+        </Link>
+      </div>
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-x-3 gap-y-10 md:gap-x-5">
+        {list.map((p) => (
+          <ProductCard key={p.id} product={p} />
+        ))}
+      </div>
+    </section>
   );
+}
+
+export function MoodboardSection() {
+  return <Moodboard />;
 }
 
 export function InventoryNote() {

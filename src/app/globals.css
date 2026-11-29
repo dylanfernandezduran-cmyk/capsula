@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --ivory: #f4efe8;
-  --paper: #fbf7f2;
-  --chocolate: #3a241c;
-  --chocolate-soft: #5c4338;
+  --ivory: #ffffff;
+  --paper: #ffffff;
+  --chocolate: #111111;
+  --chocolate-soft: #2a2a2a;
   --rose: #c9a39a;
-  --rose-pale: #ead9d4;
+  --rose-pale: #efeee9;
   --wine: #7a3040;
-  --ink: #3a241c;
-  --mute: #7a6a63;
-  --line: rgba(58, 36, 28, 0.12);
-  --line-strong: rgba(58, 36, 28, 0.28);
+  --ink: #111111;
+  --mute: #6a6a6a;
+  --line: rgba(17, 17, 17, 0.12);
+  --line-strong: rgba(17, 17, 17, 0.35);
 }
 
 @theme inline {
@@ -41,56 +41,68 @@ body {
 body {
   background: var(--ivory);
   color: var(--chocolate);
-  font-family: var(--font-sans), system-ui, sans-serif;
+  font-family: var(--font-serif), "Times New Roman", Times, serif;
   font-weight: 400;
+  font-size: 15px;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: var(--rose-pale);
-  color: var(--chocolate);
+  background: var(--chocolate);
+  color: var(--ivory);
 }
 
 .label {
   font-family: var(--font-sans), system-ui, sans-serif;
   font-size: 11px;
-  line-height: 1.5;
-  letter-spacing: 0.14em;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  font-weight: 400;
+  font-weight: 500;
 }
 
-/* Legacy class kept so any leftover markup stays on-brand (no mono). */
 .hud {
   font-family: var(--font-sans), system-ui, sans-serif;
   font-size: 11px;
-  line-height: 1.5;
-  letter-spacing: 0.14em;
+  line-height: 1.4;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  font-weight: 400;
+  font-weight: 500;
 }
 
 .display {
-  font-family: var(--font-serif), Georgia, serif;
-  font-weight: 500;
+  font-family: var(--font-serif), "Times New Roman", Times, serif;
+  font-weight: 700;
   letter-spacing: -0.03em;
-  line-height: 0.9;
+  line-height: 0.95;
+  text-transform: uppercase;
+  font-style: normal;
   text-wrap: balance;
 }
 
 .editorial {
-  font-family: var(--font-serif), Georgia, serif;
+  font-family: var(--font-serif), "Times New Roman", Times, serif;
   font-weight: 400;
-  letter-spacing: -0.015em;
+  letter-spacing: 0;
+  font-style: normal;
 }
 
 .wordmark {
-  font-family: var(--font-serif), Georgia, serif;
-  font-style: italic;
+  font-family: var(--font-serif), "Times New Roman", Times, serif;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 11px;
   font-weight: 500;
-  letter-spacing: -0.02em;
-  text-transform: none;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 /* Image mask reveal */
@@ -127,7 +139,7 @@ a {
 }
 
 .cart-backdrop {
-  background: rgba(58, 36, 28, 0.32);
+  background: rgba(17, 17, 17, 0.35);
 }
 
 .page-enter {
@@ -137,7 +149,7 @@ a {
 @keyframes page-in {
   from {
     opacity: 0;
-    transform: translateY(16px);
+    transform: translateY(12px);
   }
   to {
     opacity: 1;
@@ -156,7 +168,6 @@ html.lenis body {
   height: auto;
 }
 
-/* Editorial hotspot */
 .spot {
   width: 16px;
   height: 16px;
@@ -174,30 +185,32 @@ html.lenis body {
 .btn-ink {
   background: var(--chocolate);
   color: var(--ivory);
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
+  font-family: var(--font-sans), system-ui, sans-serif;
   font-size: 11px;
   font-weight: 500;
   transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 .btn-ink:hover {
-  background: var(--wine);
+  background: #000;
 }
 
 .btn-ghost {
   background: transparent;
   color: inherit;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
+  font-family: var(--font-sans), system-ui, sans-serif;
   font-size: 11px;
   font-weight: 500;
   border: 1px solid currentColor;
-  transition: background-color 0.25s ease, color 0.25s ease;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 .btn-ghost:hover {
-  background: var(--wine);
+  background: var(--chocolate);
   color: var(--ivory);
-  border-color: var(--wine);
+  border-color: var(--chocolate);
 }
 
 .fav-pop {
@@ -209,7 +222,6 @@ html.lenis body {
   100% { transform: scale(1); }
 }
 
-/* Route curtain */
 .route-curtain {
   position: fixed;
   inset: 0;
@@ -223,5 +235,21 @@ input,
 textarea,
 select {
   color: var(--chocolate);
-  accent-color: var(--wine);
+  accent-color: var(--chocolate);
+  font-family: inherit;
+}
+
+header[data-on-media="true"] {
+  color: var(--ivory);
+}
+header[data-on-media="true"] .header-bar {
+  background: transparent;
+}
+header[data-solid="true"],
+header[data-on-media="false"] {
+  color: var(--chocolate);
+}
+header[data-solid="true"] .header-bar,
+header[data-on-media="false"] .header-bar {
+  background: var(--ivory);
 }

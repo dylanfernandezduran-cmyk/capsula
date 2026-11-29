@@ -230,36 +230,29 @@ export function CatalogClient({
   const countLabel = `${list.length} ${list.length === 1 ? "estilo" : "estilos"}`;
 
   return (
-    <div className="px-5 md:px-10 pb-24">
-      <div className="md:grid md:grid-cols-[15.5rem_minmax(0,1fr)] lg:grid-cols-[16.5rem_minmax(0,1fr)] md:gap-10 lg:gap-14 md:items-start">
-        <aside className="hidden md:block md:sticky md:top-28 md:self-start md:max-h-[calc(100dvh-8rem)] md:overflow-y-auto md:pr-2 pb-4">
-          <div className="mb-8">{search}</div>
-          {filters}
-        </aside>
-
+    <div className="px-5 md:px-8 pb-24">
+      <div>
         <div>
-          <div className="md:hidden flex items-center justify-between gap-3 mb-5">
+          <div className="flex items-center justify-between gap-3 mb-5">
             <button
               type="button"
               aria-expanded={open}
               aria-controls="filtros-sheet"
               onClick={() => setOpen(true)}
-              className="label tracking-[0.16em] text-[11px] flex items-center gap-2 h-10 px-3.5 border border-chocolate/15 hover:border-chocolate hover:text-wine transition-colors"
+              className="nav-link flex items-center gap-2 h-10 px-3 border border-line hover:border-chocolate transition-colors"
             >
               <IconSliders size={16} />
               Filtrar
               {facetCount > 0 && (
-                <span className="text-wine tabular-nums">{facetCount}</span>
+                <span className="tabular-nums">({facetCount})</span>
               )}
             </button>
             <p className="text-sm text-mute">{countLabel}</p>
           </div>
 
-          <div className="md:hidden mb-6">{search}</div>
+          <div className="mb-6 max-w-lg">{search}</div>
 
-          <p className="hidden md:block text-sm text-mute mb-6">{countLabel}</p>
-
-          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-12">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-3 md:gap-x-5 gap-y-10 md:gap-y-12">
             {list.map((p, i) => (
               <ProductCard key={p.id} product={p} priority={i < 8} />
             ))}
@@ -279,7 +272,7 @@ export function CatalogClient({
             <motion.button
               type="button"
               aria-label="Cerrar filtros"
-              className="fixed inset-0 z-[60] bg-chocolate/25 md:hidden"
+              className="fixed inset-0 z-[60] bg-chocolate/25"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -289,7 +282,7 @@ export function CatalogClient({
               id="filtros-sheet"
               role="dialog"
               aria-label="Filtros"
-              className="fixed inset-x-0 bottom-0 z-[70] md:hidden flex max-h-[86dvh] flex-col bg-paper text-chocolate"
+              className="fixed inset-x-0 bottom-0 z-[70] flex max-h-[86dvh] flex-col bg-ivory text-chocolate md:inset-y-0 md:left-auto md:right-0 md:bottom-auto md:max-h-none md:h-dvh md:w-full md:max-w-md"
               initial={{ y: "100%" }}
               animate={{ y: 0 }}
               exit={{ y: "100%" }}
@@ -299,7 +292,7 @@ export function CatalogClient({
                 <span className="block h-px w-8 bg-chocolate/25" aria-hidden />
               </div>
               <div className="flex items-center justify-between px-5 h-14 border-b border-line">
-                <p className="editorial italic text-2xl">Filtros</p>
+                <p className="display text-2xl">Filtros</p>
                 <div className="flex items-center gap-4">
                   {facetCount > 0 && (
                     <button

@@ -37,9 +37,9 @@ export function ProductView({ product }: { product: Product }) {
   }
 
   return (
-    <div className="page-enter pt-24 md:pt-28">
+    <div className="page-enter pt-16">
       <div className="grid lg:grid-cols-12 gap-8 lg:gap-0">
-        <div className="lg:col-span-7 bg-rose-pale/30">
+        <div className="lg:col-span-7 bg-rose-pale">
           <button
             type="button"
             className="relative aspect-[4/5] lg:aspect-auto lg:min-h-[88vh] overflow-hidden w-full block"
@@ -54,6 +54,11 @@ export function ProductView({ product }: { product: Product }) {
                 alt={`${product.name} — ${way?.n ?? ""}`}
                 className="h-full w-full object-cover reveal-media is-in"
               />
+            )}
+            {imgs.length > 1 && (
+              <span className="absolute bottom-4 left-4 label text-mute">
+                {String(Math.min(shot, imgs.length - 1) + 1).padStart(2, "0")} · {String(imgs.length).padStart(2, "0")}
+              </span>
             )}
           </button>
           {imgs.length > 1 && (
@@ -77,11 +82,11 @@ export function ProductView({ product }: { product: Product }) {
           )}
         </div>
 
-        <div className="lg:col-span-5 px-5 md:px-10 pb-16 lg:pt-10 lg:sticky lg:top-28 self-start">
+        <div className="lg:col-span-5 px-5 md:px-8 pb-16 lg:pt-10 lg:sticky lg:top-20 self-start">
           <p className="label text-mute">{product.brand}</p>
-          <h1 className="display italic text-4xl md:text-6xl mt-3 leading-[0.95]">{product.name}</h1>
-          <p className="mt-4 text-lg">{money(product.price)}</p>
-          <p className="mt-6 text-sm leading-relaxed text-mute max-w-md">{product.desc}</p>
+          <h1 className="display text-xl md:text-2xl mt-3 leading-[1.05]">{product.name}</h1>
+          <p className="mt-3 text-sm">{money(product.price)}</p>
+          <p className="mt-6 editorial text-[15px] leading-relaxed max-w-md">{product.desc}</p>
 
           <div className="mt-8">
             <p className="label text-mute mb-3">
@@ -99,15 +104,15 @@ export function ProductView({ product }: { product: Product }) {
 
           <div className="mt-8">
             <p className="label text-mute mb-3">Talla</p>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-4">
               {sizes.map((s) => (
                 <button
                   key={s}
                   type="button"
                   onClick={() => setSize(s)}
                   className={clsx(
-                    "h-10 min-w-12 px-3 border text-sm",
-                    size === s ? "border-chocolate bg-chocolate text-ivory" : "border-line",
+                    "text-sm pb-0.5 border-b",
+                    size === s ? "border-chocolate" : "border-transparent text-mute",
                   )}
                 >
                   {s}
@@ -120,7 +125,7 @@ export function ProductView({ product }: { product: Product }) {
           </div>
 
           <div className="mt-8 flex gap-3">
-            <button type="button" onClick={add} className="btn-ink flex-1 h-12">
+            <button type="button" onClick={add} className="btn-ghost flex-1 h-12">
               Añadir al bolso
             </button>
             <button
@@ -194,9 +199,8 @@ export function ProductView({ product }: { product: Product }) {
       </div>
 
       {related.length > 0 && (
-        <section className="px-5 md:px-10 py-20 border-t border-line">
-          <p className="label text-mute">Junto a esta pieza</p>
-          <h2 className="display italic text-4xl md:text-6xl mt-3 mb-10">Cerca de ella.</h2>
+        <section className="px-5 md:px-8 py-16 border-t border-line">
+          <h2 className="display text-2xl md:text-3xl mb-10">Cerca de ella</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {related.map((p) => (
               <ProductCard key={p.id} product={p} />

@@ -6,19 +6,37 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { useStore } from "@/context/StoreProvider";
 import { IconBag, IconClose, IconHeart, IconMenu } from "./icons";
-import { NAV, NAV_COLLECTIONS, SITE_NAME } from "@/lib/site";
+import {
+  MEGA_COLLECTIONS,
+  MEGA_SHOP,
+  NAV_COLLECTIONS,
+  SHOP_LINKS,
+  SITE_NAME,
+} from "@/lib/site";
+import { asset } from "@/lib/paths";
 import clsx from "clsx";
+
+type Mega = "tienda" | "coleccion" | null;
 
 export function Header() {
   const path = usePathname();
   const { cartCount, setCartOpen, favs } = useStore();
   const [open, setOpen] = useState(false);
-  const [coleccion, setColeccion] = useState(false);
+  const [mega, setMega] = useState<Mega>(null);
+  const [scrolled, setScrolled] = useState(false);
+  const isHome = path === "/" || path === "";
 
   useEffect(() => {
     setOpen(false);
-    setColeccion(false);
+    setMega(null);
   }, [path]);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -33,149 +51,206 @@ export function Header() {
     };
   }, [open]);
 
+  useEffect(() => {
+    if (mega) {
+      const onKey = (e: KeyboardEvent) => {
+        if (e.key === "Escape") setMega(null);
+      };
+      window.addEventListener("keydown", onKey);
+      return () => window.removeEventListener("keydown", onKey);
+    }
+  }, [mega]);
+
+  const onMedia = isHome && !scrolled && !mega && !open;
+  const solid = !onMedia;
+
   return (
     <>
-      <header className="fixed top-4 left-4 right-4 md:top-5 md:left-8 md:right-8 z-50">
-        <div className="flex items-center justify-between h-14 px-4 md:px-6 bg-ivory/85 backdrop-blur-md border border-chocolate/10">
-          <button
-            type="button"
-            className="label tracking-[0.16em] text-[11px] flex items-center gap-2 py-1"
-            aria-label={open ? "Cerrar menú" : "Abrir menú"}
-            aria-expanded={open}
-            data-menu-toggle
-            onClick={() => setOpen((v) => !v)}
-          >
-            {open ? <IconClose size={18} /> : <IconMenu size={18} />}
-            <span className="hidden sm:inline">{open ? "Cerrar" : "Menú"}</span>
-          </button>
+      <header
+        className="fixed top-0 inset-x-0 z-50"
+        data-on-media={onMedia ? "true" : "false"}
+        data-solid={solid || mega || open ? "true" : "false"}
+        data-menu-toggle={open ? "true" : undefined}
+        onMouseLeave={() => setMega(null)}
+      >
+        <div className="header-bar relative flex h-16 items-center justify-between px-4 md:px-6 transition-colors duration-300">
+          <div className="flex items-center gap-1 md:gap-6 min-w-[40%] md:min-w-0">
+            <button
+              type="button"
+              className="md:hidden p-1 -ml-1"
+              aria-label={open ? "Cerrar menú" : "Abrir menú"}
+              aria-expanded={open}
+              data-menu-toggle
+              onClick={() => setOpen((v) => !v)}
+            >
+              {open ? <IconClose size={20} /> : <IconMenu size={20} />}
+            </button>
+            <nav className="hidden md:flex items-center gap-6" aria-label="Principal">
+              <MegaTrigger
+                active={mega === "tienda" || path.startsWith("/tienda") || path.startsWith("/coleccion")}
+                onEnter={() => setMega("tienda")}
+                href="/tienda"
+                label="Tienda"
+              />
+              <Link
+                href="/pasarela"
+                className={clsx(
+                  "nav-link py-1 border-b",
+                  path.startsWith("/pasarela") ? "border-current" : "border-transparent hover:border-current",
+                )}
+                onMouseEnter={() => setMega(null)}
+              >
+                Lookbook
+              </Link>
+              <MegaTrigger
+                active={mega === "coleccion"}
+                onEnter={() => setMega("coleccion")}
+                href="/coleccion/iconos"
+                label="Colección"
+              />
+            </nav>
+          </div>
 
           <Link
             href="/"
-            className="wordmark absolute left-1/2 -translate-x-1/2 text-[1.55rem] md:text-[1.75rem] leading-none text-chocolate hover:text-wine transition-colors"
+            className="wordmark absolute left-1/2 -translate-x-1/2 text-[1.35rem] md:text-[1.7rem] leading-none"
           >
             {SITE_NAME}
           </Link>
 
-          <div className="flex items-center gap-3 md:gap-4">
-            <Link href="/favoritos" className="relative p-1" aria-label="Favoritos">
-              <IconHeart size={20} filled={favs.length > 0} className={favs.length > 0 ? "text-wine" : ""} />
+          <div className="flex items-center justify-end gap-4 min-w-[40%] md:min-w-0">
+            <Link href="/favoritos" className="relative nav-link hidden sm:inline" aria-label="Favoritos">
+              Favoritos
               {favs.length > 0 && (
-                <span className="absolute -right-0.5 -top-0.5 text-[9px] leading-none text-wine">
-                  {favs.length}
-                </span>
+                <span className="ml-1">({favs.length})</span>
               )}
+            </Link>
+            <Link href="/favoritos" className="relative p-1 sm:hidden" aria-label="Favoritos">
+              <IconHeart size={18} filled={favs.length > 0} className={favs.length > 0 ? "text-wine" : ""} />
             </Link>
             <button
               type="button"
-              className="relative p-1"
+              className="relative nav-link"
               aria-label="Abrir bolso"
               onClick={() => setCartOpen(true)}
+              onMouseEnter={() => setMega(null)}
             >
-              <IconBag size={20} />
-              {cartCount > 0 && (
-                <span className="absolute -right-0.5 -top-0.5 text-[9px] leading-none text-wine">
-                  {cartCount}
-                </span>
-              )}
+              Bolso{cartCount > 0 ? ` (${cartCount})` : ""}
             </button>
           </div>
         </div>
+
+        <AnimatePresence>
+          {mega && (
+            <motion.div
+              className="hidden md:block absolute inset-x-0 top-full bg-ivory text-chocolate border-t border-line"
+              initial={{ opacity: 0, y: -6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -6 }}
+              transition={{ duration: 0.28 }}
+            >
+              <div className="grid grid-cols-12 gap-8 px-6 py-8">
+                <div className="col-span-3 flex flex-col gap-2.5">
+                  {(mega === "tienda" ? SHOP_LINKS : NAV_COLLECTIONS).map((l) => (
+                    <Link
+                      key={l.href}
+                      href={l.href}
+                      className="display text-[15px] tracking-[-0.03em] hover:opacity-50"
+                    >
+                      {l.label}
+                    </Link>
+                  ))}
+                </div>
+                <div className="col-span-9 grid grid-cols-2 gap-4">
+                  {(mega === "tienda" ? MEGA_SHOP : MEGA_COLLECTIONS).map((item) => (
+                    <Link key={item.href} href={item.href} className="group block">
+                      <div className="relative aspect-[4/5] overflow-hidden bg-rose-pale">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={asset(`/images/${item.img}`)}
+                          alt=""
+                          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                        />
+                      </div>
+                      <p className="display text-sm mt-3">{item.label}</p>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </header>
 
       <AnimatePresence>
         {open && (
           <motion.div
-            className="fixed inset-0 z-40 bg-ivory text-chocolate overflow-y-auto"
+            className="fixed inset-0 z-40 bg-ivory text-chocolate overflow-y-auto md:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.35 }}
+            transition={{ duration: 0.3 }}
             data-menu-panel
           >
-            <div className="min-h-dvh pt-28 md:pt-32 px-6 md:px-16 pb-16 grid md:grid-cols-12 gap-10">
-              <nav className="md:col-span-7 flex flex-col gap-3 md:gap-4">
-                {NAV.map((l, i) => (
-                  <motion.div
-                    key={l.href}
-                    initial={{ y: 24, opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    transition={{ delay: 0.08 + i * 0.06, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-                  >
-                    <Link
-                      href={l.href}
-                      className={clsx(
-                        "display text-6xl md:text-8xl leading-[0.86] transition-colors hover:text-wine",
-                        path === l.href || path?.startsWith(l.href + "/") ? "text-wine" : "",
-                      )}
-                    >
-                      {l.label}
-                    </Link>
-                  </motion.div>
-                ))}
-                <motion.div
-                  initial={{ y: 24, opacity: 0 }}
-                  animate={{ y: 0, opacity: 1 }}
-                  transition={{ delay: 0.28, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-                >
-                  <button
-                    type="button"
-                    className="display text-6xl md:text-8xl leading-[0.86] text-left hover:text-wine"
-                    aria-expanded={coleccion}
-                    onClick={() => setColeccion((v) => !v)}
-                  >
-                    Colección
-                  </button>
-                  <AnimatePresence>
-                    {coleccion && (
-                      <motion.ul
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-                        className="overflow-hidden mt-4 flex flex-col gap-2 pl-1"
-                      >
-                        {NAV_COLLECTIONS.map((c) => (
-                          <li key={c.href}>
-                            <Link
-                              href={c.href}
-                              className="editorial text-2xl md:text-3xl italic hover:text-wine"
-                            >
-                              {c.label}
-                            </Link>
-                          </li>
-                        ))}
-                      </motion.ul>
-                    )}
-                  </AnimatePresence>
-                </motion.div>
-                <motion.div
-                  initial={{ y: 24, opacity: 0 }}
-                  animate={{ y: 0, opacity: 1 }}
-                  transition={{ delay: 0.34, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-                >
-                  <Link href="/favoritos" className="display text-5xl md:text-7xl leading-[0.86] hover:text-wine">
-                    Favoritos
-                  </Link>
-                </motion.div>
-              </nav>
-              <motion.aside
-                className="md:col-span-4 md:col-start-9 self-end"
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.4, duration: 0.6 }}
+            <div className="pt-24 px-5 pb-16 flex flex-col gap-1">
+              <Link href="/tienda" className="display text-4xl py-2">
+                Tienda
+              </Link>
+              <Link href="/pasarela" className="display text-4xl py-2">
+                Lookbook
+              </Link>
+              <Link href="/coleccion/iconos" className="display text-4xl py-2">
+                Iconos
+              </Link>
+              <p className="label text-mute mt-8 mb-3">Colección</p>
+              {NAV_COLLECTIONS.map((l) => (
+                <Link key={l.href} href={l.href} className="display text-2xl py-1.5">
+                  {l.label}
+                </Link>
+              ))}
+              <Link href="/favoritos" className="display text-2xl py-1.5 mt-8">
+                Favoritos
+              </Link>
+              <button
+                type="button"
+                className="display text-2xl py-1.5 text-left"
+                onClick={() => {
+                  setOpen(false);
+                  setCartOpen(true);
+                }}
               >
-                <p className="editorial italic text-2xl md:text-3xl leading-snug">
-                  Prendas auténticas, un lookbook independiente.
-                </p>
-                <p className="mt-5 text-sm text-mute leading-relaxed">
-                  No estamos afiliados a Alo Yoga ni a lululemon. El checkout es
-                  una prueba: no se realiza ningún cobro.
-                </p>
-              </motion.aside>
+                Bolso
+              </button>
             </div>
           </motion.div>
         )}
       </AnimatePresence>
     </>
+  );
+}
+
+function MegaTrigger({
+  active,
+  onEnter,
+  href,
+  label,
+}: {
+  active: boolean;
+  onEnter: () => void;
+  href: string;
+  label: string;
+}) {
+  return (
+    <Link
+      href={href}
+      className={clsx(
+        "nav-link py-1 border-b",
+        active ? "border-current" : "border-transparent hover:border-current",
+      )}
+      onMouseEnter={onEnter}
+      onFocus={onEnter}
+    >
+      {label}
+    </Link>
   );
 }

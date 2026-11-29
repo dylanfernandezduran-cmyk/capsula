@@ -3,7 +3,6 @@
 import { useEffect, useRef } from "react";
 import { asset } from "@/lib/paths";
 import Link from "next/link";
-import { Magnetic } from "./Magnetic";
 
 export function Hero() {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -50,34 +49,24 @@ export function Hero() {
           <source src={asset("/video/hero.mp4")} type="video/mp4" />
         </video>
       </div>
-      <div className="absolute inset-0 bg-gradient-to-b from-chocolate/30 via-transparent to-chocolate/70" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/20" />
 
-      <div className="relative z-10 flex h-full flex-col justify-end px-5 md:px-10 pb-16 md:pb-20">
-        <div className="md:max-w-[54%] md:ml-auto md:text-right" data-reveal>
-          <h1 className="display italic text-[16vw] md:text-[8.4vw] leading-[0.82]">
-            Moverse con calma.
+      <div className="relative z-10 flex h-full flex-col justify-end px-5 md:px-8 pb-10 md:pb-12">
+        <div className="max-w-xl text-center md:text-left mx-auto md:mx-0" data-reveal>
+          <h1 className="display text-[12vw] md:text-6xl lg:text-7xl leading-[0.9]">
+            Moverse con calma
           </h1>
-          <p className="editorial mt-6 md:ml-auto md:max-w-md text-lg md:text-xl text-ivory/88">
+          <p className="editorial mt-4 md:mt-5 text-[15px] md:text-lg text-ivory/90 max-w-md mx-auto md:mx-0">
             Prendas auténticas de estudio, pensadas para el bienestar y el ritmo
             de cada día.
           </p>
-          <div className="mt-10 flex flex-wrap gap-3 md:justify-end">
-            <Magnetic>
-              <Link
-                href="/tienda"
-                className="btn-ink inline-flex h-12 items-center px-7 bg-ivory text-chocolate hover:bg-wine hover:text-ivory"
-              >
-                Entrar a la tienda
-              </Link>
-            </Magnetic>
-            <Magnetic>
-              <Link
-                href="/pasarela"
-                className="btn-ghost inline-flex h-12 items-center px-7 border-ivory text-ivory"
-              >
-                El lookbook
-              </Link>
-            </Magnetic>
+          <div className="mt-6 flex flex-wrap gap-6 justify-center md:justify-start">
+            <Link href="/tienda" className="nav-link border-b border-current pb-0.5">
+              Tienda
+            </Link>
+            <Link href="/pasarela" className="nav-link border-b border-current pb-0.5">
+              Lookbook
+            </Link>
           </div>
         </div>
       </div>

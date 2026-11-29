@@ -41,14 +41,14 @@ export function CartDrawer() {
           <motion.aside
             role="dialog"
             aria-label="Bolso"
-            className="fixed top-0 right-0 z-[70] flex h-dvh w-full max-w-md flex-col bg-paper text-chocolate"
+            className="fixed top-0 right-0 z-[70] flex h-dvh w-full max-w-md flex-col bg-ivory text-chocolate"
             initial={{ x: "100%" }}
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "spring", stiffness: 260, damping: 32 }}
           >
             <div className="flex items-center justify-between px-6 h-16 border-b border-line">
-              <p className="editorial italic text-2xl">El bolso</p>
+              <p className="display text-xl">El bolso</p>
               <button type="button" onClick={() => setCartOpen(false)} aria-label="Cerrar">
                 <IconClose />
               </button>
@@ -56,7 +56,10 @@ export function CartDrawer() {
 
             <div className="flex-1 overflow-y-auto px-6 py-6">
               {cart.length === 0 ? (
-                <p className="editorial italic text-2xl text-mute">Todavía no hay piezas aquí.</p>
+                <div>
+                  <p className="display text-xl">El bolso está vacío</p>
+                  <p className="editorial text-sm text-mute mt-3">Recorre la tienda o el lookbook y añade una pieza.</p>
+                </div>
               ) : (
                 <ul className="flex flex-col gap-6">
                   {cart.map((item) => {
@@ -138,7 +141,7 @@ export function CartDrawer() {
               <Link
                 href="/checkout"
                 onClick={() => setCartOpen(false)}
-                className="btn-ink flex h-12 items-center justify-center gap-3 w-full"
+                className="btn-ghost flex h-12 items-center justify-center gap-3 w-full"
               >
                 Continuar al pedido
               </Link>

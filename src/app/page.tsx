@@ -1,12 +1,13 @@
 import { Hero } from "@/components/Hero";
-import { Runway } from "@/components/Runway";
 import {
   ActivitySection,
   BrandCollections,
   EdicionSection,
   IconosSection,
   InventoryNote,
+  LookCampaign,
   Manifesto,
+  MoodboardSection,
 } from "@/components/HomeSections";
 
 export default function HomePage() {
@@ -14,12 +15,13 @@ export default function HomePage() {
     <div className="page-enter">
       <InventoryNote />
       <Hero />
-      <Manifesto />
-      <Runway />
       <IconosSection />
+      <LookCampaign />
       <BrandCollections />
-      <ActivitySection />
       <EdicionSection />
+      <MoodboardSection />
+      <ActivitySection />
+      <Manifesto />
     </div>
   );
 }

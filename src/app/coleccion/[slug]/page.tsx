@@ -28,10 +28,9 @@ export default async function CollectionPage({
   if (!c) notFound();
 
   return (
-    <div className="page-enter pt-28 md:pt-32 px-5 md:px-10 pb-24">
-      <p className="label text-mute">{c.eyebrow}</p>
-      <h1 className="display italic text-6xl md:text-8xl mt-3">{c.title}.</h1>
-      <p className="editorial italic mt-4 text-mute max-w-xl">{c.dek}</p>
+    <div className="page-enter pt-20 md:pt-24 px-5 md:px-8 pb-24">
+      <h1 className="display text-3xl md:text-4xl">{c.title}</h1>
+      <p className="editorial mt-3 text-sm text-mute max-w-xl">{c.dek}</p>
       <p className="text-sm text-mute mt-8 mb-8">
         {c.items.length} {c.items.length === 1 ? "estilo" : "estilos"}
       </p>

@@ -39,9 +39,9 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="page-enter pt-28 md:pt-32 px-5 md:px-10 pb-24">
+    <div className="page-enter pt-20 md:pt-24 px-5 md:px-8 pb-24">
       <p className="label text-mute">Pedido de prueba</p>
-      <h1 className="display italic text-6xl md:text-8xl mt-3">El pedido.</h1>
+      <h1 className="display text-3xl md:text-5xl mt-2">El pedido</h1>
       <p className="mt-4 max-w-xl text-sm text-mute leading-relaxed">
         Este es un flujo de prueba: no se realiza ningún cobro y no pedimos
         datos de tarjeta. El resumen se guarda solo en este navegador.
