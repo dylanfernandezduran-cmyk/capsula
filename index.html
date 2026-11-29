@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F6F5F3">
 <title>Cápsula — prendas seleccionadas</title>
-<meta name="description" content="Cápsula de prendas femeninas. Tienda demo, sin checkout. Fotos de producto de los sitios oficiales de cada marca, como referencia visual.">
+<meta name="description" content="Cápsula de prendas femeninas. Tienda demo, sin checkout. Fotos oficiales de Alo Yoga y lululemon, como referencia visual.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{background:var(--bg);color:var(--ink);font-family:var(--font);-webkit-font-smoothing:antialiased}
   body{min-height:100vh;min-height:100dvh;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
-  button,select,a{font:inherit;color:inherit}
+  button,select,a,input{font:inherit;color:inherit}
   img{display:block;max-width:100%;user-select:none;-webkit-user-drag:none}
   a{text-decoration:none}
 
@@ -46,15 +46,20 @@
   .eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:18px}
   .hero-copy h1{font-size:clamp(40px,6.4vw,84px);line-height:.95;letter-spacing:-.05em;font-weight:600;max-width:9ch}
   .hero-copy h1 span{color:var(--muted)}
-  .hero-copy p{margin-top:20px;font-size:15px;line-height:1.5;color:var(--muted);max-width:32ch}
+  .hero-copy p{margin-top:20px;font-size:15px;line-height:1.5;color:var(--muted);max-width:34ch}
   .hero-cta{margin-top:28px;align-self:flex-start;border:0;background:var(--ink);color:#fff;border-radius:999px;padding:14px 22px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;cursor:pointer}
   .hero-cta:hover{background:#262626}
 
   .shop{padding:8px var(--pad) 80px;scroll-margin-top:72px}
-  .shop-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;padding:28px 0 22px}
+  .shop-head{padding:28px 0 18px}
   .shop-head h2{font-size:clamp(22px,3vw,32px);letter-spacing:-.03em;font-weight:600}
-  .filters{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;color:var(--muted)}
+  .shop-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:6px;margin-bottom:16px}
+  .count{font-size:13px;color:var(--muted)}
+  .search{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:14px;min-width:min(100%,240px);outline:none}
+  .search:focus{border-color:var(--ink)}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .filters.brand{margin-top:14px}
+  .chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:7px 13px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;color:var(--muted)}
   .chip[aria-pressed="true"],.chip:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 
   .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px) clamp(12px,1.8vw,24px)}
@@ -66,8 +71,8 @@
   .card-brand{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
   .card-name{font-size:14px;letter-spacing:-.01em;font-weight:500;line-height:1.3}
   .card-price{font-size:13px;color:#333}
+  .empty{grid-column:1/-1;padding:48px 0;text-align:center;color:var(--muted);font-size:15px}
 
-  /* detail */
   .detail{display:none;grid-template-columns:minmax(0,1.15fr) minmax(300px,420px);gap:clamp(20px,4vw,64px);align-items:start;padding:12px var(--pad) 80px}
   body.is-detail .hero, body.is-detail .shop{display:none}
   body.is-detail .detail{display:grid}
@@ -104,7 +109,7 @@
   .fine{font-size:11px;color:var(--muted);margin-top:14px;text-align:center;line-height:1.45}
 
   .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;
-    background:var(--ink);color:#fff;border-radius:999px;padding:12px 18px;font-size:14px;z-index:50;white-space:nowrap;
+    background:var(--ink);color:#fff;border-radius:999px;padding:12px 18px;font-size:14px;z-index:50;white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis;
     box-shadow:0 10px 30px rgba(0,0,0,.25);transition:opacity .3s,transform .35s var(--ease)}
   .toast.show{opacity:1;transform:translate(-50%,0)}
 
@@ -122,6 +127,7 @@
   @media (max-width:420px){
     .card-name{font-size:13px}
     .thumbs button{width:58px;height:72px}
+    .chip{padding:6px 11px;font-size:10px}
   }
 </style>
 </head>
@@ -141,7 +147,7 @@
   <div class="hero-copy">
     <p class="eyebrow">Cápsula de temporada</p>
     <h1>Hecho para <span>moverse.</span></h1>
-    <p>Una selección corta de estilos que identificamos con claridad. Fotos oficiales de cada marca, en un espacio propio.</p>
+    <p>Lo más pedido de Alo Yoga y lululemon, con fotos oficiales de cada marca, en un espacio propio.</p>
     <button class="hero-cta" type="button" id="heroCta">Ver la tienda</button>
   </div>
 </section>
@@ -149,6 +155,11 @@
 <section class="shop" id="shop" aria-label="Tienda">
   <div class="shop-head">
     <h2>La selección</h2>
+    <div class="shop-meta">
+      <p class="count" id="count"></p>
+      <input class="search" id="search" type="search" placeholder="Buscar un estilo" aria-label="Buscar un estilo" autocomplete="off">
+    </div>
+    <div class="filters brand" id="brands" role="toolbar" aria-label="Filtrar por marca"></div>
     <div class="filters" id="filters" role="toolbar" aria-label="Filtrar por tipo"></div>
   </div>
   <div class="grid" id="grid"></div>
@@ -169,12 +180,11 @@
     <div class="swatches" id="swatches" role="radiogroup" aria-label="Color"></div>
     <div class="label">Talla</div>
     <div class="select">
-      <select id="size" aria-label="Talla">
-        <option>S</option><option selected>M</option><option>L</option><option>XL</option>
-      </select>
+      <select id="size" aria-label="Talla"></select>
     </div>
     <button class="add" id="add" type="button">Agregar a la bolsa</button>
     <a class="official" id="official" href="#" target="_blank" rel="noopener noreferrer">Ver en sitio oficial</a>
+    <a class="official" id="official2" href="#" target="_blank" rel="noopener noreferrer" hidden>Ver la otra prenda oficial</a>
     <p class="fine">Tienda demo · no hay checkout real. Las fotos vienen del sitio oficial de la marca.</p>
   </div>
 </section>
@@ -184,139 +194,92 @@
 
 <script>
 (() => {
-  const PRODUCTS = [
-    {
-      id:"scuba-funnel",
-      name:"Scuba Oversized Funnel-Neck Half Zip",
-      brand:"lululemon",
-      category:"hoodies",
-      categoryLabel:"Sudaderas",
-      price:1500,
-      desc:"Sudadera oversized de largo a la cintura, con cuello funnel, medio cierre, bolsa canguro y aberturas para el pulgar.",
-      official:"https://shop.lululemon.com/p/scuba-oversized-funnel-neck-shirt/nlv10imrju",
-      colors:[
-        {n:"Negro", hex:"#161616", imgs:["scuba-black-1.webp"]},
-        {n:"Azul eléctrico", hex:"#1E3CC4", imgs:["scuba-blue-1.webp","scuba-blue-2.webp","scuba-blue-3.webp","scuba-blue-4.webp"]},
-        {n:"Navy", hex:"#1A2744", imgs:["scuba-navy-1.webp"]}
-      ]
-    },
-    {
-      id:"define-jacket",
-      name:"Define Jacket Luon",
-      brand:"lululemon",
-      category:"jackets",
-      categoryLabel:"Chaquetas",
-      price:1500,
-      desc:"Chaqueta slim de largo a la cadera, con costuras princess, cuello alto, bolsillos con cierre y Cuffins™ en las mangas.",
-      official:"https://shop.lululemon.com/p/define-jacket/vd1eldejjq",
-      colors:[
-        {n:"Negro", hex:"#111111", imgs:["define-black-1.webp","define-black-2.webp","define-black-3.webp","define-black-4.webp"]}
-      ]
-    },
-    {
-      id:"groove-flare",
-      name:"Groove Nulu Super-High-Rise Flared Pant",
-      brand:"lululemon",
-      category:"pants",
-      categoryLabel:"Pantalones",
-      price:1500,
-      desc:"Pantalón flare de tiro super alto en Nulu™. Ajusta del talle a la rodilla y abre hacia el ruedo, con un largo que roza el piso.",
-      official:"https://shop.lululemon.com/p/groove-pant-flare-nulu/u4c6ed2r2r",
-      colors:[
-        {n:"Negro", hex:"#111111", imgs:["groove-black-1.webp","groove-black-2.webp","groove-black-3.webp","groove-black-4.webp"]}
-      ]
-    },
-    {
-      id:"swiftly-ss",
-      name:"Swiftly Tech Short-Sleeve Shirt 2.0",
-      brand:"lululemon",
-      category:"tops",
-      categoryLabel:"Tops",
-      price:1500,
-      desc:"Playera slim de largo a la cadera, construida en tejido seamless con zonas de respiración y mangas raglán.",
-      official:"https://shop.lululemon.com/p/swiftly-tech-ss-2/mk2tfs8tj9",
-      colors:[
-        {n:"Ombré rosa", hex:"#F3A0B6", imgs:["swiftly-ombre-1.webp","swiftly-ombre-2.webp","swiftly-ombre-3.webp","swiftly-ombre-4.webp"]}
-      ]
-    },
-    {
-      id:"accolade-crew",
-      name:"Accolade Crew Neck Pullover",
-      brand:"Alo Yoga",
-      category:"hoodies",
-      categoryLabel:"Sudaderas",
-      price:1500,
-      desc:"Sudadera crew relajada, con logo bordado pequeño al pecho, puños y ruedo de rib. El básico de felpa de Alo.",
-      official:"https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-vintage-pink",
-      colors:[
-        {n:"Vintage Pink", hex:"#E5C1C4", imgs:["accolade-crew-vintage-pink-1.webp","accolade-crew-vintage-pink-2.webp","accolade-crew-vintage-pink-3.webp","accolade-crew-vintage-pink-4.webp"]},
-        {n:"Oat Milk", hex:"#E8D9C0", imgs:["accolade-crew-oat-milk-1.webp","accolade-crew-oat-milk-2.webp","accolade-crew-oat-milk-3.webp","accolade-crew-oat-milk-4.webp"]},
-        {n:"Azure Blue", hex:"#6F8BA8", imgs:["accolade-crew-azure-blue-1.webp","accolade-crew-azure-blue-2.webp","accolade-crew-azure-blue-3.webp","accolade-crew-azure-blue-4.webp"]},
-        {n:"Negro", hex:"#161616", imgs:["accolade-crew-black-1.webp","accolade-crew-black-2.webp","accolade-crew-black-3.webp","accolade-crew-black-4.webp"]},
-        {n:"Blanco", hex:"#F4F4F2", imgs:["accolade-crew-white-1.webp","accolade-crew-white-2.webp","accolade-crew-white-3.webp","accolade-crew-white-4.webp"]},
-        {n:"Java Brown", hex:"#5A3D30", imgs:["accolade-crew-java-brown-1.webp","accolade-crew-java-brown-2.webp","accolade-crew-java-brown-3.webp","accolade-crew-java-brown-4.webp"]}
-      ]
-    },
-    {
-      id:"origin-track",
-      name:"High-Waist Origin Wide Leg Track Pant",
-      brand:"Alo Yoga",
-      category:"pants",
-      categoryLabel:"Pantalones",
-      price:1500,
-      desc:"Pantalón wide-leg de tiro alto en tejido tipo track, con pretina elástica y caída recta y ligera.",
-      official:"https://www.aloyoga.com/products/w54204r-high-waist-origin-wide-leg-track-pant-ivory",
-      colors:[
-        {n:"Ivory", hex:"#EFEBE3", imgs:["origin-track-ivory-1.webp","origin-track-ivory-2.webp","origin-track-ivory-3.webp","origin-track-ivory-4.webp"]},
-        {n:"Negro", hex:"#171717", imgs:["origin-track-black-1.webp","origin-track-black-2.webp","origin-track-black-3.webp","origin-track-black-4.webp"]},
-        {n:"Charcoal Green", hex:"#4A5346", imgs:["origin-track-charcoal-green-1.webp","origin-track-charcoal-green-2.webp","origin-track-charcoal-green-3.webp","origin-track-charcoal-green-4.webp"]},
-        {n:"Navy / Black", hex:"#1B2433", imgs:["origin-track-navy-black-1.webp","origin-track-navy-black-2.webp","origin-track-navy-black-3.webp","origin-track-navy-black-4.webp"]}
-      ]
-    }
-  ];
-
   const FILTERS = [
     {id:"all", label:"Todas"},
+    {id:"leggings", label:"Leggings"},
+    {id:"pants", label:"Pantalones"},
+    {id:"bras", label:"Bras"},
+    {id:"tops", label:"Tops"},
     {id:"hoodies", label:"Sudaderas"},
     {id:"jackets", label:"Chaquetas"},
-    {id:"pants", label:"Pantalones"},
-    {id:"tops", label:"Tops"}
+    {id:"shorts", label:"Shorts"},
+    {id:"faldas", label:"Faldas"},
+    {id:"sets", label:"Conjuntos"},
+    {id:"gorras", label:"Gorras"},
+    {id:"accesorios", label:"Accesorios"}
+  ];
+  const BRANDS = [
+    {id:"all", label:"Todas las marcas"},
+    {id:"Alo Yoga", label:"Alo Yoga"},
+    {id:"lululemon", label:"lululemon"}
   ];
 
   const $ = id => document.getElementById(id);
   const src = k => `images/${k}`;
   const fmt = n => `$${n.toLocaleString("es-MX")} MXN`;
-  const lum = hex => { const n=parseInt(hex.slice(1),16); return (0.299*(n>>16)+0.587*((n>>8)&255)+0.114*(n&255))/255; };
+  const lum = hex => { const n=parseInt((hex||"#888").slice(1),16); return (0.299*(n>>16)+0.587*((n>>8)&255)+0.114*(n&255))/255; };
+  const UNITALLA = new Set(["gorras","accesorios"]);
 
-  const grid = $("grid"), filtersEl = $("filters");
-  let filter = "all", current = -1, colorIdx = 0, shotIdx = 0, count = 0, toastTimer;
+  const grid = $("grid"), filtersEl = $("filters"), brandsEl = $("brands");
+  let PRODUCTS = [];
+  let filter = "all", brand = "all", query = "", current = -1, colorIdx = 0, shotIdx = 0, count = 0, toastTimer;
 
-  FILTERS.forEach(f => {
-    const b = document.createElement("button");
-    b.className = "chip"; b.type = "button"; b.textContent = f.label;
-    b.setAttribute("aria-pressed", f.id === "all");
-    b.addEventListener("click", () => {
-      filter = f.id;
-      [...filtersEl.children].forEach((el,i) => el.setAttribute("aria-pressed", FILTERS[i].id === filter));
-      renderGrid();
+  function chips(el, items, getter, setter){
+    el.innerHTML = "";
+    items.forEach(f => {
+      const b = document.createElement("button");
+      b.className = "chip"; b.type = "button"; b.textContent = f.label;
+      b.setAttribute("aria-pressed", getter() === f.id);
+      b.addEventListener("click", () => { setter(f.id); syncChips(); renderGrid(); });
+      el.appendChild(b);
     });
-    filtersEl.appendChild(b);
-  });
+  }
+  function syncChips(){
+    [...filtersEl.children].forEach((el,i) => el.setAttribute("aria-pressed", FILTERS[i].id === filter));
+    [...brandsEl.children].forEach((el,i) => el.setAttribute("aria-pressed", BRANDS[i].id === brand));
+  }
+
+  function visible(){
+    const q = query.trim().toLowerCase();
+    return PRODUCTS.filter(p => {
+      if (filter !== "all" && p.category !== filter) return false;
+      if (brand !== "all" && p.brand !== brand) return false;
+      if (q && !(`${p.name} ${p.brand} ${p.categoryLabel} ${p.desc}`.toLowerCase().includes(q))) return false;
+      return true;
+    });
+  }
 
   function renderGrid(){
-    const list = PRODUCTS.filter(p => filter === "all" || p.category === filter);
+    const list = visible();
+    $("count").textContent = `${list.length} ${list.length===1?"estilo":"estilos"}`;
     grid.innerHTML = "";
+    if (!list.length){
+      const e = document.createElement("p");
+      e.className = "empty";
+      e.textContent = "No hay estilos con ese filtro.";
+      grid.appendChild(e);
+      return;
+    }
     list.forEach(p => {
       const i = PRODUCTS.indexOf(p);
       const img = p.colors[p.sel || 0].imgs[0];
       const b = document.createElement("button");
       b.className = "card"; b.type = "button";
       b.setAttribute("aria-label", `${p.name}, ${fmt(p.price)}`);
-      b.innerHTML = `<div class="card-img"><img src="${src(img)}" alt="${p.name}" width="600" height="750" loading="lazy"></div>
+      b.innerHTML = `<div class="card-img"><img src="${src(img)}" alt="${p.name}" width="600" height="750" loading="lazy" decoding="async"></div>
         <div class="card-meta"><div class="card-brand">${p.brand}</div><div class="card-name">${p.name}</div><div class="card-price">${fmt(p.price)}</div></div>`;
       b.addEventListener("click", () => open(i));
       grid.appendChild(b);
     });
+  }
+
+  function fillSizes(p){
+    const sel = $("size");
+    if (UNITALLA.has(p.category)){
+      sel.innerHTML = `<option selected>Unitalla</option>`;
+    } else {
+      sel.innerHTML = `<option>S</option><option selected>M</option><option>L</option><option>XL</option>`;
+    }
   }
 
   function open(i, fromPop){
@@ -346,8 +309,12 @@
     $("pName").textContent = p.name;
     $("pPrice").textContent = fmt(p.price);
     $("pDesc").textContent = p.desc;
-    $("size").value = "M";
+    fillSizes(p);
     $("official").href = p.official;
+    const o2 = $("official2");
+    if (p.official_bottom){
+      o2.hidden = false; o2.href = p.official_bottom;
+    } else { o2.hidden = true; o2.removeAttribute("href"); }
     renderSwatches();
     renderShots();
   }
@@ -388,7 +355,7 @@
     imgs.forEach((k, i) => {
       const b = document.createElement("button");
       b.type="button"; b.setAttribute("aria-current", i===shotIdx);
-      b.innerHTML = `<img src="${src(k)}" alt="Vista ${i+1}">`;
+      b.innerHTML = `<img src="${src(k)}" alt="Vista ${i+1}" loading="lazy" decoding="async">`;
       b.addEventListener("click", () => { shotIdx = i; renderShots(); });
       box.appendChild(b);
     });
@@ -423,14 +390,24 @@
     const t = $("toast"); t.textContent = msg; t.classList.add("show");
     clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
   }
+  $("search").addEventListener("input", e => { query = e.target.value; renderGrid(); });
 
   addEventListener("scroll", () => { $("top").classList.toggle("scrolled", scrollY > 8); }, {passive:true});
 
-  renderGrid();
-  addEventListener("load", () => {
-    const k = PRODUCTS.findIndex(p => "#" + p.id === location.hash);
-    if (k >= 0) open(k, true);
-  });
+  chips(filtersEl, FILTERS, () => filter, v => filter = v);
+  chips(brandsEl, BRANDS, () => brand, v => brand = v);
+
+  fetch("data/products.json")
+    .then(r => r.json())
+    .then(list => {
+      PRODUCTS = list;
+      renderGrid();
+      const k = PRODUCTS.findIndex(p => "#" + p.id === location.hash);
+      if (k >= 0) open(k, true);
+    })
+    .catch(() => {
+      $("count").textContent = "No se pudo cargar el catálogo.";
+    });
 })();
 </script>
 </body>
