@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type RefObject } from "react";
 import clsx from "clsx";
 import { LOOKS, type Look } from "@/lib/looks";
 import { getProduct } from "@/lib/products";
@@ -89,6 +89,8 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
   const pin = zoom !== null ? look.pins[zoom] : null;
   const origin = pin ? `${pin.x}% ${pin.y}%` : "50% 50%";
   const lookTotal = pieces.reduce((n, { product }) => n + product.price, 0);
+  const frameRef = useRef<HTMLDivElement>(null);
+  const zoomProduct = pin ? getProduct(pin.productId) : undefined;
 
   function addPiece(product: Product, color: string) {
     addToCart({
@@ -191,7 +193,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
                 </button>
               </div>
 
-              <div className="relative flex-1 overflow-hidden">
+              <div ref={frameRef} className="relative flex-1 overflow-hidden">
                 <div
                   className="absolute inset-0"
                   style={{
@@ -219,15 +221,34 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
                         }}
                       >
                         <span className="sr-only">{i + 1}</span>
-                        {active && product && (
-                          <span className="absolute left-full ml-3 top-1/2 -translate-y-1/2 whitespace-nowrap bg-ivory text-chocolate px-3 py-1.5 text-[13px] shadow-none border border-chocolate/10">
-                            {product.name}
-                          </span>
-                        )}
                       </button>
                     );
                   })}
                 </div>
+                {pin && zoomProduct && (
+                  <>
+                    <HotspotTip
+                      name={zoomProduct.name}
+                      x={pin.x}
+                      y={pin.y}
+                      containerRef={frameRef}
+                    />
+                    <div
+                      className="md:hidden absolute inset-x-3 z-20 bg-ivory border border-chocolate/10 px-4 py-3"
+                      style={{ bottom: "0.25rem" }}
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      <p className="label text-mute">{pin.color}</p>
+                      <Link
+                        href={`/producto/${zoomProduct.id}`}
+                        className="editorial italic text-xl leading-snug mt-1 block hover:text-wine"
+                      >
+                        {zoomProduct.name}
+                      </Link>
+                      <p className="text-sm mt-1">{money(zoomProduct.price)}</p>
+                    </div>
+                  </>
+                )}
               </div>
 
               <p className="relative z-10 px-5 pb-20 pt-3 text-center text-xs text-mute">
@@ -357,6 +378,75 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
         </aside>
       </div>
     </section>
+  );
+}
+
+
+function HotspotTip({
+  name,
+  x,
+  y,
+  containerRef,
+}: {
+  name: string;
+  x: number;
+  y: number;
+  containerRef: RefObject<HTMLDivElement | null>;
+}) {
+  const tipRef = useRef<HTMLDivElement>(null);
+  const [style, setStyle] = useState<CSSProperties>({
+    left: `${x}%`,
+    top: `${y}%`,
+    opacity: 0,
+  });
+
+  useLayoutEffect(() => {
+    const box = containerRef.current;
+    const tip = tipRef.current;
+    if (!box || !tip) return;
+
+    const place = () => {
+      const br = box.getBoundingClientRect();
+      const tw = tip.offsetWidth;
+      const th = tip.offsetHeight;
+      const pad = 12;
+      const gap = 16;
+      const pinX = (x / 100) * br.width;
+      const pinY = (y / 100) * br.height;
+
+      let left = pinX + gap;
+      let top = pinY - th / 2;
+      if (left + tw > br.width - pad) {
+        left = pinX - gap - tw;
+      }
+      if (left < pad || left + tw > br.width - pad) {
+        left = Math.min(Math.max(pinX - tw / 2, pad), Math.max(pad, br.width - tw - pad));
+        const below = pinY + gap;
+        const above = pinY - gap - th;
+        if (below + th <= br.height - pad) top = below;
+        else if (above >= pad) top = above;
+        else top = Math.min(Math.max(pinY - th / 2, pad), Math.max(pad, br.height - th - pad));
+      } else {
+        top = Math.min(Math.max(top, pad), Math.max(pad, br.height - th - pad));
+      }
+
+      setStyle({ left, top, opacity: 1 });
+    };
+
+    place();
+    const ro = new ResizeObserver(place);
+    ro.observe(box);
+    return () => ro.disconnect();
+  }, [name, x, y, containerRef]);
+
+  return (
+    <div
+      ref={tipRef}
+      className="pointer-events-none absolute z-20 hidden md:block max-w-[15.5rem] bg-ivory text-chocolate px-3 py-1.5 text-[13px] leading-snug border border-chocolate/10"
+      style={style}
+    >
+      {name}
+    </div>
   );
 }
 

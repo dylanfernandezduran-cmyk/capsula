@@ -110,6 +110,18 @@ export function IconPause(p: P) {
   );
 }
 
+
+export function IconSliders(p: P) {
+  return (
+    <svg {...base(p)}>
+      <path d="M4 7h16M4 12h16M4 17h16" />
+      <circle cx="9" cy="7" r="1.4" fill="currentColor" stroke="none" />
+      <circle cx="15" cy="12" r="1.4" fill="currentColor" stroke="none" />
+      <circle cx="8" cy="17" r="1.4" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
 export function IconExternal(p: P) {
   return (
     <svg {...base(p)}>
