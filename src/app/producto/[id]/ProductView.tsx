@@ -52,6 +52,7 @@ export function ProductView({ product }: { product: Product }) {
                 key={current}
                 src={asset(`/images/${current}`)}
                 alt={`${product.name} — ${way?.n ?? ""}`}
+                decoding="async"
                 className="h-full w-full object-cover reveal-media is-in"
               />
             )}
@@ -74,7 +75,7 @@ export function ProductView({ product }: { product: Product }) {
                     )}
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={asset(`/images/${img}`)} alt="" className="h-full w-full object-cover" />
+                    <img src={asset(`/images/${img}`)} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
                   </button>
                 </li>
               ))}
