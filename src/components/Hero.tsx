@@ -6,22 +6,11 @@ import Link from "next/link";
 import gsap from "gsap";
 
 export function Hero() {
-  const videoRef = useRef<HTMLVideoElement>(null);
   const line1Ref = useRef<HTMLSpanElement>(null);
   const line2Ref = useRef<HTMLSpanElement>(null);
 
   useLayoutEffect(() => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const v = videoRef.current;
-    if (v) {
-      if (reduce) {
-        v.pause();
-        v.removeAttribute("autoplay");
-      } else {
-        v.play().catch(() => {});
-      }
-    }
-
     const a = line1Ref.current;
     const b = line2Ref.current;
     if (!a || !b) return;
@@ -53,34 +42,38 @@ export function Hero() {
 
   return (
     <section className="relative h-dvh min-h-[640px] overflow-hidden bg-chocolate text-[#FAF9F6]">
-      <div className="absolute inset-0 overflow-hidden">
-        <video
-          ref={videoRef}
-          className="absolute inset-0 h-[115%] w-full object-cover object-center"
-          data-parallax="-0.12"
-          poster={asset("/video/hero-poster.jpg")}
-          muted
-          loop
-          playsInline
-          autoPlay
-          preload="metadata"
-          aria-hidden="true"
-        >
+      <div className="hero-photo-frame absolute inset-0 overflow-hidden">
+        <picture>
           <source
-            src={asset("/video/hero-mobile.webm")}
-            type="video/webm"
             media="(max-width: 767px)"
+            srcSet={asset("/images/hero-studio-mobile.avif")}
+            type="image/avif"
           />
           <source
-            src={asset("/video/hero-mobile.mp4")}
-            type="video/mp4"
             media="(max-width: 767px)"
+            srcSet={asset("/images/hero-studio-mobile.webp")}
+            type="image/webp"
           />
-          <source src={asset("/video/hero.webm")} type="video/webm" />
-          <source src={asset("/video/hero.mp4")} type="video/mp4" />
-        </video>
+          <source
+            media="(max-width: 767px)"
+            srcSet={asset("/images/hero-studio-mobile.jpg")}
+            type="image/jpeg"
+          />
+          <source srcSet={asset("/images/hero-studio.avif")} type="image/avif" />
+          <source srcSet={asset("/images/hero-studio.webp")} type="image/webp" />
+          <img
+            src={asset("/images/hero-studio.jpg")}
+            alt=""
+            className="hero-photo"
+            width={2400}
+            height={1600}
+            aria-hidden="true"
+            fetchPriority="high"
+            decoding="async"
+          />
+        </picture>
       </div>
-      <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/15" />
+      <div className="hero-photo-scrim absolute inset-0" />
 
       <div className="relative z-10 flex h-full flex-col items-center justify-end px-5 pb-[18vh] md:pb-[16vh] text-center">
         <h1 className="flex flex-col items-center text-[#FAF9F6]">
