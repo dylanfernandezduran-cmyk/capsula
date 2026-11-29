@@ -21299,8 +21299,29 @@
     "categoryLabel": "Tenis",
     "price": 3000,
     "desc": "Our all-day signature shoe, upgraded for more comfort. It's your new staple for any style.",
-    "official": "https://www.on.com/en-us/products/cloud-6-3wf1006/womens/oyster-biscuit-shoes-3WF10065444",
+    "official": "https://www.on.com/en-us/products/cloud-6-3wf1006/womens/sand-sand-shoes-3WF10064653",
     "colors": [
+      {
+        "n": "Sand | Sand",
+        "hex": "#CAAE97",
+        "imgs": [
+          "on-cloud-6--sand-sand--1.webp"
+        ]
+      },
+      {
+        "n": "Glacier | White",
+        "hex": "#BDBFC4",
+        "imgs": [
+          "on-cloud-6--glacier-white--1.webp"
+        ]
+      },
+      {
+        "n": "Black | Black",
+        "hex": "#393333",
+        "imgs": [
+          "on-cloud-6--black-black--1.webp"
+        ]
+      },
       {
         "n": "Oyster | Biscuit",
         "hex": "#C9B8A4",
@@ -21349,6 +21370,25 @@
     ]
   },
   {
+    "id": "on-cloud-x-4",
+    "name": "Cloud X 4",
+    "brand": "On",
+    "category": "sneakers",
+    "categoryLabel": "Tenis",
+    "price": 3000,
+    "desc": "This women’s gym shoe takes on cardio and HIIT sessions with ease. An X-shaped Speedboard® delivers flexibility during multilateral moves.",
+    "official": "https://www.on.com/en-us/products/cloud-x-4-w-3wf3084/womens/ivory-nimbus-shoes-3WF30842050",
+    "colors": [
+      {
+        "n": "Ivory | Nimbus",
+        "hex": "#D6CCC1",
+        "imgs": [
+          "on-cloud-x-4--ivory-nimbus--1.webp"
+        ]
+      }
+    ]
+  },
+  {
     "id": "on-cloudswift-4",
     "name": "Cloudswift 4",
     "brand": "On",
@@ -21375,8 +21415,15 @@
     "categoryLabel": "Tenis",
     "price": 3000,
     "desc": "Your lightweight, ultra-cushioned hero. Precision-engineered for lasting comfort during all-day city adventures.",
-    "official": "https://www.on.com/en-us/products/cloudtilt-w-3we1005/womens/biscuit-ivory-shoes-3WE10055221",
+    "official": "https://www.on.com/en-us/products/cloudtilt-w-3we1005/womens/white-ivory-shoes-3WE10050924",
     "colors": [
+      {
+        "n": "White | Ivory",
+        "hex": "#DEDDDB",
+        "imgs": [
+          "on-cloudtilt--white-ivory--1.webp"
+        ]
+      },
       {
         "n": "Biscuit | Ivory",
         "hex": "#C9B896",
@@ -21394,8 +21441,15 @@
     "categoryLabel": "Tenis",
     "price": 3000,
     "desc": "We've levelled up the latest Cloudmonster, bringing back the forward-rolling ride you love. Now featuring a triple-layer CloudTec® cushioning system for more responsiveness.",
-    "official": "https://www.on.com/en-us/products/cloudmonster-3-w-3wg1003/womens/ivory-camellia-shoes-3WG10035084",
+    "official": "https://www.on.com/en-us/products/cloudmonster-3-w-3wg1003/womens/white-wolf-shoes-3WG10032852",
     "colors": [
+      {
+        "n": "White | Wolf",
+        "hex": "#CDCCCA",
+        "imgs": [
+          "on-cloudmonster-3--white-wolf--1.webp"
+        ]
+      },
       {
         "n": "Ivory | Camellia",
         "hex": "#E8C4C8",
@@ -21470,8 +21524,15 @@
     "categoryLabel": "Tenis",
     "price": 3000,
     "desc": "Our all-day signature shoe that's rain-ready. A streamlined silhouette with cushioning and a waterproof membrane.",
-    "official": "https://www.on.com/en-us/products/cloud-6-wp-3wf1005/womens/ash-sable-shoes-3WF10055435",
+    "official": "https://www.on.com/en-us/products/cloud-6-wp-3wf1005/womens/mauve-zinc-shoes-3WF10053037",
     "colors": [
+      {
+        "n": "Mauve | Zinc",
+        "hex": "#D1BDCD",
+        "imgs": [
+          "on-cloud-6-waterproof--mauve-zinc--1.webp"
+        ]
+      },
       {
         "n": "Ash | Sable",
         "hex": "#8A7B70",

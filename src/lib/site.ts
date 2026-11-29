@@ -38,7 +38,7 @@ export const MEGA_COLLECTIONS = [
   { href: "/coleccion/essentials", label: "ESSENTIALS", img: "essentials-womens-embossed-fw26-cropped-hoodie--ash-heather--1.webp" },
   { href: "/coleccion/ugg", label: "UGG", img: "ugg-classic-mini-ii--chestnut--1.webp" },
   { href: "/coleccion/gymshark", label: "Gymshark", img: "gymshark-everyday-seamless-leggings--espresso-brown--1.webp" },
-  { href: "/coleccion/on", label: "On", img: "on-cloud-6--oyster-biscuit--1.webp" },
+  { href: "/coleccion/on", label: "On", img: "on-cloud-6--glacier-white--1.webp" },
 ] as const;
 
 export const SHOP_LINKS = [
