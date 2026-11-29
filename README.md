@@ -14,7 +14,7 @@ La versión estática anterior quedó en la rama `backup/static-v1` y en el tag 
 123 estilos con fotografía oficial: 92 Alo Yoga, 31 lululemon.  
 (lululemon no está a la par porque su tienda bloquea la recolección desde este entorno.)
 
-Las tallas son de demostración (no hay inventario por talla): ropa S–XL, gorras y accesorios Unitalla.
+Las tallas son de demostración (no hay inventario por talla): ropa XS–XL, gorras y accesorios Unitalla.
 
 ### Precios (MXN)
 

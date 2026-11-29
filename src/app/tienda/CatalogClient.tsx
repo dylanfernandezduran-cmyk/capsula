@@ -15,7 +15,7 @@ import { ProductCard } from "@/components/ProductCard";
 import { IconClose, IconSearch, IconSliders } from "@/components/icons";
 import { sizesFor } from "@/lib/format";
 
-type SizeFilter = "all" | "S-XL" | "Unitalla";
+type SizeFilter = "all" | "XS-XL" | "Unitalla";
 type PriceFilter = "all" | "800" | "1200" | "1500" | "1800" | "2000+";
 
 function applyFilters(
@@ -37,7 +37,7 @@ function applyFilters(
     if (family !== "all" && !p.colors.some((c) => colorFamily(c.n) === family)) return false;
     if (color !== "all" && !p.colors.some((c) => c.n === color)) return false;
     if (size === "Unitalla" && sizesFor(p.category)[0] !== "Unitalla") return false;
-    if (size === "S-XL" && sizesFor(p.category)[0] === "Unitalla") return false;
+    if (size === "XS-XL" && sizesFor(p.category)[0] === "Unitalla") return false;
     if (price === "800" && p.price > 800) return false;
     if (price === "1200" && (p.price < 801 || p.price > 1200)) return false;
     if (price === "1500" && (p.price < 1201 || p.price > 1500)) return false;
@@ -179,15 +179,15 @@ export function CatalogClient({
         <Chip active={size === "all"} onClick={() => setSize("all")}>
           Todas
         </Chip>
-        <Chip active={size === "S-XL"} onClick={() => setSize("S-XL")}>
-          S–XL
+        <Chip active={size === "XS-XL"} onClick={() => setSize("XS-XL")}>
+          XS–XL
         </Chip>
         <Chip active={size === "Unitalla"} onClick={() => setSize("Unitalla")}>
           Unitalla
         </Chip>
       </FilterRow>
       <p className="text-[11px] text-mute -mt-2">
-        Las tallas son de demostración: no hay inventario por talla. Ropa S–XL,
+        Las tallas son de demostración: no hay inventario por talla. Ropa XS–XL,
         gorras y accesorios Unitalla.
       </p>
 

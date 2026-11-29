@@ -8,7 +8,7 @@ export function money(n: number): string {
 
 export function sizesFor(category: string): string[] {
   if (category === "gorras" || category === "accesorios") return ["Unitalla"];
-  return ["S", "M", "L", "XL"];
+  return ["XS", "S", "M", "L", "XL"];
 }
 
 export function isUnitalla(category: string): boolean {
