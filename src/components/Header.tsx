@@ -6,7 +6,6 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { useStore } from "@/context/StoreProvider";
 import { IconBag, IconClose, IconHeart, IconMenu } from "./icons";
-import { GenderToggle } from "./GenderToggle";
 import {
   MEGA_COLLECTIONS,
   MEGA_SHOP,
@@ -120,7 +119,6 @@ export function Header() {
           </Link>
 
           <div className="flex items-center justify-end gap-4 min-w-[40%] md:min-w-0">
-            <GenderToggle className="hidden md:flex mr-1" />
             <Link href="/favoritos" className="relative nav-link hidden sm:inline" aria-label="Favoritos">
               Favoritos
               {favs.length > 0 && (
@@ -201,7 +199,6 @@ export function Header() {
             data-menu-panel
           >
             <div className="pt-24 px-5 pb-16 flex flex-col gap-1">
-              <GenderToggle className="mb-8" />
               <Link href="/tienda" className="display text-4xl py-2">
                 Tienda
               </Link>

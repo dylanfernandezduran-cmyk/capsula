@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { allCollections, getCollection } from "@/lib/collections";
 import { ProductCard } from "@/components/ProductCard";
-import { ForWomen } from "@/components/ForWomen";
 import { ICONOS_COLOR } from "@/lib/products";
 
 export function generateStaticParams() {
@@ -30,7 +29,6 @@ export default async function CollectionPage({
   if (!c) notFound();
 
   return (
-    <ForWomen>
     <div className="page-enter pt-20 md:pt-24 px-5 md:px-8 pb-24">
       <h1 className="display text-3xl md:text-4xl">{c.title}</h1>
       <p className="editorial mt-3 text-sm text-mute max-w-xl">{c.dek}</p>
@@ -43,6 +41,5 @@ export default async function CollectionPage({
         ))}
       </div>
     </div>
-    </ForWomen>
   );
 }

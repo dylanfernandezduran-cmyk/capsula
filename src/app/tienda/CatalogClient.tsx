@@ -8,12 +8,9 @@ import {
   CATEGORIES,
   COLOR_FAMILIES,
   colorFamily,
-  genderOf,
   products,
   uniqueColors,
 } from "@/lib/products";
-import type { Gender } from "@/lib/types";
-import { useGender } from "@/context/GenderProvider";
 import { ProductCard } from "@/components/ProductCard";
 import { IconClose, IconSearch, IconSliders } from "@/components/icons";
 import { isMxFootwear, isUsFootwear, sizesFor } from "@/lib/format";
@@ -29,10 +26,8 @@ function applyFilters(
   color: string,
   size: SizeFilter,
   price: PriceFilter,
-  gender: Gender,
 ) {
   return products.filter((p) => {
-    if (genderOf(p) !== gender) return false;
     if (brand !== "all" && p.brand !== brand) return false;
     if (cat !== "all" && p.category !== cat) return false;
     if (q.trim()) {
@@ -89,11 +84,9 @@ export function CatalogClient({
   const [price, setPrice] = useState<PriceFilter>("all");
   const [open, setOpen] = useState(false);
 
-  const { gender } = useGender();
-
   const list = useMemo(
-    () => applyFilters(q, brand, cat, family, color, size, price, gender ?? "mujer"),
-    [q, brand, cat, family, color, size, price, gender],
+    () => applyFilters(q, brand, cat, family, color, size, price),
+    [q, brand, cat, family, color, size, price],
   );
 
   const facetCount = activeCount("", brand, cat, family, color, size, price);

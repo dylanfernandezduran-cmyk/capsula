@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Runway } from "@/components/Runway";
-import { ForWomen } from "@/components/ForWomen";
 
 export const metadata: Metadata = {
   title: "Lookbook",
@@ -10,10 +9,8 @@ export const metadata: Metadata = {
 
 export default function PasarelaPage() {
   return (
-    <ForWomen>
       <div className="page-enter">
         <Runway standalone />
       </div>
-    </ForWomen>
   );
 }

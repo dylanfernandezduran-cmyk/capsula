@@ -1,5 +1,4 @@
 import { Hero } from "@/components/Hero";
-import { ForWomen } from "@/components/ForWomen";
 import {
   ActivitySection,
   BrandCollections,
@@ -14,19 +13,17 @@ import {
 
 export default function HomePage() {
   return (
-    <ForWomen>
-      <div className="page-enter">
-        <InventoryNote />
-        <Hero />
-        <IconosSection />
-        <LookCampaign />
-        <BrandCollections />
-        <MoreBrands />
-        <EdicionSection />
-        <MoodboardSection />
-        <ActivitySection />
-        <Manifesto />
-      </div>
-    </ForWomen>
+    <div className="page-enter">
+      <InventoryNote />
+      <Hero />
+      <IconosSection />
+      <LookCampaign />
+      <BrandCollections />
+      <MoreBrands />
+      <EdicionSection />
+      <MoodboardSection />
+      <ActivitySection />
+      <Manifesto />
+    </div>
   );
 }
