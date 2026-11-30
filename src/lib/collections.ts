@@ -62,6 +62,20 @@ export function allCollections(): Collection[] {
       items: productsByBrand("On"),
     },
     {
+      slug: "crocs",
+      title: "Crocs",
+      eyebrow: "La casa",
+      dek: "Zuecos Classic y collabs oficiales de mujer, con fotografía oficial de crocs.com. Esta casa no está afiliada a Crocs.",
+      items: productsByBrand("Crocs"),
+    },
+    {
+      slug: "birkenstock",
+      title: "Birkenstock",
+      eyebrow: "La casa",
+      dek: "Zuecos Boston de mujer con fotografía oficial de birkenstock.com. Esta casa no está afiliada a Birkenstock.",
+      items: productsByBrand("Birkenstock"),
+    },
+    {
       slug: "iconos",
       title: "Iconos",
       eyebrow: "Selección",

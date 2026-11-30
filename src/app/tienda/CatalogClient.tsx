@@ -196,7 +196,7 @@ export function CatalogClient({
       </FilterRow>
       <p className="text-[11px] text-mute -mt-2">
         Las tallas son de demostración: no hay inventario por talla. Ropa XS–XL,
-        UGG talla MX 22–29, tenis US 5–10, gorras y accesorios Unitalla.
+        UGG, Crocs y Birkenstock talla MX, tenis On US 5–10, gorras y accesorios Unitalla.
       </p>
 
       <FilterRow label="Precio">

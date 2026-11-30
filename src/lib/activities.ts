@@ -53,7 +53,7 @@ export function activityOf(p: Product): ActivitySlug {
   const blob = `${p.name} ${p.category} ${p.categoryLabel}`;
 
   if (p.brand === "Gymshark" || p.brand === "On" || p.category === "sneakers") return "gym";
-  if (p.brand === "UGG" || p.brand === "Fear of God ESSENTIALS" || p.category === "boots" || p.category === "slippers") {
+  if (p.brand === "UGG" || p.brand === "Crocs" || p.brand === "Birkenstock" || p.brand === "Fear of God ESSENTIALS" || p.category === "boots" || p.category === "slippers" || p.category === "zuecos") {
     return "everyday";
   }
 

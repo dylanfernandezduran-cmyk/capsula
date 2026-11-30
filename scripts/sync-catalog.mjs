@@ -28,6 +28,7 @@ const LABELS = {
   boots: "Botas",
   slippers: "Pantuflas",
   sneakers: "Tenis",
+  zuecos: "Zuecos",
 };
 
 function fileName(value) {

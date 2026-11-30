@@ -237,11 +237,62 @@ const ON_CHART: FootwearChart = {
   ],
 };
 
+
+const CROCS_SOURCE = "https://www.crocs.com/size-chart.html";
+const CROCS_NOTE =
+  "Medidas oficiales de Crocs (heel-to-toe). La marca no publica una columna MX; la talla MX sigue el largo oficial en cm. Crocs solo vende tallas enteras.";
+
+const BIRK_SOURCE = "https://www.birkenstock.com/on/demandware.store/Sites-EU-Site/en_GB/FitGuide-SizeChart";
+const BIRK_NOTE =
+  "Medidas oficiales de Birkenstock: largo del pie en mm (aquí en cm) y equivalencia oficial US. No hay tallas intermedias en 23.5 ni 25.5 cm; la talla MX sigue la longitud de referencia oficial en cm.";
+
+const CROCS_CHART: FootwearChart = {
+  kind: "footwear",
+  columns: ["Talla MX", "US Mujer", "US Hombre", "EU", "Largo (cm)"],
+  rows: [
+    ["22", "6", "4", "36-37", "22"],
+    ["23", "7", "5", "37-38", "23"],
+    ["24", "8", "6", "38-39", "24"],
+    ["25", "9", "7", "39-40", "25"],
+    ["26", "10", "8", "41-42", "26"],
+    ["27", "11", "9", "42-43", "27"],
+  ],
+  note: CROCS_NOTE,
+  sourceUrl: CROCS_SOURCE,
+  sourceLabel: "Guía oficial de Crocs",
+  footnotes: [
+    "Datos de la tabla oficial de Crocs (US). La talla MX se alinea con la columna oficial de cm.",
+  ],
+};
+
+const BIRK_CHART: FootwearChart = {
+  kind: "footwear",
+  columns: ["Talla MX", "EU", "US Mujer", "Largo (cm)"],
+  rows: [
+    ["22.5", "35", "4–4.5", "22.1–22.5"],
+    ["23", "36", "5–5.5", "22.6–23.0"],
+    ["24", "37", "6–6.5", "23.1–24.0"],
+    ["24.5", "38", "7–7.5", "24.1–24.5"],
+    ["25", "39", "8–8.5", "24.6–25.0"],
+    ["26", "40", "9–9.5", "25.1–26.0"],
+    ["26.5", "41", "10–10.5", "26.1–26.5"],
+    ["27", "42", "11–11.5", "26.6–27.0"],
+    ["28", "43", "12–12.5", "27.1–28.0"],
+  ],
+  note: BIRK_NOTE,
+  sourceUrl: BIRK_SOURCE,
+  sourceLabel: "Guía oficial de Birkenstock",
+  footnotes: [
+    "El largo oficial es el intervalo en mm de la guía de la marca, expresado en cm. La equivalencia US proviene de la guía oficial de Birkenstock en Estados Unidos.",
+    "La guía oficial indica que el ancho Narrow suele corresponder a la mayoría de los pies de mujer.",
+  ],
+};
+
 type Family = "tops" | "bottoms" | "bras" | "sets" | "footwear" | "unitalla";
 
 function familyOf(category: string): Family {
   if (isUnitalla(category)) return "unitalla";
-  if (category === "boots" || category === "slippers" || category === "sneakers") return "footwear";
+  if (category === "boots" || category === "slippers" || category === "sneakers" || category === "zuecos") return "footwear";
   if (category === "bras") return "bras";
   if (category === "sets") return "sets";
   if (
@@ -264,6 +315,8 @@ export function chartsFor(product: Product): SizeChart[] {
   if (family === "footwear") {
     if (product.brand === "UGG") return [UGG_CHART];
     if (product.brand === "On") return [ON_CHART];
+    if (product.brand === "Crocs") return [CROCS_CHART];
+    if (product.brand === "Birkenstock") return [BIRK_CHART];
     return [];
   }
 

@@ -19,6 +19,8 @@ export const NAV_COLLECTIONS = [
   { href: "/coleccion/ugg", label: "UGG" },
   { href: "/coleccion/gymshark", label: "Gymshark" },
   { href: "/coleccion/on", label: "On" },
+  { href: "/coleccion/crocs", label: "Crocs" },
+  { href: "/coleccion/birkenstock", label: "Birkenstock" },
   { href: "/coleccion/pilates", label: "Pilates" },
   { href: "/coleccion/tennis", label: "Tennis" },
   { href: "/coleccion/gym", label: "Gym" },
@@ -39,6 +41,8 @@ export const MEGA_COLLECTIONS = [
   { href: "/coleccion/ugg", label: "UGG", img: "ugg-classic-mini-ii--chestnut--1.webp" },
   { href: "/coleccion/gymshark", label: "Gymshark", img: "gymshark-everyday-seamless-leggings--espresso-brown--1.webp" },
   { href: "/coleccion/on", label: "On", img: "on-cloud-6--glacier-white--1.webp" },
+  { href: "/coleccion/crocs", label: "Crocs", img: "crocs-classic-clog--black--1.webp" },
+  { href: "/coleccion/birkenstock", label: "Birkenstock", img: "birkenstock-boston-soft-footbed--taupe--1.webp" },
 ] as const;
 
 export const SHOP_LINKS = [
@@ -51,5 +55,7 @@ export const SHOP_LINKS = [
   { href: "/coleccion/ugg", label: "UGG" },
   { href: "/coleccion/gymshark", label: "Gymshark" },
   { href: "/coleccion/on", label: "On" },
+  { href: "/coleccion/crocs", label: "Crocs" },
+  { href: "/coleccion/birkenstock", label: "Birkenstock" },
   { href: "/pasarela", label: "Lookbook" },
 ] as const;

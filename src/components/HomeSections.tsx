@@ -123,7 +123,7 @@ export function BrandCollections() {
 }
 
 export function MoreBrands() {
-  const brands: { brand: "Fear of God ESSENTIALS" | "UGG" | "Gymshark" | "On"; href: string; name: string; dek: string }[] = [
+  const brands: { brand: "Fear of God ESSENTIALS" | "UGG" | "Gymshark" | "On" | "Crocs" | "Birkenstock"; href: string; name: string; dek: string }[] = [
     {
       brand: "Fear of God ESSENTIALS",
       href: "/coleccion/essentials",
@@ -148,6 +148,18 @@ export function MoreBrands() {
       name: "On",
       dek: "Tenis Cloud de mujer. Fotografía oficial de on.com.",
     },
+    {
+      brand: "Crocs",
+      href: "/coleccion/crocs",
+      name: "Crocs",
+      dek: "Zuecos Classic y collabs oficiales. Fotografía oficial de crocs.com.",
+    },
+    {
+      brand: "Birkenstock",
+      href: "/coleccion/birkenstock",
+      name: "Birkenstock",
+      dek: "Zuecos Boston de mujer. Fotografía oficial de birkenstock.com.",
+    },
   ];
   return (
     <section className="px-5 md:px-8 py-16 md:py-20">
@@ -157,7 +169,7 @@ export function MoreBrands() {
           Nuevas casas en el lookbook, con la misma regla: fotografía oficial, sin afiliación.
         </p>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
         {brands.map((b) => {
           const items = productsByBrand(b.brand);
           const cover = items[0];

@@ -1,0 +1,32 @@
+{
+  "id": "birkenstock-boston-shearling",
+  "name": "Boston Shearling",
+  "brand": "Birkenstock",
+  "category": "zuecos",
+  "categoryLabel": "Zuecos",
+  "price": 2500,
+  "desc": "The Boston clog, made cozy for the colder months. Classic suede lends a velvety feel that continues on the inside. The style is fully lined in genuine shearling, right down to the original contoured footbed. A soft, supportive landing every time.",
+  "official": "https://www.birkenstock.com/us/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_1401.html",
+  "colors": [
+    {
+      "n": "Stone Coin",
+      "hex": "#726D6A",
+      "imgs": [
+        "birkenstock-boston-shearling--stone-coin--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "sizes": [
+    "22.5",
+    "23",
+    "24",
+    "24.5",
+    "25",
+    "26",
+    "26.5",
+    "27",
+    "28"
+  ],
+  "order": 446
+}

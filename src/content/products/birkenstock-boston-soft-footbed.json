@@ -1,0 +1,53 @@
+{
+  "id": "birkenstock-boston-soft-footbed",
+  "name": "Boston Soft Footbed",
+  "brand": "Birkenstock",
+  "category": "zuecos",
+  "categoryLabel": "Zuecos",
+  "price": 2500,
+  "desc": "So classic and consistently comfortable, the Boston clog has become a coveted, year-round favorite. Velvety suede lends an effortless feel to the style. Featuring an additional foam layer for cushioning, its soft footbed offers extra comfort plus go-all-day support.",
+  "official": "https://www.birkenstock.com/us/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html",
+  "colors": [
+    {
+      "n": "Taupe",
+      "hex": "#A1957D",
+      "imgs": [
+        "birkenstock-boston-soft-footbed--taupe--1.webp"
+      ]
+    },
+    {
+      "n": "Mocha",
+      "hex": "#312C26",
+      "imgs": [
+        "birkenstock-boston-soft-footbed--mocha--1.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#1F2729",
+      "imgs": [
+        "birkenstock-boston-soft-footbed--black--1.webp"
+      ]
+    },
+    {
+      "n": "Mink",
+      "hex": "#965932",
+      "imgs": [
+        "birkenstock-boston-soft-footbed--mink--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "sizes": [
+    "22.5",
+    "23",
+    "24",
+    "24.5",
+    "25",
+    "26",
+    "26.5",
+    "27",
+    "28"
+  ],
+  "order": 445
+}

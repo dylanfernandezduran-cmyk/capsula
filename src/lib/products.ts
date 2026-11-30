@@ -12,7 +12,7 @@ export function productsFor(gender: Gender): Product[] {
 }
 
 export function isOnPhoto(product: Pick<Product, "brand">): boolean {
-  return product.brand === "On";
+  return product.brand === "On" || product.brand === "Crocs" || product.brand === "Birkenstock";
 }
 
 
@@ -31,7 +31,7 @@ export function productsByCategory(category: string): Product[] {
   return products.filter((p) => p.category === category);
 }
 
-export const BRANDS = ["Alo Yoga", "lululemon", "Fear of God ESSENTIALS", "UGG", "Gymshark", "On"] as const;
+export const BRANDS = ["Alo Yoga", "lululemon", "Fear of God ESSENTIALS", "UGG", "Gymshark", "On", "Crocs", "Birkenstock"] as const;
 
 export const CATEGORIES: { id: string; label: string }[] = [
   { id: "leggings", label: "Leggings" },
@@ -48,6 +48,7 @@ export const CATEGORIES: { id: string; label: string }[] = [
   { id: "boots", label: "Botas" },
   { id: "slippers", label: "Pantuflas" },
   { id: "sneakers", label: "Tenis" },
+  { id: "zuecos", label: "Zuecos" },
 ];
 
 /** Original six styles kept first in the inventory and priced at $1,500. */

@@ -22085,5 +22085,257 @@
       }
     ],
     "gender": "mujer"
+  },
+  {
+    "id": "crocs-classic-clog",
+    "name": "Classic Clog",
+    "brand": "Crocs",
+    "category": "zuecos",
+    "categoryLabel": "Zuecos",
+    "price": 1500,
+    "desc": "Original. Versatile. Comfortable. It’s the iconic clog that started a comfort revolution around the world! The irreverent go-to comfort shoe that you're sure to fall deeper in love with day after day. Crocs Classic Clogs offer lightweight Iconic Crocs Comfort™, a color for every personality, and an ongoing invitation to be comfortable in your own shoes.",
+    "official": "https://www.crocs.com/p/classic-clog/10001.html",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#000000",
+        "imgs": [
+          "crocs-classic-clog--black--1.webp"
+        ]
+      },
+      {
+        "n": "White",
+        "hex": "#F9F9F9",
+        "imgs": [
+          "crocs-classic-clog--white--1.webp"
+        ]
+      },
+      {
+        "n": "Navy",
+        "hex": "#242D36",
+        "imgs": [
+          "crocs-classic-clog--navy--1.webp"
+        ]
+      },
+      {
+        "n": "Taupe",
+        "hex": "#978F7B",
+        "imgs": [
+          "crocs-classic-clog--taupe--1.webp"
+        ]
+      },
+      {
+        "n": "Espresso",
+        "hex": "#1A1815",
+        "imgs": [
+          "crocs-classic-clog--espresso--1.webp"
+        ]
+      }
+    ],
+    "gender": "mujer",
+    "sizes": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27"
+    ]
+  },
+  {
+    "id": "crocs-womens-classic-platform-clog",
+    "name": "Women's Classic Platform Clog",
+    "brand": "Crocs",
+    "category": "zuecos",
+    "categoryLabel": "Zuecos",
+    "price": 1500,
+    "desc": "The Classic Clog, Elevated. We created a style-relevant version of our Classic icon for her. Introducing the Classic Platform, featuring a heightened, contoured outsole that supports the upper you know and love with a slimmer, sleeker look — but there’s more. The customizable backstrap also holds Jibbitz™ charms, so you can personalize your look even more. When you’re in the mood for a little extra boost, style it up with the Classic Platform.",
+    "official": "https://www.crocs.com/p/womens-classic-platform-clog/206750.html",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#000000",
+        "imgs": [
+          "crocs-womens-classic-platform-clog--black--1.webp"
+        ]
+      },
+      {
+        "n": "Taupe",
+        "hex": "#978F7B",
+        "imgs": [
+          "crocs-womens-classic-platform-clog--taupe--1.webp"
+        ]
+      },
+      {
+        "n": "Cocoa Crème",
+        "hex": "#DCD2C8",
+        "imgs": [
+          "crocs-womens-classic-platform-clog--cocoa-creme--1.webp"
+        ]
+      },
+      {
+        "n": "Grape Ice",
+        "hex": "#C3C0C7",
+        "imgs": [
+          "crocs-womens-classic-platform-clog--grape-ice--1.webp"
+        ]
+      }
+    ],
+    "gender": "mujer",
+    "sizes": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27"
+    ]
+  },
+  {
+    "id": "crocs-crush-clog",
+    "name": "Crush Clog",
+    "brand": "Crocs",
+    "category": "zuecos",
+    "categoryLabel": "Zuecos",
+    "price": 1500,
+    "desc": "For a fresh new take on your favorite clog, look to the Classic Crush Clog. Featuring added height and a bold design, this dynamic new clog offers many personalization options, with Jibbitz™ holes on the upper and the pivoting backstrap. The Crocs comfort you love, plus an extra dose of height, attitude, and style.",
+    "official": "https://www.crocs.com/p/classic-crush-clog/207521.html",
+    "colors": [
+      {
+        "n": "Black",
+        "hex": "#000000",
+        "imgs": [
+          "crocs-crush-clog--black--1.webp"
+        ]
+      },
+      {
+        "n": "White",
+        "hex": "#F9F9F9",
+        "imgs": [
+          "crocs-crush-clog--white--1.webp"
+        ]
+      }
+    ],
+    "gender": "mujer",
+    "sizes": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27"
+    ]
+  },
+  {
+    "id": "crocs-lightning-mcqueen-dinoco-crocband-clog",
+    "name": "Disney and Pixar's Lightning McQueen Dinoco Crocband Clog",
+    "brand": "Crocs",
+    "category": "zuecos",
+    "categoryLabel": "Zuecos",
+    "price": 1500,
+    "desc": "The Lightning McQueen Dinoco Crocband™ Clog makes an icon into an instant classic. When you live life in the fast lane, it’s nice to make moves in a comfortable, cushioned footbed. The coveted Lightning McQueen silhouette gets a bold recolor in Dinoco Blue, with the premiere sponsor’s dinosaur logo printed on the clog’s upper. The clog’s backstrap is designed with PVC spoilers for the ultimate style statement, while embossed wheels and windshield details keep your eyes on the track ahead.",
+    "official": "https://www.crocs.com/p/disney-and-pixars-lightning-mcqueen-dinoco-crocband-clog/213582",
+    "colors": [
+      {
+        "n": "Multi",
+        "hex": "#2B8DB3",
+        "imgs": [
+          "crocs-lightning-mcqueen-dinoco-crocband-clog--multi--1.webp",
+          "crocs-lightning-mcqueen-dinoco-crocband-clog--multi--2.webp"
+        ]
+      }
+    ],
+    "gender": "mujer",
+    "sizes": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27"
+    ]
+  },
+  {
+    "id": "birkenstock-boston-soft-footbed",
+    "name": "Boston Soft Footbed",
+    "brand": "Birkenstock",
+    "category": "zuecos",
+    "categoryLabel": "Zuecos",
+    "price": 2500,
+    "desc": "So classic and consistently comfortable, the Boston clog has become a coveted, year-round favorite. Velvety suede lends an effortless feel to the style. Featuring an additional foam layer for cushioning, its soft footbed offers extra comfort plus go-all-day support.",
+    "official": "https://www.birkenstock.com/us/boston-soft-footbed-suede-leather/boston-suede-suedeleather-softfootbed-eva-u_46.html",
+    "colors": [
+      {
+        "n": "Taupe",
+        "hex": "#A1957D",
+        "imgs": [
+          "birkenstock-boston-soft-footbed--taupe--1.webp"
+        ]
+      },
+      {
+        "n": "Mocha",
+        "hex": "#312C26",
+        "imgs": [
+          "birkenstock-boston-soft-footbed--mocha--1.webp"
+        ]
+      },
+      {
+        "n": "Black",
+        "hex": "#1F2729",
+        "imgs": [
+          "birkenstock-boston-soft-footbed--black--1.webp"
+        ]
+      },
+      {
+        "n": "Mink",
+        "hex": "#965932",
+        "imgs": [
+          "birkenstock-boston-soft-footbed--mink--1.webp"
+        ]
+      }
+    ],
+    "gender": "mujer",
+    "sizes": [
+      "22.5",
+      "23",
+      "24",
+      "24.5",
+      "25",
+      "26",
+      "26.5",
+      "27",
+      "28"
+    ]
+  },
+  {
+    "id": "birkenstock-boston-shearling",
+    "name": "Boston Shearling",
+    "brand": "Birkenstock",
+    "category": "zuecos",
+    "categoryLabel": "Zuecos",
+    "price": 2500,
+    "desc": "The Boston clog, made cozy for the colder months. Classic suede lends a velvety feel that continues on the inside. The style is fully lined in genuine shearling, right down to the original contoured footbed. A soft, supportive landing every time.",
+    "official": "https://www.birkenstock.com/us/boston-shearling-suede-leather/boston-shearling-suedeleather-0-eva-u_1401.html",
+    "colors": [
+      {
+        "n": "Stone Coin",
+        "hex": "#726D6A",
+        "imgs": [
+          "birkenstock-boston-shearling--stone-coin--1.webp"
+        ]
+      }
+    ],
+    "gender": "mujer",
+    "sizes": [
+      "22.5",
+      "23",
+      "24",
+      "24.5",
+      "25",
+      "26",
+      "26.5",
+      "27",
+      "28"
+    ]
   }
 ]

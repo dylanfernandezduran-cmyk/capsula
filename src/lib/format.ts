@@ -11,12 +11,23 @@ export const UGG_MX_SIZES = [
   "26", "26.5", "27", "27.5", "28", "28.5", "29",
 ] as const;
 
+export const CROCS_MX_SIZES = [
+  "22", "23", "24", "25", "26", "27",
+] as const;
+
+/** Official Birkenstock reference lengths in cm (the brand does not sell half sizes at 23.5 or 25.5). */
+export const BIRKENSTOCK_MX_SIZES = [
+  "22.5", "23", "24", "24.5", "25", "26", "26.5", "27", "28",
+] as const;
+
 export const US_FOOTWEAR_SIZES = ["US 5", "US 6", "US 7", "US 8", "US 9", "US 10"] as const;
 
 export function sizesFor(category: string, brand?: string): string[] {
   if (category === "gorras" || category === "accesorios") return ["Unitalla"];
   if (brand === "UGG") return [...UGG_MX_SIZES];
-  if (category === "boots" || category === "slippers" || category === "sneakers") {
+  if (brand === "Crocs") return [...CROCS_MX_SIZES];
+  if (brand === "Birkenstock") return [...BIRKENSTOCK_MX_SIZES];
+  if (category === "boots" || category === "slippers" || category === "sneakers" || category === "zuecos") {
     return [...US_FOOTWEAR_SIZES];
   }
   return ["XS", "S", "M", "L", "XL"];
@@ -28,7 +39,7 @@ export function sizesForProduct(product: { category: string; brand?: string; siz
 }
 
 export function sizeHeading(category: string, brand?: string): string {
-  return brand === "UGG" ? "Talla MX" : "Talla";
+  return isMxFootwear("", brand) ? "Talla MX" : "Talla";
 }
 
 export function isUnitalla(category: string): boolean {
@@ -36,10 +47,10 @@ export function isUnitalla(category: string): boolean {
 }
 
 export function isMxFootwear(category: string, brand?: string): boolean {
-  return brand === "UGG";
+  return brand === "UGG" || brand === "Crocs" || brand === "Birkenstock";
 }
 
 export function isUsFootwear(category: string, brand?: string): boolean {
-  if (brand === "UGG") return false;
+  if (brand === "UGG" || brand === "Crocs" || brand === "Birkenstock") return false;
   return category === "boots" || category === "slippers" || category === "sneakers";
 }

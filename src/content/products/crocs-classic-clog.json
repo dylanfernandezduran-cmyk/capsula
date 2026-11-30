@@ -1,0 +1,57 @@
+{
+  "id": "crocs-classic-clog",
+  "name": "Classic Clog",
+  "brand": "Crocs",
+  "category": "zuecos",
+  "categoryLabel": "Zuecos",
+  "price": 1500,
+  "desc": "Original. Versatile. Comfortable. It’s the iconic clog that started a comfort revolution around the world! The irreverent go-to comfort shoe that you're sure to fall deeper in love with day after day. Crocs Classic Clogs offer lightweight Iconic Crocs Comfort™, a color for every personality, and an ongoing invitation to be comfortable in your own shoes.",
+  "official": "https://www.crocs.com/p/classic-clog/10001.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#000000",
+      "imgs": [
+        "crocs-classic-clog--black--1.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F9F9F9",
+      "imgs": [
+        "crocs-classic-clog--white--1.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#242D36",
+      "imgs": [
+        "crocs-classic-clog--navy--1.webp"
+      ]
+    },
+    {
+      "n": "Taupe",
+      "hex": "#978F7B",
+      "imgs": [
+        "crocs-classic-clog--taupe--1.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#1A1815",
+      "imgs": [
+        "crocs-classic-clog--espresso--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "sizes": [
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27"
+  ],
+  "order": 441
+}
