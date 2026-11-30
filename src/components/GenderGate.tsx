@@ -1,12 +1,9 @@
 "use client";
 
 /*
-  Editorial gate photos (Pexels License — free to use, attribution not required).
-  Clothes are the hero; faces are secondary or cropped.
-  Mujer: Anna Shvets, “Three Women Standing Wearing Activewear”
-    https://www.pexels.com/photo/three-women-standing-wearing-activewear-5012352/
-  Hombre: Monstera Production, Pexels #6311155 (two men in hoodie and sweatpants)
-    https://www.pexels.com/photo/6311155/
+  Editorial gate photos: house studio shots (clothes first).
+  Art direction: vertical crops on mobile (stacked 50/50), horizontal on desktop
+  (side-by-side; object-position keeps each person centered in their half).
 */
 
 import { useLayoutEffect, useRef } from "react";
@@ -22,8 +19,8 @@ const PANELS: {
   kicker: string;
   position: string;
 }[] = [
-  { gender: "mujer", label: "Mujer", kicker: "Ir a", position: "object-[center_70%] md:object-[center_68%]" },
-  { gender: "hombre", label: "Hombre", kicker: "Ir a", position: "object-[center_52%] md:object-[center_50%]" },
+  { gender: "mujer", label: "Mujer", kicker: "Ir a", position: "object-[center_58%] md:object-[52%_center]" },
+  { gender: "hombre", label: "Hombre", kicker: "Ir a", position: "object-[center_76%] md:object-[48%_center]" },
 ];
 
 export function GenderGate() {
@@ -72,7 +69,7 @@ export function GenderGate() {
   return (
     <div
       ref={rootRef}
-      className="fixed inset-0 z-[100] bg-black text-white"
+      className="fixed inset-0 z-[100] bg-[#7c7878] text-white"
       role="dialog"
       aria-modal="true"
       aria-label="Elegir vestidor"
@@ -81,7 +78,7 @@ export function GenderGate() {
         <>
           <p
             data-gate-wordmark
-            className="pointer-events-none absolute top-0 left-0 right-0 z-20 pt-[max(1.15rem,env(safe-area-inset-top))] text-center wordmark text-[1.05rem] md:text-[1.35rem] tracking-[0.18em] text-white"
+            className="pointer-events-none absolute top-0 left-0 right-0 z-20 pt-[max(1.15rem,env(safe-area-inset-top))] text-center wordmark text-[1.05rem] md:text-[1.35rem] tracking-[0.18em] text-white drop-shadow-[0_1px_14px_rgba(0,0,0,0.45)]"
           >
             {SITE_NAME}
           </p>
@@ -99,14 +96,14 @@ export function GenderGate() {
                   <GatePicture name={panel.gender} className={panel.position} />
                 </div>
                 <div
-                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/35"
+                  className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_top,rgba(0,0,0,0.58)_0%,rgba(0,0,0,0.16)_38%,transparent_58%),linear-gradient(to_bottom,rgba(0,0,0,0.34)_0%,transparent_22%)]"
                   aria-hidden
                 />
                 <span className="relative z-10 flex h-full flex-col items-center justify-end px-5 pb-8 md:pb-[11%]">
                   <span className="overflow-hidden">
                     <span
                       data-gate-copy
-                      className="block label text-[11px] md:text-xs tracking-[0.28em] text-white/80"
+                      className="block label text-[11px] md:text-xs tracking-[0.28em] text-white/85"
                     >
                       {panel.kicker}
                     </span>
@@ -114,7 +111,7 @@ export function GenderGate() {
                   <span className="overflow-hidden mt-1.5 md:mt-2">
                     <span
                       data-gate-copy
-                      className="block font-[family-name:var(--font-condensed)] font-extrabold uppercase leading-[0.82] tracking-[-0.03em] text-[24vw] md:text-[9vw]"
+                      className="block font-[family-name:var(--font-condensed)] font-extrabold uppercase leading-[0.82] tracking-[-0.03em] text-[24vw] md:text-[9vw] text-white"
                     >
                       {panel.label}
                     </span>
@@ -130,27 +127,40 @@ export function GenderGate() {
 }
 
 function GatePicture({ name, className }: { name: Gender; className: string }) {
-  const src = (ext: "avif" | "webp" | "jpg", w?: number) =>
-    asset(w ? `/images/gate-${name}-${w}.${ext}` : `/images/gate-${name}.jpg`);
+  const src = (art: "v" | "h", ext: "avif" | "webp" | "jpg", w?: number) =>
+    asset(w ? `/images/gate-${name}-${art}-${w}.${ext}` : `/images/gate-${name}-${art}.jpg`);
 
   return (
     <picture>
       <source
+        media="(min-width: 768px)"
         type="image/avif"
-        srcSet={`${src("avif", 800)} 800w, ${src("avif", 1600)} 1600w, ${src("avif", 2400)} 2400w`}
-        sizes="(min-width: 768px) 50vw, 100vw"
+        srcSet={`${src("h", "avif", 800)} 800w, ${src("h", "avif", 1600)} 1600w`}
+        sizes="1600px"
+      />
+      <source
+        media="(min-width: 768px)"
+        type="image/webp"
+        srcSet={`${src("h", "webp", 800)} 800w, ${src("h", "webp", 1600)} 1600w`}
+        sizes="1600px"
+      />
+      <source media="(min-width: 768px)" type="image/jpeg" srcSet={src("h", "jpg")} sizes="1600px" />
+      <source
+        type="image/avif"
+        srcSet={`${src("v", "avif", 800)} 800w, ${src("v", "avif", 1024)} 1024w`}
+        sizes="100vw"
       />
       <source
         type="image/webp"
-        srcSet={`${src("webp", 800)} 800w, ${src("webp", 1600)} 1600w, ${src("webp", 2400)} 2400w`}
-        sizes="(min-width: 768px) 50vw, 100vw"
+        srcSet={`${src("v", "webp", 800)} 800w, ${src("v", "webp", 1024)} 1024w`}
+        sizes="100vw"
       />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={src("jpg")}
+        src={src("v", "jpg")}
         alt=""
-        width={1600}
-        height={2400}
+        width={1024}
+        height={1536}
         decoding="async"
         fetchPriority="high"
         aria-hidden="true"
