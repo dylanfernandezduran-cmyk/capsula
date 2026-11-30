@@ -22085,29 +22085,5 @@
       }
     ],
     "gender": "mujer"
-  },
-  {
-    "id": "prueba-cms",
-    "name": "Prueba CMS",
-    "brand": "ICONIC CLUB",
-    "category": "accesorios",
-    "categoryLabel": "Accesorios",
-    "gender": "mujer",
-    "price": 1,
-    "desc": "Producto temporal para probar el panel de administración. Se eliminará.",
-    "official": "",
-    "activity": "everyday",
-    "sizes": [
-      "Unitalla"
-    ],
-    "colors": [
-      {
-        "n": "Marfil",
-        "hex": "#F6F1E8",
-        "imgs": [
-          "prueba-cms--marfil--1.webp"
-        ]
-      }
-    ]
   }
 ]
