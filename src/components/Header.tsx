@@ -13,7 +13,7 @@ import {
   SHOP_LINKS,
   SITE_NAME,
 } from "@/lib/site";
-import { asset } from "@/lib/paths";
+import { productImage } from "@/lib/paths";
 import clsx from "clsx";
 
 type Mega = "tienda" | "coleccion" | null;
@@ -170,7 +170,7 @@ export function Header() {
                       )}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
-                          src={asset(`/images/${item.img}`)}
+                          src={productImage(item.img)}
                           alt=""
                           className={clsx(
                             "h-full w-full transition-transform duration-700 group-hover:scale-[1.03]",

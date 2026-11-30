@@ -6,7 +6,7 @@ import Link from "next/link";
 import clsx from "clsx";
 import { useStore } from "@/context/StoreProvider";
 import { isOnPhoto, getProduct } from "@/lib/products";
-import { asset } from "@/lib/paths";
+import { productImage } from "@/lib/paths";
 import { money } from "@/lib/format";
 import type { OrderCustomer } from "@/lib/types";
 
@@ -90,7 +90,7 @@ export default function CheckoutPage() {
                     {img && (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img
-                        src={asset(`/images/${img}`)}
+                        src={productImage(img)}
                         alt=""
                         className={clsx("h-20 w-16", isOnPhoto(p) ? "object-contain bg-[#f5f5f5] p-1" : "object-cover bg-rose-pale/40")}
                       />

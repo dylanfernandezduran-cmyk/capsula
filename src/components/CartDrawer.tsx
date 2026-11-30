@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { useStore } from "@/context/StoreProvider";
 import { getProduct, isOnPhoto } from "@/lib/products";
 import clsx from "clsx";
-import { asset } from "@/lib/paths";
+import { productImage } from "@/lib/paths";
 import { money } from "@/lib/format";
 import { IconClose, IconMinus, IconPlus } from "./icons";
 
@@ -78,7 +78,7 @@ export function CartDrawer() {
                           {img && (
                             // eslint-disable-next-line @next/next/no-img-element
                             <img
-                              src={asset(`/images/${img}`)}
+                              src={productImage(img)}
                               alt=""
                               className={clsx("h-full w-full", p && isOnPhoto(p) ? "object-contain p-1.5" : "object-cover")}
                             />

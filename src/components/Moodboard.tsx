@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import Link from "next/link";
-import { asset } from "@/lib/paths";
+import { productImage } from "@/lib/paths";
 import { LOOKS } from "@/lib/looks";
 
 export function Moodboard() {
@@ -59,7 +59,7 @@ export function Moodboard() {
             <div className="relative aspect-[3/4] overflow-hidden bg-rose-pale pointer-events-none">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={asset(`/images/${look.image}`)}
+                src={productImage(look.image)}
                 alt=""
                 className="h-full w-full object-cover"
                 draggable={false}

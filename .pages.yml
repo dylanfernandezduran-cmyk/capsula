@@ -1,0 +1,148 @@
+media:
+  input: public/images
+  output: /images
+  extensions: [webp, jpg, jpeg, png, avif]
+  rename: safe
+
+content:
+  - name: products
+    label: Productos
+    type: file
+    path: src/data/products.json
+    list: true
+    view:
+      fields: [name, brand, price]
+    fields:
+      - name: id
+        label: ID
+        type: string
+        required: true
+        pattern:
+          regex: '^[a-z0-9]+(?:-[a-z0-9]+)*$'
+          message: Solo minúsculas, números y guiones (ejemplo: alo-accolade-hoodie)
+        description: Identificador único en minúsculas. No lo cambies después de publicar el producto.
+
+      - name: name
+        label: Nombre
+        type: string
+        required: true
+
+      - name: brand
+        label: Marca
+        type: select
+        required: true
+        options:
+          values:
+            - Alo Yoga
+            - lululemon
+            - Fear of God ESSENTIALS
+            - UGG
+            - Gymshark
+            - On
+
+      - name: category
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - { value: leggings, label: Leggings }
+            - { value: pants, label: Pantalones }
+            - { value: bras, label: Bras }
+            - { value: tops, label: Tops }
+            - { value: hoodies, label: Sudaderas }
+            - { value: jackets, label: Chaquetas }
+            - { value: shorts, label: Shorts }
+            - { value: faldas, label: Faldas }
+            - { value: sets, label: Conjuntos }
+            - { value: gorras, label: Gorras }
+            - { value: accesorios, label: Accesorios }
+            - { value: boots, label: Botas }
+            - { value: slippers, label: Pantuflas }
+            - { value: sneakers, label: Tenis }
+
+      - name: categoryLabel
+        label: Etiqueta de categoría
+        type: string
+        hidden: true
+        description: Se completa sola al publicar, según la categoría.
+
+      - name: price
+        label: Precio (MXN)
+        type: number
+        required: true
+        options:
+          min: 0
+
+      - name: desc
+        label: Descripción
+        type: text
+
+      - name: activity
+        label: Actividad
+        type: select
+        description: Si lo dejas vacío, se asigna sola (Pilates, Gym, Tennis o Everyday).
+        options:
+          values:
+            - { value: pilates, label: Pilates }
+            - { value: gym, label: Gym }
+            - { value: tennis, label: Tennis }
+            - { value: everyday, label: Everyday }
+
+      - name: sizes
+        label: Tallas
+        type: string
+        list: true
+        description: Déjalo vacío para usar las tallas automáticas (ropa XS–XL, tenis On US 5–10, UGG MX 22–29, accesorios Unitalla).
+
+      - name: colors
+        label: Colores
+        type: object
+        list:
+          min: 1
+          collapsible:
+            collapsed: true
+            summary: "{n}"
+        fields:
+          - name: n
+            label: Nombre del color
+            type: string
+            required: true
+          - name: hex
+            label: Color (hex)
+            type: string
+            required: true
+            pattern:
+              regex: '^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$'
+              message: Usa un color hex como #111111
+          - name: imgs
+            label: Fotos
+            type: image
+            list:
+              min: 1
+            description: La primera foto es la principal en la tienda.
+
+      - name: official
+        label: Ficha oficial (URL)
+        type: string
+        description: Enlace a la ficha de la marca, si lo tienes.
+
+      - name: official_bottom
+        label: Ficha oficial de la pieza inferior
+        type: string
+        description: Solo para conjuntos, si hay una segunda ficha.
+
+      - name: set_pieces
+        label: Piezas del conjunto
+        type: string
+        list: true
+        description: Solo para conjuntos (ejemplo, hoodie y pant).
+
+      - name: gender
+        label: Género
+        type: select
+        default: mujer
+        hidden: true
+        options:
+          values:
+            - { value: mujer, label: Mujer }

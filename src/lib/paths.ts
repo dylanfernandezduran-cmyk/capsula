@@ -9,3 +9,10 @@ export function asset(path: string): string {
 export function href(path: string): string {
   return asset(path);
 }
+
+/** Filename or /images/filename from the CMS; always serve from /images. */
+export function productImage(file: string | undefined): string {
+  const name = (file ?? "").replace(/^\/?images\//, "").trim();
+  if (!name) return "";
+  return asset(`/images/${name}`);
+}

@@ -13,7 +13,7 @@ import {
 } from "@/lib/products";
 import { ProductCard } from "@/components/ProductCard";
 import { IconClose, IconSearch, IconSliders } from "@/components/icons";
-import { isMxFootwear, isUsFootwear, sizesFor } from "@/lib/format";
+import { isMxFootwear, isUsFootwear, sizesForProduct } from "@/lib/format";
 
 type SizeFilter = "all" | "XS-XL" | "US-5-10" | "MX-22-29" | "Unitalla";
 type PriceFilter = "all" | "800" | "1200" | "1500" | "1800" | "2000+";
@@ -36,8 +36,8 @@ function applyFilters(
     }
     if (family !== "all" && !p.colors.some((c) => colorFamily(c.n) === family)) return false;
     if (color !== "all" && !p.colors.some((c) => c.n === color)) return false;
-    if (size === "Unitalla" && sizesFor(p.category, p.brand)[0] !== "Unitalla") return false;
-    if (size === "XS-XL" && (sizesFor(p.category, p.brand)[0] === "Unitalla" || isUsFootwear(p.category, p.brand) || isMxFootwear(p.category, p.brand))) return false;
+    if (size === "Unitalla" && sizesForProduct(p)[0] !== "Unitalla") return false;
+    if (size === "XS-XL" && (sizesForProduct(p)[0] === "Unitalla" || isUsFootwear(p.category, p.brand) || isMxFootwear(p.category, p.brand))) return false;
     if (size === "US-5-10" && !isUsFootwear(p.category, p.brand)) return false;
     if (size === "MX-22-29" && !isMxFootwear(p.category, p.brand)) return false;
     if (price === "800" && p.price > 800) return false;

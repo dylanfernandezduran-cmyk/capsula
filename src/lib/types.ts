@@ -19,6 +19,10 @@ export type Product = {
   official_bottom?: string;
   set_pieces?: string[];
   colors: Colorway[];
+  /** Optional override; if omitted, activity is inferred from name/brand/category. */
+  activity?: ActivitySlug;
+  /** Optional override; if omitted, sizes follow category and brand. */
+  sizes?: string[];
 };
 
 export type CartItem = {

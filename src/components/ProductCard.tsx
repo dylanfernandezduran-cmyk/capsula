@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { Product } from "@/lib/types";
-import { asset } from "@/lib/paths";
+import { productImage } from "@/lib/paths";
 import { money } from "@/lib/format";
 import { isOnPhoto } from "@/lib/products";
 import { useStore } from "@/context/StoreProvider";
@@ -45,7 +45,7 @@ export function ProductCard({
           {primary && (
             // eslint-disable-next-line @next/next/no-img-element
             <img
-              src={asset(`/images/${primary}`)}
+              src={productImage(primary)}
               alt={`${product.name} — ${way?.n ?? ""}`}
               width={600}
               height={isOnPhoto(product) ? 600 : 800}
@@ -59,7 +59,7 @@ export function ProductCard({
           {(hover ?? primary) && (
             // eslint-disable-next-line @next/next/no-img-element
             <img
-              src={asset(`/images/${hover ?? primary}`)}
+              src={productImage(hover ?? primary)}
               alt=""
               width={600}
               height={isOnPhoto(product) ? 600 : 800}

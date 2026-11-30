@@ -4,8 +4,8 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, typ
 import clsx from "clsx";
 import { LOOKS, type Look } from "@/lib/looks";
 import { getProduct } from "@/lib/products";
-import { asset } from "@/lib/paths";
-import { money, sizesFor } from "@/lib/format";
+import { productImage } from "@/lib/paths";
+import { money, sizesForProduct } from "@/lib/format";
 import { useStore } from "@/context/StoreProvider";
 import { IconArrow, IconArrowLeft, IconClose, IconPause, IconPlay, IconPlus } from "./icons";
 import Link from "next/link";
@@ -42,7 +42,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
     setSizes((prev) => {
       const next = { ...prev };
       for (const { product } of pieces) {
-        if (!next[product.id]) next[product.id] = sizesFor(product.category, product.brand)[0];
+        if (!next[product.id]) next[product.id] = sizesForProduct(product)[0];
       }
       return next;
     });
@@ -96,7 +96,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
     addToCart({
       id: product.id,
       color,
-      size: sizes[product.id] ?? sizesFor(product.category, product.brand)[0],
+      size: sizes[product.id] ?? sizesForProduct(product)[0],
       qty: 1,
     });
   }
@@ -106,7 +106,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
       pieces.map(({ product, pin }) => ({
         id: product.id,
         color: pin.color,
-        size: sizes[product.id] ?? sizesFor(product.category, product.brand)[0],
+        size: sizes[product.id] ?? sizesForProduct(product)[0],
         qty: 1,
       })),
     );
@@ -302,7 +302,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
             {pieces.map(({ pin, product }) => {
               const way = product.colors.find((c) => c.n === pin.color) ?? product.colors[0];
               const img = way?.imgs[0];
-              const opts = sizesFor(product.category, product.brand);
+              const opts = sizesForProduct(product);
               return (
                 <li key={product.id} className="flex items-center gap-3 px-5 py-4">
                   <Link
@@ -312,7 +312,7 @@ export function Runway({ standalone = false }: { standalone?: boolean }) {
                     {img && (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img
-                        src={asset(`/images/${img}`)}
+                        src={productImage(img)}
                         alt=""
                         className="h-full w-full object-cover"
                       />
@@ -454,7 +454,7 @@ function LookSpread({ look, cover = false }: { look: Look; cover?: boolean }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={asset(`/images/${look.image}`)}
+      src={productImage(look.image)}
       alt={`Look ${look.name}`}
       className={
         cover

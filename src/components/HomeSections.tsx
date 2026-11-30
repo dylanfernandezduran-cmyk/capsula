@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { asset } from "@/lib/paths";
+import { asset, productImage } from "@/lib/paths";
 import { ACTIVITIES, productsForActivity } from "@/lib/activities";
 import { ICONOS_COLOR, iconos, isOnPhoto, laEdicion, productsByBrand, products } from "@/lib/products";
 import { ProductCard } from "./ProductCard";
@@ -104,7 +104,7 @@ export function BrandCollections() {
             {c.img && (
               // eslint-disable-next-line @next/next/no-img-element
               <img
-                src={asset(`/images/${c.img}`)}
+                src={productImage(c.img)}
                 alt=""
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-[1.03] reveal-media"
               />
@@ -168,7 +168,7 @@ export function MoreBrands() {
                 {img && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
-                    src={asset(`/images/${img}`)}
+                    src={productImage(img)}
                     alt=""
                     className={`h-full w-full transition-transform duration-1000 group-hover:scale-[1.04] ${cover && isOnPhoto(cover) ? "object-contain p-6" : "object-cover"}`}
                     loading="lazy"
@@ -204,7 +204,7 @@ export function ActivitySection() {
                 {img && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
-                    src={asset(`/images/${img}`)}
+                    src={productImage(img)}
                     alt=""
                     className="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-[1.04]"
                     loading="lazy"

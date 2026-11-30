@@ -47,6 +47,9 @@ const EVERYDAY_NAME_RE =
   /\b(accolade|scuba|dance studio|puffer|sherpa|everywhere|sock|clip|bag|beanie|cap|trouser|sweatpant|track pant|coverup|cover-up|serenity|aspen|foxy|polar|fleece)\b/i;
 
 export function activityOf(p: Product): ActivitySlug {
+  if (p.activity === "pilates" || p.activity === "gym" || p.activity === "tennis" || p.activity === "everyday") {
+    return p.activity;
+  }
   const blob = `${p.name} ${p.category} ${p.categoryLabel}`;
 
   if (p.brand === "Gymshark" || p.brand === "On" || p.category === "sneakers") return "gym";

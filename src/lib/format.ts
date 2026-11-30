@@ -22,6 +22,11 @@ export function sizesFor(category: string, brand?: string): string[] {
   return ["XS", "S", "M", "L", "XL"];
 }
 
+export function sizesForProduct(product: { category: string; brand?: string; sizes?: string[] }): string[] {
+  if (product.sizes && product.sizes.length > 0) return product.sizes;
+  return sizesFor(product.category, product.brand);
+}
+
 export function sizeHeading(category: string, brand?: string): string {
   return brand === "UGG" ? "Talla MX" : "Talla";
 }

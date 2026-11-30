@@ -3,8 +3,8 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Product } from "@/lib/types";
-import { asset } from "@/lib/paths";
-import { money, sizeHeading, sizesFor } from "@/lib/format";
+import { productImage } from "@/lib/paths";
+import { money, sizeHeading, sizesForProduct } from "@/lib/format";
 import { useStore } from "@/context/StoreProvider";
 import { ColorSwatches } from "@/components/ColorSwatches";
 import { IconExternal, IconHeart } from "@/components/icons";
@@ -17,13 +17,13 @@ import clsx from "clsx";
 export function ProductView({ product }: { product: Product }) {
   const { addToCart, toggleFav, isFav } = useStore();
   const [color, setColor] = useState(product.colors[0]?.n ?? "");
-  const [size, setSize] = useState(sizesFor(product.category, product.brand)[0]);
+  const [size, setSize] = useState(sizesForProduct(product)[0]);
   const [shot, setShot] = useState(0);
   const way = product.colors.find((c) => c.n === color) ?? product.colors[0];
   const imgs = way?.imgs ?? [];
   const current = imgs[Math.min(shot, Math.max(0, imgs.length - 1))];
   const fav = isFav(product.id);
-  const sizes = sizesFor(product.category, product.brand);
+  const sizes = sizesForProduct(product);
   const activity = activityOf(product);
   const activityMeta = ACTIVITIES.find((a) => a.slug === activity);
 
@@ -51,7 +51,7 @@ export function ProductView({ product }: { product: Product }) {
               // eslint-disable-next-line @next/next/no-img-element
               <img
                 key={current}
-                src={asset(`/images/${current}`)}
+                src={productImage(current)}
                 alt={`${product.name} — ${way?.n ?? ""}`}
                 decoding="async"
                 className={clsx(
@@ -79,7 +79,7 @@ export function ProductView({ product }: { product: Product }) {
                     )}
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={asset(`/images/${img}`)} alt="" loading="lazy" decoding="async" className={clsx("h-full w-full", isOnPhoto(product) ? "object-contain bg-[#f5f5f5] p-1" : "object-cover")} />
+                    <img src={productImage(img)} alt="" loading="lazy" decoding="async" className={clsx("h-full w-full", isOnPhoto(product) ? "object-contain bg-[#f5f5f5] p-1" : "object-cover")} />
                   </button>
                 </li>
               ))}
@@ -172,15 +172,20 @@ export function ProductView({ product }: { product: Product }) {
 
           <p className="mt-8 text-[12px] text-mute leading-relaxed">
             Fotografía y nombre oficiales de {product.brand}. Esta casa no está
-            afiliada a la marca.{" "}
-            <a
-              href={product.official}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 text-ink"
-            >
-              Ficha oficial <IconExternal size={12} />
-            </a>
+            afiliada a la marca.
+            {product.official ? (
+              <>
+                {" "}
+                <a
+                  href={product.official}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 text-ink"
+                >
+                  Ficha oficial <IconExternal size={12} />
+                </a>
+              </>
+            ) : null}
             {product.official_bottom && (
               <>
                 {" "}
