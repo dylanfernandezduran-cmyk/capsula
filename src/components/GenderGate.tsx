@@ -1,12 +1,12 @@
 "use client";
 
 /*
-  Editorial gate photos (Pexels License — free to use, attribution not required):
-  Mujer: Cottonbro Studio, “Low-angle photo of woman with dark eyeshadow”
-    https://www.pexels.com/photo/low-angle-photo-of-woman-with-dark-eyeshadow-5119214/
-  Hombre: Collis Torrington (@photosbycollis), Pexels #3170635
-    https://www.pexels.com/photo/3170635/
-    https://www.pexels.com/@photosbycollis/
+  Editorial gate photos (Pexels License — free to use, attribution not required).
+  Clothes are the hero; faces are secondary or cropped.
+  Mujer: Anna Shvets, “Three Women Standing Wearing Activewear”
+    https://www.pexels.com/photo/three-women-standing-wearing-activewear-5012352/
+  Hombre: Monstera Production, Pexels #6311155 (two men in hoodie and sweatpants)
+    https://www.pexels.com/photo/6311155/
 */
 
 import { useLayoutEffect, useRef } from "react";
@@ -22,8 +22,8 @@ const PANELS: {
   kicker: string;
   position: string;
 }[] = [
-  { gender: "mujer", label: "Mujer", kicker: "Ir a", position: "object-[center_88%] md:object-[center_78%]" },
-  { gender: "hombre", label: "Hombre", kicker: "Ir a", position: "object-[center_48%] md:object-[center_34%]" },
+  { gender: "mujer", label: "Mujer", kicker: "Ir a", position: "object-[center_70%] md:object-[center_68%]" },
+  { gender: "hombre", label: "Hombre", kicker: "Ir a", position: "object-[center_52%] md:object-[center_50%]" },
 ];
 
 export function GenderGate() {
