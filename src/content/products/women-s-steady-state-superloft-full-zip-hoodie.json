@@ -1,0 +1,124 @@
+{
+  "id": "women-s-steady-state-superloft-full-zip-hoodie",
+  "name": "Women's Steady State SuperLoft Full Zip Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Where soft meets loft. Made of cotton-blend SuperLoft™ fabric, this sweatshirt is soft on the outside with a brushed fleece interior for coziness you'll want to wear on repeat.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/womens-steady-state-superloft-full-zip-hoodie/l6x74mywrb.html",
+  "colors": [
+    {
+      "n": "Heathered Core Ultra Light Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-ultra-light-grey--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-ultra-light-grey--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-ultra-light-grey--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-ultra-light-grey--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-ultra-light-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--black--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--black--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--black--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--black--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Dreamy Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--dreamy-blue--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--dreamy-blue--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--dreamy-blue--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--dreamy-blue--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--dreamy-blue--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--mahogany-muse--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--mahogany-muse--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--mahogany-muse--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--mahogany-muse--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Dusty Diamond",
+      "hex": "#888888",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--dusty-diamond--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--dusty-diamond--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--dusty-diamond--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--dusty-diamond--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--dusty-diamond--5.webp"
+      ]
+    },
+    {
+      "n": "Hailstone Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--hailstone-grey--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--hailstone-grey--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--hailstone-grey--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--hailstone-grey--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--hailstone-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--cranberry-brown--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--cranberry-brown--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--cranberry-brown--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--cranberry-brown--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--cranberry-brown--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Core Medium Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-medium-grey--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-medium-grey--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-medium-grey--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-medium-grey--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--heathered-core-medium-grey--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--true-navy--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--true-navy--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--true-navy--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--true-navy--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Rocket Red",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "women-s-steady-state-superloft-full-zip-hoodie--rocket-red--1.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--rocket-red--2.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--rocket-red--3.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--rocket-red--4.webp",
+        "women-s-steady-state-superloft-full-zip-hoodie--rocket-red--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 302
+}

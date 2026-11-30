@@ -1,0 +1,34 @@
+{
+  "id": "renown-heavy-weight-full-zip-hoodie",
+  "name": "Renown Heavy Weight Full Zip Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "For easy everyday wear, the Renown Full Zip Hoodie is checking in. It’s made from soft and comfy, heavyweight French terry with dropped shoulders and a just-right oversized fit — ideal for seasonal layering, lounge or on-the-go. A split kangaroo front pocket keeps small essentials readily accessible. Pair with a matching Renown Heavyweight Sweatpant for head-to-toe chill vibes. Comfy, heavyweight.",
+  "official": "https://www.aloyoga.com/es-mx/products/u4011r-renown-full-zip-hoodie-black",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "renown-heavy-weight-full-zip-hoodie--athletic-heather-grey--1.webp",
+        "renown-heavy-weight-full-zip-hoodie--athletic-heather-grey--2.webp",
+        "renown-heavy-weight-full-zip-hoodie--athletic-heather-grey--3.webp",
+        "renown-heavy-weight-full-zip-hoodie--athletic-heather-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "renown-heavy-weight-full-zip-hoodie--black--1.webp",
+        "renown-heavy-weight-full-zip-hoodie--black--2.webp",
+        "renown-heavy-weight-full-zip-hoodie--black--3.webp",
+        "renown-heavy-weight-full-zip-hoodie--black--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 175
+}

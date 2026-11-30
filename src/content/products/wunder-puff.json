@@ -1,0 +1,24 @@
+{
+  "id": "wunder-puff",
+  "name": "Women's Wunder Puff 600-Down-Fill Jacket",
+  "brand": "lululemon",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 2000,
+  "desc": "Puffer de pluma 600-fill, capucha removible y cintura ajustable. Abriga hasta -20 °C.",
+  "official": "https://shop.lululemon.com/p/wunder-puff-jacket/k9h79zrcb7",
+  "colors": [
+    {
+      "n": "Mahogany Muse",
+      "hex": "#ad9379",
+      "imgs": [
+        "wunder-puff--c0--1.webp",
+        "wunder-puff--c0--2.webp",
+        "wunder-puff--c0--3.webp",
+        "wunder-puff--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 119
+}

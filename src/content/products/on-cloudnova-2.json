@@ -1,0 +1,21 @@
+{
+  "id": "on-cloudnova-2",
+  "name": "Cloudnova 2",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "A cushioned, everyday hero. This shoe fuses everything we know about running tech into a street-ready, all-day sneaker.",
+  "official": "https://www.on.com/en-us/products/cloudnova-2-3we3022/womens/ivory-maroon-shoes-3WE30224758",
+  "colors": [
+    {
+      "n": "Ivory | Maroon",
+      "hex": "#6B2B3A",
+      "imgs": [
+        "on-cloudnova-2--ivory-maroon--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 423
+}

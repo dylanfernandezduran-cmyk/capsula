@@ -1,0 +1,126 @@
+{
+  "id": "accolade-1-4-zip-pullover",
+  "name": "Accolade 1/4 Zip Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Everyone needs more Accolade. Meet the Accolade 1/4 Zip Pullover—your favorite fabric in a cool new silhouette. With its 1/4 zip feature and its stand-up collar, this pullover is sure to be a new favorite. Be sure to.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3040rg-accolade-1-4-zip-pullover-black",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#828587",
+      "imgs": [
+        "accolade-1-4-zip-pullover--athletic-heather-grey--1.webp",
+        "accolade-1-4-zip-pullover--athletic-heather-grey--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#775a3d",
+      "imgs": [
+        "accolade-1-4-zip-pullover--navy--1.webp",
+        "accolade-1-4-zip-pullover--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#423731",
+      "imgs": [
+        "accolade-1-4-zip-pullover--black--1.webp",
+        "accolade-1-4-zip-pullover--black--2.webp",
+        "accolade-1-4-zip-pullover--black--3.webp",
+        "accolade-1-4-zip-pullover--black--4.webp",
+        "accolade-1-4-zip-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "California Blue",
+      "hex": "#6a8694",
+      "imgs": [
+        "accolade-1-4-zip-pullover--california-blue--1.webp",
+        "accolade-1-4-zip-pullover--california-blue--2.webp"
+      ]
+    },
+    {
+      "n": "White Heather",
+      "hex": "#E8E8E8",
+      "imgs": [
+        "accolade-1-4-zip-pullover--white-heather--1.webp",
+        "accolade-1-4-zip-pullover--white-heather--2.webp",
+        "accolade-1-4-zip-pullover--white-heather--3.webp",
+        "accolade-1-4-zip-pullover--white-heather--4.webp",
+        "accolade-1-4-zip-pullover--white-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "accolade-1-4-zip-pullover--espresso--1.webp",
+        "accolade-1-4-zip-pullover--espresso--2.webp",
+        "accolade-1-4-zip-pullover--espresso--3.webp",
+        "accolade-1-4-zip-pullover--espresso--4.webp",
+        "accolade-1-4-zip-pullover--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "accolade-1-4-zip-pullover--rich-bordeaux--1.webp",
+        "accolade-1-4-zip-pullover--rich-bordeaux--2.webp",
+        "accolade-1-4-zip-pullover--rich-bordeaux--3.webp",
+        "accolade-1-4-zip-pullover--rich-bordeaux--4.webp",
+        "accolade-1-4-zip-pullover--rich-bordeaux--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "accolade-1-4-zip-pullover--ivory--1.webp",
+        "accolade-1-4-zip-pullover--ivory--2.webp",
+        "accolade-1-4-zip-pullover--ivory--3.webp",
+        "accolade-1-4-zip-pullover--ivory--4.webp",
+        "accolade-1-4-zip-pullover--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "accolade-1-4-zip-pullover--midnight-green--1.webp",
+        "accolade-1-4-zip-pullover--midnight-green--2.webp",
+        "accolade-1-4-zip-pullover--midnight-green--3.webp",
+        "accolade-1-4-zip-pullover--midnight-green--4.webp",
+        "accolade-1-4-zip-pullover--midnight-green--5.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#4A4744",
+      "imgs": [
+        "accolade-1-4-zip-pullover--deep-gravel--1.webp",
+        "accolade-1-4-zip-pullover--deep-gravel--2.webp",
+        "accolade-1-4-zip-pullover--deep-gravel--3.webp",
+        "accolade-1-4-zip-pullover--deep-gravel--4.webp",
+        "accolade-1-4-zip-pullover--deep-gravel--5.webp"
+      ]
+    },
+    {
+      "n": "Moonshadow Blue",
+      "hex": "#4A5F73",
+      "imgs": [
+        "accolade-1-4-zip-pullover--moonshadow-blue--1.webp",
+        "accolade-1-4-zip-pullover--moonshadow-blue--2.webp",
+        "accolade-1-4-zip-pullover--moonshadow-blue--3.webp",
+        "accolade-1-4-zip-pullover--moonshadow-blue--4.webp",
+        "accolade-1-4-zip-pullover--moonshadow-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 43
+}

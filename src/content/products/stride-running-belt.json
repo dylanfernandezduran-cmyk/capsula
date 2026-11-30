@@ -1,0 +1,22 @@
+{
+  "id": "stride-running-belt",
+  "name": "Stride Running Belt",
+  "brand": "Alo Yoga",
+  "category": "accesorios",
+  "categoryLabel": "Accesorios",
+  "price": 800,
+  "desc": "Go the distance with the Stride Running Belt. Made from water-resistant, rip stop fabric, this sleek and lightweight running belt features a 32” adjustable belt buckle closure and provides easy access to small.",
+  "official": "https://www.aloyoga.com/products/a0305u-stride-running-belt-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#b7b7b7",
+      "imgs": [
+        "stride-running-belt--black--1.webp",
+        "stride-running-belt--black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 79
+}

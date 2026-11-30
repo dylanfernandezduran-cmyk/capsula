@@ -1,0 +1,25 @@
+{
+  "id": "it-s-rulu-cropped-half-zip-reflective-effect",
+  "name": "It's Rulu Cropped Half Zip *Reflective Effect",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Run the night. This version of our soft and warm performance top features a unique all-over reflective design effect that comes to life under bright lights.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/its-rulu-cropped-half-zip-reflective-effect/pzpng1pndp.html",
+  "colors": [
+    {
+      "n": "Million Dot Reflective Heathered Black Silver Reflective",
+      "hex": "#161616",
+      "imgs": [
+        "it-s-rulu-cropped-half-zip-reflective-effect--million-dot-reflective-heathered-black-silver-reflective--1.webp",
+        "it-s-rulu-cropped-half-zip-reflective-effect--million-dot-reflective-heathered-black-silver-reflective--2.webp",
+        "it-s-rulu-cropped-half-zip-reflective-effect--million-dot-reflective-heathered-black-silver-reflective--3.webp",
+        "it-s-rulu-cropped-half-zip-reflective-effect--million-dot-reflective-heathered-black-silver-reflective--4.webp",
+        "it-s-rulu-cropped-half-zip-reflective-effect--million-dot-reflective-heathered-black-silver-reflective--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 286
+}

@@ -1,0 +1,57 @@
+{
+  "id": "pointelle-sweater-be-mine-cardigan",
+  "name": "Pointelle Sweater Be Mine Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The perfect cardigan doesn’t exi—Meet the Pointelle Sweater Be Mine Cardigan. With its intentional sheerness and chic pointelle yarn details, this is the silhouette you’ve been waiting for. Wear it over the matching bra and leggings for an elevated look, or on its own whenever you need that ultra-sweet touch.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3914r-pointelle-sweater-be-mine-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "pointelle-sweater-be-mine-cardigan--black--1.webp",
+        "pointelle-sweater-be-mine-cardigan--black--2.webp",
+        "pointelle-sweater-be-mine-cardigan--black--3.webp",
+        "pointelle-sweater-be-mine-cardigan--black--4.webp"
+      ]
+    },
+    {
+      "n": "Light Grey Heather",
+      "hex": "#888888",
+      "imgs": [
+        "pointelle-sweater-be-mine-cardigan--light-grey-heather--1.webp",
+        "pointelle-sweater-be-mine-cardigan--light-grey-heather--2.webp",
+        "pointelle-sweater-be-mine-cardigan--light-grey-heather--3.webp",
+        "pointelle-sweater-be-mine-cardigan--light-grey-heather--4.webp",
+        "pointelle-sweater-be-mine-cardigan--light-grey-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#E8A0B0",
+      "imgs": [
+        "pointelle-sweater-be-mine-cardigan--candy-heart-pink--1.webp",
+        "pointelle-sweater-be-mine-cardigan--candy-heart-pink--2.webp",
+        "pointelle-sweater-be-mine-cardigan--candy-heart-pink--3.webp",
+        "pointelle-sweater-be-mine-cardigan--candy-heart-pink--4.webp",
+        "pointelle-sweater-be-mine-cardigan--candy-heart-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Semi Sheer White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "pointelle-sweater-be-mine-cardigan--semi-sheer-white--1.webp",
+        "pointelle-sweater-be-mine-cardigan--semi-sheer-white--2.webp",
+        "pointelle-sweater-be-mine-cardigan--semi-sheer-white--3.webp",
+        "pointelle-sweater-be-mine-cardigan--semi-sheer-white--4.webp",
+        "pointelle-sweater-be-mine-cardigan--semi-sheer-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 172
+}

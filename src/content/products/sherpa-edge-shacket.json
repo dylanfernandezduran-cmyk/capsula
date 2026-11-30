@@ -1,0 +1,50 @@
+{
+  "id": "sherpa-edge-shacket",
+  "name": "Sherpa Edge Shacket",
+  "brand": "Alo Yoga",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 2000,
+  "desc": "As on-trend as it is totally practical, this shacket will be your go-to layer as temperatures drop. It has an easy fit that’s generous without being tooooo big, front snaps, a classic collar and cuffs and a.",
+  "official": "https://www.aloyoga.com/products/u4029r-sherpa-edge-shacket-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#2d3436",
+      "imgs": [
+        "sherpa-edge-shacket--black--1.webp",
+        "sherpa-edge-shacket--black--2.webp",
+        "sherpa-edge-shacket--black--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#333b4c",
+      "imgs": [
+        "sherpa-edge-shacket--navy--1.webp",
+        "sherpa-edge-shacket--navy--2.webp",
+        "sherpa-edge-shacket--navy--3.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#a8957e",
+      "imgs": [
+        "sherpa-edge-shacket--espresso--1.webp",
+        "sherpa-edge-shacket--espresso--2.webp",
+        "sherpa-edge-shacket--espresso--3.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#664833",
+      "imgs": [
+        "sherpa-edge-shacket--ivory--1.webp",
+        "sherpa-edge-shacket--ivory--2.webp",
+        "sherpa-edge-shacket--ivory--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 53
+}

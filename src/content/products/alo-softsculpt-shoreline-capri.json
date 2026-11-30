@@ -1,0 +1,24 @@
+{
+  "id": "alo-softsculpt-shoreline-capri",
+  "name": "ALO Softsculpt Shoreline Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Soft, sculpting, and oh-so sleek. The ALO Softsculpt Shoreline Capri is the perfect throwback style. It’s crafted from our signature medium-compression fabric that sculpts and smooths while allowing you the freedom to move. The naturally breathable material has a subtle sheen that keeps your look polished and an ultra-soft feel that’s comfortable enough for studio sessions and recovery moments..",
+  "official": "https://www.aloyoga.com/es-mx/products/w54358r-alo-softsculpt-shoreline-capri-paradise-pink",
+  "colors": [
+    {
+      "n": "Paradise Pink",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-shoreline-capri--paradise-pink--2.webp",
+        "alo-softsculpt-shoreline-capri--paradise-pink--3.webp",
+        "alo-softsculpt-shoreline-capri--paradise-pink--4.webp",
+        "alo-softsculpt-shoreline-capri--paradise-pink--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 219
+}

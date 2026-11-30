@@ -1,0 +1,84 @@
+{
+  "id": "seamless-high-waist-two-tone-rib-legging",
+  "name": "Seamless High-Waist Two Tone Rib Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "A sleek essential with subtle statement detail. The Seamless High-Waist Two Tone Rib Legging is designed in a performance fabric with a subtle two-tone effect that’s oh-so flattering. A high-rise waistband smooths and supports, while the seamless finish ensures second-skin comfort for practice, plans, and everywhere in between. Pair it with the matching bra and jacket for a full, sleek look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54268r-seamless-high-waist-two-tone-rib-legging-black",
+  "colors": [
+    {
+      "n": "Light Misty Grey Heather",
+      "hex": "#C5C8CA",
+      "imgs": [
+        "seamless-high-waist-two-tone-rib-legging--light-misty-grey-heather--1.webp",
+        "seamless-high-waist-two-tone-rib-legging--light-misty-grey-heather--2.webp",
+        "seamless-high-waist-two-tone-rib-legging--light-misty-grey-heather--3.webp",
+        "seamless-high-waist-two-tone-rib-legging--light-misty-grey-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost Heather",
+      "hex": "#D0D5DB",
+      "imgs": [
+        "seamless-high-waist-two-tone-rib-legging--winter-frost-heather--1.webp",
+        "seamless-high-waist-two-tone-rib-legging--winter-frost-heather--2.webp",
+        "seamless-high-waist-two-tone-rib-legging--winter-frost-heather--4.webp",
+        "seamless-high-waist-two-tone-rib-legging--winter-frost-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "seamless-high-waist-two-tone-rib-legging--black--2.webp",
+        "seamless-high-waist-two-tone-rib-legging--black--3.webp",
+        "seamless-high-waist-two-tone-rib-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Dark Misty Grey Heather",
+      "hex": "#7A7D80",
+      "imgs": [
+        "seamless-high-waist-two-tone-rib-legging--dark-misty-grey-heather--1.webp",
+        "seamless-high-waist-two-tone-rib-legging--dark-misty-grey-heather--2.webp",
+        "seamless-high-waist-two-tone-rib-legging--dark-misty-grey-heather--3.webp",
+        "seamless-high-waist-two-tone-rib-legging--dark-misty-grey-heather--4.webp"
+      ]
+    },
+    {
+      "n": "Gravel Heather",
+      "hex": "#8A8680",
+      "imgs": [
+        "seamless-high-waist-two-tone-rib-legging--gravel-heather--1.webp",
+        "seamless-high-waist-two-tone-rib-legging--gravel-heather--2.webp",
+        "seamless-high-waist-two-tone-rib-legging--gravel-heather--3.webp",
+        "seamless-high-waist-two-tone-rib-legging--gravel-heather--4.webp",
+        "seamless-high-waist-two-tone-rib-legging--gravel-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass Heather",
+      "hex": "#A3A67A",
+      "imgs": [
+        "seamless-high-waist-two-tone-rib-legging--dune-grass-heather--1.webp",
+        "seamless-high-waist-two-tone-rib-legging--dune-grass-heather--2.webp",
+        "seamless-high-waist-two-tone-rib-legging--dune-grass-heather--3.webp",
+        "seamless-high-waist-two-tone-rib-legging--dune-grass-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Java Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "seamless-high-waist-two-tone-rib-legging--java-brown--1.webp",
+        "seamless-high-waist-two-tone-rib-legging--java-brown--2.webp",
+        "seamless-high-waist-two-tone-rib-legging--java-brown--3.webp",
+        "seamless-high-waist-two-tone-rib-legging--java-brown--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 275
+}

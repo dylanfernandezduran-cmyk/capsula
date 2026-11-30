@@ -1,0 +1,41 @@
+{
+  "id": "polar-fleece-retreat-full-zip-jacket",
+  "name": "Polar Fleece Retreat Full Zip Jacket",
+  "brand": "Alo Yoga",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 1299,
+  "desc": "The Polar Fleece Retreat Jacket brings plush texture to an effortless everyday silhouette. Made from ultra-soft fleece, it has an easy, relaxed fit that layers comfortably with any outfit. The high collar adds a.",
+  "official": "https://www.aloyoga.com/products/w4955r-polar-fleece-retreat-full-zip-jacket-gravel-heather",
+  "colors": [
+    {
+      "n": "Gravel Heather",
+      "hex": "#373b39",
+      "imgs": [
+        "polar-fleece-retreat-full-zip-jacket--gravel-heather--1.webp",
+        "polar-fleece-retreat-full-zip-jacket--gravel-heather--2.webp",
+        "polar-fleece-retreat-full-zip-jacket--gravel-heather--3.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#563f37",
+      "imgs": [
+        "polar-fleece-retreat-full-zip-jacket--black--1.webp",
+        "polar-fleece-retreat-full-zip-jacket--black--2.webp",
+        "polar-fleece-retreat-full-zip-jacket--black--3.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#d6d5d4",
+      "imgs": [
+        "polar-fleece-retreat-full-zip-jacket--ivory--1.webp",
+        "polar-fleece-retreat-full-zip-jacket--ivory--2.webp",
+        "polar-fleece-retreat-full-zip-jacket--ivory--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 73
+}

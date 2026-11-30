@@ -1,0 +1,21 @@
+{
+  "id": "on-cloudswift-4",
+  "name": "Cloudswift 4",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "An everyday running shoe, featuring a CloudTec® cushioning system engineered for a responsive ride. A dual-density midsole delivers soft landings and energized take-offs – ideal for city streets.",
+  "official": "https://www.on.com/en-us/products/cloudswift-4-3wf1011/womens/pearl-ore-shoes-3WF10115144",
+  "colors": [
+    {
+      "n": "Pearl | Ore",
+      "hex": "#8A8680",
+      "imgs": [
+        "on-cloudswift-4--pearl-ore--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 426
+}

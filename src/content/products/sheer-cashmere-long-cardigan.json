@@ -1,0 +1,78 @@
+{
+  "id": "sheer-cashmere-long-cardigan",
+  "name": "Sheer Cashmere Long Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Made of a lightweight, slightly sheer cashmere, the Sheer Cashmere Long Cardigan is the effortless piece every wardrobe needs. Elevate your barre to brunch outfit by throwing it on over your favorite activewear set. Or pack it in your suitcase so you can slip it on as a coverup when the sun starts to drop, and then stroll right on over to a poolside dinner. With this luxe style, your outfit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3945r-sheer-cashmere-long-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "sheer-cashmere-long-cardigan--black--1.webp",
+        "sheer-cashmere-long-cardigan--black--2.webp",
+        "sheer-cashmere-long-cardigan--black--3.webp",
+        "sheer-cashmere-long-cardigan--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "sheer-cashmere-long-cardigan--ivory--1.webp",
+        "sheer-cashmere-long-cardigan--ivory--2.webp",
+        "sheer-cashmere-long-cardigan--ivory--3.webp",
+        "sheer-cashmere-long-cardigan--ivory--4.webp",
+        "sheer-cashmere-long-cardigan--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "sheer-cashmere-long-cardigan--athletic-heather-grey--1.webp",
+        "sheer-cashmere-long-cardigan--athletic-heather-grey--2.webp",
+        "sheer-cashmere-long-cardigan--athletic-heather-grey--3.webp",
+        "sheer-cashmere-long-cardigan--athletic-heather-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Taupe",
+      "hex": "#888888",
+      "imgs": [
+        "sheer-cashmere-long-cardigan--taupe--1.webp",
+        "sheer-cashmere-long-cardigan--taupe--2.webp",
+        "sheer-cashmere-long-cardigan--taupe--3.webp",
+        "sheer-cashmere-long-cardigan--taupe--4.webp",
+        "sheer-cashmere-long-cardigan--taupe--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "sheer-cashmere-long-cardigan--navy--1.webp",
+        "sheer-cashmere-long-cardigan--navy--2.webp",
+        "sheer-cashmere-long-cardigan--navy--3.webp",
+        "sheer-cashmere-long-cardigan--navy--4.webp",
+        "sheer-cashmere-long-cardigan--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Sun Kissed Brown",
+      "hex": "#888888",
+      "imgs": [
+        "sheer-cashmere-long-cardigan--sun-kissed-brown--1.webp",
+        "sheer-cashmere-long-cardigan--sun-kissed-brown--2.webp",
+        "sheer-cashmere-long-cardigan--sun-kissed-brown--3.webp",
+        "sheer-cashmere-long-cardigan--sun-kissed-brown--4.webp",
+        "sheer-cashmere-long-cardigan--sun-kissed-brown--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 181
+}

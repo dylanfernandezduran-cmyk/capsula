@@ -1,0 +1,25 @@
+{
+  "id": "airbrush-mid-rise-legging",
+  "name": "Airbrush Mid-Rise Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Your favorite legging is now in a new rise. The Airbrush Mid-Rise Legging is made from our signature medium compression performance fabric with a matte finish. This style features a mid-rise waistband for a nostalgic look that sits perfectly on the hips. Pair it with your favorite top or sports bra for an easy, elevated look that seamlessly goes from studio to street, no outfit change required.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54448r-airbrush-mid-rise-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-mid-rise-legging--black--1.webp",
+        "airbrush-mid-rise-legging--black--2.webp",
+        "airbrush-mid-rise-legging--black--3.webp",
+        "airbrush-mid-rise-legging--black--4.webp",
+        "airbrush-mid-rise-legging--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 229
+}

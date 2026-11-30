@@ -1,0 +1,35 @@
+{
+  "id": "airlift-high-waist-sleek-capri",
+  "name": "Airlift High-Waist Sleek Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Channel your inner model off-duty with the Airlift Sleek Capri. It’s made from our signature high-compression performance fabric and features a bonded waistband for an ultra-snug fit. The best part? It’s designed without a front seam for a smooth silhouette. The fabric has a sleek feel with a subtle sheen, making it the perfect style to wear if your goal is to be a studio standout. Pair it with.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54396r-airlift-high-waist-sleek-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-sleek-capri--black--1.webp",
+        "airlift-high-waist-sleek-capri--black--2.webp",
+        "airlift-high-waist-sleek-capri--black--3.webp",
+        "airlift-high-waist-sleek-capri--black--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "airlift-high-waist-sleek-capri--navy--1.webp",
+        "airlift-high-waist-sleek-capri--navy--2.webp",
+        "airlift-high-waist-sleek-capri--navy--3.webp",
+        "airlift-high-waist-sleek-capri--navy--4.webp",
+        "airlift-high-waist-sleek-capri--navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 248
+}

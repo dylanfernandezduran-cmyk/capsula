@@ -1,0 +1,102 @@
+{
+  "id": "align-palazzo-pant-regular",
+  "name": "lululemon Align™ Palazzo Pant *Regular",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Goes with the flow. This palazzo version of our buttery-soft lululemon Align™ pants features front pleats and flowy wide legs.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-palazzo-pant-regular/prod11871062.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-palazzo-pant-regular--black--1.webp",
+        "align-palazzo-pant-regular--black--2.webp",
+        "align-palazzo-pant-regular--black--3.webp",
+        "align-palazzo-pant-regular--black--4.webp",
+        "align-palazzo-pant-regular--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "align-palazzo-pant-regular--true-navy--1.webp",
+        "align-palazzo-pant-regular--true-navy--2.webp",
+        "align-palazzo-pant-regular--true-navy--3.webp",
+        "align-palazzo-pant-regular--true-navy--4.webp",
+        "align-palazzo-pant-regular--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Graphite Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "align-palazzo-pant-regular--graphite-grey--1.webp",
+        "align-palazzo-pant-regular--graphite-grey--2.webp",
+        "align-palazzo-pant-regular--graphite-grey--3.webp",
+        "align-palazzo-pant-regular--graphite-grey--4.webp",
+        "align-palazzo-pant-regular--graphite-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Black Plum",
+      "hex": "#161616",
+      "imgs": [
+        "align-palazzo-pant-regular--black-plum--1.webp",
+        "align-palazzo-pant-regular--black-plum--2.webp",
+        "align-palazzo-pant-regular--black-plum--3.webp",
+        "align-palazzo-pant-regular--black-plum--4.webp",
+        "align-palazzo-pant-regular--black-plum--5.webp"
+      ]
+    },
+    {
+      "n": "Rainforest Green",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "align-palazzo-pant-regular--rainforest-green--1.webp",
+        "align-palazzo-pant-regular--rainforest-green--2.webp",
+        "align-palazzo-pant-regular--rainforest-green--3.webp",
+        "align-palazzo-pant-regular--rainforest-green--4.webp",
+        "align-palazzo-pant-regular--rainforest-green--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "align-palazzo-pant-regular--mahogany-muse--1.webp",
+        "align-palazzo-pant-regular--mahogany-muse--2.webp",
+        "align-palazzo-pant-regular--mahogany-muse--3.webp",
+        "align-palazzo-pant-regular--mahogany-muse--4.webp",
+        "align-palazzo-pant-regular--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "align-palazzo-pant-regular--cranberry-brown--1.webp",
+        "align-palazzo-pant-regular--cranberry-brown--2.webp",
+        "align-palazzo-pant-regular--cranberry-brown--3.webp",
+        "align-palazzo-pant-regular--cranberry-brown--4.webp",
+        "align-palazzo-pant-regular--cranberry-brown--5.webp"
+      ]
+    },
+    {
+      "n": "Bleu Nuit",
+      "hex": "#888888",
+      "imgs": [
+        "align-palazzo-pant-regular--bleu-nuit--1.webp",
+        "align-palazzo-pant-regular--bleu-nuit--2.webp",
+        "align-palazzo-pant-regular--bleu-nuit--3.webp",
+        "align-palazzo-pant-regular--bleu-nuit--4.webp",
+        "align-palazzo-pant-regular--bleu-nuit--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 356
+}

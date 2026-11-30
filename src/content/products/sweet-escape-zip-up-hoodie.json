@@ -1,0 +1,57 @@
+{
+  "id": "sweet-escape-zip-up-hoodie",
+  "name": "Sweet Escape Zip Up Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "A cozy classic with a shrunken silhouette, the Sweet Escape has a hood, a front zipper, ribbing at the cuffs and a waist-grazing hem. The pocketless design creates a streamlined fit, and the seamed details along the back and arms elevate the look for outside-the-house adventures. Plus, it’s all made from our soft, smooth, incredibly comfy Accolade fabric.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3859r-sweet-escape-zip-up-hoodie-black",
+  "colors": [
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "sweet-escape-zip-up-hoodie--ivory--1.webp",
+        "sweet-escape-zip-up-hoodie--ivory--2.webp",
+        "sweet-escape-zip-up-hoodie--ivory--3.webp",
+        "sweet-escape-zip-up-hoodie--ivory--4.webp",
+        "sweet-escape-zip-up-hoodie--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "sweet-escape-zip-up-hoodie--black--1.webp",
+        "sweet-escape-zip-up-hoodie--black--2.webp",
+        "sweet-escape-zip-up-hoodie--black--3.webp",
+        "sweet-escape-zip-up-hoodie--black--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "sweet-escape-zip-up-hoodie--athletic-heather-grey--1.webp",
+        "sweet-escape-zip-up-hoodie--athletic-heather-grey--2.webp",
+        "sweet-escape-zip-up-hoodie--athletic-heather-grey--3.webp",
+        "sweet-escape-zip-up-hoodie--athletic-heather-grey--4.webp",
+        "sweet-escape-zip-up-hoodie--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "sweet-escape-zip-up-hoodie--vintage-pink--1.webp",
+        "sweet-escape-zip-up-hoodie--vintage-pink--2.webp",
+        "sweet-escape-zip-up-hoodie--vintage-pink--3.webp",
+        "sweet-escape-zip-up-hoodie--vintage-pink--4.webp",
+        "sweet-escape-zip-up-hoodie--vintage-pink--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 190
+}

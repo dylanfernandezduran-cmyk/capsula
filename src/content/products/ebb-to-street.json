@@ -1,0 +1,24 @@
+{
+  "id": "ebb-to-street",
+  "name": "Ebb to Street Tank Top Light Support, B/C Cup",
+  "brand": "lululemon",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "Tank de yoga seamless, con bra integrado y espalda racer, largo a la cadera.",
+  "official": "https://shop.lululemon.com/p/ebb-to-street-tank/xt1j1emggx",
+  "colors": [
+    {
+      "n": "Pink Pearl",
+      "hex": "#c9b6ac",
+      "imgs": [
+        "ebb-to-street--c0--1.webp",
+        "ebb-to-street--c0--2.webp",
+        "ebb-to-street--c0--3.webp",
+        "ebb-to-street--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 120
+}

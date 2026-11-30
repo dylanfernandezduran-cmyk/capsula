@@ -1,0 +1,21 @@
+{
+  "id": "on-cloud-6-versa",
+  "name": "Cloud 6 Versa",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "The versatile all-day staple with a snug, sock-like fit. To chase your goals in total comfort.",
+  "official": "https://www.on.com/en-us/products/cloud-6-versa-w-3wf1003/womens/ivory-camellia-shoes-3WF10035084",
+  "colors": [
+    {
+      "n": "Ivory | Camellia",
+      "hex": "#E8C4C8",
+      "imgs": [
+        "on-cloud-6-versa--ivory-camellia--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 430
+}

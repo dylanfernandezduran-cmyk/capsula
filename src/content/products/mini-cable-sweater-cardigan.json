@@ -1,0 +1,78 @@
+{
+  "id": "mini-cable-sweater-cardigan",
+  "name": "Mini Cable Sweater Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Sweeten any look with the Mini Cable Sweater Cardigan. This chic style is made from a soft and stretchy fabric with a chunky cable knit texture. It has an easy, waist-grazing fit that sits perfectly with trousers, leggings, or the matching short. Whether you're lounging out or spending the day out and about, this is the piece your wardrobe needs. Pair it with the rest of the Mini Cable Sweater.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31091r-mini-cable-sweater-cardigan-black",
+  "colors": [
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "mini-cable-sweater-cardigan--navy--1.webp",
+        "mini-cable-sweater-cardigan--navy--2.webp",
+        "mini-cable-sweater-cardigan--navy--3.webp",
+        "mini-cable-sweater-cardigan--navy--4.webp",
+        "mini-cable-sweater-cardigan--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "mini-cable-sweater-cardigan--ivory--1.webp",
+        "mini-cable-sweater-cardigan--ivory--2.webp",
+        "mini-cable-sweater-cardigan--ivory--3.webp",
+        "mini-cable-sweater-cardigan--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Warm Butter",
+      "hex": "#888888",
+      "imgs": [
+        "mini-cable-sweater-cardigan--warm-butter--1.webp",
+        "mini-cable-sweater-cardigan--warm-butter--2.webp",
+        "mini-cable-sweater-cardigan--warm-butter--3.webp",
+        "mini-cable-sweater-cardigan--warm-butter--4.webp",
+        "mini-cable-sweater-cardigan--warm-butter--5.webp"
+      ]
+    },
+    {
+      "n": "California Blue",
+      "hex": "#6FA0C8",
+      "imgs": [
+        "mini-cable-sweater-cardigan--california-blue--1.webp",
+        "mini-cable-sweater-cardigan--california-blue--2.webp",
+        "mini-cable-sweater-cardigan--california-blue--3.webp",
+        "mini-cable-sweater-cardigan--california-blue--4.webp",
+        "mini-cable-sweater-cardigan--california-blue--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "mini-cable-sweater-cardigan--black--1.webp",
+        "mini-cable-sweater-cardigan--black--2.webp",
+        "mini-cable-sweater-cardigan--black--3.webp",
+        "mini-cable-sweater-cardigan--black--4.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "mini-cable-sweater-cardigan--midnight-green--1.webp",
+        "mini-cable-sweater-cardigan--midnight-green--2.webp",
+        "mini-cable-sweater-cardigan--midnight-green--3.webp",
+        "mini-cable-sweater-cardigan--midnight-green--4.webp",
+        "mini-cable-sweater-cardigan--midnight-green--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 168
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cashmere-wool-cropped-rugby-polo",
+  "name": "Cashmere Wool Cropped Rugby Polo",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Cashmere Wool Rugby Polo is a cold weather essential every wardrobe needs. This style is made of an ultra-luxe wool cashmere blend that has a soft-to-the-touch feel. It has an easy fit with a waist-grazing silhouette, a subtle V-neck design, and fun collar. It's the perfect piece to layer or wear on its own with your favorite trousers.",
+  "official": "https://www.aloyoga.com/es-mx/products/w4888r-cashmere-wool-cropped-rugby-polo-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-wool-cropped-rugby-polo--black--1.webp",
+        "cashmere-wool-cropped-rugby-polo--black--2.webp",
+        "cashmere-wool-cropped-rugby-polo--black--3.webp",
+        "cashmere-wool-cropped-rugby-polo--black--4.webp"
+      ]
+    },
+    {
+      "n": "Moonshadow Blue",
+      "hex": "#4A5F73",
+      "imgs": [
+        "cashmere-wool-cropped-rugby-polo--moonshadow-blue--1.webp",
+        "cashmere-wool-cropped-rugby-polo--moonshadow-blue--2.webp",
+        "cashmere-wool-cropped-rugby-polo--moonshadow-blue--3.webp",
+        "cashmere-wool-cropped-rugby-polo--moonshadow-blue--4.webp",
+        "cashmere-wool-cropped-rugby-polo--moonshadow-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 144
+}

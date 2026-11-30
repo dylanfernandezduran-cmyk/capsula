@@ -1,0 +1,47 @@
+{
+  "id": "scuba-cropped-funnel-neck-half-zip-waffle",
+  "name": "Scuba Cropped Funnel-Neck Half Zip *Waffle",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Our signature funnel-neck sweatshirt with a textured twist. A rich, waffle-knit fabric adds depth and softness to your downtime.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/scuba-cropped-funnel-neck-half-zip-waffle/prod20005887.html",
+  "colors": [
+    {
+      "n": "Heathered Warm Ash Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-warm-ash-grey--1.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-warm-ash-grey--2.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-warm-ash-grey--3.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-warm-ash-grey--4.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-warm-ash-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Faint Lavender",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-faint-lavender--1.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-faint-lavender--2.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-faint-lavender--3.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-faint-lavender--4.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-faint-lavender--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Light Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-light-ivory--1.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-light-ivory--2.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-light-ivory--3.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-light-ivory--4.webp",
+        "scuba-cropped-funnel-neck-half-zip-waffle--heathered-light-ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 289
+}

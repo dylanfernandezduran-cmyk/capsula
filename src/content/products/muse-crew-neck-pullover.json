@@ -1,0 +1,69 @@
+{
+  "id": "muse-crew-neck-pullover",
+  "name": "Muse Crew Neck Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "A modern take on the classic crew, the Muse Crewneck Pullover is designed with a relaxed drape, ribbed finishing, and a cropped hemline that looks good with everything. Cut in an ultra-soft knit, this style was made for layering over sets or pairing with the matching Muse Wide Leg Pant.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3950r-muse-crew-neck-pullover-black",
+  "colors": [
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "muse-crew-neck-pullover--navy--1.webp",
+        "muse-crew-neck-pullover--navy--2.webp",
+        "muse-crew-neck-pullover--navy--3.webp",
+        "muse-crew-neck-pullover--navy--4.webp",
+        "muse-crew-neck-pullover--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "muse-crew-neck-pullover--black--1.webp",
+        "muse-crew-neck-pullover--black--2.webp",
+        "muse-crew-neck-pullover--black--3.webp",
+        "muse-crew-neck-pullover--black--4.webp",
+        "muse-crew-neck-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "Gravel Heather",
+      "hex": "#8A8680",
+      "imgs": [
+        "muse-crew-neck-pullover--gravel-heather--1.webp",
+        "muse-crew-neck-pullover--gravel-heather--2.webp",
+        "muse-crew-neck-pullover--gravel-heather--3.webp",
+        "muse-crew-neck-pullover--gravel-heather--4.webp",
+        "muse-crew-neck-pullover--gravel-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "muse-crew-neck-pullover--ivory--1.webp",
+        "muse-crew-neck-pullover--ivory--2.webp",
+        "muse-crew-neck-pullover--ivory--3.webp",
+        "muse-crew-neck-pullover--ivory--4.webp",
+        "muse-crew-neck-pullover--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#4A4744",
+      "imgs": [
+        "muse-crew-neck-pullover--deep-gravel--1.webp",
+        "muse-crew-neck-pullover--deep-gravel--2.webp",
+        "muse-crew-neck-pullover--deep-gravel--3.webp",
+        "muse-crew-neck-pullover--deep-gravel--4.webp",
+        "muse-crew-neck-pullover--deep-gravel--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 169
+}

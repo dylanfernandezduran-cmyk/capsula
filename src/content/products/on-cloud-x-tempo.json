@@ -1,0 +1,21 @@
+{
+  "id": "on-cloud-x-tempo",
+  "name": "Cloud X Tempo",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "A hybrid shoe for training and mixed workouts. Delivering the smooth ride of a runner with a secure fit in the upper to keep intensity high.",
+  "official": "https://www.on.com/en-us/products/cloud-x-tempo-w-3wg3009/womens/ivory-ice-shoes-3WG30090969",
+  "colors": [
+    {
+      "n": "Ivory | Ice",
+      "hex": "#E8E4DC",
+      "imgs": [
+        "on-cloud-x-tempo--ivory-ice--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 431
+}

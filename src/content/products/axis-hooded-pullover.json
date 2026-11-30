@@ -1,0 +1,34 @@
+{
+  "id": "axis-hooded-pullover",
+  "name": "Axis Hooded Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Sleek, streamlined, and built to move. The Axis Hooded Pullover features a clean silhouette and a low-gloss finish that catches just the right amount of light. It’s lightweight yet structured, and ready for wherever the day takes you.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3307r-axis-hooded-pullover-blue-breeze-womens",
+  "colors": [
+    {
+      "n": "Blue Breeze",
+      "hex": "#888888",
+      "imgs": [
+        "axis-hooded-pullover--blue-breeze--1.webp",
+        "axis-hooded-pullover--blue-breeze--2.webp",
+        "axis-hooded-pullover--blue-breeze--3.webp",
+        "axis-hooded-pullover--blue-breeze--4.webp"
+      ]
+    },
+    {
+      "n": "Monument",
+      "hex": "#888888",
+      "imgs": [
+        "axis-hooded-pullover--monument--1.webp",
+        "axis-hooded-pullover--monument--2.webp",
+        "axis-hooded-pullover--monument--3.webp",
+        "axis-hooded-pullover--monument--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 129
+}

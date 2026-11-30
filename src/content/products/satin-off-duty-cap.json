@@ -1,0 +1,46 @@
+{
+  "id": "satin-off-duty-cap",
+  "name": "Satin Off-Duty Cap",
+  "brand": "Alo Yoga",
+  "category": "gorras",
+  "categoryLabel": "Gorras",
+  "price": 800,
+  "desc": "Get the quiet luxury look in this new satin take on our classic Off Duty hat. It’s designed with the same classic fit and curved brim, plus a shiny buckle in back to adjust the fit. Best of all? It works with.",
+  "official": "https://www.aloyoga.com/products/a0637u-satin-off-duty-cap-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#e0e0e0",
+      "imgs": [
+        "satin-off-duty-cap--black--1.webp",
+        "satin-off-duty-cap--black--2.webp"
+      ]
+    },
+    {
+      "n": "Brownstone",
+      "hex": "#d7d6d6",
+      "imgs": [
+        "satin-off-duty-cap--brownstone--1.webp",
+        "satin-off-duty-cap--brownstone--2.webp"
+      ]
+    },
+    {
+      "n": "Creme",
+      "hex": "#e1e1e0",
+      "imgs": [
+        "satin-off-duty-cap--creme--1.webp",
+        "satin-off-duty-cap--creme--2.webp"
+      ]
+    },
+    {
+      "n": "Java Brown",
+      "hex": "#d7d7d7",
+      "imgs": [
+        "satin-off-duty-cap--java-brown--1.webp",
+        "satin-off-duty-cap--java-brown--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 65
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cropped-mountain-peak-full-zip-hoodie",
+  "name": "Cropped Mountain Peak Full-Zip Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Functionality meets style with the Cropped Mountain Peak Full-Zip Hoodie. Designed with a sleek cropped silhouette, this lightly filled style features elastic cuffs for a bubbled look, a relaxed fit for effortless layering, and an interior fleece lining for ultra-soft warmth. This is a definite wardrobe essential for every look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w4702r-cropped-mountain-peak-full-zip-hoodie-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cropped-mountain-peak-full-zip-hoodie--black--1.webp",
+        "cropped-mountain-peak-full-zip-hoodie--black--2.webp",
+        "cropped-mountain-peak-full-zip-hoodie--black--3.webp",
+        "cropped-mountain-peak-full-zip-hoodie--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cropped-mountain-peak-full-zip-hoodie--ivory--1.webp",
+        "cropped-mountain-peak-full-zip-hoodie--ivory--2.webp",
+        "cropped-mountain-peak-full-zip-hoodie--ivory--3.webp",
+        "cropped-mountain-peak-full-zip-hoodie--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "cropped-mountain-peak-full-zip-hoodie--bamboo-green--1.webp",
+        "cropped-mountain-peak-full-zip-hoodie--bamboo-green--2.webp",
+        "cropped-mountain-peak-full-zip-hoodie--bamboo-green--3.webp",
+        "cropped-mountain-peak-full-zip-hoodie--bamboo-green--4.webp",
+        "cropped-mountain-peak-full-zip-hoodie--bamboo-green--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 156
+}

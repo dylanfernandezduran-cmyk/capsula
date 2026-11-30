@@ -1,0 +1,37 @@
+{
+  "id": "conjunto-accolade-1-4-zip",
+  "name": "Conjunto Accolade 1/4 Zip",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: Accolade 1/4 Zip Pullover + Accolade Straight Leg Sweatpant, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/u3040rg-accolade-1-4-zip-pullover-athletic-heather-grey",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#828587",
+      "imgs": [
+        "conjunto-accolade-1-4-zip--athletic-heather-grey--1.webp",
+        "conjunto-accolade-1-4-zip--athletic-heather-grey--2.webp",
+        "conjunto-accolade-1-4-zip--athletic-heather-grey--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#775a3d",
+      "imgs": [
+        "conjunto-accolade-1-4-zip--navy--1.webp",
+        "conjunto-accolade-1-4-zip--navy--2.webp",
+        "conjunto-accolade-1-4-zip--navy--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/u5012rg-accolade-straight-leg-swtpnt-athletic-heather-grey",
+  "set_pieces": [
+    "Accolade 1/4 Zip Pullover",
+    "Accolade Straight Leg Sweatpant"
+  ],
+  "gender": "mujer",
+  "order": 89
+}

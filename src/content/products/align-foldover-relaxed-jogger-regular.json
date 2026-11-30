@@ -1,0 +1,102 @@
+{
+  "id": "align-foldover-relaxed-jogger-regular",
+  "name": "lululemon Align™ Foldover Relaxed Jogger *Regular",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "When feeling nothing is everything. Designed with a foldover waistband and a relaxed fit, these buttery-soft lululemon Align™ joggers invite effortless ease into your practice.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-foldover-relaxed-jogger-regular/i1yqdxqh58.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-foldover-relaxed-jogger-regular--black--1.webp",
+        "align-foldover-relaxed-jogger-regular--black--2.webp",
+        "align-foldover-relaxed-jogger-regular--black--3.webp",
+        "align-foldover-relaxed-jogger-regular--black--4.webp",
+        "align-foldover-relaxed-jogger-regular--black--5.webp"
+      ]
+    },
+    {
+      "n": "Dusty Diamond",
+      "hex": "#888888",
+      "imgs": [
+        "align-foldover-relaxed-jogger-regular--dusty-diamond--1.webp",
+        "align-foldover-relaxed-jogger-regular--dusty-diamond--2.webp",
+        "align-foldover-relaxed-jogger-regular--dusty-diamond--3.webp",
+        "align-foldover-relaxed-jogger-regular--dusty-diamond--4.webp",
+        "align-foldover-relaxed-jogger-regular--dusty-diamond--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "align-foldover-relaxed-jogger-regular--mahogany-muse--1.webp",
+        "align-foldover-relaxed-jogger-regular--mahogany-muse--2.webp",
+        "align-foldover-relaxed-jogger-regular--mahogany-muse--3.webp",
+        "align-foldover-relaxed-jogger-regular--mahogany-muse--4.webp",
+        "align-foldover-relaxed-jogger-regular--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Cypress Forest",
+      "hex": "#888888",
+      "imgs": [
+        "align-foldover-relaxed-jogger-regular--cypress-forest--1.webp",
+        "align-foldover-relaxed-jogger-regular--cypress-forest--2.webp",
+        "align-foldover-relaxed-jogger-regular--cypress-forest--3.webp",
+        "align-foldover-relaxed-jogger-regular--cypress-forest--4.webp",
+        "align-foldover-relaxed-jogger-regular--cypress-forest--5.webp"
+      ]
+    },
+    {
+      "n": "Light Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "align-foldover-relaxed-jogger-regular--light-ivory--1.webp",
+        "align-foldover-relaxed-jogger-regular--light-ivory--2.webp",
+        "align-foldover-relaxed-jogger-regular--light-ivory--3.webp",
+        "align-foldover-relaxed-jogger-regular--light-ivory--4.webp",
+        "align-foldover-relaxed-jogger-regular--light-ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "align-foldover-relaxed-jogger-regular--cranberry-brown--1.webp",
+        "align-foldover-relaxed-jogger-regular--cranberry-brown--2.webp",
+        "align-foldover-relaxed-jogger-regular--cranberry-brown--3.webp",
+        "align-foldover-relaxed-jogger-regular--cranberry-brown--4.webp",
+        "align-foldover-relaxed-jogger-regular--cranberry-brown--5.webp"
+      ]
+    },
+    {
+      "n": "Bleu Nuit",
+      "hex": "#888888",
+      "imgs": [
+        "align-foldover-relaxed-jogger-regular--bleu-nuit--1.webp",
+        "align-foldover-relaxed-jogger-regular--bleu-nuit--2.webp",
+        "align-foldover-relaxed-jogger-regular--bleu-nuit--3.webp",
+        "align-foldover-relaxed-jogger-regular--bleu-nuit--4.webp",
+        "align-foldover-relaxed-jogger-regular--bleu-nuit--5.webp"
+      ]
+    },
+    {
+      "n": "Pinecone",
+      "hex": "#888888",
+      "imgs": [
+        "align-foldover-relaxed-jogger-regular--pinecone--1.webp",
+        "align-foldover-relaxed-jogger-regular--pinecone--2.webp",
+        "align-foldover-relaxed-jogger-regular--pinecone--3.webp",
+        "align-foldover-relaxed-jogger-regular--pinecone--4.webp",
+        "align-foldover-relaxed-jogger-regular--pinecone--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 349
+}

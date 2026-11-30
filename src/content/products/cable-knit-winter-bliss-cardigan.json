@@ -1,0 +1,35 @@
+{
+  "id": "cable-knit-winter-bliss-cardigan",
+  "name": "Cable Knit Winter Bliss Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Every wardrobe needs a good cardigan. The Winter Bliss Cardigan is the quintessential piece your closet has been missing. With its oversized silhouette and chunky feel, it’s the perfect throw-on-and-go piece that takes any outfit to the next level.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3907r-cable-knit-winter-bliss-cardigan-dark-heather-grey",
+  "colors": [
+    {
+      "n": "Dark Heather Grey",
+      "hex": "#6A6A6A",
+      "imgs": [
+        "cable-knit-winter-bliss-cardigan--dark-heather-grey--1.webp",
+        "cable-knit-winter-bliss-cardigan--dark-heather-grey--2.webp",
+        "cable-knit-winter-bliss-cardigan--dark-heather-grey--3.webp",
+        "cable-knit-winter-bliss-cardigan--dark-heather-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cable-knit-winter-bliss-cardigan--ivory--1.webp",
+        "cable-knit-winter-bliss-cardigan--ivory--2.webp",
+        "cable-knit-winter-bliss-cardigan--ivory--3.webp",
+        "cable-knit-winter-bliss-cardigan--ivory--4.webp",
+        "cable-knit-winter-bliss-cardigan--ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 132
+}

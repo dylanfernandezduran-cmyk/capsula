@@ -1,0 +1,87 @@
+{
+  "id": "alo-softsculpt-foldover-flare-legging-short",
+  "name": "ALO Softsculpt Foldover Flare Legging (Short)",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "An icon returns—foldover leggings are so back. The ALO Softsculpt 7/8 Foldover Flare Legging is crafted from our naturally-breathable signature fabric and features a foldover waistband that’s both flattering and nostalgic. The fabric has an subtle sheen and an ultra-soft feel that’s comfortable enough for all day wear. Designed with a subtle flare and a clean, sculpting fit, it moves effortlessly.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54324r-alo-softsculpt-7-8-foldover-flare-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-short--black--1.webp",
+        "alo-softsculpt-foldover-flare-legging-short--black--2.webp",
+        "alo-softsculpt-foldover-flare-legging-short--black--3.webp",
+        "alo-softsculpt-foldover-flare-legging-short--black--4.webp",
+        "alo-softsculpt-foldover-flare-legging-short--black--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-short--espresso--1.webp",
+        "alo-softsculpt-foldover-flare-legging-short--espresso--2.webp",
+        "alo-softsculpt-foldover-flare-legging-short--espresso--3.webp",
+        "alo-softsculpt-foldover-flare-legging-short--espresso--4.webp",
+        "alo-softsculpt-foldover-flare-legging-short--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-short--olive-tree--1.webp",
+        "alo-softsculpt-foldover-flare-legging-short--olive-tree--2.webp",
+        "alo-softsculpt-foldover-flare-legging-short--olive-tree--4.webp",
+        "alo-softsculpt-foldover-flare-legging-short--olive-tree--5.webp"
+      ]
+    },
+    {
+      "n": "Summer Romance Red",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-short--summer-romance-red--1.webp",
+        "alo-softsculpt-foldover-flare-legging-short--summer-romance-red--2.webp",
+        "alo-softsculpt-foldover-flare-legging-short--summer-romance-red--3.webp",
+        "alo-softsculpt-foldover-flare-legging-short--summer-romance-red--4.webp",
+        "alo-softsculpt-foldover-flare-legging-short--summer-romance-red--5.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-short--rich-bordeaux--1.webp",
+        "alo-softsculpt-foldover-flare-legging-short--rich-bordeaux--2.webp",
+        "alo-softsculpt-foldover-flare-legging-short--rich-bordeaux--3.webp",
+        "alo-softsculpt-foldover-flare-legging-short--rich-bordeaux--4.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-short--bamboo-green--1.webp",
+        "alo-softsculpt-foldover-flare-legging-short--bamboo-green--2.webp",
+        "alo-softsculpt-foldover-flare-legging-short--bamboo-green--3.webp",
+        "alo-softsculpt-foldover-flare-legging-short--bamboo-green--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-short--navy--1.webp",
+        "alo-softsculpt-foldover-flare-legging-short--navy--2.webp",
+        "alo-softsculpt-foldover-flare-legging-short--navy--3.webp",
+        "alo-softsculpt-foldover-flare-legging-short--navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 212
+}

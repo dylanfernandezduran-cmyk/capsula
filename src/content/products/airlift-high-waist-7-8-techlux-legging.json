@@ -1,0 +1,36 @@
+{
+  "id": "airlift-high-waist-7-8-techlux-legging",
+  "name": "Airlift High-Waist 7/8 Techlux Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Take your performance looks to the next level with the Airlift Techlux Legging. This ultra-high compression style is made from our signature Airlift fabric and features a bonded waistband and a bonded sweetheart yoke in the back. It's designed with no front seam for a sleek fit and pairs perfectly with the matching Techlux Bra for a head-to-toe look that keeps up with all your moves.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54403r-airlift-high-waist-7-8-techlux-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-7-8-techlux-legging--black--1.webp",
+        "airlift-high-waist-7-8-techlux-legging--black--2.webp",
+        "airlift-high-waist-7-8-techlux-legging--black--3.webp",
+        "airlift-high-waist-7-8-techlux-legging--black--4.webp",
+        "airlift-high-waist-7-8-techlux-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-7-8-techlux-legging--rich-bordeaux--1.webp",
+        "airlift-high-waist-7-8-techlux-legging--rich-bordeaux--2.webp",
+        "airlift-high-waist-7-8-techlux-legging--rich-bordeaux--3.webp",
+        "airlift-high-waist-7-8-techlux-legging--rich-bordeaux--4.webp",
+        "airlift-high-waist-7-8-techlux-legging--rich-bordeaux--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 237
+}

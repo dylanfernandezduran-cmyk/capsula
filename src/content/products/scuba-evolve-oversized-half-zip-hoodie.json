@@ -1,0 +1,135 @@
+{
+  "id": "scuba-evolve-oversized-half-zip-hoodie",
+  "name": "Scuba Evolve Oversized Half-Zip Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Update your soft-wear. An evolution of our Scuba collection, this sweatshirt is cut from our new SuperLoft™ Light fabric with signature ribbed panelling on the sides.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/scuba-evolve-oversized-half-zip-hoodie/lp4yqrz3sp.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--black--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--black--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--black--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--black--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--true-navy--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--true-navy--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--true-navy--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--true-navy--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--mahogany-muse--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--mahogany-muse--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--mahogany-muse--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--mahogany-muse--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Light Ivory/Gold",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--light-ivory-gold--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--light-ivory-gold--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--light-ivory-gold--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--light-ivory-gold--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--light-ivory-gold--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Core Ultra Light Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Remixed Marine",
+      "hex": "#888888",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--remixed-marine--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--remixed-marine--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--remixed-marine--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--remixed-marine--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--remixed-marine--5.webp"
+      ]
+    },
+    {
+      "n": "Icy Taupe/Mirror Silver",
+      "hex": "#C0C0C0",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--icy-taupe-mirror-silver--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--icy-taupe-mirror-silver--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--icy-taupe-mirror-silver--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--icy-taupe-mirror-silver--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--icy-taupe-mirror-silver--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Core Ultra Light Grey/Mirror Silver",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey-mirror-silver--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey-mirror-silver--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey-mirror-silver--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey-mirror-silver--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--heathered-core-ultra-light-grey-mirror-silver--5.webp"
+      ]
+    },
+    {
+      "n": "Black/Gold",
+      "hex": "#161616",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--black-gold--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--black-gold--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--black-gold--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--black-gold--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--black-gold--5.webp"
+      ]
+    },
+    {
+      "n": "Bleu Nuit",
+      "hex": "#888888",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--bleu-nuit--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--bleu-nuit--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--bleu-nuit--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--bleu-nuit--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--bleu-nuit--5.webp"
+      ]
+    },
+    {
+      "n": "Perfect Plumful/Gold",
+      "hex": "#5C2A4A",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-hoodie--perfect-plumful-gold--1.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--perfect-plumful-gold--2.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--perfect-plumful-gold--3.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--perfect-plumful-gold--4.webp",
+        "scuba-evolve-oversized-half-zip-hoodie--perfect-plumful-gold--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 293
+}

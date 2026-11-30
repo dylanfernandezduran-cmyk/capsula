@@ -1,0 +1,24 @@
+{
+  "id": "cashmere-northstar-long-cardigan",
+  "name": "Cashmere Northstar Long Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Loved by jetsetters, lounge lovers, and It girls alike, the Courchevel Cashmere Long Cardigan is an essential piece to add to your capsule wardrobe. The exaggerated collar and relaxed fit make it the perfect throw-on-and-go style with an elevated twist. Wear it buttoned with the Winter Magic Cashmere Pant or slip it on over the full Winter Magic set for an easy head-to-toe look that’s cozy and.",
+  "official": "https://www.aloyoga.com/es-mx/products/w4673p-cashmere-northstar-long-cardigan-alpine-cocoa-heather",
+  "colors": [
+    {
+      "n": "Alpine Cocoa Heather",
+      "hex": "#888888",
+      "imgs": [
+        "cashmere-northstar-long-cardigan--alpine-cocoa-heather--2.webp",
+        "cashmere-northstar-long-cardigan--alpine-cocoa-heather--3.webp",
+        "cashmere-northstar-long-cardigan--alpine-cocoa-heather--4.webp",
+        "cashmere-northstar-long-cardigan--alpine-cocoa-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 135
+}

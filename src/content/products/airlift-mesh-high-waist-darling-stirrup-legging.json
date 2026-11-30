@@ -1,0 +1,25 @@
+{
+  "id": "airlift-mesh-high-waist-darling-stirrup-legging",
+  "name": "Airlift Mesh High-Waist Darling Stirrup Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Elevate and energize your next sweat sesh. Made of our signature Airlift fabric, the Airlift Mesh Darling Stirrup Legging features sheer mesh panels that sculpt the leg and stirrup hems that anchor your moves. This silhouette is equal parts studio grace and street statement. Pair it with the Airlift Mesh Darling Bra for a sleek look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54197r-airlift-mesh-high-waist-darling-stirrup-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-mesh-high-waist-darling-stirrup-legging--black--1.webp",
+        "airlift-mesh-high-waist-darling-stirrup-legging--black--2.webp",
+        "airlift-mesh-high-waist-darling-stirrup-legging--black--3.webp",
+        "airlift-mesh-high-waist-darling-stirrup-legging--black--4.webp",
+        "airlift-mesh-high-waist-darling-stirrup-legging--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 255
+}

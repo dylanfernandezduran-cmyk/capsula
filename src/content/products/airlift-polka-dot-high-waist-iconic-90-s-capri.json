@@ -1,0 +1,36 @@
+{
+  "id": "airlift-polka-dot-high-waist-iconic-90-s-capri",
+  "name": "Airlift Polka Dot High-Waist Iconic 90's Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift Polka Dot Iconic 90's Capri is a sleek style that was made for making a statement. This style is made from our signature, high-compression performance fabric and features a fun polka dot print that stands out in a studio. It's designed with a high-waisted fit and a 16\" inseam that hits perfectly under your knee. Pair it with the matching bra for a head-to-toe look that will turn heads.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54530r-airlift-polka-dot-high-waist-iconic-90s-capri-navy-white",
+  "colors": [
+    {
+      "n": "Navy/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--navy-white--1.webp",
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--navy-white--2.webp",
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--navy-white--3.webp",
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--navy-white--4.webp",
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--navy-white--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--espresso-white--1.webp",
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--espresso-white--2.webp",
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--espresso-white--3.webp",
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--espresso-white--4.webp",
+        "airlift-polka-dot-high-waist-iconic-90-s-capri--espresso-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 259
+}

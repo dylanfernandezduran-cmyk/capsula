@@ -1,0 +1,57 @@
+{
+  "id": "wool-cashmere-ribbed-noble-crewneck-sweater",
+  "name": "Wool Cashmere Ribbed Noble Crewneck Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "The Wool Cashmere Ribbed Noble Crewneck Sweater is soft, timeless, and effortlessly elevated. This style features a relaxed drape with ribbed cuffs and hem for subtle structure. The plush hand feel and clean finish make it the ultimate cold-weather essential. Pair it with your favorite leggings or the matching cashmere pants for the ultimate travel outfit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31058r-cashmere-ribbed-noble-crewneck-sweater-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-crewneck-sweater--black--1.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--black--2.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--black--3.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--black--4.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-crewneck-sweater--ivory--1.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--ivory--2.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--ivory--3.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--ivory--4.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Candlelight Yellow",
+      "hex": "#888888",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-crewneck-sweater--candlelight-yellow--1.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--candlelight-yellow--2.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--candlelight-yellow--3.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--candlelight-yellow--4.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--candlelight-yellow--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Marshmallow",
+      "hex": "#E8C4C8",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-crewneck-sweater--pink-marshmallow--1.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--pink-marshmallow--2.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--pink-marshmallow--3.webp",
+        "wool-cashmere-ribbed-noble-crewneck-sweater--pink-marshmallow--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 207
+}

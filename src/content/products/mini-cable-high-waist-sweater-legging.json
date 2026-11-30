@@ -1,0 +1,35 @@
+{
+  "id": "mini-cable-high-waist-sweater-legging",
+  "name": "Mini Cable High-Waist Sweater Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Consider this your new cozy-season essential. The Mini Cable Sweater Legging combines the look of a classic cable knit sweater with the comfort and stretch of your favorite leggings. Designed with a flattering high-rise silhouette and adjustable drawstring waistband, it's perfect for lounging in or heading out. Pair it with the matching bra or cardigan for a chic head-to-toe look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54558r-mini-cable-high-waist-sweater-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "mini-cable-high-waist-sweater-legging--black--1.webp",
+        "mini-cable-high-waist-sweater-legging--black--2.webp",
+        "mini-cable-high-waist-sweater-legging--black--3.webp",
+        "mini-cable-high-waist-sweater-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "mini-cable-high-waist-sweater-legging--midnight-green--1.webp",
+        "mini-cable-high-waist-sweater-legging--midnight-green--2.webp",
+        "mini-cable-high-waist-sweater-legging--midnight-green--3.webp",
+        "mini-cable-high-waist-sweater-legging--midnight-green--4.webp",
+        "mini-cable-high-waist-sweater-legging--midnight-green--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 273
+}

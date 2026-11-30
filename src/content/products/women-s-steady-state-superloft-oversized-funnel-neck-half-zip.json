@@ -1,0 +1,47 @@
+{
+  "id": "women-s-steady-state-superloft-oversized-funnel-neck-half-zip",
+  "name": "Women's Steady State SuperLoft Oversized Funnel-Neck Half Zip",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Relax, there's room. This sweatshirt combines an oversized fit and soft SuperLoft™ fabric to create the kind of cozy you'll want to wear on repeat.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/womens-steady-state-superloft-oversized-funnel-neck-half-zip/l78x4as4i6.html",
+  "colors": [
+    {
+      "n": "Heathered Core Ultra Light Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--heathered-core-ultra-light-grey--1.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--heathered-core-ultra-light-grey--2.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--heathered-core-ultra-light-grey--3.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--heathered-core-ultra-light-grey--4.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--heathered-core-ultra-light-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--mahogany-muse--1.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--mahogany-muse--2.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--mahogany-muse--3.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--mahogany-muse--4.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--black--1.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--black--2.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--black--3.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--black--4.webp",
+        "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 305
+}

@@ -1,0 +1,46 @@
+{
+  "id": "conjunto-softsculpt-precision",
+  "name": "Conjunto Softsculpt Precision",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: ALO Softsculpt Precision Bra + ALO Softsculpt High-Waist Legging, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#2f3a36",
+      "imgs": [
+        "conjunto-softsculpt-precision--black--1.webp",
+        "conjunto-softsculpt-precision--black--2.webp",
+        "conjunto-softsculpt-precision--black--3.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#ccc7c2",
+      "imgs": [
+        "conjunto-softsculpt-precision--espresso--1.webp",
+        "conjunto-softsculpt-precision--espresso--2.webp",
+        "conjunto-softsculpt-precision--espresso--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#865e42",
+      "imgs": [
+        "conjunto-softsculpt-precision--navy--1.webp",
+        "conjunto-softsculpt-precision--navy--2.webp",
+        "conjunto-softsculpt-precision--navy--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/w54234r-alo-softsculpt-high-waist-legging-black",
+  "set_pieces": [
+    "ALO Softsculpt Precision Bra",
+    "ALO Softsculpt High-Waist Legging"
+  ],
+  "gender": "mujer",
+  "order": 86
+}

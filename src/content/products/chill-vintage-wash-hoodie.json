@@ -1,0 +1,34 @@
+{
+  "id": "chill-vintage-wash-hoodie",
+  "name": "Chill Vintage Wash Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Your new go-to for easy all-day style. This hoodie has a slightly faded, vintage-looking finish that’s cool and casual, and the fit is boxy and a bit oversized. The ribbed cuffs and hem keep it cozy, and a big front pocket is perfect for stashing a phone or cold hands. Make it a set with the Chill Vintage Wash Sweatpants.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3254r-chill-vintage-wash-hoodie-gravel-wash-womens",
+  "colors": [
+    {
+      "n": "Gravel Wash",
+      "hex": "#6B6560",
+      "imgs": [
+        "chill-vintage-wash-hoodie--gravel-wash--1.webp",
+        "chill-vintage-wash-hoodie--gravel-wash--2.webp",
+        "chill-vintage-wash-hoodie--gravel-wash--3.webp",
+        "chill-vintage-wash-hoodie--gravel-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Black Wash",
+      "hex": "#161616",
+      "imgs": [
+        "chill-vintage-wash-hoodie--black-wash--1.webp",
+        "chill-vintage-wash-hoodie--black-wash--2.webp",
+        "chill-vintage-wash-hoodie--black-wash--3.webp",
+        "chill-vintage-wash-hoodie--black-wash--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 150
+}

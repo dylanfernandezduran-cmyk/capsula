@@ -1,0 +1,68 @@
+{
+  "id": "polar-fleece-retreat-cover-up",
+  "name": "Polar Fleece Retreat Cover Up",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Your new cold-weather staple. The Polar Fleece Retreat Cover Up is equal parts warm and lightweight. The relaxed fit and adjustable bungee hem make it easy to layer, while the high collar and zip-front detail add a sleek finish. It’s perfect to wear post-class, on the move, or styled back to sweats for a cozy off-duty uniform.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31007r-polar-fleece-retreat-cover-up-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "polar-fleece-retreat-cover-up--black--1.webp",
+        "polar-fleece-retreat-cover-up--black--2.webp",
+        "polar-fleece-retreat-cover-up--black--3.webp",
+        "polar-fleece-retreat-cover-up--black--4.webp",
+        "polar-fleece-retreat-cover-up--black--5.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "polar-fleece-retreat-cover-up--olive-tree--1.webp",
+        "polar-fleece-retreat-cover-up--olive-tree--2.webp",
+        "polar-fleece-retreat-cover-up--olive-tree--3.webp",
+        "polar-fleece-retreat-cover-up--olive-tree--4.webp",
+        "polar-fleece-retreat-cover-up--olive-tree--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "polar-fleece-retreat-cover-up--ivory--2.webp",
+        "polar-fleece-retreat-cover-up--ivory--3.webp",
+        "polar-fleece-retreat-cover-up--ivory--4.webp",
+        "polar-fleece-retreat-cover-up--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#EDE6DC",
+      "imgs": [
+        "polar-fleece-retreat-cover-up--frosted-pearl--1.webp",
+        "polar-fleece-retreat-cover-up--frosted-pearl--2.webp",
+        "polar-fleece-retreat-cover-up--frosted-pearl--3.webp",
+        "polar-fleece-retreat-cover-up--frosted-pearl--4.webp",
+        "polar-fleece-retreat-cover-up--frosted-pearl--5.webp"
+      ]
+    },
+    {
+      "n": "White Heather Grey",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "polar-fleece-retreat-cover-up--white-heather-grey--1.webp",
+        "polar-fleece-retreat-cover-up--white-heather-grey--2.webp",
+        "polar-fleece-retreat-cover-up--white-heather-grey--3.webp",
+        "polar-fleece-retreat-cover-up--white-heather-grey--4.webp",
+        "polar-fleece-retreat-cover-up--white-heather-grey--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 173
+}

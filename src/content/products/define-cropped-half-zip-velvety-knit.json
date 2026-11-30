@@ -1,0 +1,25 @@
+{
+  "id": "define-cropped-half-zip-velvety-knit",
+  "name": "Define Cropped Half Zip *Velvety Knit",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1699,
+  "desc": "Define's got a soft side. Inspired by design DNA of the iconic Define Cropped Jacket, this version is made from a velvety soft chenille knit.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/define-cropped-half-zip-velvety-knit/xlbszfrw6j.html",
+  "colors": [
+    {
+      "n": "Ink Black",
+      "hex": "#161616",
+      "imgs": [
+        "define-cropped-half-zip-velvety-knit--ink-black--1.webp",
+        "define-cropped-half-zip-velvety-knit--ink-black--2.webp",
+        "define-cropped-half-zip-velvety-knit--ink-black--3.webp",
+        "define-cropped-half-zip-velvety-knit--ink-black--4.webp",
+        "define-cropped-half-zip-velvety-knit--ink-black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 282
+}

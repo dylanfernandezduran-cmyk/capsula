@@ -1,0 +1,38 @@
+{
+  "id": "gymshark-whitney-high-rise-regular-leggings",
+  "name": "Whitney High-Rise Regular Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "EVERY GYM GIRL’S FAVOURITE COLLECTION Made with our ButterSmooth™ fabric, the Whitney collection is every gym girl’s favourite. Stretchy, buttery soft and squat-proof enough for leg day, these styles are perfect for every session. AND there’s a mix of high-rise and mid-rise options to suit your vibe. Our softest ButterSmooth™️ fabric Invisible bum scrunch lifts and pops your glutes Ready for leg day with a squat-proof design Cinching, snatching, flattering waistband SIZE & FIT New & improved high-rise design Model is 5'10\" and wears size S MATERIALS & CARE 78% Nylon, 22% Elastane 230gsm Note: Fabric can become sheer when it’s stretched, so we'd recommend wearing nude underwear with the Haze Pink and Butter Yellow shades. SKU: B7B2F-KDNB",
+  "official": "https://www.gymshark.com/products/gymshark-whitney-leggings-leggings-pink-aw26-b7b2f-kdnb",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "gymshark-whitney-high-rise-regular-leggings--black--1.webp",
+        "gymshark-whitney-high-rise-regular-leggings--black--2.webp"
+      ]
+    },
+    {
+      "n": "Pace Purple",
+      "hex": "#5A3A5A",
+      "imgs": [
+        "gymshark-whitney-high-rise-regular-leggings--pace-purple--1.webp",
+        "gymshark-whitney-high-rise-regular-leggings--pace-purple--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso Brown",
+      "hex": "#5A3E2B",
+      "imgs": [
+        "gymshark-whitney-high-rise-regular-leggings--espresso-brown--1.webp",
+        "gymshark-whitney-high-rise-regular-leggings--espresso-brown--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 409
+}

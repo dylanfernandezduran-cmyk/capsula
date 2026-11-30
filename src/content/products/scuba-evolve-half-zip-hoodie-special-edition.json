@@ -1,0 +1,36 @@
+{
+  "id": "scuba-evolve-half-zip-hoodie-special-edition",
+  "name": "Scuba Evolve Half-Zip Hoodie *Special Edition",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Consider yourself charmed. This special edition of our Scuba Evolve hoodie is cut from SuperLoft™ Light fabric and features removable, collectible charms on the zipper pull.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/scuba-evolve-half-zip-hoodie-special-edition/szdhhtncrg.html",
+  "colors": [
+    {
+      "n": "Moonlit Green/Gold/Gold",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "scuba-evolve-half-zip-hoodie-special-edition--moonlit-green-gold-gold--1.webp",
+        "scuba-evolve-half-zip-hoodie-special-edition--moonlit-green-gold-gold--2.webp",
+        "scuba-evolve-half-zip-hoodie-special-edition--moonlit-green-gold-gold--3.webp",
+        "scuba-evolve-half-zip-hoodie-special-edition--moonlit-green-gold-gold--4.webp",
+        "scuba-evolve-half-zip-hoodie-special-edition--moonlit-green-gold-gold--5.webp"
+      ]
+    },
+    {
+      "n": "Black/Gold/Gold",
+      "hex": "#161616",
+      "imgs": [
+        "scuba-evolve-half-zip-hoodie-special-edition--black-gold-gold--1.webp",
+        "scuba-evolve-half-zip-hoodie-special-edition--black-gold-gold--2.webp",
+        "scuba-evolve-half-zip-hoodie-special-edition--black-gold-gold--3.webp",
+        "scuba-evolve-half-zip-hoodie-special-edition--black-gold-gold--4.webp",
+        "scuba-evolve-half-zip-hoodie-special-edition--black-gold-gold--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 290
+}

@@ -1,0 +1,30 @@
+{
+  "id": "gymshark-lift-seamless-2-0-mid-rise-leggings",
+  "name": "Lift Seamless 2.0 Mid-Rise Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "THE GLUTE-SCULPTING COLLECTION UPGRADED The collection that helps you focus on getting s**t done, all while showing off the physique you’ve worked for. Lift Seamless is back and better than ever. THE glute-sculpting leggings Lifts, shapes & separates your glutes with a unique 360° contouring design Cleaner, lower profile bum scrunch Mid-rise fit s its just below the belly button and snatches and cinches better than ever Squat-proof, seamless and so so soft Keeps you cool (no matter how hot you look) Contouring rib textures SIZE & FIT Mid-rise Model is 5'3\" and wears size XS MATERIALS & CARE 92% Nylon, 8% Elastane We'd recommend wearing nude underwear with the Butter Yellow, Super Set Pink, and Physical Pink shades as they can become sheer when stretched. SKU: B7B2N-KB7C",
+  "official": "https://www.gymshark.com/products/gymshark-lift-seamless-2-0-leggings-leggings-pink-ss26-b7b2n-kb7c",
+  "colors": [
+    {
+      "n": "Super-Set Pink",
+      "hex": "#D4A0B0",
+      "imgs": [
+        "gymshark-lift-seamless-2-0-mid-rise-leggings--super-set-pink--1.webp",
+        "gymshark-lift-seamless-2-0-mid-rise-leggings--super-set-pink--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "gymshark-lift-seamless-2-0-mid-rise-leggings--black--1.webp",
+        "gymshark-lift-seamless-2-0-mid-rise-leggings--black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 414
+}

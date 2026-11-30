@@ -1,0 +1,36 @@
+{
+  "id": "silk-cashmere-heatwave-long-cardigan",
+  "name": "Silk Cashmere Heatwave Long Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Silk Cashmere Heatwave Long Cardigan was made for easy layering. Made from a luxuriously soft silk-cashmere blend, this style features a draped silhouette with a subtle texture. It’s semi-sheer, making it perfect to wear over the matching Heatwave set or over a bikini when you’re lounging poolside.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31111p-silk-cashmere-heatwave-long-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "silk-cashmere-heatwave-long-cardigan--black--1.webp",
+        "silk-cashmere-heatwave-long-cardigan--black--2.webp",
+        "silk-cashmere-heatwave-long-cardigan--black--3.webp",
+        "silk-cashmere-heatwave-long-cardigan--black--4.webp",
+        "silk-cashmere-heatwave-long-cardigan--black--5.webp"
+      ]
+    },
+    {
+      "n": "Sandy Beige",
+      "hex": "#888888",
+      "imgs": [
+        "silk-cashmere-heatwave-long-cardigan--sandy-beige--1.webp",
+        "silk-cashmere-heatwave-long-cardigan--sandy-beige--2.webp",
+        "silk-cashmere-heatwave-long-cardigan--sandy-beige--3.webp",
+        "silk-cashmere-heatwave-long-cardigan--sandy-beige--4.webp",
+        "silk-cashmere-heatwave-long-cardigan--sandy-beige--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 182
+}

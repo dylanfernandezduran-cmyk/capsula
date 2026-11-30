@@ -1,0 +1,23 @@
+{
+  "id": "high-waist-airlift-capri",
+  "name": "High-Waist Airlift Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift Capri is made of our signature high-compression performance fabric—making it perfect for hot studios, yoga classes, and everywhere in between. Made with a smooth fit and feel, this style lifts and sculpts like no other. Trust us when we say you’ll love them and live in them. Pair them with your favorite Airlift sports bra or an oversized sweater for a look you’ll never want to take.",
+  "official": "https://www.aloyoga.com/es-mx/products/w5630r-high-waist-airlift-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "high-waist-airlift-capri--black--2.webp",
+        "high-waist-airlift-capri--black--3.webp",
+        "high-waist-airlift-capri--black--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 271
+}

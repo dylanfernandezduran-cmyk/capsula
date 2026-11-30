@@ -1,0 +1,83 @@
+{
+  "id": "7-8-high-waist-airbrush-legging",
+  "name": "7/8 High-Waist Airbrush Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Meet the legging that deserves a place in your rotation. Crafted from our signature Airbrush fabric, the Airbrush 7/8 Legging feels like a second skin and looks like you meant to wear them out. They have a high-rise.",
+  "official": "https://www.aloyoga.com/es-mx/products/w5604r-7-8-high-waist-airbrush-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#dddddd",
+      "imgs": [
+        "7-8-high-waist-airbrush-legging--black--1.webp",
+        "7-8-high-waist-airbrush-legging--black--2.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "7-8-high-waist-airbrush-legging--white--1.webp",
+        "7-8-high-waist-airbrush-legging--white--2.webp",
+        "7-8-high-waist-airbrush-legging--white--3.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "7-8-high-waist-airbrush-legging--ivory--1.webp",
+        "7-8-high-waist-airbrush-legging--ivory--2.webp",
+        "7-8-high-waist-airbrush-legging--ivory--3.webp",
+        "7-8-high-waist-airbrush-legging--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost",
+      "hex": "#D8DEE6",
+      "imgs": [
+        "7-8-high-waist-airbrush-legging--winter-frost--1.webp",
+        "7-8-high-waist-airbrush-legging--winter-frost--2.webp",
+        "7-8-high-waist-airbrush-legging--winter-frost--3.webp",
+        "7-8-high-waist-airbrush-legging--winter-frost--4.webp",
+        "7-8-high-waist-airbrush-legging--winter-frost--5.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#E8A0B0",
+      "imgs": [
+        "7-8-high-waist-airbrush-legging--candy-heart-pink--1.webp",
+        "7-8-high-waist-airbrush-legging--candy-heart-pink--2.webp",
+        "7-8-high-waist-airbrush-legging--candy-heart-pink--3.webp",
+        "7-8-high-waist-airbrush-legging--candy-heart-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Emerald Isle",
+      "hex": "#888888",
+      "imgs": [
+        "7-8-high-waist-airbrush-legging--emerald-isle--1.webp",
+        "7-8-high-waist-airbrush-legging--emerald-isle--2.webp",
+        "7-8-high-waist-airbrush-legging--emerald-isle--3.webp",
+        "7-8-high-waist-airbrush-legging--emerald-isle--4.webp",
+        "7-8-high-waist-airbrush-legging--emerald-isle--5.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "7-8-high-waist-airbrush-legging--bamboo-green--1.webp",
+        "7-8-high-waist-airbrush-legging--bamboo-green--2.webp",
+        "7-8-high-waist-airbrush-legging--bamboo-green--3.webp",
+        "7-8-high-waist-airbrush-legging--bamboo-green--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 14
+}

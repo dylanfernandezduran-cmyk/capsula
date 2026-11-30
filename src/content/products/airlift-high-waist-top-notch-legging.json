@@ -1,0 +1,35 @@
+{
+  "id": "airlift-high-waist-top-notch-legging",
+  "name": "Airlift High-Waist Top-Notch Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The name says it all. The Airlift Top-Notch Legging is definitely a new favorite. Made from our signature Ailrift performance fabric, this style features a bonded waistband for super high-compression and high-rise fit. It has a sleek feel with a subtle sheen and flocking details that give it that extra touch of dimension. Pair it with the Airlift Top-Notch Bra for a head-to-toe look that’s sure.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54317r-airlift-high-waist-top-notch-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-top-notch-legging--black--1.webp",
+        "airlift-high-waist-top-notch-legging--black--2.webp",
+        "airlift-high-waist-top-notch-legging--black--3.webp",
+        "airlift-high-waist-top-notch-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "airlift-high-waist-top-notch-legging--navy--1.webp",
+        "airlift-high-waist-top-notch-legging--navy--2.webp",
+        "airlift-high-waist-top-notch-legging--navy--3.webp",
+        "airlift-high-waist-top-notch-legging--navy--4.webp",
+        "airlift-high-waist-top-notch-legging--navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 251
+}

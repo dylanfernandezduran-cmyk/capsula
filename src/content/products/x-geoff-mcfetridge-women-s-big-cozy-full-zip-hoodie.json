@@ -1,0 +1,25 @@
+{
+  "id": "x-geoff-mcfetridge-women-s-big-cozy-full-zip-hoodie",
+  "name": "lululemon x Geoff McFetridge Women's Big Cozy Full-Zip Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "What's better than cozy? Big cozy. This thick, plush full-zip hoodie delivers softness and warmth in a roomy oversized fit.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-x-geoff-mcfetridge-womens-big-cozy-full-zip-hoodie/i5yka4nbce.html",
+  "colors": [
+    {
+      "n": "Olive Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "x-geoff-mcfetridge-women-s-big-cozy-full-zip-hoodie--olive-brown--1.webp",
+        "x-geoff-mcfetridge-women-s-big-cozy-full-zip-hoodie--olive-brown--2.webp",
+        "x-geoff-mcfetridge-women-s-big-cozy-full-zip-hoodie--olive-brown--3.webp",
+        "x-geoff-mcfetridge-women-s-big-cozy-full-zip-hoodie--olive-brown--4.webp",
+        "x-geoff-mcfetridge-women-s-big-cozy-full-zip-hoodie--olive-brown--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 306
+}

@@ -1,0 +1,46 @@
+{
+  "id": "conjunto-airlift-line-up",
+  "name": "Conjunto Airlift Line Up",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: Airlift Line Up Bra + Airlift High-Waist 7/8 Line Up Legging, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/w9681r-airlift-line-up-bra-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#1f2c2f",
+      "imgs": [
+        "conjunto-airlift-line-up--black--1.webp",
+        "conjunto-airlift-line-up--black--2.webp",
+        "conjunto-airlift-line-up--black--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#786355",
+      "imgs": [
+        "conjunto-airlift-line-up--navy--1.webp",
+        "conjunto-airlift-line-up--navy--2.webp",
+        "conjunto-airlift-line-up--navy--3.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#9f7663",
+      "imgs": [
+        "conjunto-airlift-line-up--midnight-green--1.webp",
+        "conjunto-airlift-line-up--midnight-green--2.webp",
+        "conjunto-airlift-line-up--midnight-green--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/w51154r-airlift-high-waist-7-8-line-up-legging-black",
+  "set_pieces": [
+    "Airlift Line Up Bra",
+    "Airlift High-Waist 7/8 Line Up Legging"
+  ],
+  "gender": "mujer",
+  "order": 85
+}

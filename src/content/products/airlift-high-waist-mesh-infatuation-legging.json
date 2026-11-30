@@ -1,0 +1,46 @@
+{
+  "id": "airlift-high-waist-mesh-infatuation-legging",
+  "name": "Airlift High-Waist Mesh Infatuation Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Engineered for performance, styled for precision. The Airlift High-Waist Mesh Infatuation Legging features sheer mesh panels that shape, define, and breathe with your every move. Made from our signature high-compression Airlift performance fabric, this style sculpts and supports from studio to street. Pair it with the Mesh Infatuation Bra for a clean, high-impact look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54305r-airlift-high-waist-mesh-infatuation-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-mesh-infatuation-legging--black--1.webp",
+        "airlift-high-waist-mesh-infatuation-legging--black--2.webp",
+        "airlift-high-waist-mesh-infatuation-legging--black--3.webp",
+        "airlift-high-waist-mesh-infatuation-legging--black--4.webp",
+        "airlift-high-waist-mesh-infatuation-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Brownstone",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-mesh-infatuation-legging--brownstone--1.webp",
+        "airlift-high-waist-mesh-infatuation-legging--brownstone--2.webp",
+        "airlift-high-waist-mesh-infatuation-legging--brownstone--3.webp",
+        "airlift-high-waist-mesh-infatuation-legging--brownstone--4.webp",
+        "airlift-high-waist-mesh-infatuation-legging--brownstone--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "airlift-high-waist-mesh-infatuation-legging--ivory--1.webp",
+        "airlift-high-waist-mesh-infatuation-legging--ivory--2.webp",
+        "airlift-high-waist-mesh-infatuation-legging--ivory--3.webp",
+        "airlift-high-waist-mesh-infatuation-legging--ivory--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 375
+}

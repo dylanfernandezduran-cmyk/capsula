@@ -1,0 +1,43 @@
+{
+  "id": "wool-cashmere-cropped-new-class-v-neck-sweater",
+  "name": "Wool Cashmere Cropped New Class V-Neck Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Luxe comfort meets effortless style. The Wool Cashmere Cropped New Class V-Neck Sweater is crafted from ultra-soft cashmere and has a modern, flattering fit with a relaxed, waist-grazing silhouette. It’s understated luxury for every day. This is the perfect piece for layering over active looks or styled with the matching cashmere pants for an elevated outfit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31059r-cashmere-new-class-v-neck-sweater-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-v-neck-sweater--black--1.webp",
+        "wool-cashmere-cropped-new-class-v-neck-sweater--black--2.webp",
+        "wool-cashmere-cropped-new-class-v-neck-sweater--black--3.webp",
+        "wool-cashmere-cropped-new-class-v-neck-sweater--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-v-neck-sweater--ivory--1.webp",
+        "wool-cashmere-cropped-new-class-v-neck-sweater--ivory--2.webp",
+        "wool-cashmere-cropped-new-class-v-neck-sweater--ivory--3.webp",
+        "wool-cashmere-cropped-new-class-v-neck-sweater--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Platinum Grey",
+      "hex": "#C5C5C5",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-v-neck-sweater--platinum-grey--1.webp",
+        "wool-cashmere-cropped-new-class-v-neck-sweater--platinum-grey--2.webp",
+        "wool-cashmere-cropped-new-class-v-neck-sweater--platinum-grey--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 200
+}

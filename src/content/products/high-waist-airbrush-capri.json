@@ -1,0 +1,35 @@
+{
+  "id": "high-waist-airbrush-capri",
+  "name": "High-Waist Airbrush Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airbrush Capri is made of our signature medium-compression performance fabric—making it perfect for sculpt sessions, lounging, and everywhere in between. Made with a smooth fit and feel, this style hugs your silhouette in the most comfortable way. Pair them with your favorite Airbrush sports bra or an oversized sweater for a look you’ll be living in.",
+  "official": "https://www.aloyoga.com/es-mx/products/w5475r-high-waist-airbrush-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "high-waist-airbrush-capri--black--1.webp",
+        "high-waist-airbrush-capri--black--2.webp",
+        "high-waist-airbrush-capri--black--3.webp",
+        "high-waist-airbrush-capri--black--4.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "high-waist-airbrush-capri--white--1.webp",
+        "high-waist-airbrush-capri--white--2.webp",
+        "high-waist-airbrush-capri--white--3.webp",
+        "high-waist-airbrush-capri--white--4.webp",
+        "high-waist-airbrush-capri--white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 270
+}

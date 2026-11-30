@@ -1,0 +1,47 @@
+{
+  "id": "alo-softsculpt-high-waist-amp-it-up-legging",
+  "name": "ALO Softsculpt High-Waist Amp It Up Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Take your look to the next level. The ALO Softsculpt Amp It Up Legging is made from our signature medium-compression fabric that sculpts and smooths while allowing you the freedom to move. The naturally breathable material has a subtle sheen that keeps your look polished and an ultra-soft feel that’s comfortable enough for all-day wear. This style features a ribbed waistband with contrast trim.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54387r-alo-softsculpt-high-waist-amp-it-up-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alo-softsculpt-high-waist-amp-it-up-legging--black--1.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--black--2.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--black--3.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--black--4.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Paradise Pink",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-high-waist-amp-it-up-legging--paradise-pink--1.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--paradise-pink--2.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--paradise-pink--3.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--paradise-pink--4.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--paradise-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Moonshadow Blue",
+      "hex": "#4A5F73",
+      "imgs": [
+        "alo-softsculpt-high-waist-amp-it-up-legging--moonshadow-blue--1.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--moonshadow-blue--2.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--moonshadow-blue--3.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--moonshadow-blue--4.webp",
+        "alo-softsculpt-high-waist-amp-it-up-legging--moonshadow-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 215
+}

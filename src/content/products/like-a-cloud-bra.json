@@ -1,0 +1,24 @@
+{
+  "id": "like-a-cloud-bra",
+  "name": "Like a Cloud Bra Light Support, B/C Cup",
+  "brand": "lululemon",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1200,
+  "desc": "Bra de yoga con copas de foam moldeadas, tan suave como una nube.",
+  "official": "https://shop.lululemon.com/p/like-a-cloud-bra/juxgpmysuj",
+  "colors": [
+    {
+      "n": "Mahogany Muse",
+      "hex": "#d6b4a8",
+      "imgs": [
+        "like-a-cloud-bra--c0--1.webp",
+        "like-a-cloud-bra--c0--2.webp",
+        "like-a-cloud-bra--c0--3.webp",
+        "like-a-cloud-bra--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 104
+}

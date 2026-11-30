@@ -1,0 +1,66 @@
+{
+  "id": "alosoft-high-waist-iconic-90-s-capri",
+  "name": "Alosoft High-Waist Iconic 90's Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Made for movement, built for comfort. The Alosoft High-Waist Iconic 90’s Capri is a nostalgic silhouette crafted from our signature Alosoft fabric. It’s the piece you’ll reach for on slow mornings, post-class coffee breaks, and every moment in between. Pair it with a cropped knit, an oversized hoodie, or a matching Alosoft bra for a look that feels grounded, elevated, and always effortless.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51024r-alosoft-high-waist-iconic-90s-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alosoft-high-waist-iconic-90-s-capri--black--1.webp",
+        "alosoft-high-waist-iconic-90-s-capri--black--2.webp",
+        "alosoft-high-waist-iconic-90-s-capri--black--3.webp",
+        "alosoft-high-waist-iconic-90-s-capri--black--4.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#E8A0B0",
+      "imgs": [
+        "alosoft-high-waist-iconic-90-s-capri--candy-heart-pink--2.webp",
+        "alosoft-high-waist-iconic-90-s-capri--candy-heart-pink--3.webp",
+        "alosoft-high-waist-iconic-90-s-capri--candy-heart-pink--4.webp",
+        "alosoft-high-waist-iconic-90-s-capri--candy-heart-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Light Provence Blue",
+      "hex": "#9BB5D1",
+      "imgs": [
+        "alosoft-high-waist-iconic-90-s-capri--light-provence-blue--1.webp",
+        "alosoft-high-waist-iconic-90-s-capri--light-provence-blue--2.webp",
+        "alosoft-high-waist-iconic-90-s-capri--light-provence-blue--3.webp",
+        "alosoft-high-waist-iconic-90-s-capri--light-provence-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Satsuma Breeze",
+      "hex": "#888888",
+      "imgs": [
+        "alosoft-high-waist-iconic-90-s-capri--satsuma-breeze--1.webp",
+        "alosoft-high-waist-iconic-90-s-capri--satsuma-breeze--2.webp",
+        "alosoft-high-waist-iconic-90-s-capri--satsuma-breeze--3.webp",
+        "alosoft-high-waist-iconic-90-s-capri--satsuma-breeze--4.webp",
+        "alosoft-high-waist-iconic-90-s-capri--satsuma-breeze--5.webp"
+      ]
+    },
+    {
+      "n": "Vintage Athletic Heather",
+      "hex": "#B0A89A",
+      "imgs": [
+        "alosoft-high-waist-iconic-90-s-capri--vintage-athletic-heather--1.webp",
+        "alosoft-high-waist-iconic-90-s-capri--vintage-athletic-heather--2.webp",
+        "alosoft-high-waist-iconic-90-s-capri--vintage-athletic-heather--3.webp",
+        "alosoft-high-waist-iconic-90-s-capri--vintage-athletic-heather--4.webp",
+        "alosoft-high-waist-iconic-90-s-capri--vintage-athletic-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 265
+}

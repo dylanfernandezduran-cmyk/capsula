@@ -1,0 +1,47 @@
+{
+  "id": "cashmere-wool-harmony-full-zip-jacket",
+  "name": "Cashmere Wool Harmony Full Zip Jacket",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "A refined layer for fall, the Cashmere Wool Harmony Full Zip Jacket pairs a softly structured silhouette with the luxe feel of a wool-cashmere blend. The cropped fit, oversized collar, and dual zipper make it an easy choice for everything from off-duty days to evenings out. Throw it on over a cashmere set for a cozy, head-to-toe look that you'll never want to take off.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31101r-cashmere-wool-harmony-full-zip-jacket-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-wool-harmony-full-zip-jacket--black--1.webp",
+        "cashmere-wool-harmony-full-zip-jacket--black--2.webp",
+        "cashmere-wool-harmony-full-zip-jacket--black--3.webp",
+        "cashmere-wool-harmony-full-zip-jacket--black--4.webp",
+        "cashmere-wool-harmony-full-zip-jacket--black--5.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "cashmere-wool-harmony-full-zip-jacket--athletic-heather-grey--1.webp",
+        "cashmere-wool-harmony-full-zip-jacket--athletic-heather-grey--2.webp",
+        "cashmere-wool-harmony-full-zip-jacket--athletic-heather-grey--3.webp",
+        "cashmere-wool-harmony-full-zip-jacket--athletic-heather-grey--4.webp",
+        "cashmere-wool-harmony-full-zip-jacket--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Java Brown Heather",
+      "hex": "#6B4F3F",
+      "imgs": [
+        "cashmere-wool-harmony-full-zip-jacket--java-brown-heather--1.webp",
+        "cashmere-wool-harmony-full-zip-jacket--java-brown-heather--2.webp",
+        "cashmere-wool-harmony-full-zip-jacket--java-brown-heather--3.webp",
+        "cashmere-wool-harmony-full-zip-jacket--java-brown-heather--4.webp",
+        "cashmere-wool-harmony-full-zip-jacket--java-brown-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 147
+}

@@ -1,0 +1,69 @@
+{
+  "id": "align-high-rise-crop-17",
+  "name": "lululemon Align™ High-Rise Crop 17\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "When feeling nothing is everything. The lululemon Align™ collection is so weightless and buttery soft, all you feel is your practice.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-high-rise-crop-17%22/prod9820404.html",
+  "colors": [
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "align-high-rise-crop-17--true-navy--1.webp",
+        "align-high-rise-crop-17--true-navy--2.webp",
+        "align-high-rise-crop-17--true-navy--3.webp",
+        "align-high-rise-crop-17--true-navy--4.webp",
+        "align-high-rise-crop-17--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-high-rise-crop-17--black--1.webp",
+        "align-high-rise-crop-17--black--2.webp",
+        "align-high-rise-crop-17--black--3.webp",
+        "align-high-rise-crop-17--black--4.webp",
+        "align-high-rise-crop-17--black--5.webp"
+      ]
+    },
+    {
+      "n": "Graphite Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "align-high-rise-crop-17--graphite-grey--1.webp",
+        "align-high-rise-crop-17--graphite-grey--2.webp",
+        "align-high-rise-crop-17--graphite-grey--3.webp",
+        "align-high-rise-crop-17--graphite-grey--4.webp",
+        "align-high-rise-crop-17--graphite-grey--5.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "align-high-rise-crop-17--white--1.webp",
+        "align-high-rise-crop-17--white--2.webp",
+        "align-high-rise-crop-17--white--3.webp",
+        "align-high-rise-crop-17--white--4.webp",
+        "align-high-rise-crop-17--white--5.webp"
+      ]
+    },
+    {
+      "n": "Butter Cream",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-17--butter-cream--1.webp",
+        "align-high-rise-crop-17--butter-cream--2.webp",
+        "align-high-rise-crop-17--butter-cream--3.webp",
+        "align-high-rise-crop-17--butter-cream--4.webp",
+        "align-high-rise-crop-17--butter-cream--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 350
+}

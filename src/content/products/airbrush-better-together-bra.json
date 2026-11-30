@@ -1,0 +1,30 @@
+{
+  "id": "airbrush-better-together-bra",
+  "name": "Airbrush Better Together Bra",
+  "brand": "Alo Yoga",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1000,
+  "desc": "Layers are our favorite way to add a little interest to any look, and the Airbrush Better Together Bra is the perfect way to do it. Made of our signature, medium compression Airbrush fabric, this style features.",
+  "official": "https://www.aloyoga.com/products/w9918r-airbrush-better-together-bra-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#af7556",
+      "imgs": [
+        "airbrush-better-together-bra--black-white--1.webp",
+        "airbrush-better-together-bra--black-white--2.webp"
+      ]
+    },
+    {
+      "n": "Navy/White",
+      "hex": "#967769",
+      "imgs": [
+        "airbrush-better-together-bra--navy-white--1.webp",
+        "airbrush-better-together-bra--navy-white--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 26
+}

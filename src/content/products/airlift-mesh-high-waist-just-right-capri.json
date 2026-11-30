@@ -1,0 +1,25 @@
+{
+  "id": "airlift-mesh-high-waist-just-right-capri",
+  "name": "Airlift Mesh High-Waist Just Right Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Bold design, peak performance. The Airlift Mesh Just Right High-Waist Capri does it both. Designed with both style and functionality in mind, this piece features eye-catching details like breathable mesh panels, no front seam, and a sweetheart outline in the back. Made from our signature Airlift fabric, it’s both sleek and smooth, so you look good before, during, and after your workout. Pair it.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54230r-airlift-mesh-high-waist-just-right-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-mesh-high-waist-just-right-capri--black--1.webp",
+        "airlift-mesh-high-waist-just-right-capri--black--2.webp",
+        "airlift-mesh-high-waist-just-right-capri--black--3.webp",
+        "airlift-mesh-high-waist-just-right-capri--black--4.webp",
+        "airlift-mesh-high-waist-just-right-capri--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 257
+}

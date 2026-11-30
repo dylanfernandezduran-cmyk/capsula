@@ -1,0 +1,55 @@
+{
+  "id": "chill-crew-neck-pullover",
+  "name": "Chill Crew Neck Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Keep your cool. The Chill Crew is the workout to wear-out hero of your wardrobe made with an ultra-soft, breathable French terry. Drop shoulders and cuffed detailing on the hem, sleeves and neckline enhance the cool plus a non-fuzzy, anti-cling interior makes this a warm-up essential — there’s nothing this crew can’t do.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3207r-chill-crew-black-womens",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "chill-crew-neck-pullover--black--1.webp",
+        "chill-crew-neck-pullover--black--2.webp",
+        "chill-crew-neck-pullover--black--3.webp",
+        "chill-crew-neck-pullover--black--4.webp"
+      ]
+    },
+    {
+      "n": "Bone",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "chill-crew-neck-pullover--bone--1.webp",
+        "chill-crew-neck-pullover--bone--2.webp",
+        "chill-crew-neck-pullover--bone--3.webp",
+        "chill-crew-neck-pullover--bone--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "chill-crew-neck-pullover--athletic-heather-grey--1.webp",
+        "chill-crew-neck-pullover--athletic-heather-grey--2.webp",
+        "chill-crew-neck-pullover--athletic-heather-grey--3.webp",
+        "chill-crew-neck-pullover--athletic-heather-grey--4.webp",
+        "chill-crew-neck-pullover--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "chill-crew-neck-pullover--olive-tree--1.webp",
+        "chill-crew-neck-pullover--olive-tree--2.webp",
+        "chill-crew-neck-pullover--olive-tree--3.webp",
+        "chill-crew-neck-pullover--olive-tree--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 148
+}

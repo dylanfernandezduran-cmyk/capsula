@@ -1,0 +1,47 @@
+{
+  "id": "sweater-sunlit-cardigan",
+  "name": "Sweater Sunlit Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Sunlit Cardigan is a sweater knit that’s light enough for warm temps and extended getaways. This style is made from a lightweight knit that has an ultra-soft feel and ribbed texture. It’s intentionally designed to be semi-sheer and features a relaxed, body-skimming fit that pairs perfectly with the rest of the collection. Wear it with the matching Short or Pant for a sweet head-to-toe look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31068r-sweater-sunlit-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "sweater-sunlit-cardigan--black--1.webp",
+        "sweater-sunlit-cardigan--black--2.webp",
+        "sweater-sunlit-cardigan--black--3.webp",
+        "sweater-sunlit-cardigan--black--4.webp",
+        "sweater-sunlit-cardigan--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "sweater-sunlit-cardigan--ivory--1.webp",
+        "sweater-sunlit-cardigan--ivory--2.webp",
+        "sweater-sunlit-cardigan--ivory--3.webp",
+        "sweater-sunlit-cardigan--ivory--4.webp",
+        "sweater-sunlit-cardigan--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Summer Romance Red",
+      "hex": "#888888",
+      "imgs": [
+        "sweater-sunlit-cardigan--summer-romance-red--1.webp",
+        "sweater-sunlit-cardigan--summer-romance-red--2.webp",
+        "sweater-sunlit-cardigan--summer-romance-red--3.webp",
+        "sweater-sunlit-cardigan--summer-romance-red--4.webp",
+        "sweater-sunlit-cardigan--summer-romance-red--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 189
+}

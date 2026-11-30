@@ -1,0 +1,46 @@
+{
+  "id": "airbrush-heart-throb-bra",
+  "name": "Airbrush Heart Throb Bra",
+  "brand": "Alo Yoga",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1000,
+  "desc": "Way too cute to cover up. This bra features contrasting stitching, a gently-scooped neck and a low back, all done in our signature Airbrush fabric for a soft and comfortably compressive fit. It’s perfect for.",
+  "official": "https://www.aloyoga.com/products/w9680r-airbrush-heart-throb-bra-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#ac9186",
+      "imgs": [
+        "airbrush-heart-throb-bra--black-white--1.webp",
+        "airbrush-heart-throb-bra--black-white--2.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl/White",
+      "hex": "#958380",
+      "imgs": [
+        "airbrush-heart-throb-bra--frosted-pearl-white--1.webp",
+        "airbrush-heart-throb-bra--frosted-pearl-white--2.webp"
+      ]
+    },
+    {
+      "n": "Navy/White",
+      "hex": "#705748",
+      "imgs": [
+        "airbrush-heart-throb-bra--navy-white--1.webp",
+        "airbrush-heart-throb-bra--navy-white--2.webp"
+      ]
+    },
+    {
+      "n": "White/Black",
+      "hex": "#6d6560",
+      "imgs": [
+        "airbrush-heart-throb-bra--white-black--1.webp",
+        "airbrush-heart-throb-bra--white-black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 23
+}

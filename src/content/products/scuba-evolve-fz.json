@@ -1,0 +1,112 @@
+{
+  "id": "scuba-evolve-fz",
+  "name": "Scuba Evolve Classic Full-Zip Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Evolución de la Scuba classic, en SuperLoft™ Light, con cierre completo de dos vías.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/scuba-evolve-classic-full-zip-hoodie/lopmi7nqah.html",
+  "colors": [
+    {
+      "n": "Perfect Plumful",
+      "hex": "#ded1d4",
+      "imgs": [
+        "scuba-evolve-fz--c0--1.webp",
+        "scuba-evolve-fz--c0--2.webp",
+        "scuba-evolve-fz--c0--3.webp",
+        "scuba-evolve-fz--c0--4.webp"
+      ]
+    },
+    {
+      "n": "Light Ivory/Gold",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "scuba-evolve-fz--light-ivory-gold--1.webp",
+        "scuba-evolve-fz--light-ivory-gold--2.webp",
+        "scuba-evolve-fz--light-ivory-gold--3.webp",
+        "scuba-evolve-fz--light-ivory-gold--4.webp",
+        "scuba-evolve-fz--light-ivory-gold--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Core Ultra Light Grey/Mirror Silver",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "scuba-evolve-fz--heathered-core-ultra-light-grey-mirror-silver--1.webp",
+        "scuba-evolve-fz--heathered-core-ultra-light-grey-mirror-silver--2.webp",
+        "scuba-evolve-fz--heathered-core-ultra-light-grey-mirror-silver--3.webp",
+        "scuba-evolve-fz--heathered-core-ultra-light-grey-mirror-silver--4.webp",
+        "scuba-evolve-fz--heathered-core-ultra-light-grey-mirror-silver--5.webp"
+      ]
+    },
+    {
+      "n": "Bleu Nuit",
+      "hex": "#888888",
+      "imgs": [
+        "scuba-evolve-fz--bleu-nuit--1.webp",
+        "scuba-evolve-fz--bleu-nuit--2.webp",
+        "scuba-evolve-fz--bleu-nuit--3.webp",
+        "scuba-evolve-fz--bleu-nuit--4.webp",
+        "scuba-evolve-fz--bleu-nuit--5.webp"
+      ]
+    },
+    {
+      "n": "Remixed Marine",
+      "hex": "#888888",
+      "imgs": [
+        "scuba-evolve-fz--remixed-marine--1.webp",
+        "scuba-evolve-fz--remixed-marine--2.webp",
+        "scuba-evolve-fz--remixed-marine--3.webp",
+        "scuba-evolve-fz--remixed-marine--4.webp",
+        "scuba-evolve-fz--remixed-marine--5.webp"
+      ]
+    },
+    {
+      "n": "Black/Gold",
+      "hex": "#161616",
+      "imgs": [
+        "scuba-evolve-fz--black-gold--1.webp",
+        "scuba-evolve-fz--black-gold--2.webp",
+        "scuba-evolve-fz--black-gold--3.webp",
+        "scuba-evolve-fz--black-gold--4.webp",
+        "scuba-evolve-fz--black-gold--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "scuba-evolve-fz--true-navy--1.webp",
+        "scuba-evolve-fz--true-navy--2.webp",
+        "scuba-evolve-fz--true-navy--3.webp",
+        "scuba-evolve-fz--true-navy--4.webp",
+        "scuba-evolve-fz--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Icy Taupe/Mirror Silver",
+      "hex": "#C0C0C0",
+      "imgs": [
+        "scuba-evolve-fz--icy-taupe-mirror-silver--1.webp",
+        "scuba-evolve-fz--icy-taupe-mirror-silver--2.webp",
+        "scuba-evolve-fz--icy-taupe-mirror-silver--3.webp",
+        "scuba-evolve-fz--icy-taupe-mirror-silver--4.webp",
+        "scuba-evolve-fz--icy-taupe-mirror-silver--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Cypress Forest",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "scuba-evolve-fz--heathered-cypress-forest--1.webp",
+        "scuba-evolve-fz--heathered-cypress-forest--2.webp",
+        "scuba-evolve-fz--heathered-cypress-forest--3.webp",
+        "scuba-evolve-fz--heathered-cypress-forest--4.webp",
+        "scuba-evolve-fz--heathered-cypress-forest--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 113
+}

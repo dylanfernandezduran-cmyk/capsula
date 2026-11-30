@@ -1,0 +1,57 @@
+{
+  "id": "wunder-train-high-rise-crop-23",
+  "name": "Wunder Train High-Rise Crop 23\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Train hard, not hot. Powered by Everlux™, the Wunder Train collection is highly breathable and quickly wicks sweat so you feel less sweaty during (and after) your workout.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/wunder-train-high-rise-crop-23%22/prod10370224.html",
+  "colors": [
+    {
+      "n": "Army Green",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "wunder-train-high-rise-crop-23--army-green--1.webp",
+        "wunder-train-high-rise-crop-23--army-green--2.webp",
+        "wunder-train-high-rise-crop-23--army-green--3.webp",
+        "wunder-train-high-rise-crop-23--army-green--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wunder-train-high-rise-crop-23--black--1.webp",
+        "wunder-train-high-rise-crop-23--black--2.webp",
+        "wunder-train-high-rise-crop-23--black--3.webp",
+        "wunder-train-high-rise-crop-23--black--4.webp",
+        "wunder-train-high-rise-crop-23--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "wunder-train-high-rise-crop-23--true-navy--1.webp",
+        "wunder-train-high-rise-crop-23--true-navy--2.webp",
+        "wunder-train-high-rise-crop-23--true-navy--3.webp",
+        "wunder-train-high-rise-crop-23--true-navy--4.webp",
+        "wunder-train-high-rise-crop-23--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Clubhouse Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "wunder-train-high-rise-crop-23--clubhouse-blue--1.webp",
+        "wunder-train-high-rise-crop-23--clubhouse-blue--2.webp",
+        "wunder-train-high-rise-crop-23--clubhouse-blue--3.webp",
+        "wunder-train-high-rise-crop-23--clubhouse-blue--4.webp",
+        "wunder-train-high-rise-crop-23--clubhouse-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 336
+}

@@ -1,0 +1,25 @@
+{
+  "id": "airbrush-low-rise-legging",
+  "name": "Airbrush Low-Rise Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Your favorite legging is now in a new rise. The Airbrush Low-Rise Legging is made from our signature medium compression performance fabric with a matte finish. This style features a low-rise waistband for a cool look that sits low on the hips. Pair it with your favorite top or sports bra for an easy, elevated look that seamlessly goes from studio to street, no outfit change required.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54447r-airbrush-low-rise-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-low-rise-legging--black--1.webp",
+        "airbrush-low-rise-legging--black--2.webp",
+        "airbrush-low-rise-legging--black--3.webp",
+        "airbrush-low-rise-legging--black--4.webp",
+        "airbrush-low-rise-legging--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 227
+}

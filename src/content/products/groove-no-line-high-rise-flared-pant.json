@@ -1,0 +1,47 @@
+{
+  "id": "groove-no-line-high-rise-flared-pant",
+  "name": "Groove No Line High-Rise Flared Pant",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Flowin' and groovin'. This version of our versatile buttery-soft yoga flares has no front-rise seam for a smooth look and feel.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/groove-no-line-high-rise-flared-pant/kuwjew684h.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "groove-no-line-high-rise-flared-pant--black--1.webp",
+        "groove-no-line-high-rise-flared-pant--black--2.webp",
+        "groove-no-line-high-rise-flared-pant--black--3.webp",
+        "groove-no-line-high-rise-flared-pant--black--4.webp",
+        "groove-no-line-high-rise-flared-pant--black--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "groove-no-line-high-rise-flared-pant--mahogany-muse--1.webp",
+        "groove-no-line-high-rise-flared-pant--mahogany-muse--2.webp",
+        "groove-no-line-high-rise-flared-pant--mahogany-muse--3.webp",
+        "groove-no-line-high-rise-flared-pant--mahogany-muse--4.webp",
+        "groove-no-line-high-rise-flared-pant--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "groove-no-line-high-rise-flared-pant--true-navy--1.webp",
+        "groove-no-line-high-rise-flared-pant--true-navy--2.webp",
+        "groove-no-line-high-rise-flared-pant--true-navy--3.webp",
+        "groove-no-line-high-rise-flared-pant--true-navy--4.webp",
+        "groove-no-line-high-rise-flared-pant--true-navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 319
+}

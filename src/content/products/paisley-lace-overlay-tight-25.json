@@ -1,0 +1,36 @@
+{
+  "id": "paisley-lace-overlay-tight-25",
+  "name": "Paisley Lace Overlay Tight 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Flow with grace in the beauty of lace. These buttery-soft yoga leggings feature a lace overlay down the sides.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/paisley-lace-overlay-tight-25%22/prod20005227.html",
+  "colors": [
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "paisley-lace-overlay-tight-25--true-navy--1.webp",
+        "paisley-lace-overlay-tight-25--true-navy--2.webp",
+        "paisley-lace-overlay-tight-25--true-navy--3.webp",
+        "paisley-lace-overlay-tight-25--true-navy--4.webp",
+        "paisley-lace-overlay-tight-25--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Black Plum",
+      "hex": "#161616",
+      "imgs": [
+        "paisley-lace-overlay-tight-25--black-plum--1.webp",
+        "paisley-lace-overlay-tight-25--black-plum--2.webp",
+        "paisley-lace-overlay-tight-25--black-plum--3.webp",
+        "paisley-lace-overlay-tight-25--black-plum--4.webp",
+        "paisley-lace-overlay-tight-25--black-plum--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 326
+}

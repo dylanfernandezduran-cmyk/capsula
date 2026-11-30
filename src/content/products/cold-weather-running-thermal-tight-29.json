@@ -1,0 +1,36 @@
+{
+  "id": "cold-weather-running-thermal-tight-29",
+  "name": "Cold-Weather Running Thermal Tight 29\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Recommit to cold weather runs. Featuring warm, sweat-wicking fabric, water-repellent overlays, and reflective details, these tights help frosty miles fly by.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/cold-weather-running-thermal-tight-29%22/nueby391we.html",
+  "colors": [
+    {
+      "n": "Bleu Nuit",
+      "hex": "#888888",
+      "imgs": [
+        "cold-weather-running-thermal-tight-29--bleu-nuit--1.webp",
+        "cold-weather-running-thermal-tight-29--bleu-nuit--2.webp",
+        "cold-weather-running-thermal-tight-29--bleu-nuit--3.webp",
+        "cold-weather-running-thermal-tight-29--bleu-nuit--4.webp",
+        "cold-weather-running-thermal-tight-29--bleu-nuit--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cold-weather-running-thermal-tight-29--black--1.webp",
+        "cold-weather-running-thermal-tight-29--black--2.webp",
+        "cold-weather-running-thermal-tight-29--black--3.webp",
+        "cold-weather-running-thermal-tight-29--black--4.webp",
+        "cold-weather-running-thermal-tight-29--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 307
+}

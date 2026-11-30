@@ -1,0 +1,36 @@
+{
+  "id": "align-satin-panel-tight-25",
+  "name": "lululemon Align™ Satin-Panel Tight 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "When feeling nothing is everything. This version of our lululemon Align™ tight features satiny panels for shine through every stretch.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-satin-panel-tight-25%22/plkjbrf7xu.html",
+  "colors": [
+    {
+      "n": "Cranberry Brown/Perfect Plumful",
+      "hex": "#5C2A4A",
+      "imgs": [
+        "align-satin-panel-tight-25--cranberry-brown-perfect-plumful--1.webp",
+        "align-satin-panel-tight-25--cranberry-brown-perfect-plumful--2.webp",
+        "align-satin-panel-tight-25--cranberry-brown-perfect-plumful--3.webp",
+        "align-satin-panel-tight-25--cranberry-brown-perfect-plumful--4.webp",
+        "align-satin-panel-tight-25--cranberry-brown-perfect-plumful--5.webp"
+      ]
+    },
+    {
+      "n": "Pinecone/Pecan Pie",
+      "hex": "#888888",
+      "imgs": [
+        "align-satin-panel-tight-25--pinecone-pecan-pie--1.webp",
+        "align-satin-panel-tight-25--pinecone-pecan-pie--2.webp",
+        "align-satin-panel-tight-25--pinecone-pecan-pie--3.webp",
+        "align-satin-panel-tight-25--pinecone-pecan-pie--4.webp",
+        "align-satin-panel-tight-25--pinecone-pecan-pie--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 357
+}

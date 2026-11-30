@@ -1,0 +1,47 @@
+{
+  "id": "wunder-under-smoothcover-high-rise-tight-28",
+  "name": "Wunder Under SmoothCover High-Rise Tight 28\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Flow, train, or restore in our versatile Wunder Under tights. This version is made from SmoothCover™ fabric for smoothing support as you move.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/wunder-under-smoothcover-high-rise-tight-28%22/prod11580015.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wunder-under-smoothcover-high-rise-tight-28--black--1.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--black--2.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--black--3.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--black--4.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "wunder-under-smoothcover-high-rise-tight-28--true-navy--1.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--true-navy--2.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--true-navy--3.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--true-navy--4.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Garnet",
+      "hex": "#888888",
+      "imgs": [
+        "wunder-under-smoothcover-high-rise-tight-28--garnet--1.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--garnet--2.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--garnet--3.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--garnet--4.webp",
+        "wunder-under-smoothcover-high-rise-tight-28--garnet--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 343
+}

@@ -1,0 +1,67 @@
+{
+  "id": "wool-cashmere-ribbed-noble-full-zip-hoodie",
+  "name": "Wool Cashmere Ribbed Noble Full Zip Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "The definition of laid-back luxury. The Wool Cashmere Ribbed Noble Full Zip Hoodie is crafted from a luxuriously soft rib-knit cashmere blend with a dual zip for versatile styling. Fitted through the body with a waist-grazing silhouette, it’s the ultimate cozy-meets-polished layer for studio, street, or slow mornings.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31022r-cashmere-ribbed-noble-full-zip-hoodie-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--black--1.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--black--2.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--black--3.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--black--4.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Platinum Grey",
+      "hex": "#C5C5C5",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--platinum-grey--1.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--platinum-grey--2.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--platinum-grey--3.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--platinum-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Chai Latte",
+      "hex": "#888888",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--chai-latte--1.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--chai-latte--2.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--chai-latte--3.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--chai-latte--4.webp"
+      ]
+    },
+    {
+      "n": "Paradise Pink",
+      "hex": "#888888",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--paradise-pink--1.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--paradise-pink--2.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--paradise-pink--3.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--paradise-pink--4.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--paradise-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Azure Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--azure-blue--1.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--azure-blue--2.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--azure-blue--3.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--azure-blue--4.webp",
+        "wool-cashmere-ribbed-noble-full-zip-hoodie--azure-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 208
+}

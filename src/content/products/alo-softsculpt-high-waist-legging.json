@@ -1,0 +1,87 @@
+{
+  "id": "alo-softsculpt-high-waist-legging",
+  "name": "ALO Softsculpt High-Waist Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The ALO Softsculpt High-Waist Legging was made for all-day wear. It’s crafted from our signature medium-compression fabric that sculpts and smooths while allowing the freedom to move. The naturally breathable.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54234r-alo-softsculpt-high-waist-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#454e42",
+      "imgs": [
+        "alo-softsculpt-high-waist-legging--black--1.webp",
+        "alo-softsculpt-high-waist-legging--black--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#43413d",
+      "imgs": [
+        "alo-softsculpt-high-waist-legging--espresso--1.webp",
+        "alo-softsculpt-high-waist-legging--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#546063",
+      "imgs": [
+        "alo-softsculpt-high-waist-legging--navy--1.webp",
+        "alo-softsculpt-high-waist-legging--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Moonshadow Blue",
+      "hex": "#cfcfcf",
+      "imgs": [
+        "alo-softsculpt-high-waist-legging--moonshadow-blue--1.webp",
+        "alo-softsculpt-high-waist-legging--moonshadow-blue--2.webp"
+      ]
+    },
+    {
+      "n": "Paradise Pink",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-high-waist-legging--paradise-pink--1.webp",
+        "alo-softsculpt-high-waist-legging--paradise-pink--2.webp",
+        "alo-softsculpt-high-waist-legging--paradise-pink--3.webp",
+        "alo-softsculpt-high-waist-legging--paradise-pink--4.webp",
+        "alo-softsculpt-high-waist-legging--paradise-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Summer Romance Red",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-high-waist-legging--summer-romance-red--1.webp",
+        "alo-softsculpt-high-waist-legging--summer-romance-red--3.webp",
+        "alo-softsculpt-high-waist-legging--summer-romance-red--4.webp"
+      ]
+    },
+    {
+      "n": "Java Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "alo-softsculpt-high-waist-legging--java-brown--1.webp",
+        "alo-softsculpt-high-waist-legging--java-brown--2.webp",
+        "alo-softsculpt-high-waist-legging--java-brown--3.webp",
+        "alo-softsculpt-high-waist-legging--java-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "alo-softsculpt-high-waist-legging--olive-tree--1.webp",
+        "alo-softsculpt-high-waist-legging--olive-tree--2.webp",
+        "alo-softsculpt-high-waist-legging--olive-tree--3.webp",
+        "alo-softsculpt-high-waist-legging--olive-tree--4.webp",
+        "alo-softsculpt-high-waist-legging--olive-tree--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 15
+}

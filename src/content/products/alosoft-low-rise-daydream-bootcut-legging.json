@@ -1,0 +1,35 @@
+{
+  "id": "alosoft-low-rise-daydream-bootcut-legging",
+  "name": "Alosoft Low-Rise Daydream Bootcut Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "A dreamy take on your everyday leggings. The Alosoft Daydream Bootcut Legging features a flattering low-rise fit that flows into a subtle bootcut silhouette. It's complete with split hems for an effortlessly chic finish. Pair it with the matching bra for a head-to-toe look you'll want to wear on repeat.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54489r-alosoft-low-rise-daydream-bootcut-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alosoft-low-rise-daydream-bootcut-legging--black--1.webp",
+        "alosoft-low-rise-daydream-bootcut-legging--black--2.webp",
+        "alosoft-low-rise-daydream-bootcut-legging--black--3.webp",
+        "alosoft-low-rise-daydream-bootcut-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "alosoft-low-rise-daydream-bootcut-legging--midnight-green--1.webp",
+        "alosoft-low-rise-daydream-bootcut-legging--midnight-green--2.webp",
+        "alosoft-low-rise-daydream-bootcut-legging--midnight-green--3.webp",
+        "alosoft-low-rise-daydream-bootcut-legging--midnight-green--4.webp",
+        "alosoft-low-rise-daydream-bootcut-legging--midnight-green--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 268
+}

@@ -1,0 +1,46 @@
+{
+  "id": "washed-off-duty-cap",
+  "name": "Washed Off-Duty Cap",
+  "brand": "Alo Yoga",
+  "category": "gorras",
+  "categoryLabel": "Gorras",
+  "price": 800,
+  "desc": "Not your dad’s dad hat. A faded, vintage-looking version of our best-selling Off Duty Cap, this is your go-to finishing touch for movement, on-the-go and everyday style. It has a cool tonal logo and an adjustable.",
+  "official": "https://www.aloyoga.com/products/a0497u-washed-off-duty-cap-bamboo-green-wash",
+  "colors": [
+    {
+      "n": "Bamboo Green Wash",
+      "hex": "#d7d7d7",
+      "imgs": [
+        "washed-off-duty-cap--bamboo-green-wash--1.webp",
+        "washed-off-duty-cap--bamboo-green-wash--2.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel Wash",
+      "hex": "#d3d3d3",
+      "imgs": [
+        "washed-off-duty-cap--deep-gravel-wash--1.webp",
+        "washed-off-duty-cap--deep-gravel-wash--2.webp"
+      ]
+    },
+    {
+      "n": "Light Denim",
+      "hex": "#97abb7",
+      "imgs": [
+        "washed-off-duty-cap--light-denim--1.webp",
+        "washed-off-duty-cap--light-denim--2.webp"
+      ]
+    },
+    {
+      "n": "Sand Dollar",
+      "hex": "#e5e4e3",
+      "imgs": [
+        "washed-off-duty-cap--sand-dollar--1.webp",
+        "washed-off-duty-cap--sand-dollar--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 62
+}

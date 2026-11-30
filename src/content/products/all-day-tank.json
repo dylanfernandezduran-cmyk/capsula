@@ -1,0 +1,30 @@
+{
+  "id": "all-day-tank",
+  "name": "All Day Tank",
+  "brand": "Alo Yoga",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "Comfort all day, every day. The All Day Tank delivers on that promise! It’s made from super-soft and lightweight modal jersey fabric — versatile for light layering over studio sets on practice days and pairing with.",
+  "official": "https://www.aloyoga.com/products/w2730r-all-day-tank-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d6d3d3",
+      "imgs": [
+        "all-day-tank--black--1.webp",
+        "all-day-tank--black--2.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#d9d6d5",
+      "imgs": [
+        "all-day-tank--white--1.webp",
+        "all-day-tank--white--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 37
+}

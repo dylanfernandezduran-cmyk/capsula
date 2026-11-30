@@ -1,0 +1,47 @@
+{
+  "id": "waffle-chenille-edition-hoodie",
+  "name": "Waffle Chenille Edition Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Cozy up with the Waffle Chenille Edition Hoodie. This style has an easy, relaxed fit that instantly gives borrowed-from-the-boys. It's super plush with a waffle texture and has a midweight feel that gives the perfect drape. Throw it on over your favorite activewear set for an early morning workout or pair it with a pair of shorts for a cozy night in.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3349r-waffle-chenille-edition-hoodie-black-womens",
+  "colors": [
+    {
+      "n": "Gravel",
+      "hex": "#6B6560",
+      "imgs": [
+        "waffle-chenille-edition-hoodie--gravel--1.webp",
+        "waffle-chenille-edition-hoodie--gravel--2.webp",
+        "waffle-chenille-edition-hoodie--gravel--3.webp",
+        "waffle-chenille-edition-hoodie--gravel--4.webp",
+        "waffle-chenille-edition-hoodie--gravel--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "waffle-chenille-edition-hoodie--ivory--1.webp",
+        "waffle-chenille-edition-hoodie--ivory--2.webp",
+        "waffle-chenille-edition-hoodie--ivory--3.webp",
+        "waffle-chenille-edition-hoodie--ivory--4.webp",
+        "waffle-chenille-edition-hoodie--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "waffle-chenille-edition-hoodie--black--1.webp",
+        "waffle-chenille-edition-hoodie--black--2.webp",
+        "waffle-chenille-edition-hoodie--black--3.webp",
+        "waffle-chenille-edition-hoodie--black--4.webp",
+        "waffle-chenille-edition-hoodie--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 196
+}

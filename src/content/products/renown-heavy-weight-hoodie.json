@@ -1,0 +1,44 @@
+{
+  "id": "renown-heavy-weight-hoodie",
+  "name": "Renown Heavy Weight Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Take it out & about in the Renown Hoodie, our forward, street-ready look for he, she & they. Made from thick, heavyweight French terry, this oversized hoodie features a structured hood & kangaroo pocket for on-the-go convenience and cuffs at the sleeves and waistband. Comfy, heavyweight French terry Kangaroo pocket & oversized fit Unisex style Designed & uniquely fit for every size Wear-tested by.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3013r-renown-hoodie-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "renown-heavy-weight-hoodie--black--1.webp",
+        "renown-heavy-weight-hoodie--black--2.webp",
+        "renown-heavy-weight-hoodie--black--3.webp",
+        "renown-heavy-weight-hoodie--black--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "renown-heavy-weight-hoodie--athletic-heather-grey--1.webp",
+        "renown-heavy-weight-hoodie--athletic-heather-grey--2.webp",
+        "renown-heavy-weight-hoodie--athletic-heather-grey--3.webp",
+        "renown-heavy-weight-hoodie--athletic-heather-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#EDE6DC",
+      "imgs": [
+        "renown-heavy-weight-hoodie--frosted-pearl--1.webp",
+        "renown-heavy-weight-hoodie--frosted-pearl--2.webp",
+        "renown-heavy-weight-hoodie--frosted-pearl--3.webp",
+        "renown-heavy-weight-hoodie--frosted-pearl--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 176
+}

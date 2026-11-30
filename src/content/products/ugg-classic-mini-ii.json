@@ -1,0 +1,63 @@
+{
+  "id": "ugg-classic-mini-ii",
+  "name": "Classic Mini II",
+  "brand": "UGG",
+  "category": "boots",
+  "categoryLabel": "Botas",
+  "price": 2500,
+  "desc": "Born on the beaches of California, our Classic Boot was originally made to keep surfers warm after early-morning sessions and has since become an icon of West Coast cool. It's crafted with our famously soft sheepskin, which naturally wicks away moisture so you can wear it anywhere – both indoors and out.",
+  "official": "https://au.ugg.com/products/w-classic-mini-ii-chestnut-che",
+  "colors": [
+    {
+      "n": "Chestnut",
+      "hex": "#6B3E2A",
+      "imgs": [
+        "ugg-classic-mini-ii--chestnut--1.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "ugg-classic-mini-ii--black--1.webp"
+      ]
+    },
+    {
+      "n": "Grey",
+      "hex": "#8A8680",
+      "imgs": [
+        "ugg-classic-mini-ii--grey--1.webp"
+      ]
+    },
+    {
+      "n": "Sand",
+      "hex": "#C9B896",
+      "imgs": [
+        "ugg-classic-mini-ii--sand--1.webp"
+      ]
+    },
+    {
+      "n": "Shaded Clover",
+      "hex": "#4A5A3A",
+      "imgs": [
+        "ugg-classic-mini-ii--shaded-clover--1.webp"
+      ]
+    },
+    {
+      "n": "Dried Oregano",
+      "hex": "#5A4A2A",
+      "imgs": [
+        "ugg-classic-mini-ii--dried-oregano--1.webp"
+      ]
+    },
+    {
+      "n": "Stormy Grey / White Pepper",
+      "hex": "#6A6A6E",
+      "imgs": [
+        "ugg-classic-mini-ii--stormy-grey-white-pepper--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 401
+}

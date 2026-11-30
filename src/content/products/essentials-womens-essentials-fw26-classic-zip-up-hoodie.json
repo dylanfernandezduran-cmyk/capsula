@@ -1,0 +1,32 @@
+{
+  "id": "essentials-womens-essentials-fw26-classic-zip-up-hoodie",
+  "name": "Womens Essentials FW26 Classic Zip-Up Hoodie",
+  "brand": "Fear of God ESSENTIALS",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1200,
+  "desc": "The Womens Classic Zip Up Hoodie is made from heavy 380gsm core fleece to provide ideal comfort and structure. The hoodie is designed with a feminine cropped silhouette while maintaining the signature Fear of God relaxed proportions. The Essentials Fear of God soft-touch logo brands the back, while function details include a front double full-zip, and split kangaroo pocket. Rib-knit cuffs and waist hem offer a clean, polished finish. The look is completed with an Essentials Fear of God label on the hood.",
+  "official": "https://fearofgod.com/products/womens-classic-zip-up-hoodie-rw01469-oatmeal-heather",
+  "colors": [
+    {
+      "n": "Oatmeal Heather",
+      "hex": "#D4C8B4",
+      "imgs": [
+        "essentials-womens-essentials-fw26-classic-zip-up-hoodie--oatmeal-heather--1.webp",
+        "essentials-womens-essentials-fw26-classic-zip-up-hoodie--oatmeal-heather--2.webp",
+        "essentials-womens-essentials-fw26-classic-zip-up-hoodie--oatmeal-heather--3.webp"
+      ]
+    },
+    {
+      "n": "Warm Heather",
+      "hex": "#C4A88A",
+      "imgs": [
+        "essentials-womens-essentials-fw26-classic-zip-up-hoodie--warm-heather--1.webp",
+        "essentials-womens-essentials-fw26-classic-zip-up-hoodie--warm-heather--2.webp",
+        "essentials-womens-essentials-fw26-classic-zip-up-hoodie--warm-heather--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 391
+}

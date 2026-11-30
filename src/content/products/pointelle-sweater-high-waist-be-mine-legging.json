@@ -1,0 +1,25 @@
+{
+  "id": "pointelle-sweater-high-waist-be-mine-legging",
+  "name": "Pointelle Sweater High-Waist Be Mine Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The legging you reach for on slower days. The Pointelle Sweater Be Mine Legging has an intentionally sheer design and chic detailing that adds a bit of texture and dimension to any look. With its cozy sweater feel, this is the piece you’ll want to cozy up with all season long. Pair it with the matching bra and cardigan for an easy & elevated look you’ll never want to take off.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54190r-pointelle-sweater-high-waist-be-mine-legging-light-ash-heather",
+  "colors": [
+    {
+      "n": "Light Grey Heather",
+      "hex": "#888888",
+      "imgs": [
+        "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--1.webp",
+        "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--2.webp",
+        "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--3.webp",
+        "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--4.webp",
+        "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 386
+}

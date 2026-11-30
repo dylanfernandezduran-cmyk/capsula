@@ -1,0 +1,245 @@
+{
+  "id": "align-no-line-high-rise-pant-25",
+  "name": "lululemon Align No Line™ High-Rise Pant 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "When feeling nothing is everything. The lululemon Align™ collection is so weightless and buttery soft, all you feel is your practice. We removed the front-rise seam from this version for a smooth look and feel.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align-no-line%E2%84%A2-high-rise-pant-25%22/prod11900026.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--black--1.webp",
+        "align-no-line-high-rise-pant-25--black--2.webp",
+        "align-no-line-high-rise-pant-25--black--3.webp",
+        "align-no-line-high-rise-pant-25--black--4.webp",
+        "align-no-line-high-rise-pant-25--black--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--espresso--1.webp",
+        "align-no-line-high-rise-pant-25--espresso--2.webp",
+        "align-no-line-high-rise-pant-25--espresso--3.webp",
+        "align-no-line-high-rise-pant-25--espresso--4.webp",
+        "align-no-line-high-rise-pant-25--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--true-navy--1.webp",
+        "align-no-line-high-rise-pant-25--true-navy--2.webp",
+        "align-no-line-high-rise-pant-25--true-navy--3.webp",
+        "align-no-line-high-rise-pant-25--true-navy--4.webp",
+        "align-no-line-high-rise-pant-25--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Black Plum",
+      "hex": "#161616",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--black-plum--1.webp",
+        "align-no-line-high-rise-pant-25--black-plum--2.webp",
+        "align-no-line-high-rise-pant-25--black-plum--3.webp",
+        "align-no-line-high-rise-pant-25--black-plum--4.webp",
+        "align-no-line-high-rise-pant-25--black-plum--5.webp"
+      ]
+    },
+    {
+      "n": "Burgundy Bay",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--burgundy-bay--1.webp",
+        "align-no-line-high-rise-pant-25--burgundy-bay--2.webp",
+        "align-no-line-high-rise-pant-25--burgundy-bay--3.webp",
+        "align-no-line-high-rise-pant-25--burgundy-bay--4.webp",
+        "align-no-line-high-rise-pant-25--burgundy-bay--5.webp"
+      ]
+    },
+    {
+      "n": "Ocean Wave",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--ocean-wave--1.webp",
+        "align-no-line-high-rise-pant-25--ocean-wave--2.webp",
+        "align-no-line-high-rise-pant-25--ocean-wave--3.webp",
+        "align-no-line-high-rise-pant-25--ocean-wave--4.webp",
+        "align-no-line-high-rise-pant-25--ocean-wave--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Charm",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--cranberry-charm--1.webp",
+        "align-no-line-high-rise-pant-25--cranberry-charm--2.webp",
+        "align-no-line-high-rise-pant-25--cranberry-charm--3.webp",
+        "align-no-line-high-rise-pant-25--cranberry-charm--4.webp",
+        "align-no-line-high-rise-pant-25--cranberry-charm--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Pearl",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--pink-pearl--1.webp",
+        "align-no-line-high-rise-pant-25--pink-pearl--2.webp",
+        "align-no-line-high-rise-pant-25--pink-pearl--3.webp",
+        "align-no-line-high-rise-pant-25--pink-pearl--4.webp",
+        "align-no-line-high-rise-pant-25--pink-pearl--5.webp"
+      ]
+    },
+    {
+      "n": "Ivy Grove",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--ivy-grove--1.webp",
+        "align-no-line-high-rise-pant-25--ivy-grove--2.webp",
+        "align-no-line-high-rise-pant-25--ivy-grove--3.webp",
+        "align-no-line-high-rise-pant-25--ivy-grove--4.webp",
+        "align-no-line-high-rise-pant-25--ivy-grove--5.webp"
+      ]
+    },
+    {
+      "n": "Dusty Diamond",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--dusty-diamond--1.webp",
+        "align-no-line-high-rise-pant-25--dusty-diamond--2.webp",
+        "align-no-line-high-rise-pant-25--dusty-diamond--3.webp",
+        "align-no-line-high-rise-pant-25--dusty-diamond--4.webp",
+        "align-no-line-high-rise-pant-25--dusty-diamond--5.webp"
+      ]
+    },
+    {
+      "n": "Raspberry Rave",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--raspberry-rave--1.webp",
+        "align-no-line-high-rise-pant-25--raspberry-rave--2.webp",
+        "align-no-line-high-rise-pant-25--raspberry-rave--3.webp",
+        "align-no-line-high-rise-pant-25--raspberry-rave--4.webp",
+        "align-no-line-high-rise-pant-25--raspberry-rave--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--mahogany-muse--1.webp",
+        "align-no-line-high-rise-pant-25--mahogany-muse--2.webp",
+        "align-no-line-high-rise-pant-25--mahogany-muse--3.webp",
+        "align-no-line-high-rise-pant-25--mahogany-muse--4.webp",
+        "align-no-line-high-rise-pant-25--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Sassy Sage",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--sassy-sage--1.webp",
+        "align-no-line-high-rise-pant-25--sassy-sage--2.webp",
+        "align-no-line-high-rise-pant-25--sassy-sage--3.webp",
+        "align-no-line-high-rise-pant-25--sassy-sage--4.webp",
+        "align-no-line-high-rise-pant-25--sassy-sage--5.webp"
+      ]
+    },
+    {
+      "n": "Dreamy Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--dreamy-blue--1.webp",
+        "align-no-line-high-rise-pant-25--dreamy-blue--2.webp",
+        "align-no-line-high-rise-pant-25--dreamy-blue--3.webp",
+        "align-no-line-high-rise-pant-25--dreamy-blue--4.webp",
+        "align-no-line-high-rise-pant-25--dreamy-blue--5.webp"
+      ]
+    },
+    {
+      "n": "Zebra Camo Black Multi",
+      "hex": "#161616",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--zebra-camo-black-multi--1.webp",
+        "align-no-line-high-rise-pant-25--zebra-camo-black-multi--2.webp",
+        "align-no-line-high-rise-pant-25--zebra-camo-black-multi--3.webp",
+        "align-no-line-high-rise-pant-25--zebra-camo-black-multi--4.webp",
+        "align-no-line-high-rise-pant-25--zebra-camo-black-multi--5.webp"
+      ]
+    },
+    {
+      "n": "Moonlight Floral Multi",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--moonlight-floral-multi--1.webp",
+        "align-no-line-high-rise-pant-25--moonlight-floral-multi--2.webp",
+        "align-no-line-high-rise-pant-25--moonlight-floral-multi--3.webp",
+        "align-no-line-high-rise-pant-25--moonlight-floral-multi--4.webp",
+        "align-no-line-high-rise-pant-25--moonlight-floral-multi--5.webp"
+      ]
+    },
+    {
+      "n": "Smoky Velvet",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--smoky-velvet--1.webp",
+        "align-no-line-high-rise-pant-25--smoky-velvet--2.webp",
+        "align-no-line-high-rise-pant-25--smoky-velvet--3.webp",
+        "align-no-line-high-rise-pant-25--smoky-velvet--4.webp",
+        "align-no-line-high-rise-pant-25--smoky-velvet--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--cranberry-brown--1.webp",
+        "align-no-line-high-rise-pant-25--cranberry-brown--2.webp",
+        "align-no-line-high-rise-pant-25--cranberry-brown--3.webp",
+        "align-no-line-high-rise-pant-25--cranberry-brown--4.webp",
+        "align-no-line-high-rise-pant-25--cranberry-brown--5.webp"
+      ]
+    },
+    {
+      "n": "Moonlit Green",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--moonlit-green--1.webp",
+        "align-no-line-high-rise-pant-25--moonlit-green--2.webp",
+        "align-no-line-high-rise-pant-25--moonlit-green--3.webp",
+        "align-no-line-high-rise-pant-25--moonlit-green--4.webp",
+        "align-no-line-high-rise-pant-25--moonlit-green--5.webp"
+      ]
+    },
+    {
+      "n": "Spruce Shadow",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--spruce-shadow--1.webp",
+        "align-no-line-high-rise-pant-25--spruce-shadow--2.webp",
+        "align-no-line-high-rise-pant-25--spruce-shadow--3.webp",
+        "align-no-line-high-rise-pant-25--spruce-shadow--4.webp",
+        "align-no-line-high-rise-pant-25--spruce-shadow--5.webp"
+      ]
+    },
+    {
+      "n": "Cypress Forest",
+      "hex": "#888888",
+      "imgs": [
+        "align-no-line-high-rise-pant-25--cypress-forest--1.webp",
+        "align-no-line-high-rise-pant-25--cypress-forest--2.webp",
+        "align-no-line-high-rise-pant-25--cypress-forest--3.webp",
+        "align-no-line-high-rise-pant-25--cypress-forest--4.webp",
+        "align-no-line-high-rise-pant-25--cypress-forest--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 346
+}

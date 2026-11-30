@@ -1,0 +1,38 @@
+{
+  "id": "mantra-wide-leg-sweatpant-regular",
+  "name": "Mantra Wide Leg Sweatpant (Regular)",
+  "brand": "Alo Yoga",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "The Mantra Wide Leg Sweatpant is a cozy essential every wardrobe needs. This style is made of an ultra-soft cotton modal blend and features a stretchy fit that's oh-so comfortable. It has an easy, wide-leg fit that.",
+  "official": "https://www.aloyoga.com/products/w54474r-mantra-wide-leg-sweatpant-deep-gravel",
+  "colors": [
+    {
+      "n": "Deep Gravel",
+      "hex": "#7f6d61",
+      "imgs": [
+        "mantra-wide-leg-sweatpant-regular--deep-gravel--1.webp",
+        "mantra-wide-leg-sweatpant-regular--deep-gravel--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#a49e99",
+      "imgs": [
+        "mantra-wide-leg-sweatpant-regular--black--1.webp",
+        "mantra-wide-leg-sweatpant-regular--black--2.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#6c6252",
+      "imgs": [
+        "mantra-wide-leg-sweatpant-regular--ivory--1.webp",
+        "mantra-wide-leg-sweatpant-regular--ivory--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 76
+}

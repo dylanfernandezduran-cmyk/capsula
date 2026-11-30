@@ -1,0 +1,24 @@
+{
+  "id": "define-jacket",
+  "name": "Define Jacket Luon",
+  "brand": "lululemon",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 1699,
+  "desc": "Chaqueta slim de largo a la cadera, con costuras princess, cuello alto, bolsillos con cierre y Cuffins™ en las mangas.",
+  "official": "https://shop.lululemon.com/p/define-jacket/vd1eldejjq",
+  "colors": [
+    {
+      "n": "Negro",
+      "hex": "#111111",
+      "imgs": [
+        "define-black-1.webp",
+        "define-black-2.webp",
+        "define-black-3.webp",
+        "define-black-4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 1
+}

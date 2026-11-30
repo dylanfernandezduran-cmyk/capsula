@@ -1,0 +1,21 @@
+{
+  "id": "on-cloud-6-geo-waterproof",
+  "name": "Cloud 6 Geo Waterproof",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "All-day waterproof shoe for city strolls and light hikes. Delivering comfort, superior grip and explorer style.",
+  "official": "https://www.on.com/en-us/products/cloud-6-geo-wp-w-3wg1035/womens/black-tyrian-shoes-3WG10355391",
+  "colors": [
+    {
+      "n": "Black | Tyrian",
+      "hex": "#4A1E3A",
+      "imgs": [
+        "on-cloud-6-geo-waterproof--black-tyrian--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 433
+}

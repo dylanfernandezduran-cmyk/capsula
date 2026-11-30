@@ -1,0 +1,69 @@
+{
+  "id": "lightweight-softstreme-full-zip-hoodie",
+  "name": "Lightweight Softstreme Full-Zip Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Yes, it really is that soft. Made of lightweight Softstreme™ fabric, this slim-fit hoodie feels like a cloud you can wear to the coffee shop.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lightweight-softstreme-full-zip-hoodie/h4d60i9d6k.html",
+  "colors": [
+    {
+      "n": "Coconut Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "lightweight-softstreme-full-zip-hoodie--coconut-ivory--1.webp",
+        "lightweight-softstreme-full-zip-hoodie--coconut-ivory--2.webp",
+        "lightweight-softstreme-full-zip-hoodie--coconut-ivory--3.webp",
+        "lightweight-softstreme-full-zip-hoodie--coconut-ivory--4.webp",
+        "lightweight-softstreme-full-zip-hoodie--coconut-ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "lightweight-softstreme-full-zip-hoodie--mahogany-muse--1.webp",
+        "lightweight-softstreme-full-zip-hoodie--mahogany-muse--2.webp",
+        "lightweight-softstreme-full-zip-hoodie--mahogany-muse--3.webp",
+        "lightweight-softstreme-full-zip-hoodie--mahogany-muse--4.webp",
+        "lightweight-softstreme-full-zip-hoodie--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Downtown Tan",
+      "hex": "#888888",
+      "imgs": [
+        "lightweight-softstreme-full-zip-hoodie--downtown-tan--1.webp",
+        "lightweight-softstreme-full-zip-hoodie--downtown-tan--2.webp",
+        "lightweight-softstreme-full-zip-hoodie--downtown-tan--3.webp",
+        "lightweight-softstreme-full-zip-hoodie--downtown-tan--4.webp",
+        "lightweight-softstreme-full-zip-hoodie--downtown-tan--5.webp"
+      ]
+    },
+    {
+      "n": "Seafoam",
+      "hex": "#888888",
+      "imgs": [
+        "lightweight-softstreme-full-zip-hoodie--seafoam--1.webp",
+        "lightweight-softstreme-full-zip-hoodie--seafoam--2.webp",
+        "lightweight-softstreme-full-zip-hoodie--seafoam--3.webp",
+        "lightweight-softstreme-full-zip-hoodie--seafoam--4.webp",
+        "lightweight-softstreme-full-zip-hoodie--seafoam--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "lightweight-softstreme-full-zip-hoodie--black--1.webp",
+        "lightweight-softstreme-full-zip-hoodie--black--2.webp",
+        "lightweight-softstreme-full-zip-hoodie--black--3.webp",
+        "lightweight-softstreme-full-zip-hoodie--black--4.webp",
+        "lightweight-softstreme-full-zip-hoodie--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 288
+}

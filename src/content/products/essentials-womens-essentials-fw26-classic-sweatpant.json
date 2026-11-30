@@ -1,0 +1,31 @@
+{
+  "id": "essentials-womens-essentials-fw26-classic-sweatpant",
+  "name": "Womens Essentials FW26 Classic Sweatpant",
+  "brand": "Fear of God ESSENTIALS",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "The Women's Classic Sweatpant is crafted from 380GSM core fleece with a relaxed feminine silhouette tapers into an elastic hem. Branding includes the Essentials Fear of God soft-touch logo accents the front leg and an Essentials Fear of God label at the center front. Completing the design are an encased elastic waistband with elongated drawcords, and side seam pockets.",
+  "official": "https://fearofgod.com/products/womens-classic-sweatpant-rw01473-oatmeal-heather",
+  "colors": [
+    {
+      "n": "Oatmeal Heather",
+      "hex": "#D4C8B4",
+      "imgs": [
+        "essentials-womens-essentials-fw26-classic-sweatpant--oatmeal-heather--1.webp",
+        "essentials-womens-essentials-fw26-classic-sweatpant--oatmeal-heather--2.webp"
+      ]
+    },
+    {
+      "n": "Warm Heather",
+      "hex": "#C4A88A",
+      "imgs": [
+        "essentials-womens-essentials-fw26-classic-sweatpant--warm-heather--1.webp",
+        "essentials-womens-essentials-fw26-classic-sweatpant--warm-heather--2.webp",
+        "essentials-womens-essentials-fw26-classic-sweatpant--warm-heather--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 396
+}

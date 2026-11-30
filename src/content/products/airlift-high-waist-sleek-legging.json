@@ -1,0 +1,56 @@
+{
+  "id": "airlift-high-waist-sleek-legging",
+  "name": "Airlift High-Waist Sleek Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Sculpt your silhouette with the Airlift Sleek Legging. Made from our signature Airlift performance fabric, this style has a bonded design for an ultra-compressive fit and features a clean design with no front seam. This piece is perfect for everything from heated yoga classes to chill days in and every moment in between. Pair it with the Airlift Sleek Bra Tank for the ultimate look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54184r-airlift-high-waist-sleek-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-sleek-legging--black--1.webp",
+        "airlift-high-waist-sleek-legging--black--2.webp",
+        "airlift-high-waist-sleek-legging--black--3.webp",
+        "airlift-high-waist-sleek-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Gravel",
+      "hex": "#6B6560",
+      "imgs": [
+        "airlift-high-waist-sleek-legging--gravel--1.webp",
+        "airlift-high-waist-sleek-legging--gravel--2.webp",
+        "airlift-high-waist-sleek-legging--gravel--3.webp",
+        "airlift-high-waist-sleek-legging--gravel--4.webp",
+        "airlift-high-waist-sleek-legging--gravel--5.webp"
+      ]
+    },
+    {
+      "n": "Bright Red",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-sleek-legging--bright-red--1.webp",
+        "airlift-high-waist-sleek-legging--bright-red--2.webp",
+        "airlift-high-waist-sleek-legging--bright-red--3.webp",
+        "airlift-high-waist-sleek-legging--bright-red--4.webp"
+      ]
+    },
+    {
+      "n": "Brownstone",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-sleek-legging--brownstone--1.webp",
+        "airlift-high-waist-sleek-legging--brownstone--2.webp",
+        "airlift-high-waist-sleek-legging--brownstone--3.webp",
+        "airlift-high-waist-sleek-legging--brownstone--4.webp",
+        "airlift-high-waist-sleek-legging--brownstone--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 249
+}

@@ -1,0 +1,25 @@
+{
+  "id": "micro-waffle-fast-break-hoodie",
+  "name": "Micro Waffle Fast Break Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "So chill — but still versatile enough to handle your day-to-day. The Micro Waffle Fast Break Hoodie is made of a soft, thermal-like fabric that wears well all day. A drawstring hood, kangaroo pocket & cuffs at the bottom band and sleeves make this a perfect solo or layered player. Breathable, warming micro waffle knit Kangaroo pocket & drawstring hood Designed & uniquely fit for every size.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3164r-micro-waffle-fast-break-hoodie-athletic-heather-grey-womans",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "micro-waffle-fast-break-hoodie--athletic-heather-grey--1.webp",
+        "micro-waffle-fast-break-hoodie--athletic-heather-grey--2.webp",
+        "micro-waffle-fast-break-hoodie--athletic-heather-grey--3.webp",
+        "micro-waffle-fast-break-hoodie--athletic-heather-grey--4.webp",
+        "micro-waffle-fast-break-hoodie--athletic-heather-grey--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 368
+}

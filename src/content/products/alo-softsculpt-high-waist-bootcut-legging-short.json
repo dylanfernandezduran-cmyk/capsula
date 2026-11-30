@@ -1,0 +1,36 @@
+{
+  "id": "alo-softsculpt-high-waist-bootcut-legging-short",
+  "name": "ALO Softsculpt High-Waist Bootcut Legging (Short)",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The ALO Softsculpt High-Waist 7/8 Bootcut Legging takes studio-to-street style to a new level with its flattering flare and sleek silhouette. Made from our signature medium-compression fabric, it offers gentle sculpting with a naturally breathable feel and a subtle sheen that elevates any look. The fabric has an ultra-soft feel that’s comfortable enough for studio sessions and recovery moments..",
+  "official": "https://www.aloyoga.com/es-mx/products/w54254r-alo-softsculpt-high-waist-7-8-bootcut-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alo-softsculpt-high-waist-bootcut-legging-short--black--1.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-short--black--2.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-short--black--3.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-short--black--4.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-short--black--5.webp"
+      ]
+    },
+    {
+      "n": "Green Olive",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-high-waist-bootcut-legging-short--green-olive--1.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-short--green-olive--2.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-short--green-olive--3.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-short--green-olive--4.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-short--green-olive--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 217
+}

@@ -1,0 +1,46 @@
+{
+  "id": "aspire-tank",
+  "name": "Aspire Tank",
+  "brand": "Alo Yoga",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "Meet your new go-to, the Aspire Tank. This wear-everyday style goes above and beyond. Designed on-body to fit every size perfectly, with a soft, cropped body and casual ribbing. We love it with high-waist capris.",
+  "official": "https://www.aloyoga.com/products/w2675rg-aspire-tank-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#9f7550",
+      "imgs": [
+        "aspire-tank--black-white--1.webp",
+        "aspire-tank--black-white--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso/White",
+      "hex": "#966f6d",
+      "imgs": [
+        "aspire-tank--espresso-white--1.webp",
+        "aspire-tank--espresso-white--2.webp"
+      ]
+    },
+    {
+      "n": "Navy/White",
+      "hex": "#423e3c",
+      "imgs": [
+        "aspire-tank--navy-white--1.webp",
+        "aspire-tank--navy-white--2.webp"
+      ]
+    },
+    {
+      "n": "White/Black",
+      "hex": "#d4b8ad",
+      "imgs": [
+        "aspire-tank--white-black--1.webp",
+        "aspire-tank--white-black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 31
+}

@@ -1,0 +1,45 @@
+{
+  "id": "chill-hoodie",
+  "name": "Chill Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Your favorite fabric is getting a new must-have style. The Chill Hoodie is going to be a staple piece your closet is going to want and need. As a workout-to-wear-out staple, this style is the epitome of classic. From gym sessions to nights out, you’ll be wearing the Chill Hoodie for seasons on end.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3210r-chill-hoodie-black-womens",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "chill-hoodie--black--1.webp",
+        "chill-hoodie--black--2.webp",
+        "chill-hoodie--black--3.webp",
+        "chill-hoodie--black--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "chill-hoodie--athletic-heather-grey--1.webp",
+        "chill-hoodie--athletic-heather-grey--2.webp",
+        "chill-hoodie--athletic-heather-grey--3.webp",
+        "chill-hoodie--athletic-heather-grey--4.webp",
+        "chill-hoodie--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "chill-hoodie--navy--1.webp",
+        "chill-hoodie--navy--2.webp",
+        "chill-hoodie--navy--3.webp",
+        "chill-hoodie--navy--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 149
+}

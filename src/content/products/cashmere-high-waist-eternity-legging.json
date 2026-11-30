@@ -1,0 +1,35 @@
+{
+  "id": "cashmere-high-waist-eternity-legging",
+  "name": "Cashmere High-Waist Eternity Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Cashmere High-Waist Eternity Legging takes an elevated approach to an everyday silhouette. This style is made from an exceptionally soft cashmere blend and has a longer inseam, so it can artfully bunch at the hem. It's comfortable, chic, and perfect for wearing on a night in or taking a night out look to the next level. Pair it with the matching Eternity Bra for a head-to-toe look you'll want.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54425r-cashmere-high-waist-eternity-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-high-waist-eternity-legging--black--1.webp",
+        "cashmere-high-waist-eternity-legging--black--2.webp",
+        "cashmere-high-waist-eternity-legging--black--3.webp",
+        "cashmere-high-waist-eternity-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Java Brown Heather",
+      "hex": "#6B4F3F",
+      "imgs": [
+        "cashmere-high-waist-eternity-legging--java-brown-heather--1.webp",
+        "cashmere-high-waist-eternity-legging--java-brown-heather--2.webp",
+        "cashmere-high-waist-eternity-legging--java-brown-heather--3.webp",
+        "cashmere-high-waist-eternity-legging--java-brown-heather--4.webp",
+        "cashmere-high-waist-eternity-legging--java-brown-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 269
+}

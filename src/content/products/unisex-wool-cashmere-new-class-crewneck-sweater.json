@@ -1,0 +1,65 @@
+{
+  "id": "unisex-wool-cashmere-new-class-crewneck-sweater",
+  "name": "Unisex Wool Cashmere New Class Crewneck Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Call us cashmere obsessed. The Unisex Wool Cashmere New Class Crewneck Sweater is a must for chill nights, cozy days, and every moment in between. This unisex style features a relaxed fit with that perfect drape that we can’t get enough of.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3045r-new-class-cashmere-crewneck-sweater-black",
+  "colors": [
+    {
+      "n": "Platinum Grey",
+      "hex": "#C5C5C5",
+      "imgs": [
+        "unisex-wool-cashmere-new-class-crewneck-sweater--platinum-grey--1.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--platinum-grey--2.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--platinum-grey--3.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--platinum-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "unisex-wool-cashmere-new-class-crewneck-sweater--black--1.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--black--2.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--black--3.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--black--4.webp"
+      ]
+    },
+    {
+      "n": "Bone Heather",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "unisex-wool-cashmere-new-class-crewneck-sweater--bone-heather--1.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--bone-heather--2.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--bone-heather--3.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--bone-heather--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "unisex-wool-cashmere-new-class-crewneck-sweater--navy--1.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--navy--2.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--navy--3.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--navy--4.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "unisex-wool-cashmere-new-class-crewneck-sweater--rich-bordeaux--1.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--rich-bordeaux--2.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--rich-bordeaux--3.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--rich-bordeaux--4.webp",
+        "unisex-wool-cashmere-new-class-crewneck-sweater--rich-bordeaux--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 195
+}

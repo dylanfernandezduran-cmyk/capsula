@@ -1,0 +1,35 @@
+{
+  "id": "domain-rib-knit-crew-sweater",
+  "name": "Domain Rib Knit Crew Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Meet the must-have sweater of the season. The classic silhouette of the Domain Crew Sweater makes it the perfect style to wear. Pair it with the matching sweatpant for an easy look or with any of your favorite bottoms for the perfect cold-weather fit.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3271r-domain-rib-knit-crew-sweater-black-womens",
+  "colors": [
+    {
+      "n": "Bluestone",
+      "hex": "#888888",
+      "imgs": [
+        "domain-rib-knit-crew-sweater--bluestone--1.webp",
+        "domain-rib-knit-crew-sweater--bluestone--2.webp",
+        "domain-rib-knit-crew-sweater--bluestone--3.webp",
+        "domain-rib-knit-crew-sweater--bluestone--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "domain-rib-knit-crew-sweater--black--1.webp",
+        "domain-rib-knit-crew-sweater--black--2.webp",
+        "domain-rib-knit-crew-sweater--black--3.webp",
+        "domain-rib-knit-crew-sweater--black--4.webp",
+        "domain-rib-knit-crew-sweater--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 366
+}

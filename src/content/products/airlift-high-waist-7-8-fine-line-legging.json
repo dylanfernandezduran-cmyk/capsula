@@ -1,0 +1,45 @@
+{
+  "id": "airlift-high-waist-7-8-fine-line-legging",
+  "name": "Airlift High-Waist 7/8 Fine Line Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift High-Waist 7/8 Fine Line Legging is sleek, sculpting, and impossibly smooth. Made from our signature high-compression airlift fabric, this silhouette was designed to move seamlessly from morning workouts to afternoon errands and everywhere in between. The finish is clean and polished, while the seam line details flatter from every angle. Plus, our 7/8 length is perfect for petite.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54312r-airlift-high-waist-7-8-fine-line-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-7-8-fine-line-legging--black--1.webp",
+        "airlift-high-waist-7-8-fine-line-legging--black--2.webp",
+        "airlift-high-waist-7-8-fine-line-legging--black--3.webp",
+        "airlift-high-waist-7-8-fine-line-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "airlift-high-waist-7-8-fine-line-legging--vintage-pink--1.webp",
+        "airlift-high-waist-7-8-fine-line-legging--vintage-pink--2.webp",
+        "airlift-high-waist-7-8-fine-line-legging--vintage-pink--3.webp",
+        "airlift-high-waist-7-8-fine-line-legging--vintage-pink--4.webp",
+        "airlift-high-waist-7-8-fine-line-legging--vintage-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "airlift-high-waist-7-8-fine-line-legging--navy--1.webp",
+        "airlift-high-waist-7-8-fine-line-legging--navy--2.webp",
+        "airlift-high-waist-7-8-fine-line-legging--navy--3.webp",
+        "airlift-high-waist-7-8-fine-line-legging--navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 232
+}

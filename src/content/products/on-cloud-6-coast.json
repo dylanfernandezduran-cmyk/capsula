@@ -1,0 +1,21 @@
+{
+  "id": "on-cloud-6-coast",
+  "name": "Cloud 6 Coast",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "Packable, breathable and ultra-light. Featuring a cushioned kick-down heel, meet the perfect travel shoe.",
+  "official": "https://www.on.com/en-us/products/cloud-6-coast-3wf1002/womens/dustrose-ox-shoes-3WF10025451",
+  "colors": [
+    {
+      "n": "Dustrose | Ox",
+      "hex": "#A86B6B",
+      "imgs": [
+        "on-cloud-6-coast--dustrose-ox--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 434
+}

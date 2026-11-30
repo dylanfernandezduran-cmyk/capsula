@@ -1,0 +1,24 @@
+{
+  "id": "swiftly-ss",
+  "name": "Swiftly Tech Short-Sleeve Shirt 2.0",
+  "brand": "lululemon",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "Playera slim de largo a la cadera, construida en tejido seamless con zonas de respiración y mangas raglán.",
+  "official": "https://shop.lululemon.com/p/swiftly-tech-ss-2/mk2tfs8tj9",
+  "colors": [
+    {
+      "n": "Ombré rosa",
+      "hex": "#F3A0B6",
+      "imgs": [
+        "swiftly-ombre-1.webp",
+        "swiftly-ombre-2.webp",
+        "swiftly-ombre-3.webp",
+        "swiftly-ombre-4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 3
+}

@@ -1,0 +1,36 @@
+{
+  "id": "seamless-modal-ribbed-high-waist-7-8-legging",
+  "name": "Seamless Modal Ribbed High-Waist 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Make a move in the Seamless Modal Ribbed Legging. This style is stretchy, soft, and designed with a medium-to-high compression fit, so it stays in place while you're working up a sweat. It has a subtle ribbed texture and a barely-there feel that's perfect for gym sessions, hot yoga classes, and every move in between. Pair it with the matching bra or top and you'll be ready for anything.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54194r-seamless-modal-ribbed-high-waist-7-8-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "seamless-modal-ribbed-high-waist-7-8-legging--black--1.webp",
+        "seamless-modal-ribbed-high-waist-7-8-legging--black--2.webp",
+        "seamless-modal-ribbed-high-waist-7-8-legging--black--3.webp",
+        "seamless-modal-ribbed-high-waist-7-8-legging--black--4.webp",
+        "seamless-modal-ribbed-high-waist-7-8-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass",
+      "hex": "#A3A67A",
+      "imgs": [
+        "seamless-modal-ribbed-high-waist-7-8-legging--dune-grass--1.webp",
+        "seamless-modal-ribbed-high-waist-7-8-legging--dune-grass--2.webp",
+        "seamless-modal-ribbed-high-waist-7-8-legging--dune-grass--3.webp",
+        "seamless-modal-ribbed-high-waist-7-8-legging--dune-grass--4.webp",
+        "seamless-modal-ribbed-high-waist-7-8-legging--dune-grass--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 276
+}

@@ -1,0 +1,46 @@
+{
+  "id": "5-airlift-energy-short",
+  "name": "5\" Airlift Energy Short",
+  "brand": "Alo Yoga",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 1200,
+  "desc": "5\" Airlift Energy Short de Alo Yoga.",
+  "official": "https://www.aloyoga.com/products/w6295r-airlift-energy-short-navy",
+  "colors": [
+    {
+      "n": "Navy",
+      "hex": "#202e30",
+      "imgs": [
+        "5-airlift-energy-short--navy--1.webp",
+        "5-airlift-energy-short--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#7a705d",
+      "imgs": [
+        "5-airlift-energy-short--espresso--1.webp",
+        "5-airlift-energy-short--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink",
+      "hex": "#9a8575",
+      "imgs": [
+        "5-airlift-energy-short--vintage-pink--1.webp",
+        "5-airlift-energy-short--vintage-pink--2.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#7d5e4d",
+      "imgs": [
+        "5-airlift-energy-short--midnight-green--1.webp",
+        "5-airlift-energy-short--midnight-green--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 91
+}

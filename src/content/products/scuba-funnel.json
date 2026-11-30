@@ -1,0 +1,38 @@
+{
+  "id": "scuba-funnel",
+  "name": "Scuba Oversized Funnel-Neck Half Zip",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1500,
+  "desc": "Sudadera oversized de largo a la cintura, con cuello funnel, medio cierre, bolsa canguro y aberturas para el pulgar.",
+  "official": "https://shop.lululemon.com/p/scuba-oversized-funnel-neck-shirt/nlv10imrju",
+  "colors": [
+    {
+      "n": "Negro",
+      "hex": "#161616",
+      "imgs": [
+        "scuba-black-1.webp"
+      ]
+    },
+    {
+      "n": "Azul eléctrico",
+      "hex": "#1E3CC4",
+      "imgs": [
+        "scuba-blue-1.webp",
+        "scuba-blue-2.webp",
+        "scuba-blue-3.webp",
+        "scuba-blue-4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "scuba-navy-1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 0
+}

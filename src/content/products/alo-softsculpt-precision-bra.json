@@ -1,0 +1,46 @@
+{
+  "id": "alo-softsculpt-precision-bra",
+  "name": "ALO Softsculpt Precision Bra",
+  "brand": "Alo Yoga",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1000,
+  "desc": "A modern take on performance elegance. The ALO Softsculpt Precision Bra is crafted from our signature naturally-breathable, medium-compression fabric with a subtle sheen to catch the light just right. The fabric has.",
+  "official": "https://www.aloyoga.com/products/w9858r-alo-softsculpt-precision-bra-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#2f3a36",
+      "imgs": [
+        "alo-softsculpt-precision-bra--black--1.webp",
+        "alo-softsculpt-precision-bra--black--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#ccc7c2",
+      "imgs": [
+        "alo-softsculpt-precision-bra--espresso--1.webp",
+        "alo-softsculpt-precision-bra--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#865e42",
+      "imgs": [
+        "alo-softsculpt-precision-bra--navy--1.webp",
+        "alo-softsculpt-precision-bra--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#c4a78d",
+      "imgs": [
+        "alo-softsculpt-precision-bra--midnight-green--1.webp",
+        "alo-softsculpt-precision-bra--midnight-green--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 28
+}

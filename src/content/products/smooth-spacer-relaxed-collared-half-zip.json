@@ -1,0 +1,69 @@
+{
+  "id": "smooth-spacer-relaxed-collared-half-zip",
+  "name": "Smooth Spacer Relaxed Collared Half Zip",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Elevate your comfort zone. Smooth modal-blend fabric and refined seams on this soft half zip add polish to your look.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/smooth-spacer-relaxed-collared-half-zip/jhmwhpc2uz.html",
+  "colors": [
+    {
+      "n": "Heathered Core Ultra Light Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "smooth-spacer-relaxed-collared-half-zip--heathered-core-ultra-light-grey--1.webp",
+        "smooth-spacer-relaxed-collared-half-zip--heathered-core-ultra-light-grey--2.webp",
+        "smooth-spacer-relaxed-collared-half-zip--heathered-core-ultra-light-grey--3.webp",
+        "smooth-spacer-relaxed-collared-half-zip--heathered-core-ultra-light-grey--4.webp",
+        "smooth-spacer-relaxed-collared-half-zip--heathered-core-ultra-light-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "smooth-spacer-relaxed-collared-half-zip--black--1.webp",
+        "smooth-spacer-relaxed-collared-half-zip--black--2.webp",
+        "smooth-spacer-relaxed-collared-half-zip--black--3.webp",
+        "smooth-spacer-relaxed-collared-half-zip--black--4.webp",
+        "smooth-spacer-relaxed-collared-half-zip--black--5.webp"
+      ]
+    },
+    {
+      "n": "Sassy Sage",
+      "hex": "#888888",
+      "imgs": [
+        "smooth-spacer-relaxed-collared-half-zip--sassy-sage--1.webp",
+        "smooth-spacer-relaxed-collared-half-zip--sassy-sage--2.webp",
+        "smooth-spacer-relaxed-collared-half-zip--sassy-sage--3.webp",
+        "smooth-spacer-relaxed-collared-half-zip--sassy-sage--4.webp",
+        "smooth-spacer-relaxed-collared-half-zip--sassy-sage--5.webp"
+      ]
+    },
+    {
+      "n": "Spruce Shadow",
+      "hex": "#888888",
+      "imgs": [
+        "smooth-spacer-relaxed-collared-half-zip--spruce-shadow--1.webp",
+        "smooth-spacer-relaxed-collared-half-zip--spruce-shadow--2.webp",
+        "smooth-spacer-relaxed-collared-half-zip--spruce-shadow--3.webp",
+        "smooth-spacer-relaxed-collared-half-zip--spruce-shadow--4.webp",
+        "smooth-spacer-relaxed-collared-half-zip--spruce-shadow--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "smooth-spacer-relaxed-collared-half-zip--cranberry-brown--1.webp",
+        "smooth-spacer-relaxed-collared-half-zip--cranberry-brown--2.webp",
+        "smooth-spacer-relaxed-collared-half-zip--cranberry-brown--3.webp",
+        "smooth-spacer-relaxed-collared-half-zip--cranberry-brown--4.webp",
+        "smooth-spacer-relaxed-collared-half-zip--cranberry-brown--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 296
+}

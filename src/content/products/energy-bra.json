@@ -1,0 +1,24 @@
+{
+  "id": "energy-bra",
+  "name": "lululemon Energy Bra Medium Support, B–D Cups",
+  "brand": "lululemon",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1200,
+  "desc": "El sports bra más versátil de lululemon: soporte medio, copas removibles, tela Luxtreme™.",
+  "official": "https://shop.lululemon.com/p/energy-bra-32925/dj1t34ty1k",
+  "colors": [
+    {
+      "n": "Verde olivo",
+      "hex": "#926b4d",
+      "imgs": [
+        "energy-bra--c0--1.webp",
+        "energy-bra--c0--2.webp",
+        "energy-bra--c0--3.webp",
+        "energy-bra--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 102
+}

@@ -1,0 +1,38 @@
+{
+  "id": "seamless-ribbed-favorite-bra-tank",
+  "name": "Seamless Ribbed Favorite Bra Tank",
+  "brand": "Alo Yoga",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "Sometimes it’s good to play favorites — enter the Seamless Ribbed Favorite Bra Tank. It’s a go-to for wear-everywhere, all-day support — and it’s practice-perfect, thanks to buttery soft, seamless ribbed fabric and.",
+  "official": "https://www.aloyoga.com/products/w9616r-seamless-ribbed-favorite-bra-tank-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#b69077",
+      "imgs": [
+        "seamless-ribbed-favorite-bra-tank--black--1.webp",
+        "seamless-ribbed-favorite-bra-tank--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#c5a08c",
+      "imgs": [
+        "seamless-ribbed-favorite-bra-tank--navy--1.webp",
+        "seamless-ribbed-favorite-bra-tank--navy--2.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#745448",
+      "imgs": [
+        "seamless-ribbed-favorite-bra-tank--white--1.webp",
+        "seamless-ribbed-favorite-bra-tank--white--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 35
+}

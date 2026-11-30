@@ -1,0 +1,68 @@
+{
+  "id": "double-take-hoodie",
+  "name": "Double Take Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Meet our new Double Take Hoodie: The fabric is lighter than our heavyweight Renown, more polished than street-smart Accolade, and has a soft yet substantial feel with the perfect amount of drape. Fitwise, it has a classic fit with dropped shoulders, a kangaroo pocket, and banded cuffs and hem. It’s the kind of heavy-hitter that's prime for stepping out (with a trench or trousers) and a hero at.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3245r-double-take-hoodie-black-womens",
+  "colors": [
+    {
+      "n": "Bone",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "double-take-hoodie--bone--1.webp",
+        "double-take-hoodie--bone--2.webp",
+        "double-take-hoodie--bone--3.webp",
+        "double-take-hoodie--bone--4.webp",
+        "double-take-hoodie--bone--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "double-take-hoodie--black--1.webp",
+        "double-take-hoodie--black--2.webp",
+        "double-take-hoodie--black--3.webp",
+        "double-take-hoodie--black--4.webp",
+        "double-take-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Anthracite",
+      "hex": "#3A3A3A",
+      "imgs": [
+        "double-take-hoodie--anthracite--1.webp",
+        "double-take-hoodie--anthracite--2.webp",
+        "double-take-hoodie--anthracite--3.webp",
+        "double-take-hoodie--anthracite--4.webp",
+        "double-take-hoodie--anthracite--5.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass",
+      "hex": "#A3A67A",
+      "imgs": [
+        "double-take-hoodie--dune-grass--1.webp",
+        "double-take-hoodie--dune-grass--2.webp",
+        "double-take-hoodie--dune-grass--3.webp",
+        "double-take-hoodie--dune-grass--4.webp",
+        "double-take-hoodie--dune-grass--5.webp"
+      ]
+    },
+    {
+      "n": "White Heather",
+      "hex": "#E8E8E8",
+      "imgs": [
+        "double-take-hoodie--white-heather--1.webp",
+        "double-take-hoodie--white-heather--2.webp",
+        "double-take-hoodie--white-heather--3.webp",
+        "double-take-hoodie--white-heather--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 158
+}

@@ -1,0 +1,25 @@
+{
+  "id": "airlift-high-waist-ignite-7-8-legging",
+  "name": "Airlift High-Waist Ignite 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Power through every rep in a legging built for precision. The Airlift High-Waist Ignite 7/8 Legging has a logo waistband, sculpting stretch, and a smooth feel that stays put and moves cleanly through strength, cardio, and low-impact days alike. Wear them with the Ignite Bra for studio practice, then layer them with the Ignite Zip-Up Jacket for an off-duty moment that still feels pulled together.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54281r-airlift-high-waist-ignite-7-8-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-ignite-7-8-legging--black--1.webp",
+        "airlift-high-waist-ignite-7-8-legging--black--2.webp",
+        "airlift-high-waist-ignite-7-8-legging--black--3.webp",
+        "airlift-high-waist-ignite-7-8-legging--black--4.webp",
+        "airlift-high-waist-ignite-7-8-legging--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 243
+}

@@ -1,0 +1,25 @@
+{
+  "id": "swift-speed-high-rise-tight-28",
+  "name": "Swift Speed High-Rise Tight 28\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "As reliable as your favourite run route. These updated Swift Speed tights feature soft and sleek fabric and a redesigned waistband for restriction-free comfort mile after mile.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/swift-speed-high-rise-tight-28%22/prod9960839.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "swift-speed-high-rise-tight-28--black--1.webp",
+        "swift-speed-high-rise-tight-28--black--2.webp",
+        "swift-speed-high-rise-tight-28--black--3.webp",
+        "swift-speed-high-rise-tight-28--black--4.webp",
+        "swift-speed-high-rise-tight-28--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 330
+}

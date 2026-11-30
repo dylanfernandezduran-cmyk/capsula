@@ -1,0 +1,36 @@
+{
+  "id": "seamless-cable-knit-high-waist-legging",
+  "name": "Seamless Cable Knit High-Waist Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Seamless Cable Knit Legging has the look of your favorite sweater with performance built into every detail. Made from seamless fabric with a subtle cable knit texture, it has a comfortably compressive fit that supports you through every move. Four-way stretch provides flexibility and freedom of movement, while the seamless construction creates a smooth, second-skin feel. Pair it with the.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54548r-seamless-cable-knit-high-waist-legging-frosted-pearl-heather",
+  "colors": [
+    {
+      "n": "Frosted Pearl Heather",
+      "hex": "#E6E0D6",
+      "imgs": [
+        "seamless-cable-knit-high-waist-legging--frosted-pearl-heather--1.webp",
+        "seamless-cable-knit-high-waist-legging--frosted-pearl-heather--2.webp",
+        "seamless-cable-knit-high-waist-legging--frosted-pearl-heather--3.webp",
+        "seamless-cable-knit-high-waist-legging--frosted-pearl-heather--4.webp",
+        "seamless-cable-knit-high-waist-legging--frosted-pearl-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Black Heather",
+      "hex": "#3D3D3D",
+      "imgs": [
+        "seamless-cable-knit-high-waist-legging--black-heather--1.webp",
+        "seamless-cable-knit-high-waist-legging--black-heather--2.webp",
+        "seamless-cable-knit-high-waist-legging--black-heather--3.webp",
+        "seamless-cable-knit-high-waist-legging--black-heather--4.webp",
+        "seamless-cable-knit-high-waist-legging--black-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 274
+}

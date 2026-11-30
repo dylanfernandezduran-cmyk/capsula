@@ -1,0 +1,44 @@
+{
+  "id": "cashmere-plush-waffle-turtleneck-pullover",
+  "name": "Cashmere Plush Waffle Turtleneck Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Elevate your everyday look with the Cashmere Plush Pullover. It’s the perfect boxy fit to wear when you’re in the mood to be comfortable and chic. Pair it with a pair of trousers or the matching pants for an easy and effortless look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3888r-cashmere-plush-waffle-turtleneck-pullover-black",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "cashmere-plush-waffle-turtleneck-pullover--athletic-heather-grey--1.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--athletic-heather-grey--2.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--athletic-heather-grey--3.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--athletic-heather-grey--4.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-plush-waffle-turtleneck-pullover--black--2.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--black--3.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--black--4.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "cashmere-plush-waffle-turtleneck-pullover--espresso--1.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--espresso--2.webp",
+        "cashmere-plush-waffle-turtleneck-pullover--espresso--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 140
+}

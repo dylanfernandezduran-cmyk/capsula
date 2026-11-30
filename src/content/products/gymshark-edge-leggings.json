@@ -1,0 +1,22 @@
+{
+  "id": "gymshark-edge-leggings",
+  "name": "Edge Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "WAIST-ENHANCING, GLUTE-POPPING, MADE-FOR-LIFTING FITS When it’s time to lock in & lift heavy, Edge has got your back (and glutes) with physique-enhancing silhouettes that show off your progress. Seriously flattering bum scrunch that makes your glutes pop Slightly compressive waistband that shapes & supports you through every rep Squat-proof fabric ready for leg day Stretchy so you can move freely Contrast coloured panels SIZE & FIT High-rise Model is 5'10\" and wears size S MATERIALS & CARE 74% Polyester, 26% Elastane SKU: B7B2E-PCDS",
+  "official": "https://www.gymshark.com/products/gymshark-edge-leggings-leggings-purple-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "gymshark-edge-leggings--black--1.webp",
+        "gymshark-edge-leggings--black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 415
+}

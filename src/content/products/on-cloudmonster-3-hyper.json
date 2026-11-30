@@ -1,0 +1,21 @@
+{
+  "id": "on-cloudmonster-3-hyper",
+  "name": "Cloudmonster 3 Hyper",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "A super trainer for long runs and tempo runs. Featuring a CloudTec® cushioning system engineered for a highly responsive ride and Helion™ HF hyper foam for max energy return.",
+  "official": "https://www.on.com/en-us/products/cloudmonster-3-hyper-3wg1004/womens/ivory-flurry-shoes-3WG10045262",
+  "colors": [
+    {
+      "n": "Ivory | Flurry",
+      "hex": "#A8C4D4",
+      "imgs": [
+        "on-cloudmonster-3-hyper--ivory-flurry--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 435
+}

@@ -1,0 +1,30 @@
+{
+  "id": "high-waist-dreamscape-trouser-regular",
+  "name": "High-Waist Dreamscape Trouser (Regular)",
+  "brand": "Alo Yoga",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "A sleek evolution of effortless tailoring. The Dreamscape Trouser is as refined as it is relaxed. Cut in a high-rise silhouette that elongates the leg, it’s crafted in a smooth, drapey fabric that moves like a second.",
+  "official": "https://www.aloyoga.com/products/w54174r-high-waist-dreamscape-trouser-regular-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#1c3439",
+      "imgs": [
+        "high-waist-dreamscape-trouser-regular--black--1.webp",
+        "high-waist-dreamscape-trouser-regular--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#101c17",
+      "imgs": [
+        "high-waist-dreamscape-trouser-regular--navy--1.webp",
+        "high-waist-dreamscape-trouser-regular--navy--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 78
+}

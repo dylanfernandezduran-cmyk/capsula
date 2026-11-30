@@ -1,0 +1,36 @@
+{
+  "id": "seersucker-wovenair-funnel-neck-half-zip",
+  "name": "Seersucker WovenAir Funnel-Neck Half Zip",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "A sucker for sporty details. Cut from breezy WovenAir™ fabric with a unique seersucker texture, this voluminous half zip scores style points with track-inspired piping.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/seersucker-wovenair-funnel-neck-half-zip/fga7cenrce.html",
+  "colors": [
+    {
+      "n": "Olive Brown/Olive Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "seersucker-wovenair-funnel-neck-half-zip--olive-brown-olive-brown--1.webp",
+        "seersucker-wovenair-funnel-neck-half-zip--olive-brown-olive-brown--2.webp",
+        "seersucker-wovenair-funnel-neck-half-zip--olive-brown-olive-brown--3.webp",
+        "seersucker-wovenair-funnel-neck-half-zip--olive-brown-olive-brown--4.webp",
+        "seersucker-wovenair-funnel-neck-half-zip--olive-brown-olive-brown--5.webp"
+      ]
+    },
+    {
+      "n": "White/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "seersucker-wovenair-funnel-neck-half-zip--white-white--1.webp",
+        "seersucker-wovenair-funnel-neck-half-zip--white-white--2.webp",
+        "seersucker-wovenair-funnel-neck-half-zip--white-white--3.webp",
+        "seersucker-wovenair-funnel-neck-half-zip--white-white--4.webp",
+        "seersucker-wovenair-funnel-neck-half-zip--white-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 294
+}

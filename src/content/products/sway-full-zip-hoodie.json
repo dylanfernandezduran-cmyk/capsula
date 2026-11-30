@@ -1,0 +1,80 @@
+{
+  "id": "sway-full-zip-hoodie",
+  "name": "Sway Full Zip Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "The Sway Full-Zip Hoodie has a kind of softness that makes you slow down. Crafted from a buttery-soft cotton modal, it has the perfect amount of stretch. Finished with a dual zipper and thumbholes, it’s clean,.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3980r-sway-full-zip-hoodie-black",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#8d7b6b",
+      "imgs": [
+        "sway-full-zip-hoodie--athletic-heather-grey--1.webp",
+        "sway-full-zip-hoodie--athletic-heather-grey--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#a87e52",
+      "imgs": [
+        "sway-full-zip-hoodie--black--1.webp",
+        "sway-full-zip-hoodie--black--2.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#b29986",
+      "imgs": [
+        "sway-full-zip-hoodie--deep-gravel--1.webp",
+        "sway-full-zip-hoodie--deep-gravel--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "sway-full-zip-hoodie--espresso--1.webp",
+        "sway-full-zip-hoodie--espresso--3.webp",
+        "sway-full-zip-hoodie--espresso--4.webp",
+        "sway-full-zip-hoodie--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "sway-full-zip-hoodie--navy--2.webp",
+        "sway-full-zip-hoodie--navy--3.webp",
+        "sway-full-zip-hoodie--navy--4.webp",
+        "sway-full-zip-hoodie--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Azure Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "sway-full-zip-hoodie--azure-blue--1.webp",
+        "sway-full-zip-hoodie--azure-blue--2.webp",
+        "sway-full-zip-hoodie--azure-blue--3.webp",
+        "sway-full-zip-hoodie--azure-blue--4.webp",
+        "sway-full-zip-hoodie--azure-blue--5.webp"
+      ]
+    },
+    {
+      "n": "Java Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "sway-full-zip-hoodie--java-brown--1.webp",
+        "sway-full-zip-hoodie--java-brown--2.webp",
+        "sway-full-zip-hoodie--java-brown--3.webp",
+        "sway-full-zip-hoodie--java-brown--4.webp",
+        "sway-full-zip-hoodie--java-brown--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 48
+}

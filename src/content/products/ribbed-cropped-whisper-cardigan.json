@@ -1,0 +1,77 @@
+{
+  "id": "ribbed-cropped-whisper-cardigan",
+  "name": "Ribbed Cropped Whisper Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "An ultra-cropped cardi with a pretty low V? Yes, please. The Ribbed Cropped Whisper Cardigan has a soft, lightweight feel and front button closure. Wear it with your favorite ALO bra and high-waist legging.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3587r-ribbed-cropped-whisper-cardigan-black",
+  "colors": [
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "ribbed-cropped-whisper-cardigan--white--1.webp",
+        "ribbed-cropped-whisper-cardigan--white--2.webp",
+        "ribbed-cropped-whisper-cardigan--white--3.webp",
+        "ribbed-cropped-whisper-cardigan--white--4.webp",
+        "ribbed-cropped-whisper-cardigan--white--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "ribbed-cropped-whisper-cardigan--black--1.webp",
+        "ribbed-cropped-whisper-cardigan--black--2.webp",
+        "ribbed-cropped-whisper-cardigan--black--3.webp",
+        "ribbed-cropped-whisper-cardigan--black--4.webp",
+        "ribbed-cropped-whisper-cardigan--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "ribbed-cropped-whisper-cardigan--ivory--1.webp",
+        "ribbed-cropped-whisper-cardigan--ivory--2.webp",
+        "ribbed-cropped-whisper-cardigan--ivory--3.webp",
+        "ribbed-cropped-whisper-cardigan--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass",
+      "hex": "#A3A67A",
+      "imgs": [
+        "ribbed-cropped-whisper-cardigan--dune-grass--1.webp",
+        "ribbed-cropped-whisper-cardigan--dune-grass--2.webp",
+        "ribbed-cropped-whisper-cardigan--dune-grass--3.webp",
+        "ribbed-cropped-whisper-cardigan--dune-grass--4.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "ribbed-cropped-whisper-cardigan--bamboo-green--1.webp",
+        "ribbed-cropped-whisper-cardigan--bamboo-green--2.webp",
+        "ribbed-cropped-whisper-cardigan--bamboo-green--3.webp",
+        "ribbed-cropped-whisper-cardigan--bamboo-green--4.webp",
+        "ribbed-cropped-whisper-cardigan--bamboo-green--5.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "ribbed-cropped-whisper-cardigan--midnight-green--1.webp",
+        "ribbed-cropped-whisper-cardigan--midnight-green--2.webp",
+        "ribbed-cropped-whisper-cardigan--midnight-green--3.webp",
+        "ribbed-cropped-whisper-cardigan--midnight-green--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 177
+}

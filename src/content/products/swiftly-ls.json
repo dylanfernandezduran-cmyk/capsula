@@ -1,0 +1,24 @@
+{
+  "id": "swiftly-ls",
+  "name": "Swiftly Tech Long-Sleeve Shirt 2.0 Hip Length",
+  "brand": "lululemon",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "Playera de manga larga seamless, largo a la cadera, con aberturas para el pulgar.",
+  "official": "https://shop.lululemon.com/p/swiftly-tech-ls-2/a1vu48qu47",
+  "colors": [
+    {
+      "n": "Blanco",
+      "hex": "#dedede",
+      "imgs": [
+        "swiftly-ls--c0--1.webp",
+        "swiftly-ls--c0--2.webp",
+        "swiftly-ls--c0--3.webp",
+        "swiftly-ls--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 117
+}

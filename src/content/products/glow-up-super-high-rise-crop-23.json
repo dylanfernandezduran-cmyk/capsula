@@ -1,0 +1,47 @@
+{
+  "id": "glow-up-super-high-rise-crop-23",
+  "name": "lululemon Glow Up™ Super-High-Rise Crop 23\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Confident to your core. These training crops combine sleek fabric and smoothing waistband technology to keep you feeling sculpted and supported.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-glow-up%E2%84%A2-super-high-rise-crop-23%22/prod11880184.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "glow-up-super-high-rise-crop-23--black--1.webp",
+        "glow-up-super-high-rise-crop-23--black--2.webp",
+        "glow-up-super-high-rise-crop-23--black--3.webp",
+        "glow-up-super-high-rise-crop-23--black--4.webp",
+        "glow-up-super-high-rise-crop-23--black--5.webp"
+      ]
+    },
+    {
+      "n": "Graphite Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "glow-up-super-high-rise-crop-23--graphite-grey--1.webp",
+        "glow-up-super-high-rise-crop-23--graphite-grey--2.webp",
+        "glow-up-super-high-rise-crop-23--graphite-grey--3.webp",
+        "glow-up-super-high-rise-crop-23--graphite-grey--4.webp",
+        "glow-up-super-high-rise-crop-23--graphite-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Pool Party",
+      "hex": "#888888",
+      "imgs": [
+        "glow-up-super-high-rise-crop-23--pool-party--1.webp",
+        "glow-up-super-high-rise-crop-23--pool-party--2.webp",
+        "glow-up-super-high-rise-crop-23--pool-party--3.webp",
+        "glow-up-super-high-rise-crop-23--pool-party--4.webp",
+        "glow-up-super-high-rise-crop-23--pool-party--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 359
+}

@@ -1,0 +1,38 @@
+{
+  "id": "airlift-suit-up-bra",
+  "name": "Airlift Suit Up Bra",
+  "brand": "Alo Yoga",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1000,
+  "desc": "Ready for action. The medium-impact Airlift Suit Up Bra is so supportive for movement and perfect for pavement. Ultra-forward piping &amp; adjustable straps complete the look of this solo-or-layered stunner in.",
+  "official": "https://www.aloyoga.com/products/w9676r-airlift-suit-up-bra-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#54443f",
+      "imgs": [
+        "airlift-suit-up-bra--black-white--1.webp",
+        "airlift-suit-up-bra--black-white--2.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#d4d4d4",
+      "imgs": [
+        "airlift-suit-up-bra--deep-gravel--1.webp",
+        "airlift-suit-up-bra--deep-gravel--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#846f52",
+      "imgs": [
+        "airlift-suit-up-bra--espresso--1.webp",
+        "airlift-suit-up-bra--espresso--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 24
+}

@@ -1,0 +1,24 @@
+{
+  "id": "everywhere-belt-bag",
+  "name": "Everywhere Belt Bag 1L",
+  "brand": "lululemon",
+  "category": "accesorios",
+  "categoryLabel": "Accesorios",
+  "price": 800,
+  "desc": "La belt bag icónica de 1 litro: teléfono, llaves y cartera, con correa ajustable.",
+  "official": "https://shop.lululemon.com/p/everywhere-belt-bag/p2c308toaw",
+  "colors": [
+    {
+      "n": "Walnut Crunch/Gold",
+      "hex": "#48372f",
+      "imgs": [
+        "everywhere-belt-bag--c0--1.webp",
+        "everywhere-belt-bag--c0--2.webp",
+        "everywhere-belt-bag--c0--3.webp",
+        "everywhere-belt-bag--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 107
+}

@@ -1,0 +1,24 @@
+{
+  "id": "airlift-line-up-mirage-7-8-legging",
+  "name": "Airlift Line Up Mirage 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Engineered for performance, styled for intent. The Airlift Line Up Mirage 7/8 Legging is crafted from our signature high-compression Airlift fabric that was designed to hug the body with precision. The silhouette is sophisticated—featuring flocking details and a logo waistband that adds a modern flair. Consider it a sleek, foundational piece crafted for movement and elevated outings alike.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54515p-airlift-midnight-mirage-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-line-up-mirage-7-8-legging--black--1.webp",
+        "airlift-line-up-mirage-7-8-legging--black--2.webp",
+        "airlift-line-up-mirage-7-8-legging--black--3.webp",
+        "airlift-line-up-mirage-7-8-legging--black--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 253
+}

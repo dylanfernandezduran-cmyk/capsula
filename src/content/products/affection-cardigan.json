@@ -1,0 +1,36 @@
+{
+  "id": "affection-cardigan",
+  "name": "Affection Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Something sweet is in the air. The Affection Cardigan is made from a lightweight modal fabric with a stretchy feel and a cropped, body-skimming fit. It’s finished with a single button closure at the neckline and a subtle lace trim that’s both chic and cute. Throw it on when you’re heading out the door, or pair it with another piece from the Affection capsule for a charming look with a vintage.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31015r-affection-cardigan-black",
+  "colors": [
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "affection-cardigan--white--1.webp",
+        "affection-cardigan--white--2.webp",
+        "affection-cardigan--white--3.webp",
+        "affection-cardigan--white--4.webp",
+        "affection-cardigan--white--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "affection-cardigan--black--1.webp",
+        "affection-cardigan--black--2.webp",
+        "affection-cardigan--black--3.webp",
+        "affection-cardigan--black--4.webp",
+        "affection-cardigan--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 125
+}

@@ -1,0 +1,25 @@
+{
+  "id": "airlift-mesh-line-up-high-waist-legging",
+  "name": "Airlift Mesh Line Up High-Waist Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "A fresh take on our favorite legging. The Airlift Mesh Line Up Legging is everything you know and love about the Line Up, but with a fun twist. This style shows just the right amount of skin thanks to mesh panels that run from the thighs to the ankles. They’re made from our signature Airlift fabric for a sculpting, lifted fit with a slightly shiny finish and feature a flocked waistband you’re.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51367r-airlift-mesh-line-up-high-waist-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-mesh-line-up-high-waist-legging--black--1.webp",
+        "airlift-mesh-line-up-high-waist-legging--black--2.webp",
+        "airlift-mesh-line-up-high-waist-legging--black--3.webp",
+        "airlift-mesh-line-up-high-waist-legging--black--4.webp",
+        "airlift-mesh-line-up-high-waist-legging--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 378
+}

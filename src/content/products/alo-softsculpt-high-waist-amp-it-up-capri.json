@@ -1,0 +1,24 @@
+{
+  "id": "alo-softsculpt-high-waist-amp-it-up-capri",
+  "name": "ALO Softsculpt High-Waist Amp It Up Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Make some room in your closet for another chic capri. The ALO Softsculpt Amp It Up Capri is made from our signature medium-compression fabric that sculpts and smooths while allowing you the freedom to move. The naturally breathable material has a subtle sheen that keeps your look polished and an ultra-soft feel that’s comfortable enough for all-day wear. This style features a 16\" inseam and a.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54523r-alo-softsculpt-high-waist-amp-it-up-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alo-softsculpt-high-waist-amp-it-up-capri--black--1.webp",
+        "alo-softsculpt-high-waist-amp-it-up-capri--black--2.webp",
+        "alo-softsculpt-high-waist-amp-it-up-capri--black--3.webp",
+        "alo-softsculpt-high-waist-amp-it-up-capri--black--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 214
+}

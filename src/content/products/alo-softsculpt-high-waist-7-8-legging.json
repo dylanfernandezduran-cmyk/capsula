@@ -1,0 +1,66 @@
+{
+  "id": "alo-softsculpt-high-waist-7-8-legging",
+  "name": "ALO Softsculpt High-Waist 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The ALO Softsculpt High-Waist 7/8 Legging was made for all-day wear. It’s crafted from our signature medium-compression fabric that sculpts and smooths while allowing the freedom to move. The naturally breathable.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54417r-alo-softsculpt-high-waist-7-8-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d5d4d4",
+      "imgs": [
+        "alo-softsculpt-high-waist-7-8-legging--black--1.webp",
+        "alo-softsculpt-high-waist-7-8-legging--black--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#4d4942",
+      "imgs": [
+        "alo-softsculpt-high-waist-7-8-legging--espresso--1.webp",
+        "alo-softsculpt-high-waist-7-8-legging--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#d6d6d6",
+      "imgs": [
+        "alo-softsculpt-high-waist-7-8-legging--navy--1.webp",
+        "alo-softsculpt-high-waist-7-8-legging--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#dbdbdb",
+      "imgs": [
+        "alo-softsculpt-high-waist-7-8-legging--midnight-green--1.webp",
+        "alo-softsculpt-high-waist-7-8-legging--midnight-green--2.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "alo-softsculpt-high-waist-7-8-legging--olive-tree--1.webp",
+        "alo-softsculpt-high-waist-7-8-legging--olive-tree--2.webp",
+        "alo-softsculpt-high-waist-7-8-legging--olive-tree--3.webp",
+        "alo-softsculpt-high-waist-7-8-legging--olive-tree--4.webp",
+        "alo-softsculpt-high-waist-7-8-legging--olive-tree--5.webp"
+      ]
+    },
+    {
+      "n": "Summer Romance Red",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-high-waist-7-8-legging--summer-romance-red--1.webp",
+        "alo-softsculpt-high-waist-7-8-legging--summer-romance-red--3.webp",
+        "alo-softsculpt-high-waist-7-8-legging--summer-romance-red--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 16
+}

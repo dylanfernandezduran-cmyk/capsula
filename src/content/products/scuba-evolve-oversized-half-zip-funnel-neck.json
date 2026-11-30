@@ -1,0 +1,36 @@
+{
+  "id": "scuba-evolve-oversized-half-zip-funnel-neck",
+  "name": "Scuba Evolve Oversized Half-Zip Funnel Neck",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Update your soft-wear. An evolution of our Scuba collection, this sweatshirt is cut from our new SuperLoft™ Light fabric with signature ribbed panelling on the sides.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/scuba-evolve-oversized-half-zip-funnel-neck/lot6vo9jpe.html",
+  "colors": [
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-funnel-neck--true-navy--1.webp",
+        "scuba-evolve-oversized-half-zip-funnel-neck--true-navy--2.webp",
+        "scuba-evolve-oversized-half-zip-funnel-neck--true-navy--3.webp",
+        "scuba-evolve-oversized-half-zip-funnel-neck--true-navy--4.webp",
+        "scuba-evolve-oversized-half-zip-funnel-neck--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Perfect Plumful/Gold",
+      "hex": "#5C2A4A",
+      "imgs": [
+        "scuba-evolve-oversized-half-zip-funnel-neck--perfect-plumful-gold--1.webp",
+        "scuba-evolve-oversized-half-zip-funnel-neck--perfect-plumful-gold--2.webp",
+        "scuba-evolve-oversized-half-zip-funnel-neck--perfect-plumful-gold--3.webp",
+        "scuba-evolve-oversized-half-zip-funnel-neck--perfect-plumful-gold--4.webp",
+        "scuba-evolve-oversized-half-zip-funnel-neck--perfect-plumful-gold--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 292
+}

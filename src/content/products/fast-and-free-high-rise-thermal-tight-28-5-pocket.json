@@ -1,0 +1,47 @@
+{
+  "id": "fast-and-free-high-rise-thermal-tight-28-5-pocket",
+  "name": "Fast and Free High-Rise Thermal Tight 28\" *5 Pocket",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Cold-weather comfort with storage to spare. These thermal run tights have seam-free inner thighs to reduce friction, plus five pockets for stashing your phone, keys, and gels.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/fast-and-free-high-rise-thermal-tight-28%22-5-pocket/prod11530529.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--black--1.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--black--2.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--black--3.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--black--4.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--true-navy--1.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--true-navy--2.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--true-navy--3.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--true-navy--4.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Burgundy Bay",
+      "hex": "#888888",
+      "imgs": [
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--burgundy-bay--1.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--burgundy-bay--2.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--burgundy-bay--3.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--burgundy-bay--4.webp",
+        "fast-and-free-high-rise-thermal-tight-28-5-pocket--burgundy-bay--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 314
+}

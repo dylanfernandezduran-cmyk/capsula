@@ -1,0 +1,46 @@
+{
+  "id": "90-s-claw-clip",
+  "name": "90's Claw Clip",
+  "brand": "Alo Yoga",
+  "category": "accesorios",
+  "categoryLabel": "Accesorios",
+  "price": 800,
+  "desc": "Iconic. Essential. Sweat-sesh Ready. The 90's Claw Clip is perfect for keeping all hair lengths and textures stylishly tucked back at practice or on-the-go.",
+  "official": "https://www.aloyoga.com/products/a0286w-90s-claw-clip-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "90-s-claw-clip--black--1.webp",
+        "90-s-claw-clip--black--2.webp"
+      ]
+    },
+    {
+      "n": "Brown Tortoise",
+      "hex": "#e0e0e0",
+      "imgs": [
+        "90-s-claw-clip--brown-tortoise--1.webp",
+        "90-s-claw-clip--brown-tortoise--2.webp"
+      ]
+    },
+    {
+      "n": "White Pearl",
+      "hex": "#e1e1e1",
+      "imgs": [
+        "90-s-claw-clip--white-pearl--1.webp",
+        "90-s-claw-clip--white-pearl--2.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree Clear",
+      "hex": "#574c3d",
+      "imgs": [
+        "90-s-claw-clip--olive-tree-clear--1.webp",
+        "90-s-claw-clip--olive-tree-clear--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 66
+}

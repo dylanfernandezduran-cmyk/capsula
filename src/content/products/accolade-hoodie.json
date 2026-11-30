@@ -1,0 +1,81 @@
+{
+  "id": "accolade-hoodie",
+  "name": "Accolade Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Everyone loves Accolade. Our best-selling hoodie has a laid-back, dropped-shoulder fit for flawless studio-to-street style, a big kangaroo pocket and cozy ribbing at the cuffs and hem. It’s made from drapey,.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3550rg-accolade-hoodie-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#8a7662",
+      "imgs": [
+        "accolade-hoodie--black--1.webp",
+        "accolade-hoodie--black--2.webp",
+        "accolade-hoodie--black--3.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#312c26",
+      "imgs": [
+        "accolade-hoodie--espresso--1.webp",
+        "accolade-hoodie--espresso--2.webp",
+        "accolade-hoodie--espresso--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#d5d4d4",
+      "imgs": [
+        "accolade-hoodie--navy--1.webp",
+        "accolade-hoodie--navy--2.webp",
+        "accolade-hoodie--navy--3.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#dcdcdc",
+      "imgs": [
+        "accolade-hoodie--athletic-heather-grey--1.webp",
+        "accolade-hoodie--athletic-heather-grey--2.webp",
+        "accolade-hoodie--athletic-heather-grey--3.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "accolade-hoodie--ivory--1.webp",
+        "accolade-hoodie--ivory--2.webp",
+        "accolade-hoodie--ivory--3.webp",
+        "accolade-hoodie--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Bone",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "accolade-hoodie--bone--1.webp",
+        "accolade-hoodie--bone--2.webp",
+        "accolade-hoodie--bone--3.webp",
+        "accolade-hoodie--bone--4.webp",
+        "accolade-hoodie--bone--5.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "accolade-hoodie--white--1.webp",
+        "accolade-hoodie--white--2.webp",
+        "accolade-hoodie--white--3.webp",
+        "accolade-hoodie--white--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 41
+}

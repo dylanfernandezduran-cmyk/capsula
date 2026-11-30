@@ -1,0 +1,42 @@
+{
+  "id": "ugg-tazz-ii",
+  "name": "Tazz II",
+  "brand": "UGG",
+  "category": "slippers",
+  "categoryLabel": "Pantuflas",
+  "price": 2500,
+  "desc": "A successor to the Tazz platform clog, the Tazz II has a suede upper, UGGbraid detail, sheepskin lining and insole, and a 1.75\" platform with a sugarcane EVA outsole.",
+  "official": "https://au.ugg.com/products/w-tazz-ii-1174471-che-che",
+  "colors": [
+    {
+      "n": "Chestnut",
+      "hex": "#6B3E2A",
+      "imgs": [
+        "ugg-tazz-ii--chestnut--1.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "ugg-tazz-ii--black--1.webp"
+      ]
+    },
+    {
+      "n": "Caribou / Sapphire Ice",
+      "hex": "#8A7358",
+      "imgs": [
+        "ugg-tazz-ii--caribou-sapphire-ice--1.webp"
+      ]
+    },
+    {
+      "n": "Dense Smoke / Wood Violet",
+      "hex": "#4A454C",
+      "imgs": [
+        "ugg-tazz-ii--dense-smoke-wood-violet--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 404
+}

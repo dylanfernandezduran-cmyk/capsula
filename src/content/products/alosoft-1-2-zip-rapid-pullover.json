@@ -1,0 +1,44 @@
+{
+  "id": "alosoft-1-2-zip-rapid-pullover",
+  "name": "Alosoft 1/2 Zip Rapid Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Fitted and ready for making moves. The Alosoft ½ Zip Rapid Pullover, made from velvety soft &amp; breathable Alosoft, features invisible side zip pockets and elevated seams that contour the body for a perfect fit..",
+  "official": "https://www.aloyoga.com/es-mx/products/w3694r-alosoft-1-2-zip-rapid-pullover-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#383635",
+      "imgs": [
+        "alosoft-1-2-zip-rapid-pullover--black--1.webp",
+        "alosoft-1-2-zip-rapid-pullover--black--2.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "alosoft-1-2-zip-rapid-pullover--white--1.webp",
+        "alosoft-1-2-zip-rapid-pullover--white--2.webp",
+        "alosoft-1-2-zip-rapid-pullover--white--3.webp",
+        "alosoft-1-2-zip-rapid-pullover--white--4.webp",
+        "alosoft-1-2-zip-rapid-pullover--white--5.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "alosoft-1-2-zip-rapid-pullover--midnight-green--1.webp",
+        "alosoft-1-2-zip-rapid-pullover--midnight-green--2.webp",
+        "alosoft-1-2-zip-rapid-pullover--midnight-green--3.webp",
+        "alosoft-1-2-zip-rapid-pullover--midnight-green--4.webp",
+        "alosoft-1-2-zip-rapid-pullover--midnight-green--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 74
+}

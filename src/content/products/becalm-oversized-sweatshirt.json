@@ -1,0 +1,47 @@
+{
+  "id": "becalm-oversized-sweatshirt",
+  "name": "BeCalm Oversized Sweatshirt",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Let the stress of the day melt away. Flowy, cozy, and luxuriously soft, this sweatshirt is an everyday retreat. The slouchy fit and wide neckline make it easy to wear over a cute bra or off the shoulder.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/becalm-oversized-sweatshirt/eq5om5e2rg.html",
+  "colors": [
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "becalm-oversized-sweatshirt--mahogany-muse--1.webp",
+        "becalm-oversized-sweatshirt--mahogany-muse--2.webp",
+        "becalm-oversized-sweatshirt--mahogany-muse--3.webp",
+        "becalm-oversized-sweatshirt--mahogany-muse--4.webp",
+        "becalm-oversized-sweatshirt--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "becalm-oversized-sweatshirt--black--1.webp",
+        "becalm-oversized-sweatshirt--black--2.webp",
+        "becalm-oversized-sweatshirt--black--3.webp",
+        "becalm-oversized-sweatshirt--black--4.webp",
+        "becalm-oversized-sweatshirt--black--5.webp"
+      ]
+    },
+    {
+      "n": "Dusty Diamond",
+      "hex": "#888888",
+      "imgs": [
+        "becalm-oversized-sweatshirt--dusty-diamond--1.webp",
+        "becalm-oversized-sweatshirt--dusty-diamond--2.webp",
+        "becalm-oversized-sweatshirt--dusty-diamond--3.webp",
+        "becalm-oversized-sweatshirt--dusty-diamond--4.webp",
+        "becalm-oversized-sweatshirt--dusty-diamond--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 277
+}

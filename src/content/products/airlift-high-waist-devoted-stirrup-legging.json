@@ -1,0 +1,35 @@
+{
+  "id": "airlift-high-waist-devoted-stirrup-legging",
+  "name": "Airlift High-Waist Devoted Stirrup Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "When you're fully committed to your workout plans, the Airlift Devoted Stirrup Legging has your back. This chic style is made from our high-compression performance fabric and features a sleek fit and a subtle sheen. It has seam details that accentuate your silhouette in the most flattering way and adjustable stirrups that keep it in place while you're busy in the studio. Pair it with the matching.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54533r-airlift-high-waist-devoted-stirrup-legging-black",
+  "colors": [
+    {
+      "n": "Frosted Pearl",
+      "hex": "#EDE6DC",
+      "imgs": [
+        "airlift-high-waist-devoted-stirrup-legging--frosted-pearl--1.webp",
+        "airlift-high-waist-devoted-stirrup-legging--frosted-pearl--2.webp",
+        "airlift-high-waist-devoted-stirrup-legging--frosted-pearl--3.webp",
+        "airlift-high-waist-devoted-stirrup-legging--frosted-pearl--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-devoted-stirrup-legging--black--1.webp",
+        "airlift-high-waist-devoted-stirrup-legging--black--2.webp",
+        "airlift-high-waist-devoted-stirrup-legging--black--3.webp",
+        "airlift-high-waist-devoted-stirrup-legging--black--4.webp",
+        "airlift-high-waist-devoted-stirrup-legging--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 239
+}

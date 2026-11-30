@@ -1,0 +1,46 @@
+{
+  "id": "conjunto-accolade-hoodie",
+  "name": "Conjunto Accolade Hoodie",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: Accolade Hoodie + Accolade Sweatpant, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/w3550rg-accolade-hoodie-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#8a7662",
+      "imgs": [
+        "conjunto-accolade-hoodie--black--1.webp",
+        "conjunto-accolade-hoodie--black--2.webp",
+        "conjunto-accolade-hoodie--black--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#d5d4d4",
+      "imgs": [
+        "conjunto-accolade-hoodie--navy--1.webp",
+        "conjunto-accolade-hoodie--navy--2.webp",
+        "conjunto-accolade-hoodie--navy--3.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#dcdcdc",
+      "imgs": [
+        "conjunto-accolade-hoodie--athletic-heather-grey--1.webp",
+        "conjunto-accolade-hoodie--athletic-heather-grey--2.webp",
+        "conjunto-accolade-hoodie--athletic-heather-grey--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/w5942rg-accolade-sweatpant-black",
+  "set_pieces": [
+    "Accolade Hoodie",
+    "Accolade Sweatpant"
+  ],
+  "gender": "mujer",
+  "order": 87
+}

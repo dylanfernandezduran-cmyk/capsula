@@ -1,0 +1,77 @@
+{
+  "id": "cable-knit-winter-bliss-hoodie",
+  "name": "Cable Knit Winter Bliss Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Perfect your cozy vibe in the Winter Bliss Hoodie. Designed with a chunky cable-knit and a next-level-soft, almost fuzzy feel, this closet staple has a relaxed fit with a slightly cropped hem and slits at the sides. Pair it with your favorite leggings, trousers, or—better yet—the matching Winter Bliss Pants.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3783r-cable-knit-winter-bliss-hoodie-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cable-knit-winter-bliss-hoodie--black--1.webp",
+        "cable-knit-winter-bliss-hoodie--black--2.webp",
+        "cable-knit-winter-bliss-hoodie--black--3.webp",
+        "cable-knit-winter-bliss-hoodie--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cable-knit-winter-bliss-hoodie--ivory--1.webp",
+        "cable-knit-winter-bliss-hoodie--ivory--2.webp",
+        "cable-knit-winter-bliss-hoodie--ivory--3.webp",
+        "cable-knit-winter-bliss-hoodie--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "cable-knit-winter-bliss-hoodie--athletic-heather-grey--1.webp",
+        "cable-knit-winter-bliss-hoodie--athletic-heather-grey--2.webp",
+        "cable-knit-winter-bliss-hoodie--athletic-heather-grey--3.webp",
+        "cable-knit-winter-bliss-hoodie--athletic-heather-grey--4.webp",
+        "cable-knit-winter-bliss-hoodie--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Light Cocoa",
+      "hex": "#A67B5B",
+      "imgs": [
+        "cable-knit-winter-bliss-hoodie--light-cocoa--1.webp",
+        "cable-knit-winter-bliss-hoodie--light-cocoa--2.webp",
+        "cable-knit-winter-bliss-hoodie--light-cocoa--3.webp",
+        "cable-knit-winter-bliss-hoodie--light-cocoa--4.webp",
+        "cable-knit-winter-bliss-hoodie--light-cocoa--5.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost",
+      "hex": "#D8DEE6",
+      "imgs": [
+        "cable-knit-winter-bliss-hoodie--winter-frost--1.webp",
+        "cable-knit-winter-bliss-hoodie--winter-frost--2.webp",
+        "cable-knit-winter-bliss-hoodie--winter-frost--3.webp",
+        "cable-knit-winter-bliss-hoodie--winter-frost--4.webp",
+        "cable-knit-winter-bliss-hoodie--winter-frost--5.webp"
+      ]
+    },
+    {
+      "n": "White Heather",
+      "hex": "#E8E8E8",
+      "imgs": [
+        "cable-knit-winter-bliss-hoodie--white-heather--1.webp",
+        "cable-knit-winter-bliss-hoodie--white-heather--2.webp",
+        "cable-knit-winter-bliss-hoodie--white-heather--3.webp",
+        "cable-knit-winter-bliss-hoodie--white-heather--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 133
+}

@@ -1,0 +1,35 @@
+{
+  "id": "16-high-waist-airlift-capri",
+  "name": "16\" High-Waist Airlift Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Shorter than a legging, longer than a biker—the Airlift High-Waist Capri has a 16” inseam that hits that just-right mark. Crafted in our signature high-compression Airlift performance fabric, this style has a sculpted fit that supports every move. Wear it to a barre class or style it for brunch—either way, your look is sure to be on-trend, chic, and effortless.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54333r-airlift-high-waist-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "16-high-waist-airlift-capri--black--1.webp",
+        "16-high-waist-airlift-capri--black--2.webp",
+        "16-high-waist-airlift-capri--black--3.webp",
+        "16-high-waist-airlift-capri--black--4.webp",
+        "16-high-waist-airlift-capri--black--5.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass",
+      "hex": "#A3A67A",
+      "imgs": [
+        "16-high-waist-airlift-capri--dune-grass--1.webp",
+        "16-high-waist-airlift-capri--dune-grass--2.webp",
+        "16-high-waist-airlift-capri--dune-grass--3.webp",
+        "16-high-waist-airlift-capri--dune-grass--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 210
+}

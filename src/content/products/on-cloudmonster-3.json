@@ -1,0 +1,28 @@
+{
+  "id": "on-cloudmonster-3",
+  "name": "Cloudmonster 3",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "We've levelled up the latest Cloudmonster, bringing back the forward-rolling ride you love. Now featuring a triple-layer CloudTec® cushioning system for more responsiveness.",
+  "official": "https://www.on.com/en-us/products/cloudmonster-3-w-3wg1003/womens/white-wolf-shoes-3WG10032852",
+  "colors": [
+    {
+      "n": "White | Wolf",
+      "hex": "#CDCCCA",
+      "imgs": [
+        "on-cloudmonster-3--white-wolf--1.webp"
+      ]
+    },
+    {
+      "n": "Ivory | Camellia",
+      "hex": "#E8C4C8",
+      "imgs": [
+        "on-cloudmonster-3--ivory-camellia--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 428
+}

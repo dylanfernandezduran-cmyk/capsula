@@ -1,0 +1,24 @@
+{
+  "id": "moto-legging",
+  "name": "Moto Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The iconic Moto Legging is the true studio-to-street essential. Made from our signature medium-compression Airbrush performance fabric, this style has a moto-inspired quilted stitching with a glossy finish and cool mesh details. It’s the perfect combination of edgy and chic and was made to go from mat to matcha with ease.",
+  "official": "https://www.aloyoga.com/es-mx/products/w5434r-moto-legging-black-black-glossy",
+  "colors": [
+    {
+      "n": "Black/Black Glossy",
+      "hex": "#161616",
+      "imgs": [
+        "moto-legging--black-black-glossy--1.webp",
+        "moto-legging--black-black-glossy--2.webp",
+        "moto-legging--black-black-glossy--3.webp",
+        "moto-legging--black-black-glossy--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 385
+}

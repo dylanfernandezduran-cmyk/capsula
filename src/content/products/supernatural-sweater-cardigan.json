@@ -1,0 +1,68 @@
+{
+  "id": "supernatural-sweater-cardigan",
+  "name": "Supernatural Sweater Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Did someone say lightweight layering? We’re all in. The Supernatural Sweater Cardigan is perfect to throw on and go—literally. Featuring a clean crew neckline and a cropped, tailored fit, this style is equal parts minimalist chic and elevated. It’s made of a lightweight cotton knit that feels ultra-soft to the touch and drapes easily over any look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3934r-supernatural-sweater-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "supernatural-sweater-cardigan--black--1.webp",
+        "supernatural-sweater-cardigan--black--2.webp",
+        "supernatural-sweater-cardigan--black--3.webp",
+        "supernatural-sweater-cardigan--black--4.webp",
+        "supernatural-sweater-cardigan--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "supernatural-sweater-cardigan--ivory--1.webp",
+        "supernatural-sweater-cardigan--ivory--2.webp",
+        "supernatural-sweater-cardigan--ivory--3.webp",
+        "supernatural-sweater-cardigan--ivory--4.webp",
+        "supernatural-sweater-cardigan--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "supernatural-sweater-cardigan--navy--1.webp",
+        "supernatural-sweater-cardigan--navy--2.webp",
+        "supernatural-sweater-cardigan--navy--3.webp",
+        "supernatural-sweater-cardigan--navy--4.webp",
+        "supernatural-sweater-cardigan--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#E8A0B0",
+      "imgs": [
+        "supernatural-sweater-cardigan--candy-heart-pink--1.webp",
+        "supernatural-sweater-cardigan--candy-heart-pink--2.webp",
+        "supernatural-sweater-cardigan--candy-heart-pink--3.webp",
+        "supernatural-sweater-cardigan--candy-heart-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Bright Red",
+      "hex": "#888888",
+      "imgs": [
+        "supernatural-sweater-cardigan--bright-red--1.webp",
+        "supernatural-sweater-cardigan--bright-red--2.webp",
+        "supernatural-sweater-cardigan--bright-red--3.webp",
+        "supernatural-sweater-cardigan--bright-red--4.webp",
+        "supernatural-sweater-cardigan--bright-red--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 185
+}

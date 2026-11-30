@@ -1,0 +1,22 @@
+{
+  "id": "gymshark-soft-sculpt-leggings",
+  "name": "Soft Sculpt Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "SOFTLY SCULPTING. SERIOUSLY COMFY. With soft, stretchy, barely there fabrics and subtle contouring in all the places you want it, Soft Sculpt is the minimal gymwear you’ll want to wear everywhere. Supportive, smooth flat-laying waistband that doesn't roll down Raised line in between the glutes to separate and accentuate Neutral shades and minimal tonal logos that go with everything Soft, stretchy, barely there fabrics Lightweight seamless material, great for yoga, Pilates, or just relaxing on your days off. Just don't do any squats in it (IYKYK). SIZE & FIT Body fit Regular length Model is 5'9\" and wears XS MATERIALS & CARE 93% Nylon, 7% Elastane SKU: B2C7T-KDFX",
+  "official": "https://www.gymshark.com/products/gymshark-soft-sculpt-leggings-leggings-pink-ss26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "gymshark-soft-sculpt-leggings--black--1.webp",
+        "gymshark-soft-sculpt-leggings--black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 408
+}

@@ -1,0 +1,133 @@
+{
+  "id": "cropped-accolade-crewneck",
+  "name": "Cropped Accolade Crewneck",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "You know what they say: the best things in life come in shorter packages. So we gave your favorite Accolade crewneck a shorter silhouette. It’s everything you know and love about the Accolade crewneck but with a waist-grazing hemline.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3924rg-cropped-accolade-crewneck-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cropped-accolade-crewneck--black--1.webp",
+        "cropped-accolade-crewneck--black--2.webp",
+        "cropped-accolade-crewneck--black--3.webp",
+        "cropped-accolade-crewneck--black--4.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "cropped-accolade-crewneck--white--1.webp",
+        "cropped-accolade-crewneck--white--2.webp",
+        "cropped-accolade-crewneck--white--3.webp",
+        "cropped-accolade-crewneck--white--4.webp",
+        "cropped-accolade-crewneck--white--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "cropped-accolade-crewneck--navy--1.webp",
+        "cropped-accolade-crewneck--navy--2.webp",
+        "cropped-accolade-crewneck--navy--3.webp",
+        "cropped-accolade-crewneck--navy--4.webp",
+        "cropped-accolade-crewneck--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cropped-accolade-crewneck--ivory--1.webp",
+        "cropped-accolade-crewneck--ivory--2.webp",
+        "cropped-accolade-crewneck--ivory--3.webp",
+        "cropped-accolade-crewneck--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Anthracite",
+      "hex": "#3A3A3A",
+      "imgs": [
+        "cropped-accolade-crewneck--anthracite--1.webp",
+        "cropped-accolade-crewneck--anthracite--2.webp",
+        "cropped-accolade-crewneck--anthracite--3.webp",
+        "cropped-accolade-crewneck--anthracite--4.webp",
+        "cropped-accolade-crewneck--anthracite--5.webp"
+      ]
+    },
+    {
+      "n": "Candlelight Yellow",
+      "hex": "#888888",
+      "imgs": [
+        "cropped-accolade-crewneck--candlelight-yellow--1.webp",
+        "cropped-accolade-crewneck--candlelight-yellow--2.webp",
+        "cropped-accolade-crewneck--candlelight-yellow--3.webp",
+        "cropped-accolade-crewneck--candlelight-yellow--4.webp",
+        "cropped-accolade-crewneck--candlelight-yellow--5.webp"
+      ]
+    },
+    {
+      "n": "Bright Red",
+      "hex": "#888888",
+      "imgs": [
+        "cropped-accolade-crewneck--bright-red--1.webp",
+        "cropped-accolade-crewneck--bright-red--2.webp",
+        "cropped-accolade-crewneck--bright-red--3.webp",
+        "cropped-accolade-crewneck--bright-red--4.webp",
+        "cropped-accolade-crewneck--bright-red--5.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "cropped-accolade-crewneck--vintage-pink--1.webp",
+        "cropped-accolade-crewneck--vintage-pink--2.webp",
+        "cropped-accolade-crewneck--vintage-pink--3.webp",
+        "cropped-accolade-crewneck--vintage-pink--4.webp",
+        "cropped-accolade-crewneck--vintage-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#EDE6DC",
+      "imgs": [
+        "cropped-accolade-crewneck--frosted-pearl--1.webp",
+        "cropped-accolade-crewneck--frosted-pearl--2.webp",
+        "cropped-accolade-crewneck--frosted-pearl--3.webp",
+        "cropped-accolade-crewneck--frosted-pearl--4.webp",
+        "cropped-accolade-crewneck--frosted-pearl--5.webp"
+      ]
+    },
+    {
+      "n": "Sunshine",
+      "hex": "#888888",
+      "imgs": [
+        "cropped-accolade-crewneck--sunshine--1.webp",
+        "cropped-accolade-crewneck--sunshine--2.webp",
+        "cropped-accolade-crewneck--sunshine--3.webp",
+        "cropped-accolade-crewneck--sunshine--4.webp",
+        "cropped-accolade-crewneck--sunshine--5.webp"
+      ]
+    },
+    {
+      "n": "Light Provence Blue",
+      "hex": "#9BB5D1",
+      "imgs": [
+        "cropped-accolade-crewneck--light-provence-blue--1.webp",
+        "cropped-accolade-crewneck--light-provence-blue--2.webp",
+        "cropped-accolade-crewneck--light-provence-blue--3.webp",
+        "cropped-accolade-crewneck--light-provence-blue--4.webp",
+        "cropped-accolade-crewneck--light-provence-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 154
+}

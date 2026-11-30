@@ -1,0 +1,50 @@
+{
+  "id": "airbrush-corset-full-zip-jacket",
+  "name": "Airbrush Corset Full Zip Jacket",
+  "brand": "Alo Yoga",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 1299,
+  "desc": "Waist-snatching corset body? Cute curved cut in front? Slim, smoothing fit? Check, check, and check. This jacket does more than flatter the figure, though: It has functional performance features, too, like a full.",
+  "official": "https://www.aloyoga.com/products/w4529r-airbrush-winter-warm-corset-full-zip-jacket-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#aea8a5",
+      "imgs": [
+        "airbrush-corset-full-zip-jacket--black--1.webp",
+        "airbrush-corset-full-zip-jacket--black--2.webp",
+        "airbrush-corset-full-zip-jacket--black--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#252a31",
+      "imgs": [
+        "airbrush-corset-full-zip-jacket--navy--1.webp",
+        "airbrush-corset-full-zip-jacket--navy--2.webp",
+        "airbrush-corset-full-zip-jacket--navy--3.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#c2bdc2",
+      "imgs": [
+        "airbrush-corset-full-zip-jacket--candy-heart-pink--1.webp",
+        "airbrush-corset-full-zip-jacket--candy-heart-pink--2.webp",
+        "airbrush-corset-full-zip-jacket--candy-heart-pink--3.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#d4c3c5",
+      "imgs": [
+        "airbrush-corset-full-zip-jacket--frosted-pearl--1.webp",
+        "airbrush-corset-full-zip-jacket--frosted-pearl--2.webp",
+        "airbrush-corset-full-zip-jacket--frosted-pearl--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 54
+}

@@ -1,0 +1,69 @@
+{
+  "id": "women-s-steady-state-superloft-crew",
+  "name": "Women's Steady State SuperLoft Crew",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Where soft meets loft. Made of cotton-blend SuperLoft™ fabric, this sweatshirt is soft on the outside with a brushed fleece interior for coziness you'll want to wear on repeat.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/womens-steady-state-superloft-crew/kgu57kwvkk.html",
+  "colors": [
+    {
+      "n": "Heathered Core Ultra Light Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "women-s-steady-state-superloft-crew--heathered-core-ultra-light-grey--1.webp",
+        "women-s-steady-state-superloft-crew--heathered-core-ultra-light-grey--2.webp",
+        "women-s-steady-state-superloft-crew--heathered-core-ultra-light-grey--3.webp",
+        "women-s-steady-state-superloft-crew--heathered-core-ultra-light-grey--4.webp",
+        "women-s-steady-state-superloft-crew--heathered-core-ultra-light-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "women-s-steady-state-superloft-crew--black--1.webp",
+        "women-s-steady-state-superloft-crew--black--2.webp",
+        "women-s-steady-state-superloft-crew--black--3.webp",
+        "women-s-steady-state-superloft-crew--black--4.webp",
+        "women-s-steady-state-superloft-crew--black--5.webp"
+      ]
+    },
+    {
+      "n": "Rocket Red",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "women-s-steady-state-superloft-crew--rocket-red--1.webp",
+        "women-s-steady-state-superloft-crew--rocket-red--2.webp",
+        "women-s-steady-state-superloft-crew--rocket-red--3.webp",
+        "women-s-steady-state-superloft-crew--rocket-red--4.webp",
+        "women-s-steady-state-superloft-crew--rocket-red--5.webp"
+      ]
+    },
+    {
+      "n": "Hailstone Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "women-s-steady-state-superloft-crew--hailstone-grey--1.webp",
+        "women-s-steady-state-superloft-crew--hailstone-grey--2.webp",
+        "women-s-steady-state-superloft-crew--hailstone-grey--3.webp",
+        "women-s-steady-state-superloft-crew--hailstone-grey--4.webp",
+        "women-s-steady-state-superloft-crew--hailstone-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "women-s-steady-state-superloft-crew--mahogany-muse--1.webp",
+        "women-s-steady-state-superloft-crew--mahogany-muse--2.webp",
+        "women-s-steady-state-superloft-crew--mahogany-muse--3.webp",
+        "women-s-steady-state-superloft-crew--mahogany-muse--4.webp",
+        "women-s-steady-state-superloft-crew--mahogany-muse--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 301
+}

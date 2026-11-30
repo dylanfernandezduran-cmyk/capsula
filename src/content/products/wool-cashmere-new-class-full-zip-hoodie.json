@@ -1,0 +1,69 @@
+{
+  "id": "wool-cashmere-new-class-full-zip-hoodie",
+  "name": "Wool Cashmere New Class Full Zip Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Your wardrobe can never have too much cashmere. With the Wool Cashmere New Class Full Zip Hoodie, you’re getting a staple silhouette in an ultra-luxe fabrication. This unisex style features a relaxed fit that’s perfect for chill nights in or cozy days out.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3046r-new-class-cashmere-full-zip-hoodie-black",
+  "colors": [
+    {
+      "n": "Platinum Grey",
+      "hex": "#C5C5C5",
+      "imgs": [
+        "wool-cashmere-new-class-full-zip-hoodie--platinum-grey--1.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--platinum-grey--2.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--platinum-grey--3.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--platinum-grey--4.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--platinum-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-new-class-full-zip-hoodie--black--1.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--black--2.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--black--3.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--black--4.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "wool-cashmere-new-class-full-zip-hoodie--navy--1.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--navy--2.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--navy--3.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--navy--4.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Oatmeal Heather",
+      "hex": "#D9CDB8",
+      "imgs": [
+        "wool-cashmere-new-class-full-zip-hoodie--oatmeal-heather--1.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--oatmeal-heather--2.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--oatmeal-heather--3.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--oatmeal-heather--4.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--oatmeal-heather--5.webp"
+      ]
+    },
+    {
+      "n": "White Heather",
+      "hex": "#E8E8E8",
+      "imgs": [
+        "wool-cashmere-new-class-full-zip-hoodie--white-heather--1.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--white-heather--2.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--white-heather--3.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--white-heather--4.webp",
+        "wool-cashmere-new-class-full-zip-hoodie--white-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 203
+}

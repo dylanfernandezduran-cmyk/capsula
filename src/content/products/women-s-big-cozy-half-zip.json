@@ -1,0 +1,47 @@
+{
+  "id": "women-s-big-cozy-half-zip",
+  "name": "Women's Big Cozy Half Zip",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Signature softness—in a big, cozy silhouette. This half-zip sweatshirt features raised 3D seamlines to add a touch of texture to your post-sweat look.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/womens-big-cozy-half-zip/qixz8zg431.html",
+  "colors": [
+    {
+      "n": "Pinecone",
+      "hex": "#888888",
+      "imgs": [
+        "women-s-big-cozy-half-zip--pinecone--1.webp",
+        "women-s-big-cozy-half-zip--pinecone--2.webp",
+        "women-s-big-cozy-half-zip--pinecone--3.webp",
+        "women-s-big-cozy-half-zip--pinecone--4.webp",
+        "women-s-big-cozy-half-zip--pinecone--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "women-s-big-cozy-half-zip--black--1.webp",
+        "women-s-big-cozy-half-zip--black--2.webp",
+        "women-s-big-cozy-half-zip--black--3.webp",
+        "women-s-big-cozy-half-zip--black--4.webp",
+        "women-s-big-cozy-half-zip--black--5.webp"
+      ]
+    },
+    {
+      "n": "Sand Dollar",
+      "hex": "#888888",
+      "imgs": [
+        "women-s-big-cozy-half-zip--sand-dollar--1.webp",
+        "women-s-big-cozy-half-zip--sand-dollar--2.webp",
+        "women-s-big-cozy-half-zip--sand-dollar--3.webp",
+        "women-s-big-cozy-half-zip--sand-dollar--4.webp",
+        "women-s-big-cozy-half-zip--sand-dollar--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 299
+}

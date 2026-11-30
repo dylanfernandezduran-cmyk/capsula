@@ -1,0 +1,49 @@
+{
+  "id": "ugg-classic-ultra-mini",
+  "name": "Classic Ultra Mini",
+  "brand": "UGG",
+  "category": "boots",
+  "categoryLabel": "Botas",
+  "price": 2500,
+  "desc": "The Classic Ultra Mini is one of the most coveted of our Classics. Built-in flair with a lower shaft which makes for easy on-off wear. Pre-treated to keep it looking better for longer, this Classic features everything you love about the original Classic Boot, like signature UGG sheepskin and a flexible, ultra-lightweight sole.",
+  "official": "https://au.ugg.com/products/w-classic-ultra-mini-chestnut-che",
+  "colors": [
+    {
+      "n": "Chestnut",
+      "hex": "#6B3E2A",
+      "imgs": [
+        "ugg-classic-ultra-mini--chestnut--1.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "ugg-classic-ultra-mini--black--1.webp"
+      ]
+    },
+    {
+      "n": "Grey",
+      "hex": "#8A8680",
+      "imgs": [
+        "ugg-classic-ultra-mini--grey--1.webp"
+      ]
+    },
+    {
+      "n": "Sand",
+      "hex": "#C9B896",
+      "imgs": [
+        "ugg-classic-ultra-mini--sand--1.webp"
+      ]
+    },
+    {
+      "n": "Caribou",
+      "hex": "#8A7358",
+      "imgs": [
+        "ugg-classic-ultra-mini--caribou--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 402
+}

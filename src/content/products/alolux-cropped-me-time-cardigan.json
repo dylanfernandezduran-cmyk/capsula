@@ -1,0 +1,24 @@
+{
+  "id": "alolux-cropped-me-time-cardigan",
+  "name": "Alolux Cropped Me Time Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Done in cloud-soft Alolux with a brushed finish that only gets better with time, this cute cropped cardigan turns everyday activites into moments of luxury. And since it’s meant to be worn as a shirt, the buttons dotting down the front are strategically fixed to prevent gapping. Just add the matching shorts, grab a mug of hot cocoa and find the nearest fireplace.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3775r-alolux-cropped-me-time-cardigan-athletic-heather-grey",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "alolux-cropped-me-time-cardigan--athletic-heather-grey--1.webp",
+        "alolux-cropped-me-time-cardigan--athletic-heather-grey--2.webp",
+        "alolux-cropped-me-time-cardigan--athletic-heather-grey--3.webp",
+        "alolux-cropped-me-time-cardigan--athletic-heather-grey--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 127
+}

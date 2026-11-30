@@ -1,0 +1,24 @@
+{
+  "id": "alosoft-high-waist-head-start-legging",
+  "name": "Alosoft High-Waist Head Start Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "A subtle nod to the ’80s, these leggings have coolly contrasting ribbed panels and bikini bottom seaming. We love the high-rise, full-length fit and the stretchy elastic waistband with a tonal ALO logo. And they’re done in Alosoft—our coziest fabric with a buttery feel and a brushed finish. Complete the look with the matching Alosoft Head Start Bra.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51384r-alosoft-high-waist-head-start-legging-toasted-almond",
+  "colors": [
+    {
+      "n": "Toasted Almond",
+      "hex": "#888888",
+      "imgs": [
+        "alosoft-high-waist-head-start-legging--toasted-almond--1.webp",
+        "alosoft-high-waist-head-start-legging--toasted-almond--2.webp",
+        "alosoft-high-waist-head-start-legging--toasted-almond--3.webp",
+        "alosoft-high-waist-head-start-legging--toasted-almond--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 380
+}

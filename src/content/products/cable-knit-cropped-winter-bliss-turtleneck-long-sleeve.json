@@ -1,0 +1,79 @@
+{
+  "id": "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve",
+  "name": "Cable Knit Cropped Winter Bliss Turtleneck Long Sleeve",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Cozy times just got a little more chic. The Winter Bliss Turtleneck is the perfect option for a night spent in or a night on the town. Pair it with the matching Winter Bliss Shorts for a stay indoors type of vibe or drape it over your shoulders to elevate your next dinner look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3910r-cable-knit-cropped-winter-bliss-turtleneck-long-sl-espresso",
+  "colors": [
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--espresso--1.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--espresso--2.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--espresso--3.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--espresso--4.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Dark Heather Grey",
+      "hex": "#6A6A6A",
+      "imgs": [
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--dark-heather-grey--1.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--dark-heather-grey--2.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--dark-heather-grey--3.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--dark-heather-grey--4.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--dark-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--ivory--1.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--ivory--2.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--ivory--3.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--athletic-heather-grey--1.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--athletic-heather-grey--2.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--athletic-heather-grey--3.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--athletic-heather-grey--4.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--navy--1.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--navy--2.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--navy--3.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--navy--4.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#E8A0B0",
+      "imgs": [
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--candy-heart-pink--1.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--candy-heart-pink--2.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--candy-heart-pink--3.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--candy-heart-pink--4.webp",
+        "cable-knit-cropped-winter-bliss-turtleneck-long-sleeve--candy-heart-pink--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 131
+}

@@ -1,0 +1,47 @@
+{
+  "id": "wool-cashmere-new-class-tie-cardigan",
+  "name": "Wool Cashmere New Class Tie Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Soft structure meets effortless drape with the Wool Cashmere New Class Tie Cardigan. This style was designed to feel as refined as it is relaxed, with an easy, open silhouette and delicate front-tie closure that lets you style it your way. The lightweight fabric layers beautifully over bras and tanks, while the fluid shape moves seamlessly from slow mornings to styled-up evenings. Equal parts.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31040r-wool-cashmere-new-class-tie-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-new-class-tie-cardigan--black--1.webp",
+        "wool-cashmere-new-class-tie-cardigan--black--2.webp",
+        "wool-cashmere-new-class-tie-cardigan--black--3.webp",
+        "wool-cashmere-new-class-tie-cardigan--black--4.webp",
+        "wool-cashmere-new-class-tie-cardigan--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "wool-cashmere-new-class-tie-cardigan--ivory--1.webp",
+        "wool-cashmere-new-class-tie-cardigan--ivory--2.webp",
+        "wool-cashmere-new-class-tie-cardigan--ivory--3.webp",
+        "wool-cashmere-new-class-tie-cardigan--ivory--4.webp",
+        "wool-cashmere-new-class-tie-cardigan--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "wool-cashmere-new-class-tie-cardigan--vintage-pink--1.webp",
+        "wool-cashmere-new-class-tie-cardigan--vintage-pink--2.webp",
+        "wool-cashmere-new-class-tie-cardigan--vintage-pink--3.webp",
+        "wool-cashmere-new-class-tie-cardigan--vintage-pink--4.webp",
+        "wool-cashmere-new-class-tie-cardigan--vintage-pink--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 206
+}

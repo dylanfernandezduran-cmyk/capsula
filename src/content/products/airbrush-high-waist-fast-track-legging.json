@@ -1,0 +1,46 @@
+{
+  "id": "airbrush-high-waist-fast-track-legging",
+  "name": "Airbrush High-Waist Fast Track Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Speed up your routine with the Airbrush Fast Track Legging. Made from our signature Airbrush performance fabric, this style has medium compression for a smoothing, sculpted fit, and features contrast ribbon details and a ribbed waistband. Bonus points: this legging has pockets—perfect for carrying all of your essentials when you’re on the go. Pair it with the Airbrush Fast Track Bra for a chic.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54315r-airbrush-high-waist-fast-track-legging-white-black",
+  "colors": [
+    {
+      "n": "White/Black",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-high-waist-fast-track-legging--white-black--1.webp",
+        "airbrush-high-waist-fast-track-legging--white-black--2.webp",
+        "airbrush-high-waist-fast-track-legging--white-black--3.webp",
+        "airbrush-high-waist-fast-track-legging--white-black--4.webp",
+        "airbrush-high-waist-fast-track-legging--white-black--5.webp"
+      ]
+    },
+    {
+      "n": "Black/White",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-high-waist-fast-track-legging--black-white--2.webp",
+        "airbrush-high-waist-fast-track-legging--black-white--3.webp",
+        "airbrush-high-waist-fast-track-legging--black-white--4.webp",
+        "airbrush-high-waist-fast-track-legging--black-white--5.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-fast-track-legging--vintage-pink-white--1.webp",
+        "airbrush-high-waist-fast-track-legging--vintage-pink-white--2.webp",
+        "airbrush-high-waist-fast-track-legging--vintage-pink-white--3.webp",
+        "airbrush-high-waist-fast-track-legging--vintage-pink-white--4.webp",
+        "airbrush-high-waist-fast-track-legging--vintage-pink-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 221
+}

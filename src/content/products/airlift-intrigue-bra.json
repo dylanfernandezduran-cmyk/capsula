@@ -1,0 +1,50 @@
+{
+  "id": "airlift-intrigue-bra",
+  "name": "Airlift Intrigue Bra",
+  "brand": "Alo Yoga",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1000,
+  "desc": "Here’s why the Intrigue Bra will be your new go-to: It’s made from our signature Airlift fabric for a supportive, snug fit that’s ready for everything from HIIT to headstands. The cut is simple but flattering,.",
+  "official": "https://www.aloyoga.com/products/w9679r-airlift-intrigue-bra-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#bd9a83",
+      "imgs": [
+        "airlift-intrigue-bra--black--1.webp",
+        "airlift-intrigue-bra--black--2.webp",
+        "airlift-intrigue-bra--black--3.webp"
+      ]
+    },
+    {
+      "n": "Gravel",
+      "hex": "#c1a18a",
+      "imgs": [
+        "airlift-intrigue-bra--gravel--1.webp",
+        "airlift-intrigue-bra--gravel--2.webp",
+        "airlift-intrigue-bra--gravel--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1f2d2f",
+      "imgs": [
+        "airlift-intrigue-bra--navy--1.webp",
+        "airlift-intrigue-bra--navy--2.webp",
+        "airlift-intrigue-bra--navy--3.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "airlift-intrigue-bra--bamboo-green--1.webp",
+        "airlift-intrigue-bra--bamboo-green--2.webp",
+        "airlift-intrigue-bra--bamboo-green--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 22
+}

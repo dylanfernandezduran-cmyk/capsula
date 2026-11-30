@@ -1,0 +1,68 @@
+{
+  "id": "alosoft-high-waist-7-8-highlight-legging",
+  "name": "Alosoft High-Waist 7/8 Highlight Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The legging that shows up better than you planned, every time. The Alosoft Highlight 7/8 Legging is soft enough for slow flow and stylish enough for every coffee break after. Made from our signature Alosoft fabric,.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51104r-alosoft-high-waist-7-8-highlight-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#e0e0e0",
+      "imgs": [
+        "alosoft-high-waist-7-8-highlight-legging--black--1.webp",
+        "alosoft-high-waist-7-8-highlight-legging--black--2.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#4f524a",
+      "imgs": [
+        "alosoft-high-waist-7-8-highlight-legging--midnight-green--1.webp",
+        "alosoft-high-waist-7-8-highlight-legging--midnight-green--2.webp"
+      ]
+    },
+    {
+      "n": "Oatmeal Heather",
+      "hex": "#959192",
+      "imgs": [
+        "alosoft-high-waist-7-8-highlight-legging--oatmeal-heather--1.webp",
+        "alosoft-high-waist-7-8-highlight-legging--oatmeal-heather--2.webp"
+      ]
+    },
+    {
+      "n": "Vintage Athletic Heather",
+      "hex": "#a1998c",
+      "imgs": [
+        "alosoft-high-waist-7-8-highlight-legging--vintage-athletic-heather--1.webp",
+        "alosoft-high-waist-7-8-highlight-legging--vintage-athletic-heather--2.webp"
+      ]
+    },
+    {
+      "n": "Bone",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "alosoft-high-waist-7-8-highlight-legging--bone--1.webp",
+        "alosoft-high-waist-7-8-highlight-legging--bone--2.webp",
+        "alosoft-high-waist-7-8-highlight-legging--bone--3.webp",
+        "alosoft-high-waist-7-8-highlight-legging--bone--4.webp",
+        "alosoft-high-waist-7-8-highlight-legging--bone--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Marshmallow Heather",
+      "hex": "#E8C4C8",
+      "imgs": [
+        "alosoft-high-waist-7-8-highlight-legging--pink-marshmallow-heather--1.webp",
+        "alosoft-high-waist-7-8-highlight-legging--pink-marshmallow-heather--2.webp",
+        "alosoft-high-waist-7-8-highlight-legging--pink-marshmallow-heather--3.webp",
+        "alosoft-high-waist-7-8-highlight-legging--pink-marshmallow-heather--4.webp",
+        "alosoft-high-waist-7-8-highlight-legging--pink-marshmallow-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 21
+}

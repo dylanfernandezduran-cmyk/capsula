@@ -1,0 +1,34 @@
+{
+  "id": "cashmere-plush-waffle-cardigan",
+  "name": "Cashmere Plush Waffle Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Wrap yourself in luxurious warmth with the Cashmere Plush Waffle Cardigan. This timelessly chic style is perfect for post-workout layering and your off-duty days. Its cropped silhouette and button-front closure make it the perfect blend of sophisticated and relaxed. Trust us when we say it’s a wardrobe must-have.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3886r-cashmere-plush-waffle-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-plush-waffle-cardigan--black--1.webp",
+        "cashmere-plush-waffle-cardigan--black--2.webp",
+        "cashmere-plush-waffle-cardigan--black--3.webp",
+        "cashmere-plush-waffle-cardigan--black--4.webp"
+      ]
+    },
+    {
+      "n": "Mushroom Heather",
+      "hex": "#B5A394",
+      "imgs": [
+        "cashmere-plush-waffle-cardigan--mushroom-heather--1.webp",
+        "cashmere-plush-waffle-cardigan--mushroom-heather--2.webp",
+        "cashmere-plush-waffle-cardigan--mushroom-heather--3.webp",
+        "cashmere-plush-waffle-cardigan--mushroom-heather--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 138
+}

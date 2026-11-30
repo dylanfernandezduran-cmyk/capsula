@@ -1,0 +1,46 @@
+{
+  "id": "airlift-high-waist-7-8-horizon-legging",
+  "name": "Airlift High-Waist 7/8 Horizon Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift Horizon Legging does the shaping for you. Made from our signature high-compression fabric, this style has a held-in, lifted feel that sculpts and smooths. The criss-cross waistband defines your silhouette with a sharp, directional line that feels clean and elevated. It’s sculptural without being too loud. Plus, our 7/8 length is perfect for petite girls or for taller girls who want to.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54313r-airlift-high-waist-7-8-horizon-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-7-8-horizon-legging--black--1.webp",
+        "airlift-high-waist-7-8-horizon-legging--black--2.webp",
+        "airlift-high-waist-7-8-horizon-legging--black--3.webp",
+        "airlift-high-waist-7-8-horizon-legging--black--4.webp",
+        "airlift-high-waist-7-8-horizon-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "airlift-high-waist-7-8-horizon-legging--ivory--1.webp",
+        "airlift-high-waist-7-8-horizon-legging--ivory--2.webp",
+        "airlift-high-waist-7-8-horizon-legging--ivory--3.webp",
+        "airlift-high-waist-7-8-horizon-legging--ivory--4.webp",
+        "airlift-high-waist-7-8-horizon-legging--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Gravel",
+      "hex": "#6B6560",
+      "imgs": [
+        "airlift-high-waist-7-8-horizon-legging--gravel--2.webp",
+        "airlift-high-waist-7-8-horizon-legging--gravel--3.webp",
+        "airlift-high-waist-7-8-horizon-legging--gravel--4.webp",
+        "airlift-high-waist-7-8-horizon-legging--gravel--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 233
+}

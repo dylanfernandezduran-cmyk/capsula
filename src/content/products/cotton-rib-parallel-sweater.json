@@ -1,0 +1,44 @@
+{
+  "id": "cotton-rib-parallel-sweater",
+  "name": "Cotton Rib Parallel Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Elevate any look with the Cotton Rib Parallel Sweater. This borrowed-from-the-boys style is made from soft cotton with a wide ribbed texture and has a relaxed fit that gives the perfect drape. Wear it on its own or as a chic layering piece that will instantly give any look that cool-girl vibe.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3352r-cotton-rib-parallel-sweater-black-womens",
+  "colors": [
+    {
+      "n": "Java Brown Heather",
+      "hex": "#6B4F3F",
+      "imgs": [
+        "cotton-rib-parallel-sweater--java-brown-heather--1.webp",
+        "cotton-rib-parallel-sweater--java-brown-heather--2.webp",
+        "cotton-rib-parallel-sweater--java-brown-heather--3.webp",
+        "cotton-rib-parallel-sweater--java-brown-heather--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cotton-rib-parallel-sweater--black--1.webp",
+        "cotton-rib-parallel-sweater--black--2.webp",
+        "cotton-rib-parallel-sweater--black--3.webp",
+        "cotton-rib-parallel-sweater--black--4.webp",
+        "cotton-rib-parallel-sweater--black--5.webp"
+      ]
+    },
+    {
+      "n": "Bone",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "cotton-rib-parallel-sweater--bone--1.webp",
+        "cotton-rib-parallel-sweater--bone--2.webp",
+        "cotton-rib-parallel-sweater--bone--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 152
+}

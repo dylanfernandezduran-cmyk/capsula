@@ -1,0 +1,21 @@
+{
+  "id": "on-cloudmonster",
+  "name": "Cloudmonster",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "Max-cushioned running shoes meet monster-level bounce and energy return. For a fun, forward-rolling ride.",
+  "official": "https://www.on.com/en-us/products/cloudmonster-61/womens/moon-fawn-shoes-61.97785",
+  "colors": [
+    {
+      "n": "Moon | Fawn",
+      "hex": "#D5CABE",
+      "imgs": [
+        "on-cloudmonster--moon-fawn--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 439
+}

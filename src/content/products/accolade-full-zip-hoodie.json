@@ -1,0 +1,71 @@
+{
+  "id": "accolade-full-zip-hoodie",
+  "name": "Accolade Full Zip Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "You asked and we answered. All your Accolade dreams are coming true with the new Full Zip Hoodie. Created with our signature French terry, this unisex style is the quintessential oversized silhouette you’ve been.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3041rg-accolade-full-zip-hoodie-black",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#b3a490",
+      "imgs": [
+        "accolade-full-zip-hoodie--athletic-heather-grey--1.webp",
+        "accolade-full-zip-hoodie--athletic-heather-grey--2.webp",
+        "accolade-full-zip-hoodie--athletic-heather-grey--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#333840",
+      "imgs": [
+        "accolade-full-zip-hoodie--navy--1.webp",
+        "accolade-full-zip-hoodie--navy--2.webp",
+        "accolade-full-zip-hoodie--navy--3.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#262f31",
+      "imgs": [
+        "accolade-full-zip-hoodie--black--1.webp",
+        "accolade-full-zip-hoodie--black--2.webp",
+        "accolade-full-zip-hoodie--black--3.webp"
+      ]
+    },
+    {
+      "n": "Gravel",
+      "hex": "#b89f8e",
+      "imgs": [
+        "accolade-full-zip-hoodie--gravel--1.webp",
+        "accolade-full-zip-hoodie--gravel--2.webp",
+        "accolade-full-zip-hoodie--gravel--3.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "accolade-full-zip-hoodie--olive-tree--1.webp",
+        "accolade-full-zip-hoodie--olive-tree--2.webp",
+        "accolade-full-zip-hoodie--olive-tree--3.webp",
+        "accolade-full-zip-hoodie--olive-tree--4.webp",
+        "accolade-full-zip-hoodie--olive-tree--5.webp"
+      ]
+    },
+    {
+      "n": "Java Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "accolade-full-zip-hoodie--java-brown--1.webp",
+        "accolade-full-zip-hoodie--java-brown--2.webp",
+        "accolade-full-zip-hoodie--java-brown--3.webp",
+        "accolade-full-zip-hoodie--java-brown--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 42
+}

@@ -1,0 +1,76 @@
+{
+  "id": "wool-cashmere-new-class-hoodie",
+  "name": "Wool Cashmere New Class Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Comfortable, relaxed, and ultra-soft. Nothing is cozier than the Wool Cashmere New Class Hoodie. It's the perfect piece to elevate your loungewear collection without sacrificing an ounce of comfort. Pair it with the New Class Cashmere Pant for the perfect cozy look.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3047r-new-class-cashmere-hoodie-black",
+  "colors": [
+    {
+      "n": "Celestial Blue Granite Heather",
+      "hex": "#888888",
+      "imgs": [
+        "wool-cashmere-new-class-hoodie--celestial-blue-granite-heather--1.webp",
+        "wool-cashmere-new-class-hoodie--celestial-blue-granite-heather--2.webp",
+        "wool-cashmere-new-class-hoodie--celestial-blue-granite-heather--3.webp",
+        "wool-cashmere-new-class-hoodie--celestial-blue-granite-heather--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-new-class-hoodie--black--1.webp",
+        "wool-cashmere-new-class-hoodie--black--2.webp",
+        "wool-cashmere-new-class-hoodie--black--3.webp",
+        "wool-cashmere-new-class-hoodie--black--4.webp"
+      ]
+    },
+    {
+      "n": "Platinum Grey",
+      "hex": "#C5C5C5",
+      "imgs": [
+        "wool-cashmere-new-class-hoodie--platinum-grey--1.webp",
+        "wool-cashmere-new-class-hoodie--platinum-grey--2.webp",
+        "wool-cashmere-new-class-hoodie--platinum-grey--3.webp",
+        "wool-cashmere-new-class-hoodie--platinum-grey--4.webp",
+        "wool-cashmere-new-class-hoodie--platinum-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Bone Heather",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "wool-cashmere-new-class-hoodie--bone-heather--1.webp",
+        "wool-cashmere-new-class-hoodie--bone-heather--2.webp",
+        "wool-cashmere-new-class-hoodie--bone-heather--3.webp",
+        "wool-cashmere-new-class-hoodie--bone-heather--4.webp",
+        "wool-cashmere-new-class-hoodie--bone-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost",
+      "hex": "#D8DEE6",
+      "imgs": [
+        "wool-cashmere-new-class-hoodie--winter-frost--1.webp",
+        "wool-cashmere-new-class-hoodie--winter-frost--2.webp",
+        "wool-cashmere-new-class-hoodie--winter-frost--3.webp",
+        "wool-cashmere-new-class-hoodie--winter-frost--4.webp"
+      ]
+    },
+    {
+      "n": "Java Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "wool-cashmere-new-class-hoodie--java-brown--1.webp",
+        "wool-cashmere-new-class-hoodie--java-brown--2.webp",
+        "wool-cashmere-new-class-hoodie--java-brown--3.webp",
+        "wool-cashmere-new-class-hoodie--java-brown--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 204
+}

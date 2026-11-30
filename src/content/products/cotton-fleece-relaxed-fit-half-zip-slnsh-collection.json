@@ -1,0 +1,36 @@
+{
+  "id": "cotton-fleece-relaxed-fit-half-zip-slnsh-collection",
+  "name": "Cotton Fleece Relaxed-Fit Half Zip *SLNSH Collection",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Blending innovation and artistry, every piece in this collaboration moves beyond boundaries for a new kind of movement. Signature seam lines give these pants a distinctive look.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/cotton-fleece-relaxed-fit-half-zip-slnsh-collection/prod20004471.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--black--1.webp",
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--black--2.webp",
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--black--3.webp",
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--black--4.webp",
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--black--5.webp"
+      ]
+    },
+    {
+      "n": "Nomad/Sheer Oak",
+      "hex": "#888888",
+      "imgs": [
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--nomad-sheer-oak--1.webp",
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--nomad-sheer-oak--2.webp",
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--nomad-sheer-oak--3.webp",
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--nomad-sheer-oak--4.webp",
+        "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--nomad-sheer-oak--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 280
+}

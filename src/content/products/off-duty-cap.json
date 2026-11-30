@@ -1,0 +1,46 @@
+{
+  "id": "off-duty-cap",
+  "name": "Off-Duty Cap",
+  "brand": "Alo Yoga",
+  "category": "gorras",
+  "categoryLabel": "Gorras",
+  "price": 800,
+  "desc": "Top off your look with ALO's limited edition, fresh take on the classic dad cap. This street style must-have features our signature logo and the adjustable velcro strap back makes this piece fit for everybody.",
+  "official": "https://www.aloyoga.com/products/w7112r-off-duty-cap-black-black",
+  "colors": [
+    {
+      "n": "Black/Black",
+      "hex": "#cececc",
+      "imgs": [
+        "off-duty-cap--black-black--1.webp",
+        "off-duty-cap--black-black--2.webp"
+      ]
+    },
+    {
+      "n": "Bright White/White",
+      "hex": "#e0e0e0",
+      "imgs": [
+        "off-duty-cap--bright-white-white--1.webp",
+        "off-duty-cap--bright-white-white--2.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#e4d0e2",
+      "imgs": [
+        "off-duty-cap--candy-heart-pink--1.webp",
+        "off-duty-cap--candy-heart-pink--2.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#73747c",
+      "imgs": [
+        "off-duty-cap--frosted-pearl--1.webp",
+        "off-duty-cap--frosted-pearl--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 60
+}

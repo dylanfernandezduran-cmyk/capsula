@@ -1,0 +1,30 @@
+{
+  "id": "goddess-ribbed-go-to-tank",
+  "name": "Goddess Ribbed Go-To Tank",
+  "brand": "Alo Yoga",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "The name says it all: The Goddess Ribbed Go-To Tank fits like your best basic tank, with a racerback and cropped hem—but it’s made from a buttery-soft, ribbed performance fabric that’s perfect for practice. Layer it.",
+  "official": "https://www.aloyoga.com/products/w2737r-goddess-ribbed-go-to-tank-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#413e3b",
+      "imgs": [
+        "goddess-ribbed-go-to-tank--black--1.webp",
+        "goddess-ribbed-go-to-tank--black--2.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#baafa9",
+      "imgs": [
+        "goddess-ribbed-go-to-tank--white--1.webp",
+        "goddess-ribbed-go-to-tank--white--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 36
+}

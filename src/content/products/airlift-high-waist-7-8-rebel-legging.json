@@ -1,0 +1,58 @@
+{
+  "id": "airlift-high-waist-7-8-rebel-legging",
+  "name": "Airlift High-Waist 7/8 Rebel Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Full transparency—we love a mesh panel. And the Airlift Rebel 7/8 Legging shows that. With its artfully placed mesh panels on the calf and waist, this style has perfected the art of the intentional reveal. Made from our signature high-compression Airlift fabric, this chic piece is sure to make you the envy of every workout class. Pair it with the matching Airlift Rebel Bra for an elevated look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54178r-airlift-high-waist-7-8-rebel-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-7-8-rebel-legging--black--1.webp",
+        "airlift-high-waist-7-8-rebel-legging--black--2.webp",
+        "airlift-high-waist-7-8-rebel-legging--black--3.webp",
+        "airlift-high-waist-7-8-rebel-legging--black--4.webp",
+        "airlift-high-waist-7-8-rebel-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "airlift-high-waist-7-8-rebel-legging--ivory--1.webp",
+        "airlift-high-waist-7-8-rebel-legging--ivory--2.webp",
+        "airlift-high-waist-7-8-rebel-legging--ivory--3.webp",
+        "airlift-high-waist-7-8-rebel-legging--ivory--4.webp",
+        "airlift-high-waist-7-8-rebel-legging--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#E8A0B0",
+      "imgs": [
+        "airlift-high-waist-7-8-rebel-legging--candy-heart-pink--1.webp",
+        "airlift-high-waist-7-8-rebel-legging--candy-heart-pink--2.webp",
+        "airlift-high-waist-7-8-rebel-legging--candy-heart-pink--3.webp",
+        "airlift-high-waist-7-8-rebel-legging--candy-heart-pink--4.webp",
+        "airlift-high-waist-7-8-rebel-legging--candy-heart-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-7-8-rebel-legging--rich-bordeaux--1.webp",
+        "airlift-high-waist-7-8-rebel-legging--rich-bordeaux--2.webp",
+        "airlift-high-waist-7-8-rebel-legging--rich-bordeaux--3.webp",
+        "airlift-high-waist-7-8-rebel-legging--rich-bordeaux--4.webp",
+        "airlift-high-waist-7-8-rebel-legging--rich-bordeaux--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 235
+}

@@ -1,0 +1,36 @@
+{
+  "id": "faded-french-terry-full-zip-hoodie-slnsh-collection",
+  "name": "Faded French Terry Full-Zip Hoodie *SLNSH Collection",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Blending innovation and artistry, every piece in this collaboration moves beyond boundaries for a new kind of movement. Cut in a heavyweight organic French terry fabric, this relaxed hoodie is intentionally faded for a worn-in, sun-kissed look.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/faded-french-terry-full-zip-hoodie-slnsh-collection/j02pvpnnx2.html",
+  "colors": [
+    {
+      "n": "Sun Fade Espresso",
+      "hex": "#888888",
+      "imgs": [
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-espresso--1.webp",
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-espresso--2.webp",
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-espresso--3.webp",
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-espresso--4.webp",
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Sun Fade Gold Mine",
+      "hex": "#C4A35A",
+      "imgs": [
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-gold-mine--1.webp",
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-gold-mine--2.webp",
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-gold-mine--3.webp",
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-gold-mine--4.webp",
+        "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-gold-mine--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 283
+}

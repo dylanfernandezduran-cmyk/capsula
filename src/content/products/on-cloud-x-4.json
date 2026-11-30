@@ -1,0 +1,21 @@
+{
+  "id": "on-cloud-x-4",
+  "name": "Cloud X 4",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "This women’s gym shoe takes on cardio and HIIT sessions with ease. An X-shaped Speedboard® delivers flexibility during multilateral moves.",
+  "official": "https://www.on.com/en-us/products/cloud-x-4-w-3wf3084/womens/ivory-nimbus-shoes-3WF30842050",
+  "colors": [
+    {
+      "n": "Ivory | Nimbus",
+      "hex": "#D6CCC1",
+      "imgs": [
+        "on-cloud-x-4--ivory-nimbus--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 425
+}

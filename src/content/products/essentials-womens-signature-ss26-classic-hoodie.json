@@ -1,0 +1,23 @@
+{
+  "id": "essentials-womens-signature-ss26-classic-hoodie",
+  "name": "Womens Signature SS26 Classic Hoodie",
+  "brand": "Fear of God ESSENTIALS",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1200,
+  "desc": "The Women's Signature Classic Hoodie is crafted from 380GSM core fleece, delivering a substantial feel with balanced comfort and structure. The Essentials signature logo is embroidered on the front. Details include a double-layer hoodie, kangaroo pocket, rib-knit cuffs, waist-hem, and Essentials signature label on the hood edge.",
+  "official": "https://fearofgod.com/products/essentials-womens-signature-classic-hoodie-192sp265593fw-concrete-heather-dark-concrete-heather",
+  "colors": [
+    {
+      "n": "Concrete Heather",
+      "hex": "#9A9690",
+      "imgs": [
+        "essentials-womens-signature-ss26-classic-hoodie--concrete-heather--1.webp",
+        "essentials-womens-signature-ss26-classic-hoodie--concrete-heather--2.webp",
+        "essentials-womens-signature-ss26-classic-hoodie--concrete-heather--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 394
+}

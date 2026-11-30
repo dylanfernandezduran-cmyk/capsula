@@ -1,0 +1,68 @@
+{
+  "id": "airlift-high-waist-suit-up-legging",
+  "name": "Airlift High-Waist Suit Up Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Suit Up Legging is a chic alternative to the classic black legging. This style features a boxer-style waistband and body-contouring piping that flatters in all the right places. They’re made from our signature.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51309r-airlift-high-waist-suit-up-legging-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#846a5e",
+      "imgs": [
+        "airlift-high-waist-suit-up-legging--black-white--1.webp",
+        "airlift-high-waist-suit-up-legging--black-white--2.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "airlift-high-waist-suit-up-legging--deep-gravel--1.webp",
+        "airlift-high-waist-suit-up-legging--deep-gravel--2.webp"
+      ]
+    },
+    {
+      "n": "Navy/Navy",
+      "hex": "#b6b3af",
+      "imgs": [
+        "airlift-high-waist-suit-up-legging--navy-navy--1.webp",
+        "airlift-high-waist-suit-up-legging--navy-navy--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#8b8e8c",
+      "imgs": [
+        "airlift-high-waist-suit-up-legging--espresso--1.webp",
+        "airlift-high-waist-suit-up-legging--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree/Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "airlift-high-waist-suit-up-legging--olive-tree-olive-tree--1.webp",
+        "airlift-high-waist-suit-up-legging--olive-tree-olive-tree--2.webp",
+        "airlift-high-waist-suit-up-legging--olive-tree-olive-tree--3.webp",
+        "airlift-high-waist-suit-up-legging--olive-tree-olive-tree--4.webp",
+        "airlift-high-waist-suit-up-legging--olive-tree-olive-tree--5.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "airlift-high-waist-suit-up-legging--bamboo-green--1.webp",
+        "airlift-high-waist-suit-up-legging--bamboo-green--2.webp",
+        "airlift-high-waist-suit-up-legging--bamboo-green--3.webp",
+        "airlift-high-waist-suit-up-legging--bamboo-green--4.webp",
+        "airlift-high-waist-suit-up-legging--bamboo-green--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 8
+}

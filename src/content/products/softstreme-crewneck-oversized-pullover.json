@@ -1,0 +1,25 @@
+{
+  "id": "softstreme-crewneck-oversized-pullover",
+  "name": "Softstreme Crewneck Oversized Pullover",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Feel it to believe it. This drapey, oversized pullover is peach-fuzz soft on the outside with a cool, smooth feel next to skin.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/softstreme-crewneck-oversized-pullover/prod11890035.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "softstreme-crewneck-oversized-pullover--black--1.webp",
+        "softstreme-crewneck-oversized-pullover--black--2.webp",
+        "softstreme-crewneck-oversized-pullover--black--3.webp",
+        "softstreme-crewneck-oversized-pullover--black--4.webp",
+        "softstreme-crewneck-oversized-pullover--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 297
+}

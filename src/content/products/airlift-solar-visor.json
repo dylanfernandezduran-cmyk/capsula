@@ -1,0 +1,46 @@
+{
+  "id": "airlift-solar-visor",
+  "name": "Airlift Solar Visor",
+  "brand": "Alo Yoga",
+  "category": "gorras",
+  "categoryLabel": "Gorras",
+  "price": 800,
+  "desc": "Tenniscore at its finest, the Solar Visor has a stiff, holographic brim and a comfortable crown made from our signature sweat-wicking Airlift performance fabric. Finished with a tonal logo and an adjustable buckle,.",
+  "official": "https://www.aloyoga.com/products/a0553u-airlift-solar-visor-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#dadad8",
+      "imgs": [
+        "airlift-solar-visor--black--1.webp",
+        "airlift-solar-visor--black--2.webp"
+      ]
+    },
+    {
+      "n": "Bright Red",
+      "hex": "#b23a3b",
+      "imgs": [
+        "airlift-solar-visor--bright-red--1.webp",
+        "airlift-solar-visor--bright-red--2.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#e0dede",
+      "imgs": [
+        "airlift-solar-visor--candy-heart-pink--1.webp",
+        "airlift-solar-visor--candy-heart-pink--2.webp"
+      ]
+    },
+    {
+      "n": "Gravel",
+      "hex": "#e3e3e3",
+      "imgs": [
+        "airlift-solar-visor--gravel--1.webp",
+        "airlift-solar-visor--gravel--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 63
+}

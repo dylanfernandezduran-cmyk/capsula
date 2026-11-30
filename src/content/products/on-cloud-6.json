@@ -1,0 +1,42 @@
+{
+  "id": "on-cloud-6",
+  "name": "Cloud 6",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "Our all-day signature shoe, upgraded for more comfort. It's your new staple for any style.",
+  "official": "https://www.on.com/en-us/products/cloud-6-3wf1006/womens/sand-sand-shoes-3WF10064653",
+  "colors": [
+    {
+      "n": "Sand | Sand",
+      "hex": "#CAAE97",
+      "imgs": [
+        "on-cloud-6--sand-sand--1.webp"
+      ]
+    },
+    {
+      "n": "Glacier | White",
+      "hex": "#BDBFC4",
+      "imgs": [
+        "on-cloud-6--glacier-white--1.webp"
+      ]
+    },
+    {
+      "n": "Black | Black",
+      "hex": "#393333",
+      "imgs": [
+        "on-cloud-6--black-black--1.webp"
+      ]
+    },
+    {
+      "n": "Oyster | Biscuit",
+      "hex": "#C9B8A4",
+      "imgs": [
+        "on-cloud-6--oyster-biscuit--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 422
+}

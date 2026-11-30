@@ -1,0 +1,36 @@
+{
+  "id": "micro-chenille-cropped-v-neck-coverup",
+  "name": "Micro Chenille Cropped V-Neck Coverup",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Micro Chenille V-Neck Coverup brings a luxe feel to laid-back dressing. This style is made from an ultra-soft micro chenille that gives the relaxed, cropped silhouette a plush finish, while the V-neck design adds an effortless touch to the everyday layer. Throw it on over any look or pair it back to the matching pant for a cozy chic head-to-toe look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31084r-micro-chenille-cropped-v-neck-coverup-black",
+  "colors": [
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "micro-chenille-cropped-v-neck-coverup--espresso--1.webp",
+        "micro-chenille-cropped-v-neck-coverup--espresso--2.webp",
+        "micro-chenille-cropped-v-neck-coverup--espresso--3.webp",
+        "micro-chenille-cropped-v-neck-coverup--espresso--4.webp",
+        "micro-chenille-cropped-v-neck-coverup--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "micro-chenille-cropped-v-neck-coverup--black--1.webp",
+        "micro-chenille-cropped-v-neck-coverup--black--2.webp",
+        "micro-chenille-cropped-v-neck-coverup--black--3.webp",
+        "micro-chenille-cropped-v-neck-coverup--black--4.webp",
+        "micro-chenille-cropped-v-neck-coverup--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 167
+}

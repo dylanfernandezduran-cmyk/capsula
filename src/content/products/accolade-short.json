@@ -1,0 +1,46 @@
+{
+  "id": "accolade-short",
+  "name": "Accolade Short",
+  "brand": "Alo Yoga",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 1200,
+  "desc": "We might be biased, but there’s really no such thing as too much Accolade. Elevate your loungewear collection with the Accolade Short. They’re made from our signature French terry that’s smooth on the outside and.",
+  "official": "https://www.aloyoga.com/products/w6472rg-accolade-short-athletic-heather-grey",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#c59679",
+      "imgs": [
+        "accolade-short--athletic-heather-grey--1.webp",
+        "accolade-short--athletic-heather-grey--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#90694d",
+      "imgs": [
+        "accolade-short--black--1.webp",
+        "accolade-short--black--2.webp"
+      ]
+    },
+    {
+      "n": "Azure Blue",
+      "hex": "#3b8489",
+      "imgs": [
+        "accolade-short--azure-blue--1.webp",
+        "accolade-short--azure-blue--2.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass",
+      "hex": "#7d7666",
+      "imgs": [
+        "accolade-short--dune-grass--1.webp",
+        "accolade-short--dune-grass--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 46
+}

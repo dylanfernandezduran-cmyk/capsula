@@ -1,0 +1,25 @@
+{
+  "id": "ultralu-contour-seam-high-rise-tight",
+  "name": "Ultralu Contour-Seam High-Rise Tight",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Bold moves. These sleek yet supportive Ultralu™ training tights have striking seam lines for a contoured look with an unrestricted feel.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/ultralu-contour-seam-high-rise-tight/prod20006435.html",
+  "colors": [
+    {
+      "n": "Onyx Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "ultralu-contour-seam-high-rise-tight--onyx-grey--1.webp",
+        "ultralu-contour-seam-high-rise-tight--onyx-grey--2.webp",
+        "ultralu-contour-seam-high-rise-tight--onyx-grey--3.webp",
+        "ultralu-contour-seam-high-rise-tight--onyx-grey--4.webp",
+        "ultralu-contour-seam-high-rise-tight--onyx-grey--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 332
+}

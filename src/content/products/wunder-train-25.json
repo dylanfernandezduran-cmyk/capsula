@@ -1,0 +1,90 @@
+{
+  "id": "wunder-train-25",
+  "name": "Wunder Train High-Rise Tight 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Tight de entrenamiento en Everlux™, de secado rápido, con cordón en la pretina y bolsillo oculto.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/wunder-train-high-rise-tight-25%22/prod9750562.html",
+  "colors": [
+    {
+      "n": "Heritage 365 Camo Deep Coal Multi",
+      "hex": "#cab8aa",
+      "imgs": [
+        "wunder-train-25--c0--1.webp",
+        "wunder-train-25--c0--2.webp",
+        "wunder-train-25--c0--3.webp",
+        "wunder-train-25--c0--4.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "wunder-train-25--true-navy--1.webp",
+        "wunder-train-25--true-navy--2.webp",
+        "wunder-train-25--true-navy--3.webp",
+        "wunder-train-25--true-navy--4.webp",
+        "wunder-train-25--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wunder-train-25--black--1.webp",
+        "wunder-train-25--black--2.webp",
+        "wunder-train-25--black--3.webp",
+        "wunder-train-25--black--4.webp",
+        "wunder-train-25--black--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#888888",
+      "imgs": [
+        "wunder-train-25--espresso--1.webp",
+        "wunder-train-25--espresso--2.webp",
+        "wunder-train-25--espresso--3.webp",
+        "wunder-train-25--espresso--4.webp",
+        "wunder-train-25--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Passionate",
+      "hex": "#888888",
+      "imgs": [
+        "wunder-train-25--passionate--1.webp",
+        "wunder-train-25--passionate--2.webp",
+        "wunder-train-25--passionate--3.webp",
+        "wunder-train-25--passionate--4.webp",
+        "wunder-train-25--passionate--5.webp"
+      ]
+    },
+    {
+      "n": "Leopard Warp Emboss Black",
+      "hex": "#161616",
+      "imgs": [
+        "wunder-train-25--leopard-warp-emboss-black--1.webp",
+        "wunder-train-25--leopard-warp-emboss-black--2.webp",
+        "wunder-train-25--leopard-warp-emboss-black--3.webp",
+        "wunder-train-25--leopard-warp-emboss-black--4.webp",
+        "wunder-train-25--leopard-warp-emboss-black--5.webp"
+      ]
+    },
+    {
+      "n": "Steel Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "wunder-train-25--steel-blue--1.webp",
+        "wunder-train-25--steel-blue--2.webp",
+        "wunder-train-25--steel-blue--3.webp",
+        "wunder-train-25--steel-blue--4.webp",
+        "wunder-train-25--steel-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 100
+}

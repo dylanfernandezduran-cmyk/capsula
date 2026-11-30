@@ -1,0 +1,46 @@
+{
+  "id": "conjunto-airlift-suit-up",
+  "name": "Conjunto Airlift Suit Up",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: Airlift Suit Up Bra + Airlift High-Waist Suit Up Legging, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/w9676r-airlift-suit-up-bra-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#54443f",
+      "imgs": [
+        "conjunto-airlift-suit-up--black-white--1.webp",
+        "conjunto-airlift-suit-up--black-white--2.webp",
+        "conjunto-airlift-suit-up--black-white--3.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#d4d4d4",
+      "imgs": [
+        "conjunto-airlift-suit-up--deep-gravel--1.webp",
+        "conjunto-airlift-suit-up--deep-gravel--2.webp",
+        "conjunto-airlift-suit-up--deep-gravel--3.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#846f52",
+      "imgs": [
+        "conjunto-airlift-suit-up--espresso--1.webp",
+        "conjunto-airlift-suit-up--espresso--2.webp",
+        "conjunto-airlift-suit-up--espresso--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/w51309r-airlift-high-waist-suit-up-legging-black-white",
+  "set_pieces": [
+    "Airlift Suit Up Bra",
+    "Airlift High-Waist Suit Up Legging"
+  ],
+  "gender": "mujer",
+  "order": 84
+}

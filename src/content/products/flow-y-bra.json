@@ -1,0 +1,24 @@
+{
+  "id": "flow-y-bra",
+  "name": "Flow Y Bra Nulu Light Support, A–C Cups",
+  "brand": "lululemon",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1200,
+  "desc": "Bra ligero en Nulu™ con espalda en Y, para yoga y bajo impacto.",
+  "official": "https://shop.lululemon.com/p/flow-y-bra-nulu/dyg89zdqvr",
+  "colors": [
+    {
+      "n": "Stamp Dot Beach Ball Blue True Navy",
+      "hex": "#c7a597",
+      "imgs": [
+        "flow-y-bra--c0--1.webp",
+        "flow-y-bra--c0--2.webp",
+        "flow-y-bra--c0--3.webp",
+        "flow-y-bra--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 106
+}

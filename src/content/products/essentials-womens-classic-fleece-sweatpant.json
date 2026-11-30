@@ -1,0 +1,33 @@
+{
+  "id": "essentials-womens-classic-fleece-sweatpant",
+  "name": "Womens Classic Fleece Sweatpant",
+  "brand": "Fear of God ESSENTIALS",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "The Womens Classic Sweatshort is crafted from 390 GSM cotton fleece and treated with pigment dye for a vintage feel. Designed in a timeless relaxed, style, it features puff-printed \"F26\" on the leg, along with an Essentials signature label at the center front. The design is completed with an encased elastic waistband, side-seam pockets, and a drawcord with bungee.",
+  "official": "https://fearofgod.com/products/essentials-classic-fleece-sweatpant-rw00349-washed-vanilla-heather",
+  "colors": [
+    {
+      "n": "Washed Vanilla Heather",
+      "hex": "#E6DCC8",
+      "imgs": [
+        "essentials-womens-classic-fleece-sweatpant--washed-vanilla-heather--1.webp",
+        "essentials-womens-classic-fleece-sweatpant--washed-vanilla-heather--2.webp",
+        "essentials-womens-classic-fleece-sweatpant--washed-vanilla-heather--3.webp",
+        "essentials-womens-classic-fleece-sweatpant--washed-vanilla-heather--4.webp"
+      ]
+    },
+    {
+      "n": "Washed Iron Grey",
+      "hex": "#6A6A6A",
+      "imgs": [
+        "essentials-womens-classic-fleece-sweatpant--washed-iron-grey--1.webp",
+        "essentials-womens-classic-fleece-sweatpant--washed-iron-grey--2.webp",
+        "essentials-womens-classic-fleece-sweatpant--washed-iron-grey--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 395
+}

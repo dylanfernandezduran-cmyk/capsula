@@ -1,0 +1,24 @@
+{
+  "id": "align-tank",
+  "name": "lululemon Align™ Tank Top Light Support, A/B Cup",
+  "brand": "lululemon",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "Tank cropped de la colección Align, con bra integrado y tela Nulu™.",
+  "official": "https://shop.lululemon.com/p/align-tank/mnt6w420dl",
+  "colors": [
+    {
+      "n": "Stamp Dot Beach Ball Blue True Navy",
+      "hex": "#c69c8c",
+      "imgs": [
+        "align-tank--c0--1.webp",
+        "align-tank--c0--2.webp",
+        "align-tank--c0--3.webp",
+        "align-tank--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 99
+}

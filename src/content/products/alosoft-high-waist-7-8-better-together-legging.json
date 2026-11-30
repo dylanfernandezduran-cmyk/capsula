@@ -1,0 +1,24 @@
+{
+  "id": "alosoft-high-waist-7-8-better-together-legging",
+  "name": "Alosoft High-Waist 7/8 Better Together Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Alosoft Better Together Legging gives the illusion of layers, without actually needing to wear more than one piece. Made of our signature, ultra-light Alosoft fabric, this style features a chic, contrasted layered look and elastic logo waistband that’s trending. Pair it with the Alosoft Better Together Bra for a look that sets the tone for your next 8 AM sculpt class.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54216r-alosoft-high-waist-7-8-better-together-legging-athletic-heather-grey-white",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "alosoft-high-waist-7-8-better-together-legging--athletic-heather-grey-white--1.webp",
+        "alosoft-high-waist-7-8-better-together-legging--athletic-heather-grey-white--2.webp",
+        "alosoft-high-waist-7-8-better-together-legging--athletic-heather-grey-white--3.webp",
+        "alosoft-high-waist-7-8-better-together-legging--athletic-heather-grey-white--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 262
+}

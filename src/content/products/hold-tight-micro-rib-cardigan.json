@@ -1,0 +1,36 @@
+{
+  "id": "hold-tight-micro-rib-cardigan",
+  "name": "Hold Tight Micro-Rib Cardigan",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Super soft and loves to layer. This micro-rib cardigan delivers just-right stretch and a second-skin fit that wears well on its own or over a tank.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/hold-tight-micro-rib-cardigan/bj9k5rs2hz.html",
+  "colors": [
+    {
+      "n": "Oxford Red",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "hold-tight-micro-rib-cardigan--oxford-red--1.webp",
+        "hold-tight-micro-rib-cardigan--oxford-red--2.webp",
+        "hold-tight-micro-rib-cardigan--oxford-red--3.webp",
+        "hold-tight-micro-rib-cardigan--oxford-red--4.webp",
+        "hold-tight-micro-rib-cardigan--oxford-red--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "hold-tight-micro-rib-cardigan--black--1.webp",
+        "hold-tight-micro-rib-cardigan--black--2.webp",
+        "hold-tight-micro-rib-cardigan--black--3.webp",
+        "hold-tight-micro-rib-cardigan--black--4.webp",
+        "hold-tight-micro-rib-cardigan--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 284
+}

@@ -1,0 +1,25 @@
+{
+  "id": "airbrush-low-rise-7-8-legging",
+  "name": "Airbrush Low-Rise 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Your favorite legging is now in a new rise. The Airbrush Low-Rise Legging is made from our signature medium compression performance fabric with a matte finish. This style features a low-rise waistband for a cool look that sits low on the hips. Plus, our 7/8 length is perfect for petite girls or for taller girls who want to show a little ankle. Pair it with your favorite top or sports bra for an.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54450r-airbrush-low-rise-7-8-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-low-rise-7-8-legging--black--1.webp",
+        "airbrush-low-rise-7-8-legging--black--2.webp",
+        "airbrush-low-rise-7-8-legging--black--3.webp",
+        "airbrush-low-rise-7-8-legging--black--4.webp",
+        "airbrush-low-rise-7-8-legging--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 225
+}

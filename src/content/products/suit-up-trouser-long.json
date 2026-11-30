@@ -1,0 +1,38 @@
+{
+  "id": "suit-up-trouser-long",
+  "name": "Suit Up Trouser (Long)",
+  "brand": "Alo Yoga",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "She’s iconic for a reason. The Suit Up Trouser is the cool-girl silhouette your closet has been missing. Crafted from a lightweight, swishy fabric, this style features a comfortable stretch, side pockets, and our.",
+  "official": "https://www.aloyoga.com/products/w54187r-suit-up-trouser-long-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#888076",
+      "imgs": [
+        "suit-up-trouser-long--black--1.webp",
+        "suit-up-trouser-long--black--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#dcdcdb",
+      "imgs": [
+        "suit-up-trouser-long--espresso--1.webp",
+        "suit-up-trouser-long--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1c2631",
+      "imgs": [
+        "suit-up-trouser-long--navy--1.webp",
+        "suit-up-trouser-long--navy--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 70
+}

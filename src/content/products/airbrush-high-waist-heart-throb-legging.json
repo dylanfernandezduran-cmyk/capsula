@@ -1,0 +1,88 @@
+{
+  "id": "airbrush-high-waist-heart-throb-legging",
+  "name": "Airbrush High-Waist Heart Throb Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "It’s the legging that does it all. The Airbrush Heart Throb Legging is cut from our signature Airbrush fabric that lifts, smooths, and sculpts, with a soft, cottony feel. Contrast piping traces every curve, while.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51298r-airbrush-high-waist-heart-throb-legging-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#c0b28d",
+      "imgs": [
+        "airbrush-high-waist-heart-throb-legging--black-white--1.webp",
+        "airbrush-high-waist-heart-throb-legging--black-white--2.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl/White",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "airbrush-high-waist-heart-throb-legging--frosted-pearl-white--1.webp",
+        "airbrush-high-waist-heart-throb-legging--frosted-pearl-white--2.webp"
+      ]
+    },
+    {
+      "n": "Navy/White",
+      "hex": "#71543c",
+      "imgs": [
+        "airbrush-high-waist-heart-throb-legging--navy-white--1.webp",
+        "airbrush-high-waist-heart-throb-legging--navy-white--2.webp"
+      ]
+    },
+    {
+      "n": "White/Black",
+      "hex": "#8c959b",
+      "imgs": [
+        "airbrush-high-waist-heart-throb-legging--white-black--1.webp",
+        "airbrush-high-waist-heart-throb-legging--white-black--2.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-heart-throb-legging--dune-grass-white--1.webp",
+        "airbrush-high-waist-heart-throb-legging--dune-grass-white--2.webp",
+        "airbrush-high-waist-heart-throb-legging--dune-grass-white--3.webp",
+        "airbrush-high-waist-heart-throb-legging--dune-grass-white--4.webp",
+        "airbrush-high-waist-heart-throb-legging--dune-grass-white--5.webp"
+      ]
+    },
+    {
+      "n": "Azure Blue/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-heart-throb-legging--azure-blue-white--1.webp",
+        "airbrush-high-waist-heart-throb-legging--azure-blue-white--2.webp",
+        "airbrush-high-waist-heart-throb-legging--azure-blue-white--3.webp",
+        "airbrush-high-waist-heart-throb-legging--azure-blue-white--4.webp",
+        "airbrush-high-waist-heart-throb-legging--azure-blue-white--5.webp"
+      ]
+    },
+    {
+      "n": "California Blue/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-heart-throb-legging--california-blue-white--1.webp",
+        "airbrush-high-waist-heart-throb-legging--california-blue-white--2.webp",
+        "airbrush-high-waist-heart-throb-legging--california-blue-white--3.webp",
+        "airbrush-high-waist-heart-throb-legging--california-blue-white--4.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-heart-throb-legging--winter-frost-white--1.webp",
+        "airbrush-high-waist-heart-throb-legging--winter-frost-white--2.webp",
+        "airbrush-high-waist-heart-throb-legging--winter-frost-white--3.webp",
+        "airbrush-high-waist-heart-throb-legging--winter-frost-white--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 10
+}

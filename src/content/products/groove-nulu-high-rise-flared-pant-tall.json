@@ -1,0 +1,36 @@
+{
+  "id": "groove-nulu-high-rise-flared-pant-tall",
+  "name": "Groove Nulu High-Rise Flared Pant *Tall",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Flowin' and groovin'. This version of our versatile buttery-soft yoga flares has a super-lightweight waistband inspired by our iconic Groove pant.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/groove-nulu-high-rise-flared-pant-tall/prod11871537.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "groove-nulu-high-rise-flared-pant-tall--black--1.webp",
+        "groove-nulu-high-rise-flared-pant-tall--black--2.webp",
+        "groove-nulu-high-rise-flared-pant-tall--black--3.webp",
+        "groove-nulu-high-rise-flared-pant-tall--black--4.webp",
+        "groove-nulu-high-rise-flared-pant-tall--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "groove-nulu-high-rise-flared-pant-tall--true-navy--1.webp",
+        "groove-nulu-high-rise-flared-pant-tall--true-navy--2.webp",
+        "groove-nulu-high-rise-flared-pant-tall--true-navy--3.webp",
+        "groove-nulu-high-rise-flared-pant-tall--true-navy--4.webp",
+        "groove-nulu-high-rise-flared-pant-tall--true-navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 322
+}

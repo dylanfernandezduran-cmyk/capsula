@@ -1,0 +1,46 @@
+{
+  "id": "district-trucker-hat",
+  "name": "District Trucker Hat",
+  "brand": "Alo Yoga",
+  "category": "gorras",
+  "categoryLabel": "Gorras",
+  "price": 800,
+  "desc": "The elevated version of your classic cap, our District Trucker Hat has an ALO embroidered logo and mesh back with adjustable snap closure. Embroidered logo patch Mesh detail Adjustable snap back closure",
+  "official": "https://www.aloyoga.com/products/a0467u-district-trucker-hat-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d6d7d4",
+      "imgs": [
+        "district-trucker-hat--black--1.webp",
+        "district-trucker-hat--black--2.webp"
+      ]
+    },
+    {
+      "n": "Bone",
+      "hex": "#e1e0e0",
+      "imgs": [
+        "district-trucker-hat--bone--1.webp",
+        "district-trucker-hat--bone--2.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass",
+      "hex": "#e2e2e2",
+      "imgs": [
+        "district-trucker-hat--dune-grass--1.webp",
+        "district-trucker-hat--dune-grass--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#dedede",
+      "imgs": [
+        "district-trucker-hat--espresso--1.webp",
+        "district-trucker-hat--espresso--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 61
+}

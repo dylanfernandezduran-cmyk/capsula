@@ -1,0 +1,36 @@
+{
+  "id": "airbrush-low-rise-flare-legging-regular",
+  "name": "Airbrush Low-Rise Flare Legging (Regular)",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airbrush Low-Rise Flare Legging is a classic style every wardrobe needs. Made from our signature medium compression performance fabric, this chic silhouette features a flattering flared fit with an easy drape. It has a matte finish and a low-rise fit that's perfect for any studio session or running errands post-class. This style has a regular-length inseam for figures 5'7\" and over. Pair it.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51150r-airbrush-low-rise-bootcut-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-low-rise-flare-legging-regular--black--1.webp",
+        "airbrush-low-rise-flare-legging-regular--black--2.webp",
+        "airbrush-low-rise-flare-legging-regular--black--3.webp",
+        "airbrush-low-rise-flare-legging-regular--black--4.webp",
+        "airbrush-low-rise-flare-legging-regular--black--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "airbrush-low-rise-flare-legging-regular--espresso--1.webp",
+        "airbrush-low-rise-flare-legging-regular--espresso--2.webp",
+        "airbrush-low-rise-flare-legging-regular--espresso--3.webp",
+        "airbrush-low-rise-flare-legging-regular--espresso--4.webp",
+        "airbrush-low-rise-flare-legging-regular--espresso--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 226
+}

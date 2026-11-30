@@ -1,0 +1,57 @@
+{
+  "id": "chunky-knit-rewind-hoodie",
+  "name": "Chunky Knit Rewind Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Layer up with the Chunky Knit Rewind Hoodie. This style has an easy, relaxed fit that's perfect for layering or wearing on its own. This borrowed-from-the-boys piece is made from a soft cotton blend with a textured feel and pairs perfectly with a pair of shorts and a cozy night in.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3351r-chunky-knit-rewind-hoodie-black-womens",
+  "colors": [
+    {
+      "n": "Black Multi",
+      "hex": "#161616",
+      "imgs": [
+        "chunky-knit-rewind-hoodie--black-multi--1.webp",
+        "chunky-knit-rewind-hoodie--black-multi--2.webp",
+        "chunky-knit-rewind-hoodie--black-multi--3.webp",
+        "chunky-knit-rewind-hoodie--black-multi--4.webp",
+        "chunky-knit-rewind-hoodie--black-multi--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "chunky-knit-rewind-hoodie--black--1.webp",
+        "chunky-knit-rewind-hoodie--black--2.webp",
+        "chunky-knit-rewind-hoodie--black--3.webp",
+        "chunky-knit-rewind-hoodie--black--4.webp",
+        "chunky-knit-rewind-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso Multi",
+      "hex": "#3C2A21",
+      "imgs": [
+        "chunky-knit-rewind-hoodie--espresso-multi--1.webp",
+        "chunky-knit-rewind-hoodie--espresso-multi--2.webp",
+        "chunky-knit-rewind-hoodie--espresso-multi--3.webp",
+        "chunky-knit-rewind-hoodie--espresso-multi--4.webp",
+        "chunky-knit-rewind-hoodie--espresso-multi--5.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux Multi",
+      "hex": "#888888",
+      "imgs": [
+        "chunky-knit-rewind-hoodie--rich-bordeaux-multi--1.webp",
+        "chunky-knit-rewind-hoodie--rich-bordeaux-multi--2.webp",
+        "chunky-knit-rewind-hoodie--rich-bordeaux-multi--3.webp",
+        "chunky-knit-rewind-hoodie--rich-bordeaux-multi--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 151
+}

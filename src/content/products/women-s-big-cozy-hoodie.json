@@ -1,0 +1,25 @@
+{
+  "id": "women-s-big-cozy-hoodie",
+  "name": "Women's Big Cozy Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Signature softness—in a big, cozy silhouette. This hoodie sweatshirt features raised 3D seam lines to add a touch of texture to your post-sweat look.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/womens-big-cozy-hoodie/qoq22eybt8.html",
+  "colors": [
+    {
+      "n": "Sand Dollar",
+      "hex": "#888888",
+      "imgs": [
+        "women-s-big-cozy-hoodie--sand-dollar--1.webp",
+        "women-s-big-cozy-hoodie--sand-dollar--2.webp",
+        "women-s-big-cozy-hoodie--sand-dollar--3.webp",
+        "women-s-big-cozy-hoodie--sand-dollar--4.webp",
+        "women-s-big-cozy-hoodie--sand-dollar--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 300
+}

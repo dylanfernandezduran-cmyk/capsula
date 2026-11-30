@@ -1,0 +1,50 @@
+{
+  "id": "alosoft-sincere-fitted-jacket",
+  "name": "Alosoft Sincere Fitted Jacket",
+  "brand": "Alo Yoga",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 2000,
+  "desc": "Designed as a finishing layer for slow mornings and low-impact days, the Alosoft Sincere Fitted Jacket brings comfort into focus. The streamlined silhouette feels easy and intentional, while thumbholes add a subtle,.",
+  "official": "https://www.aloyoga.com/products/w4736r-alosoft-sincere-fitted-jacket-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#6e5746",
+      "imgs": [
+        "alosoft-sincere-fitted-jacket--black--1.webp",
+        "alosoft-sincere-fitted-jacket--black--2.webp",
+        "alosoft-sincere-fitted-jacket--black--3.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#a97471",
+      "imgs": [
+        "alosoft-sincere-fitted-jacket--candy-heart-pink--1.webp",
+        "alosoft-sincere-fitted-jacket--candy-heart-pink--2.webp",
+        "alosoft-sincere-fitted-jacket--candy-heart-pink--3.webp"
+      ]
+    },
+    {
+      "n": "Light Provence Blue",
+      "hex": "#a17f57",
+      "imgs": [
+        "alosoft-sincere-fitted-jacket--light-provence-blue--1.webp",
+        "alosoft-sincere-fitted-jacket--light-provence-blue--2.webp",
+        "alosoft-sincere-fitted-jacket--light-provence-blue--3.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#6f5e47",
+      "imgs": [
+        "alosoft-sincere-fitted-jacket--navy--1.webp",
+        "alosoft-sincere-fitted-jacket--navy--2.webp",
+        "alosoft-sincere-fitted-jacket--navy--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 57
+}

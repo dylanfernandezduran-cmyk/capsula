@@ -1,0 +1,113 @@
+{
+  "id": "groove-high-rise-wide-leg-pant-regular",
+  "name": "Groove High-Rise Wide-Leg Pant *Regular",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Still resting. These wide-leg pants draw inspiration from our Throwback Still pant with buttery-soft fabric for optimal comfort during deep stretches and days off.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/groove-high-rise-wide-leg-pant-regular/gdpt9tqn0j.html",
+  "colors": [
+    {
+      "n": "Willow Leaf",
+      "hex": "#888888",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--willow-leaf--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--willow-leaf--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--willow-leaf--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--willow-leaf--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--willow-leaf--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--true-navy--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--true-navy--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--true-navy--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--true-navy--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--black--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--black--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--black--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--black--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--black--5.webp"
+      ]
+    },
+    {
+      "n": "Moonlit Green",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--moonlit-green--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--moonlit-green--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--moonlit-green--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--moonlit-green--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--moonlit-green--5.webp"
+      ]
+    },
+    {
+      "n": "Cypress Forest",
+      "hex": "#888888",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--cypress-forest--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--cypress-forest--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--cypress-forest--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--cypress-forest--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--cypress-forest--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--mahogany-muse--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--mahogany-muse--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--mahogany-muse--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--mahogany-muse--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--cranberry-brown--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--cranberry-brown--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--cranberry-brown--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--cranberry-brown--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--cranberry-brown--5.webp"
+      ]
+    },
+    {
+      "n": "Dusty Diamond",
+      "hex": "#888888",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--dusty-diamond--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--dusty-diamond--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--dusty-diamond--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--dusty-diamond--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--dusty-diamond--5.webp"
+      ]
+    },
+    {
+      "n": "Bleu Nuit",
+      "hex": "#888888",
+      "imgs": [
+        "groove-high-rise-wide-leg-pant-regular--bleu-nuit--1.webp",
+        "groove-high-rise-wide-leg-pant-regular--bleu-nuit--2.webp",
+        "groove-high-rise-wide-leg-pant-regular--bleu-nuit--3.webp",
+        "groove-high-rise-wide-leg-pant-regular--bleu-nuit--4.webp",
+        "groove-high-rise-wide-leg-pant-regular--bleu-nuit--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 317
+}

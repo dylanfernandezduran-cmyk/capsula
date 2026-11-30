@@ -1,0 +1,79 @@
+{
+  "id": "scuba-evolve-os-fz",
+  "name": "Scuba Evolve Oversized Full-Zip Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Scuba Evolve en corte oversized, tela SuperLoft™ Light y cierre de dos vías.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/scuba-evolve-oversized-full-zip-hoodie/loqc8jr9vh.html",
+  "colors": [
+    {
+      "n": "Perfect Plumful",
+      "hex": "#55284c",
+      "imgs": [
+        "scuba-evolve-os-fz--c0--1.webp",
+        "scuba-evolve-os-fz--c0--2.webp",
+        "scuba-evolve-os-fz--c0--3.webp",
+        "scuba-evolve-os-fz--c0--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "scuba-evolve-os-fz--black--1.webp",
+        "scuba-evolve-os-fz--black--2.webp",
+        "scuba-evolve-os-fz--black--3.webp",
+        "scuba-evolve-os-fz--black--4.webp",
+        "scuba-evolve-os-fz--black--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Core Ultra Light Grey/Mirror Silver",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "scuba-evolve-os-fz--heathered-core-ultra-light-grey-mirror-silver--1.webp",
+        "scuba-evolve-os-fz--heathered-core-ultra-light-grey-mirror-silver--2.webp",
+        "scuba-evolve-os-fz--heathered-core-ultra-light-grey-mirror-silver--3.webp",
+        "scuba-evolve-os-fz--heathered-core-ultra-light-grey-mirror-silver--4.webp",
+        "scuba-evolve-os-fz--heathered-core-ultra-light-grey-mirror-silver--5.webp"
+      ]
+    },
+    {
+      "n": "Black/Gold",
+      "hex": "#161616",
+      "imgs": [
+        "scuba-evolve-os-fz--black-gold--1.webp",
+        "scuba-evolve-os-fz--black-gold--2.webp",
+        "scuba-evolve-os-fz--black-gold--3.webp",
+        "scuba-evolve-os-fz--black-gold--4.webp",
+        "scuba-evolve-os-fz--black-gold--5.webp"
+      ]
+    },
+    {
+      "n": "Light Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "scuba-evolve-os-fz--light-ivory--1.webp",
+        "scuba-evolve-os-fz--light-ivory--2.webp",
+        "scuba-evolve-os-fz--light-ivory--3.webp",
+        "scuba-evolve-os-fz--light-ivory--4.webp",
+        "scuba-evolve-os-fz--light-ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Heathered Core Medium Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "scuba-evolve-os-fz--heathered-core-medium-grey--1.webp",
+        "scuba-evolve-os-fz--heathered-core-medium-grey--2.webp",
+        "scuba-evolve-os-fz--heathered-core-medium-grey--3.webp",
+        "scuba-evolve-os-fz--heathered-core-medium-grey--4.webp",
+        "scuba-evolve-os-fz--heathered-core-medium-grey--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 114
+}

@@ -1,0 +1,55 @@
+{
+  "id": "wool-cashmere-new-class-oversized-v-neck-sweater",
+  "name": "Wool Cashmere New Class Oversized V-Neck Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "A new level of luxe comfort is waiting. The Wool Cashmere New Class Oversized V-Neck Sweater is designed with a relaxed, oversized fit and effortless drape that adds that just-right slouch. This style is perfectly undone, yet quietly refined—making it your new go-to for cozy mornings and cool nights. Pair this luxuriously soft style with the matching cashmere pants or your favorite pair of.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31060r-cashmere-new-class-oversized-v-neck-sweater-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-new-class-oversized-v-neck-sweater--black--1.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--black--2.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--black--3.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--black--4.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "wool-cashmere-new-class-oversized-v-neck-sweater--ivory--1.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--ivory--2.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--ivory--3.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Chai Latte",
+      "hex": "#888888",
+      "imgs": [
+        "wool-cashmere-new-class-oversized-v-neck-sweater--chai-latte--1.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--chai-latte--2.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--chai-latte--3.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--chai-latte--4.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#4A4744",
+      "imgs": [
+        "wool-cashmere-new-class-oversized-v-neck-sweater--deep-gravel--1.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--deep-gravel--2.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--deep-gravel--3.webp",
+        "wool-cashmere-new-class-oversized-v-neck-sweater--deep-gravel--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 205
+}

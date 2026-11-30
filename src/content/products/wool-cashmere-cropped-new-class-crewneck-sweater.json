@@ -1,0 +1,76 @@
+{
+  "id": "wool-cashmere-cropped-new-class-crewneck-sweater",
+  "name": "Wool Cashmere Cropped New Class Crewneck Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "The Wool Cashmere Cropped New Class Crewneck Sweater is the ultimate everyday icon. This is the kind of sweater that doesn’t even have to try. Effortlessly draped and impossibly soft, this relaxed crewneck lands somewhere between lounge and luxury. The silhouette hangs just right and is designed to skim the body and elevate all your outfits. Layer it over your favorite activewear set or pair it.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31057r-cashmere-new-class-crewneck-sweater-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-crewneck-sweater--black--1.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--black--2.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--black--3.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--black--4.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-crewneck-sweater--ivory--1.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--ivory--2.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--ivory--3.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-crewneck-sweater--navy--1.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--navy--2.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--navy--3.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--navy--4.webp"
+      ]
+    },
+    {
+      "n": "Chai Latte",
+      "hex": "#888888",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-crewneck-sweater--chai-latte--1.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--chai-latte--2.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--chai-latte--3.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--chai-latte--4.webp"
+      ]
+    },
+    {
+      "n": "Dune Grass",
+      "hex": "#A3A67A",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-crewneck-sweater--dune-grass--1.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--dune-grass--2.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--dune-grass--3.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--dune-grass--4.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--dune-grass--5.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-crewneck-sweater--bamboo-green--1.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--bamboo-green--2.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--bamboo-green--3.webp",
+        "wool-cashmere-cropped-new-class-crewneck-sweater--bamboo-green--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 198
+}

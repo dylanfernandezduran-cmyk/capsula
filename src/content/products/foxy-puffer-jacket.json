@@ -1,0 +1,41 @@
+{
+  "id": "foxy-puffer-jacket",
+  "name": "Foxy Puffer Jacket",
+  "brand": "Alo Yoga",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 2000,
+  "desc": "The Foxy Jacket just got a new look. Every wardrobe needs a good puffer and with this fan-favorite silhouette, the Foxy Puffer will be your new go-to jacket. This outerwear style is so versatile, it’ll keep you warm.",
+  "official": "https://www.aloyoga.com/products/w4664r-foxy-puffer-jacket-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#2e2d2d",
+      "imgs": [
+        "foxy-puffer-jacket--black--1.webp",
+        "foxy-puffer-jacket--black--2.webp",
+        "foxy-puffer-jacket--black--3.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#403024",
+      "imgs": [
+        "foxy-puffer-jacket--espresso--1.webp",
+        "foxy-puffer-jacket--espresso--2.webp",
+        "foxy-puffer-jacket--espresso--3.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#d3d1ca",
+      "imgs": [
+        "foxy-puffer-jacket--ivory--1.webp",
+        "foxy-puffer-jacket--ivory--2.webp",
+        "foxy-puffer-jacket--ivory--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 55
+}

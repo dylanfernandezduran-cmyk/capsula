@@ -1,0 +1,25 @@
+{
+  "id": "airlift-plaid-high-waist-sleek-legging",
+  "name": "Airlift Plaid High-Waist Sleek Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Sculpt your silhouette with the Airlift Plaid Sleek Legging. Made from our signature Airlift performance fabric, this style has a bonded design for an ultra-compressive fit and features a clean design with no front seam. It's finished off with a chic plaid print that always stands out in class. This piece is perfect for everything from heated yoga classes to chill days in and every moment in.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54664r-airlift-plaid-high-waist-sleek-legging-black-plaid",
+  "colors": [
+    {
+      "n": "Black Plaid",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-plaid-high-waist-sleek-legging--black-plaid--1.webp",
+        "airlift-plaid-high-waist-sleek-legging--black-plaid--2.webp",
+        "airlift-plaid-high-waist-sleek-legging--black-plaid--3.webp",
+        "airlift-plaid-high-waist-sleek-legging--black-plaid--4.webp",
+        "airlift-plaid-high-waist-sleek-legging--black-plaid--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 258
+}

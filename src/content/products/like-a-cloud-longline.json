@@ -1,0 +1,24 @@
+{
+  "id": "like-a-cloud-longline",
+  "name": "Like a Cloud Longline Bra Light Support, B/C Cup",
+  "brand": "lululemon",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1200,
+  "desc": "Versión longline del Like a Cloud, con copas moldeadas y tela suave.",
+  "official": "https://shop.lululemon.com/p/like-a-cloud-bra-long-line/xmjljm9uz6",
+  "colors": [
+    {
+      "n": "Cranberry Brown",
+      "hex": "#e1e1e1",
+      "imgs": [
+        "like-a-cloud-longline--c0--1.webp",
+        "like-a-cloud-longline--c0--2.webp",
+        "like-a-cloud-longline--c0--3.webp",
+        "like-a-cloud-longline--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 105
+}

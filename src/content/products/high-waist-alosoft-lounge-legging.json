@@ -1,0 +1,34 @@
+{
+  "id": "high-waist-alosoft-lounge-legging",
+  "name": "High-Waist Alosoft Lounge Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Alosoft Lounge Legging is definitely a wardrobe must-have. Made from our signature Alosoft fabric, this lightweight and breathable style delivers easy comfort for practice and beyond. Ribbed details at the waistband and cuffs add a bit of dimension to any look, while the sweetheart detailing on the back adds a little lift. Throw on your favorite sweatshirt or pair it with an Alosoft bra for a.",
+  "official": "https://www.aloyoga.com/es-mx/products/w5762r-high-waist-alosoft-lounge-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "high-waist-alosoft-lounge-legging--black--1.webp",
+        "high-waist-alosoft-lounge-legging--black--2.webp",
+        "high-waist-alosoft-lounge-legging--black--3.webp",
+        "high-waist-alosoft-lounge-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "high-waist-alosoft-lounge-legging--athletic-heather-grey--1.webp",
+        "high-waist-alosoft-lounge-legging--athletic-heather-grey--2.webp",
+        "high-waist-alosoft-lounge-legging--athletic-heather-grey--3.webp",
+        "high-waist-alosoft-lounge-legging--athletic-heather-grey--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 272
+}

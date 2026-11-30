@@ -1,0 +1,68 @@
+{
+  "id": "sweater-knit-crossover-long-sleeve",
+  "name": "Sweater Knit Crossover Long Sleeve",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Sweater Knit Crossover Long Sleeve is an easy throw-on-and-go piece. It's made of an ultra-soft knit and features subtle details like ribbed sleeves, a V-neck silhouette, and a chic, crossover design. It's perfect for layering over your favorite activewear set or lounge for a chic off-duty fit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31067r-sweater-knit-crossover-long-sleeve-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "sweater-knit-crossover-long-sleeve--black--1.webp",
+        "sweater-knit-crossover-long-sleeve--black--2.webp",
+        "sweater-knit-crossover-long-sleeve--black--3.webp",
+        "sweater-knit-crossover-long-sleeve--black--4.webp",
+        "sweater-knit-crossover-long-sleeve--black--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Marshmallow",
+      "hex": "#E8C4C8",
+      "imgs": [
+        "sweater-knit-crossover-long-sleeve--pink-marshmallow--1.webp",
+        "sweater-knit-crossover-long-sleeve--pink-marshmallow--2.webp",
+        "sweater-knit-crossover-long-sleeve--pink-marshmallow--3.webp",
+        "sweater-knit-crossover-long-sleeve--pink-marshmallow--4.webp",
+        "sweater-knit-crossover-long-sleeve--pink-marshmallow--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "sweater-knit-crossover-long-sleeve--ivory--1.webp",
+        "sweater-knit-crossover-long-sleeve--ivory--2.webp",
+        "sweater-knit-crossover-long-sleeve--ivory--3.webp",
+        "sweater-knit-crossover-long-sleeve--ivory--4.webp",
+        "sweater-knit-crossover-long-sleeve--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Warm Butter",
+      "hex": "#888888",
+      "imgs": [
+        "sweater-knit-crossover-long-sleeve--warm-butter--1.webp",
+        "sweater-knit-crossover-long-sleeve--warm-butter--2.webp",
+        "sweater-knit-crossover-long-sleeve--warm-butter--3.webp",
+        "sweater-knit-crossover-long-sleeve--warm-butter--4.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#EDE6DC",
+      "imgs": [
+        "sweater-knit-crossover-long-sleeve--frosted-pearl--1.webp",
+        "sweater-knit-crossover-long-sleeve--frosted-pearl--2.webp",
+        "sweater-knit-crossover-long-sleeve--frosted-pearl--3.webp",
+        "sweater-knit-crossover-long-sleeve--frosted-pearl--4.webp",
+        "sweater-knit-crossover-long-sleeve--frosted-pearl--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 187
+}

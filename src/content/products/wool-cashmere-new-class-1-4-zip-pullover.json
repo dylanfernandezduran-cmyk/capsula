@@ -1,0 +1,47 @@
+{
+  "id": "wool-cashmere-new-class-1-4-zip-pullover",
+  "name": "Wool Cashmere New Class 1/4 Zip Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "The definition of refined ease. Crafted from luxuriously soft cashmere with a relaxed fit and rib-knit trim, the Wool Cashmere New Class 1/4 Zip Pullover delivers warmth and polish in equal measure. The minimalist silhouette makes it ideal for layering on the go, pairing with tailored trousers, or dressing down with sweats. Effortlessly elevated—wherever you’re headed.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3056r-new-class-cashmere-1-4-zip-pullover-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-new-class-1-4-zip-pullover--black--1.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--black--2.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--black--3.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--black--4.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "wool-cashmere-new-class-1-4-zip-pullover--navy--1.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--navy--2.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--navy--3.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--navy--4.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Oatmeal Heather",
+      "hex": "#D9CDB8",
+      "imgs": [
+        "wool-cashmere-new-class-1-4-zip-pullover--oatmeal-heather--1.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--oatmeal-heather--2.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--oatmeal-heather--3.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--oatmeal-heather--4.webp",
+        "wool-cashmere-new-class-1-4-zip-pullover--oatmeal-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 201
+}

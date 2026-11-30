@@ -1,0 +1,25 @@
+{
+  "id": "it-s-rulu-cropped-half-zip",
+  "name": "It's Rulu Cropped Half Zip",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Cold out? Don't miss a run with this warm half zip.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/its-rulu-cropped-half-zip/prod10641685.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "it-s-rulu-cropped-half-zip--black--1.webp",
+        "it-s-rulu-cropped-half-zip--black--2.webp",
+        "it-s-rulu-cropped-half-zip--black--3.webp",
+        "it-s-rulu-cropped-half-zip--black--4.webp",
+        "it-s-rulu-cropped-half-zip--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 285
+}

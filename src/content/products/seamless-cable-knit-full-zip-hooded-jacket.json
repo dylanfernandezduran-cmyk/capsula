@@ -1,0 +1,35 @@
+{
+  "id": "seamless-cable-knit-full-zip-hooded-jacket",
+  "name": "Seamless Cable Knit Full Zip Hooded Jacket",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "The Seamless Cable Knit Jacket has the cozy look of your favorite sweater with the feel and function of a performance layer. Made from seamless fabric with a subtle cable knit texture, it has a comfortably compressive fit and four-way stretch that moves with you. The waist-grazing silhouette creates a sleek, flattering shape, while a hood adds extra coverage and thumbholes help keep the sleeves.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31179r-seamless-cable-knit-full-zip-hooded-jacket-frosted-pearl-heather",
+  "colors": [
+    {
+      "n": "Frosted Pearl Heather",
+      "hex": "#E6E0D6",
+      "imgs": [
+        "seamless-cable-knit-full-zip-hooded-jacket--frosted-pearl-heather--1.webp",
+        "seamless-cable-knit-full-zip-hooded-jacket--frosted-pearl-heather--2.webp",
+        "seamless-cable-knit-full-zip-hooded-jacket--frosted-pearl-heather--3.webp",
+        "seamless-cable-knit-full-zip-hooded-jacket--frosted-pearl-heather--4.webp",
+        "seamless-cable-knit-full-zip-hooded-jacket--frosted-pearl-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Black Heather",
+      "hex": "#3D3D3D",
+      "imgs": [
+        "seamless-cable-knit-full-zip-hooded-jacket--black-heather--1.webp",
+        "seamless-cable-knit-full-zip-hooded-jacket--black-heather--2.webp",
+        "seamless-cable-knit-full-zip-hooded-jacket--black-heather--3.webp",
+        "seamless-cable-knit-full-zip-hooded-jacket--black-heather--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 179
+}

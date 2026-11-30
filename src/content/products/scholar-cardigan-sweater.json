@@ -1,0 +1,35 @@
+{
+  "id": "scholar-cardigan-sweater",
+  "name": "Scholar Cardigan Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "A classic piece you’ll wear constantly, the Scholar is knit from a soft, heavyweight cotton blend with just-right drape. It has an oversized fit, a four-button front, dropped shoulders and cozy ribbed cuffs. Wear it as a throw-on-and-go layer with your favorite workout sets, or style it with trousers and heeled boots for a dressed-up dinner date.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3227r-scholar-cardigan-sweater-ivory-womens",
+  "colors": [
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "scholar-cardigan-sweater--ivory--1.webp",
+        "scholar-cardigan-sweater--ivory--2.webp",
+        "scholar-cardigan-sweater--ivory--3.webp",
+        "scholar-cardigan-sweater--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "scholar-cardigan-sweater--espresso--1.webp",
+        "scholar-cardigan-sweater--espresso--2.webp",
+        "scholar-cardigan-sweater--espresso--3.webp",
+        "scholar-cardigan-sweater--espresso--4.webp",
+        "scholar-cardigan-sweater--espresso--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 369
+}

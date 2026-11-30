@@ -1,0 +1,36 @@
+{
+  "id": "airlift-high-waist-skyglow-legging",
+  "name": "Airlift High-Waist Skyglow Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift Skyglow Legging will have you ready to chase golden hour. Made from our signature high-compression performance fabric, this style features a high-waisted fit, tonal piping, and mesh panels for a subtle, breathable touch. Pair it with the matching Airlift Skyglow Bra for a chic head-to-toe look that goes from sunrise flows to matcha runs with ease.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54368r-airlift-high-waist-skyglow-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-skyglow-legging--black--1.webp",
+        "airlift-high-waist-skyglow-legging--black--2.webp",
+        "airlift-high-waist-skyglow-legging--black--3.webp",
+        "airlift-high-waist-skyglow-legging--black--4.webp",
+        "airlift-high-waist-skyglow-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Emerald Isle",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-skyglow-legging--emerald-isle--1.webp",
+        "airlift-high-waist-skyglow-legging--emerald-isle--2.webp",
+        "airlift-high-waist-skyglow-legging--emerald-isle--3.webp",
+        "airlift-high-waist-skyglow-legging--emerald-isle--4.webp",
+        "airlift-high-waist-skyglow-legging--emerald-isle--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 247
+}

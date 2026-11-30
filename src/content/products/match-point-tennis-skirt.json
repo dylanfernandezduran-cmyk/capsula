@@ -1,0 +1,30 @@
+{
+  "id": "match-point-tennis-skirt",
+  "name": "Match Point Tennis Skirt",
+  "brand": "Alo Yoga",
+  "category": "faldas",
+  "categoryLabel": "Faldas",
+  "price": 1200,
+  "desc": "Take your look from the court to post-practice plans in the Match Point Tennis Skirt. Made from a lightweight, swishy fabric, this style features an elastic boxer-style waistband and built-in shorts with pockets, so.",
+  "official": "https://www.aloyoga.com/products/w6240r-match-point-tennis-skirt-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#ccbcb4",
+      "imgs": [
+        "match-point-tennis-skirt--black--1.webp",
+        "match-point-tennis-skirt--black--2.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#b89974",
+      "imgs": [
+        "match-point-tennis-skirt--white--1.webp",
+        "match-point-tennis-skirt--white--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 52
+}

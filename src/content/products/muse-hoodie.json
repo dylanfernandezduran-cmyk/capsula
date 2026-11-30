@@ -1,0 +1,68 @@
+{
+  "id": "muse-hoodie",
+  "name": "Muse Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Stay seriously comfy from studio to street to lounge. The Muse Hoodie is made with a soft ribbed knit and has a relaxed, cropped silhouette and slits at sides. Pair it with the matching sweatpant to master off-duty.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3438r-muse-hoodie-black",
+  "colors": [
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "muse-hoodie--ivory--1.webp",
+        "muse-hoodie--ivory--2.webp",
+        "muse-hoodie--ivory--3.webp",
+        "muse-hoodie--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Gravel Heather",
+      "hex": "#8A8680",
+      "imgs": [
+        "muse-hoodie--gravel-heather--1.webp",
+        "muse-hoodie--gravel-heather--2.webp",
+        "muse-hoodie--gravel-heather--3.webp",
+        "muse-hoodie--gravel-heather--4.webp",
+        "muse-hoodie--gravel-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "muse-hoodie--black--1.webp",
+        "muse-hoodie--black--2.webp",
+        "muse-hoodie--black--3.webp",
+        "muse-hoodie--black--4.webp",
+        "muse-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "muse-hoodie--navy--1.webp",
+        "muse-hoodie--navy--2.webp",
+        "muse-hoodie--navy--3.webp",
+        "muse-hoodie--navy--4.webp",
+        "muse-hoodie--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "muse-hoodie--athletic-heather-grey--1.webp",
+        "muse-hoodie--athletic-heather-grey--2.webp",
+        "muse-hoodie--athletic-heather-grey--3.webp",
+        "muse-hoodie--athletic-heather-grey--4.webp",
+        "muse-hoodie--athletic-heather-grey--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 170
+}

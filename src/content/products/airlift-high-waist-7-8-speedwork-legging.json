@@ -1,0 +1,47 @@
+{
+  "id": "airlift-high-waist-7-8-speedwork-legging",
+  "name": "Airlift High-Waist 7/8 Speedwork Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Get to it. The Airlift Speedwork Legging is made from our signature high-compression performance fabric with a sculpting fit and a subtle sheen. This style is designed with body-contouring reflective piping, so that you can wear it from day to night with ease. Plus, our 7/8 length is perfect for petite girls or for taller girls who want to show a little ankle. Pair it with the Airlift Speedwork.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54363r-airlift-high-waist-7-8-speedwork-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-7-8-speedwork-legging--black--1.webp",
+        "airlift-high-waist-7-8-speedwork-legging--black--2.webp",
+        "airlift-high-waist-7-8-speedwork-legging--black--3.webp",
+        "airlift-high-waist-7-8-speedwork-legging--black--4.webp",
+        "airlift-high-waist-7-8-speedwork-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Paradise Pink",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-7-8-speedwork-legging--paradise-pink--1.webp",
+        "airlift-high-waist-7-8-speedwork-legging--paradise-pink--2.webp",
+        "airlift-high-waist-7-8-speedwork-legging--paradise-pink--3.webp",
+        "airlift-high-waist-7-8-speedwork-legging--paradise-pink--4.webp",
+        "airlift-high-waist-7-8-speedwork-legging--paradise-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "airlift-high-waist-7-8-speedwork-legging--navy--1.webp",
+        "airlift-high-waist-7-8-speedwork-legging--navy--2.webp",
+        "airlift-high-waist-7-8-speedwork-legging--navy--3.webp",
+        "airlift-high-waist-7-8-speedwork-legging--navy--4.webp",
+        "airlift-high-waist-7-8-speedwork-legging--navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 236
+}

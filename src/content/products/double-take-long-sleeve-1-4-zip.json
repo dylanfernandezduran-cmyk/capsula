@@ -1,0 +1,56 @@
+{
+  "id": "double-take-long-sleeve-1-4-zip",
+  "name": "Double Take Long Sleeve 1/4 Zip",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "From training to travel, the Double Take Long Sleeve 1/4 Zip delivers. Lightweight warmth, streamlined fit, and performance you can count on. It was made for cool-downs, commutes, and everything in between.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3290r-double-take-long-sleeve-1-4-zip-black-womens",
+  "colors": [
+    {
+      "n": "Bone",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "double-take-long-sleeve-1-4-zip--bone--1.webp",
+        "double-take-long-sleeve-1-4-zip--bone--2.webp",
+        "double-take-long-sleeve-1-4-zip--bone--3.webp",
+        "double-take-long-sleeve-1-4-zip--bone--4.webp",
+        "double-take-long-sleeve-1-4-zip--bone--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "double-take-long-sleeve-1-4-zip--espresso--1.webp",
+        "double-take-long-sleeve-1-4-zip--espresso--2.webp",
+        "double-take-long-sleeve-1-4-zip--espresso--3.webp",
+        "double-take-long-sleeve-1-4-zip--espresso--4.webp",
+        "double-take-long-sleeve-1-4-zip--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "double-take-long-sleeve-1-4-zip--black--1.webp",
+        "double-take-long-sleeve-1-4-zip--black--2.webp",
+        "double-take-long-sleeve-1-4-zip--black--3.webp",
+        "double-take-long-sleeve-1-4-zip--black--4.webp"
+      ]
+    },
+    {
+      "n": "Monument",
+      "hex": "#888888",
+      "imgs": [
+        "double-take-long-sleeve-1-4-zip--monument--1.webp",
+        "double-take-long-sleeve-1-4-zip--monument--2.webp",
+        "double-take-long-sleeve-1-4-zip--monument--3.webp",
+        "double-take-long-sleeve-1-4-zip--monument--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 159
+}

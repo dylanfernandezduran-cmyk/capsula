@@ -1,0 +1,22 @@
+{
+  "id": "gymshark-power-washed-cropped-full-zip-hoodie",
+  "name": "Power Washed Cropped Full Zip Hoodie",
+  "brand": "Gymshark",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 899,
+  "desc": "POWER. TIME TO WORK. Classic oversized styles for warm ups, cool downs and rest days. Durable and soft material that lasts Washed fabric for a worn-in aesthetic Versatile shades that go with everything Iconic Gymshark logo across the back Pockets to store the essentials SIZE & FIT Oversized fit Cropped length Model is 5'10\" and wears size S MATERIALS & CARE 80% Cotton, 20% Polyester 335gsm Note: the fabric’s been dyed and washed so the colour may vary. Due to the nature of this product, avoid contact with light coloured fabrics, surfaces & upholstery. SKU: B6C8X-KDP1",
+  "official": "https://www.gymshark.com/products/gymshark-power-washed-cropped-full-zip-hoodie-pullovers-pink-aw26-b6c8x-kdp1",
+  "colors": [
+    {
+      "n": "Black Wash",
+      "hex": "#161616",
+      "imgs": [
+        "gymshark-power-washed-cropped-full-zip-hoodie--black-wash--1.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--black-wash--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 421
+}

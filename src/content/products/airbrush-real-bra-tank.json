@@ -1,0 +1,22 @@
+{
+  "id": "airbrush-real-bra-tank",
+  "name": "Airbrush Real Bra Tank",
+  "brand": "Alo Yoga",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "When you want the coverage of a tank and the support of a bra, reach for this. The Airbrush Real Bra Tank has wide straps, a flattering V-neck, a built-in shelf bra and a racerback. Made from our signature Airbrush.",
+  "official": "https://www.aloyoga.com/products/w9587r-real-bra-tank-navy",
+  "colors": [
+    {
+      "n": "Navy",
+      "hex": "#85695a",
+      "imgs": [
+        "airbrush-real-bra-tank--navy--1.webp",
+        "airbrush-real-bra-tank--navy--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 30
+}

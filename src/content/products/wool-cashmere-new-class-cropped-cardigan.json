@@ -1,0 +1,75 @@
+{
+  "id": "wool-cashmere-new-class-cropped-cardigan",
+  "name": "Wool Cashmere New Class Cropped Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Wool Cashmere New Class Cropped Cardigan is the definition of understated luxury. Crafted from a luxe cashmere wool blend, this cropped style delivers cozy texture and timeless style. Perfect worn buttoned up with the matching pants or layered open over a bra top for elevated ease.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3982r-cashmere-new-class-cropped-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-new-class-cropped-cardigan--black--1.webp",
+        "wool-cashmere-new-class-cropped-cardigan--black--2.webp",
+        "wool-cashmere-new-class-cropped-cardigan--black--3.webp",
+        "wool-cashmere-new-class-cropped-cardigan--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "wool-cashmere-new-class-cropped-cardigan--ivory--1.webp",
+        "wool-cashmere-new-class-cropped-cardigan--ivory--2.webp",
+        "wool-cashmere-new-class-cropped-cardigan--ivory--3.webp",
+        "wool-cashmere-new-class-cropped-cardigan--ivory--4.webp",
+        "wool-cashmere-new-class-cropped-cardigan--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost",
+      "hex": "#D8DEE6",
+      "imgs": [
+        "wool-cashmere-new-class-cropped-cardigan--winter-frost--1.webp",
+        "wool-cashmere-new-class-cropped-cardigan--winter-frost--2.webp",
+        "wool-cashmere-new-class-cropped-cardigan--winter-frost--3.webp",
+        "wool-cashmere-new-class-cropped-cardigan--winter-frost--4.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "wool-cashmere-new-class-cropped-cardigan--olive-tree--1.webp",
+        "wool-cashmere-new-class-cropped-cardigan--olive-tree--2.webp",
+        "wool-cashmere-new-class-cropped-cardigan--olive-tree--3.webp",
+        "wool-cashmere-new-class-cropped-cardigan--olive-tree--4.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#EDE6DC",
+      "imgs": [
+        "wool-cashmere-new-class-cropped-cardigan--frosted-pearl--1.webp",
+        "wool-cashmere-new-class-cropped-cardigan--frosted-pearl--2.webp",
+        "wool-cashmere-new-class-cropped-cardigan--frosted-pearl--3.webp",
+        "wool-cashmere-new-class-cropped-cardigan--frosted-pearl--4.webp"
+      ]
+    },
+    {
+      "n": "Moonshadow Blue",
+      "hex": "#4A5F73",
+      "imgs": [
+        "wool-cashmere-new-class-cropped-cardigan--moonshadow-blue--1.webp",
+        "wool-cashmere-new-class-cropped-cardigan--moonshadow-blue--2.webp",
+        "wool-cashmere-new-class-cropped-cardigan--moonshadow-blue--3.webp",
+        "wool-cashmere-new-class-cropped-cardigan--moonshadow-blue--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 202
+}

@@ -1,0 +1,46 @@
+{
+  "id": "performance-conquer-headband",
+  "name": "Performance Conquer Headband",
+  "brand": "Alo Yoga",
+  "category": "accesorios",
+  "categoryLabel": "Accesorios",
+  "price": 800,
+  "desc": "Perfect for high-impact movement, the Performance Conquer Headband is extra wide, snug, and moisture-wicking to keep hair and sweat away from the face. Moisture-wicking, extra wide sweatband Ideal for runners Unisex",
+  "official": "https://www.aloyoga.com/products/a0518u-performance-conquer-headband-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#cececc",
+      "imgs": [
+        "performance-conquer-headband--black--1.webp",
+        "performance-conquer-headband--black--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#dddddd",
+      "imgs": [
+        "performance-conquer-headband--espresso--1.webp",
+        "performance-conquer-headband--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#2f3344",
+      "imgs": [
+        "performance-conquer-headband--navy--1.webp",
+        "performance-conquer-headband--navy--2.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#e0e0df",
+      "imgs": [
+        "performance-conquer-headband--white--1.webp",
+        "performance-conquer-headband--white--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 68
+}

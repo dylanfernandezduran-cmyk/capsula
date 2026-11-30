@@ -1,0 +1,25 @@
+{
+  "id": "no-line-high-rise-running-tight-25",
+  "name": "No Line High-Rise Running Tight 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Endorphins come easy in these breezy run tights. Mesh panels and a seam-free front fast-track your flow state.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/no-line-high-rise-running-tight-25%22/djiwyyank3.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "no-line-high-rise-running-tight-25--black--1.webp",
+        "no-line-high-rise-running-tight-25--black--2.webp",
+        "no-line-high-rise-running-tight-25--black--3.webp",
+        "no-line-high-rise-running-tight-25--black--4.webp",
+        "no-line-high-rise-running-tight-25--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 324
+}

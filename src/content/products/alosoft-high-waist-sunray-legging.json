@@ -1,0 +1,23 @@
+{
+  "id": "alosoft-high-waist-sunray-legging",
+  "name": "Alosoft High-Waist Sunray Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Redefine your next workout with the Alosoft Sunray Legging. This style is made from our signature Alosoft fabric. It’s lightweight, breathable, and features sleek contrast seams that stand out in a crowd. Make it a perfect match and pair it with the Alosoft Sunray Bra for a head-to-toe look that shines.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51417r-alosoft-high-waist-sunray-legging-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#161616",
+      "imgs": [
+        "alosoft-high-waist-sunray-legging--black-white--2.webp",
+        "alosoft-high-waist-sunray-legging--black-white--3.webp",
+        "alosoft-high-waist-sunray-legging--black-white--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 267
+}

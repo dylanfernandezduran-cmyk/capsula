@@ -1,0 +1,25 @@
+{
+  "id": "it-s-rulu-cropped-half-zip-waffle",
+  "name": "It's Rulu Cropped Half Zip *Waffle",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Warm up to cold-weather workouts. This soft waffle-textured half zip wicks away sweat so you can stay comfortable when the temperature drops.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/its-rulu-cropped-half-zip-waffle/kzkc6j6qht.html",
+  "colors": [
+    {
+      "n": "Sassy Sage",
+      "hex": "#888888",
+      "imgs": [
+        "it-s-rulu-cropped-half-zip-waffle--sassy-sage--1.webp",
+        "it-s-rulu-cropped-half-zip-waffle--sassy-sage--2.webp",
+        "it-s-rulu-cropped-half-zip-waffle--sassy-sage--3.webp",
+        "it-s-rulu-cropped-half-zip-waffle--sassy-sage--4.webp",
+        "it-s-rulu-cropped-half-zip-waffle--sassy-sage--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 287
+}

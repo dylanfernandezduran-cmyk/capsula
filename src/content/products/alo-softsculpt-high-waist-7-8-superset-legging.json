@@ -1,0 +1,35 @@
+{
+  "id": "alo-softsculpt-high-waist-7-8-superset-legging",
+  "name": "ALO Softsculpt High-Waist 7/8 Superset Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Trust us when we say that the ALO Softsculpt Superset legging is going to be your new fave. Made from our signature medium-compression fabric, this style is smoothing, sculpting, and naturally breathable. It has a subtle sheen that keeps your look polished and an ultra-soft feel that’s comfortable enough for all-day wear. This style features eye-catching seam details that sculpt and define your.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54348r-alo-softsculpt-high-waist-7-8-superset-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alo-softsculpt-high-waist-7-8-superset-legging--black--1.webp",
+        "alo-softsculpt-high-waist-7-8-superset-legging--black--2.webp",
+        "alo-softsculpt-high-waist-7-8-superset-legging--black--3.webp",
+        "alo-softsculpt-high-waist-7-8-superset-legging--black--4.webp",
+        "alo-softsculpt-high-waist-7-8-superset-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Azure Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "alo-softsculpt-high-waist-7-8-superset-legging--azure-blue--1.webp",
+        "alo-softsculpt-high-waist-7-8-superset-legging--azure-blue--3.webp",
+        "alo-softsculpt-high-waist-7-8-superset-legging--azure-blue--4.webp",
+        "alo-softsculpt-high-waist-7-8-superset-legging--azure-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 213
+}

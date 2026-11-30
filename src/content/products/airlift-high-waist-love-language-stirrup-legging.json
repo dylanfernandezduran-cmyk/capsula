@@ -1,0 +1,34 @@
+{
+  "id": "airlift-high-waist-love-language-stirrup-legging",
+  "name": "Airlift High-Waist Love Language Stirrup Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Express yourself. The Airlift High-Waist Love Language Stirrup Legging has a smooth, sculpted feel with a streamlined silhouette that speaks quietly but confidently. Thoughtful seam placement, a bonded waistband, and sleek velvet piping enhance your shape, while the stirrup hem adds a subtle nod to classic studio style. Pair it with the matching Love Language Bra for a sleek, head-to-toe look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54272r-airlift-high-waist-love-language-stirrup-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-love-language-stirrup-legging--black--1.webp",
+        "airlift-high-waist-love-language-stirrup-legging--black--3.webp",
+        "airlift-high-waist-love-language-stirrup-legging--black--4.webp",
+        "airlift-high-waist-love-language-stirrup-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#E8A0B0",
+      "imgs": [
+        "airlift-high-waist-love-language-stirrup-legging--candy-heart-pink--1.webp",
+        "airlift-high-waist-love-language-stirrup-legging--candy-heart-pink--2.webp",
+        "airlift-high-waist-love-language-stirrup-legging--candy-heart-pink--3.webp",
+        "airlift-high-waist-love-language-stirrup-legging--candy-heart-pink--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 246
+}

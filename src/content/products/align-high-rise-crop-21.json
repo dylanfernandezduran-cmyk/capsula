@@ -1,0 +1,124 @@
+{
+  "id": "align-high-rise-crop-21",
+  "name": "lululemon Align™ High-Rise Crop 21\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "When feeling nothing is everything. The lululemon Align™ collection is so weightless and buttery soft, all you feel is your practice.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-high-rise-crop-21%22/prod8780491.html",
+  "colors": [
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "align-high-rise-crop-21--true-navy--1.webp",
+        "align-high-rise-crop-21--true-navy--2.webp",
+        "align-high-rise-crop-21--true-navy--3.webp",
+        "align-high-rise-crop-21--true-navy--4.webp",
+        "align-high-rise-crop-21--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-high-rise-crop-21--black--1.webp",
+        "align-high-rise-crop-21--black--2.webp",
+        "align-high-rise-crop-21--black--3.webp",
+        "align-high-rise-crop-21--black--4.webp",
+        "align-high-rise-crop-21--black--5.webp"
+      ]
+    },
+    {
+      "n": "Graphite Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "align-high-rise-crop-21--graphite-grey--1.webp",
+        "align-high-rise-crop-21--graphite-grey--2.webp",
+        "align-high-rise-crop-21--graphite-grey--3.webp",
+        "align-high-rise-crop-21--graphite-grey--4.webp",
+        "align-high-rise-crop-21--graphite-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-21--espresso--1.webp",
+        "align-high-rise-crop-21--espresso--2.webp",
+        "align-high-rise-crop-21--espresso--3.webp",
+        "align-high-rise-crop-21--espresso--4.webp",
+        "align-high-rise-crop-21--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Desert Red",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "align-high-rise-crop-21--desert-red--1.webp",
+        "align-high-rise-crop-21--desert-red--2.webp",
+        "align-high-rise-crop-21--desert-red--3.webp",
+        "align-high-rise-crop-21--desert-red--4.webp",
+        "align-high-rise-crop-21--desert-red--5.webp"
+      ]
+    },
+    {
+      "n": "Walnut Crunch",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-21--walnut-crunch--1.webp",
+        "align-high-rise-crop-21--walnut-crunch--2.webp",
+        "align-high-rise-crop-21--walnut-crunch--3.webp",
+        "align-high-rise-crop-21--walnut-crunch--4.webp",
+        "align-high-rise-crop-21--walnut-crunch--5.webp"
+      ]
+    },
+    {
+      "n": "Lotus Lavender",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-21--lotus-lavender--1.webp",
+        "align-high-rise-crop-21--lotus-lavender--2.webp",
+        "align-high-rise-crop-21--lotus-lavender--3.webp",
+        "align-high-rise-crop-21--lotus-lavender--4.webp",
+        "align-high-rise-crop-21--lotus-lavender--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Charm",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-21--cranberry-charm--1.webp",
+        "align-high-rise-crop-21--cranberry-charm--2.webp",
+        "align-high-rise-crop-21--cranberry-charm--3.webp",
+        "align-high-rise-crop-21--cranberry-charm--4.webp",
+        "align-high-rise-crop-21--cranberry-charm--5.webp"
+      ]
+    },
+    {
+      "n": "Ocean Wave",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-21--ocean-wave--1.webp",
+        "align-high-rise-crop-21--ocean-wave--2.webp",
+        "align-high-rise-crop-21--ocean-wave--3.webp",
+        "align-high-rise-crop-21--ocean-wave--4.webp",
+        "align-high-rise-crop-21--ocean-wave--5.webp"
+      ]
+    },
+    {
+      "n": "Beach Ball Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "align-high-rise-crop-21--beach-ball-blue--1.webp",
+        "align-high-rise-crop-21--beach-ball-blue--2.webp",
+        "align-high-rise-crop-21--beach-ball-blue--3.webp",
+        "align-high-rise-crop-21--beach-ball-blue--4.webp",
+        "align-high-rise-crop-21--beach-ball-blue--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 351
+}

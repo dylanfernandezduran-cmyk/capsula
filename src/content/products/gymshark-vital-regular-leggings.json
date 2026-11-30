@@ -1,0 +1,30 @@
+{
+  "id": "gymshark-vital-regular-leggings",
+  "name": "Vital Regular Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "VITAL. EVERY TIME. HIIT staples, pilates must-haves, lifting fits, running essentials...Vital’s the gym girl go-to every time. The most versatile gym fits you'll own Contouring mesh dots shape your physique Durable, seamless fabric that sculpts Breathable & sweat-wicking to keep you cool Waist-snatching waistband that actually stays in place SIZE & FIT High-waisted 28” inseam based on size M Model is 5'9\" and wears size XS MATERIALS & CARE 96% Nylon, 4% Elastane SKU: B1A2B-PCQR",
+  "official": "https://www.gymshark.com/products/gymshark-vital-seamless-2-0-leggings-leggings-purple-aw26",
+  "colors": [
+    {
+      "n": "Strength Pink/Marl",
+      "hex": "#D4A0B0",
+      "imgs": [
+        "gymshark-vital-regular-leggings--strength-pink-marl--1.webp",
+        "gymshark-vital-regular-leggings--strength-pink-marl--2.webp"
+      ]
+    },
+    {
+      "n": "Rich Espresso Brown/Marl",
+      "hex": "#5A3E2B",
+      "imgs": [
+        "gymshark-vital-regular-leggings--rich-espresso-brown-marl--1.webp",
+        "gymshark-vital-regular-leggings--rich-espresso-brown-marl--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 416
+}

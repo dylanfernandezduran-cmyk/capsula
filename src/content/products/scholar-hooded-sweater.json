@@ -1,0 +1,64 @@
+{
+  "id": "scholar-hooded-sweater",
+  "name": "Scholar Hooded Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Softest. Hoodie. Ever! Made from ultra-cozy knitted cotton yarn, the Scholar Hooded Sweater is a 10/10. It’s warming yet breathable with classic features like a kangaroo front pocket for stashing small essentials and a ribbed hem and cuffs for a snug fit. A built-in hood and dropped shoulders complete the cozy, off-duty vibe. Pair it with any super-soft sweats in your closet and wear on repeat.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3026r-scholar-hooded-sweater-black",
+  "colors": [
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "scholar-hooded-sweater--espresso--1.webp",
+        "scholar-hooded-sweater--espresso--2.webp",
+        "scholar-hooded-sweater--espresso--3.webp",
+        "scholar-hooded-sweater--espresso--4.webp",
+        "scholar-hooded-sweater--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "scholar-hooded-sweater--ivory--1.webp",
+        "scholar-hooded-sweater--ivory--2.webp",
+        "scholar-hooded-sweater--ivory--3.webp",
+        "scholar-hooded-sweater--ivory--4.webp",
+        "scholar-hooded-sweater--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "scholar-hooded-sweater--black--2.webp",
+        "scholar-hooded-sweater--black--3.webp",
+        "scholar-hooded-sweater--black--4.webp",
+        "scholar-hooded-sweater--black--5.webp"
+      ]
+    },
+    {
+      "n": "Anthracite",
+      "hex": "#3A3A3A",
+      "imgs": [
+        "scholar-hooded-sweater--anthracite--2.webp",
+        "scholar-hooded-sweater--anthracite--3.webp",
+        "scholar-hooded-sweater--anthracite--4.webp",
+        "scholar-hooded-sweater--anthracite--5.webp"
+      ]
+    },
+    {
+      "n": "Gravel",
+      "hex": "#6B6560",
+      "imgs": [
+        "scholar-hooded-sweater--gravel--2.webp",
+        "scholar-hooded-sweater--gravel--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 178
+}

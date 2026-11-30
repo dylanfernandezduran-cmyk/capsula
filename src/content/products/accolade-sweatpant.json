@@ -1,0 +1,46 @@
+{
+  "id": "accolade-sweatpant",
+  "name": "Accolade Sweatpant",
+  "brand": "Alo Yoga",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "The search for the perfect lounge-to-street look is over. Our iconic sweats have classic details, like an elastic waistband and cuffs, plus a relaxed fit that reads laid-back but not slouchy (since this is a unisex.",
+  "official": "https://www.aloyoga.com/products/w5942rg-accolade-sweatpant-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#aea28b",
+      "imgs": [
+        "accolade-sweatpant--black--1.webp",
+        "accolade-sweatpant--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#827e69",
+      "imgs": [
+        "accolade-sweatpant--navy--1.webp",
+        "accolade-sweatpant--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Anthracite",
+      "hex": "#656b74",
+      "imgs": [
+        "accolade-sweatpant--anthracite--1.webp",
+        "accolade-sweatpant--anthracite--2.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#606564",
+      "imgs": [
+        "accolade-sweatpant--athletic-heather-grey--1.webp",
+        "accolade-sweatpant--athletic-heather-grey--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 45
+}

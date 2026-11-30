@@ -1,0 +1,46 @@
+{
+  "id": "cashmere-plush-waffle-1-4-zip-pullover",
+  "name": "Cashmere Plush Waffle 1/4 Zip Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "From studio to street, this quarter-zip will be your new go-to. With its soft feel and relaxed fit, it’s no wonder this pullover is one we’ll be wearing all season long. Pair it with the Cashmere Plush Waffle Pant for an elevated take on a cozy outfit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3887r-cashmere-plush-waffle-1-4-zip-pullover-black",
+  "colors": [
+    {
+      "n": "Dark Heather Grey",
+      "hex": "#6A6A6A",
+      "imgs": [
+        "cashmere-plush-waffle-1-4-zip-pullover--dark-heather-grey--1.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--dark-heather-grey--2.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--dark-heather-grey--3.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--dark-heather-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-plush-waffle-1-4-zip-pullover--black--1.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--black--2.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--black--3.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--black--4.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cashmere-plush-waffle-1-4-zip-pullover--ivory--1.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--ivory--2.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--ivory--3.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--ivory--4.webp",
+        "cashmere-plush-waffle-1-4-zip-pullover--ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 137
+}

@@ -1,0 +1,34 @@
+{
+  "id": "airlift-high-waist-superstar-legging",
+  "name": "Airlift High-Waist Superstar Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift Superstar Legging is sleek, iconic, and designed to keep up with all your moves. This style is made from our signature high-compression performance fabric and features a high-waisted fit and a bonded waistband with precision, laser-cut details. Pair it with the Airlift Superstar Bra for a head-to-toe look that wows at every studio.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54435r-airlift-high-waist-superstar-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-superstar-legging--black--1.webp",
+        "airlift-high-waist-superstar-legging--black--2.webp",
+        "airlift-high-waist-superstar-legging--black--3.webp",
+        "airlift-high-waist-superstar-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "airlift-high-waist-superstar-legging--espresso--1.webp",
+        "airlift-high-waist-superstar-legging--espresso--2.webp",
+        "airlift-high-waist-superstar-legging--espresso--3.webp",
+        "airlift-high-waist-superstar-legging--espresso--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 250
+}

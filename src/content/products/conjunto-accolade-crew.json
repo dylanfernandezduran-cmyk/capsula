@@ -1,0 +1,37 @@
+{
+  "id": "conjunto-accolade-crew",
+  "name": "Conjunto Accolade Crew",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: Accolade Crew Neck Pullover + Accolade Straight Leg Sweatpant, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/u3031rg-accolade-crew-neck-pullover-navy",
+  "colors": [
+    {
+      "n": "Navy",
+      "hex": "#252d3a",
+      "imgs": [
+        "conjunto-accolade-crew--navy--1.webp",
+        "conjunto-accolade-crew--navy--2.webp",
+        "conjunto-accolade-crew--navy--3.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#bbb5ae",
+      "imgs": [
+        "conjunto-accolade-crew--athletic-heather-grey--1.webp",
+        "conjunto-accolade-crew--athletic-heather-grey--2.webp",
+        "conjunto-accolade-crew--athletic-heather-grey--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/u5012rg-accolade-straight-leg-sweatpant-navy",
+  "set_pieces": [
+    "Accolade Crew Neck Pullover",
+    "Accolade Straight Leg Sweatpant"
+  ],
+  "gender": "mujer",
+  "order": 88
+}

@@ -1,0 +1,46 @@
+{
+  "id": "waffle-weekend-escape-mock-neck-long-sleeve",
+  "name": "Waffle Weekend Escape Mock Neck Long Sleeve",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "For on the mountain, après-ski and getting cozy anywhere, the Waffle Weekend Escape Mock Neck Long Sleeve is the luxe essential layer you need. Lightweight, breathable waffle knit ensures a comfy, warm fit. Layer up the wintery vibes with a beanie and puffer jacket.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3678r-thermal-weekend-escape-mock-neck-long-sleeve-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "waffle-weekend-escape-mock-neck-long-sleeve--black--1.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--black--2.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--black--3.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--black--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "waffle-weekend-escape-mock-neck-long-sleeve--espresso--1.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--espresso--2.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--espresso--3.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--espresso--4.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#EDE6DC",
+      "imgs": [
+        "waffle-weekend-escape-mock-neck-long-sleeve--frosted-pearl--1.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--frosted-pearl--2.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--frosted-pearl--3.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--frosted-pearl--4.webp",
+        "waffle-weekend-escape-mock-neck-long-sleeve--frosted-pearl--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 197
+}

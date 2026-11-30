@@ -1,0 +1,45 @@
+{
+  "id": "airlift-high-waist-trifecta-legging",
+  "name": "Airlift High-Waist Trifecta Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Sleek, cool, and perfect for making a statement. The Airlift Trifecta Legging is made from our signature high-compression performance fabric and features a subtle, high-shine finish. It's designed with a criss-cross waistband that's oh-so flattering on the waistline and contrast trim that stands out. Pair it with the Trifecta Bra for a chic head-to-toe look that was made to go from morning flows.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54434r-airlift-high-waist-trifecta-legging-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-trifecta-legging--black-white--1.webp",
+        "airlift-high-waist-trifecta-legging--black-white--2.webp",
+        "airlift-high-waist-trifecta-legging--black-white--3.webp",
+        "airlift-high-waist-trifecta-legging--black-white--4.webp"
+      ]
+    },
+    {
+      "n": "Navy/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airlift-high-waist-trifecta-legging--navy-white--1.webp",
+        "airlift-high-waist-trifecta-legging--navy-white--2.webp",
+        "airlift-high-waist-trifecta-legging--navy-white--3.webp",
+        "airlift-high-waist-trifecta-legging--navy-white--4.webp",
+        "airlift-high-waist-trifecta-legging--navy-white--5.webp"
+      ]
+    },
+    {
+      "n": "California Blue/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airlift-high-waist-trifecta-legging--california-blue-white--1.webp",
+        "airlift-high-waist-trifecta-legging--california-blue-white--2.webp",
+        "airlift-high-waist-trifecta-legging--california-blue-white--3.webp",
+        "airlift-high-waist-trifecta-legging--california-blue-white--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 252
+}

@@ -1,0 +1,25 @@
+{
+  "id": "alo-softsculpt-high-waist-bootcut-legging-regular",
+  "name": "ALO Softsculpt High-Waist Bootcut Legging (Regular)",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The ALO Softsculpt High-Waist Bootcut Legging takes studio-to-street style to a new level with its flattering flare and sleek silhouette. Made from our signature medium-compression fabric, it offers gentle sculpting with a naturally breathable feel and a subtle sheen that elevates any look. The fabric has an ultra-soft feel that’s comfortable enough for studio sessions and recovery moments. Pair.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54255r-alo-softsculpt-high-waist-bootcut-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alo-softsculpt-high-waist-bootcut-legging-regular--black--1.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-regular--black--2.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-regular--black--3.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-regular--black--4.webp",
+        "alo-softsculpt-high-waist-bootcut-legging-regular--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 216
+}

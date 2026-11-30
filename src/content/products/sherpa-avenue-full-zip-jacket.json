@@ -1,0 +1,41 @@
+{
+  "id": "sherpa-avenue-full-zip-jacket",
+  "name": "Sherpa Avenue Full Zip Jacket",
+  "brand": "Alo Yoga",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 1299,
+  "desc": "The Sherpa Avenue Jacket is a plush layer made for wherever the day takes you. The soft sherpa exterior provides cozy warmth, while the high collar adds extra coverage when temperatures drop. Ribbed cuffs help keep.",
+  "official": "https://www.aloyoga.com/products/w4957r-sherpa-avenue-full-zip-jacket-ivory",
+  "colors": [
+    {
+      "n": "Ivory",
+      "hex": "#a9aaaf",
+      "imgs": [
+        "sherpa-avenue-full-zip-jacket--ivory--1.webp",
+        "sherpa-avenue-full-zip-jacket--ivory--2.webp",
+        "sherpa-avenue-full-zip-jacket--ivory--3.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#d7d7d7",
+      "imgs": [
+        "sherpa-avenue-full-zip-jacket--black--1.webp",
+        "sherpa-avenue-full-zip-jacket--black--2.webp",
+        "sherpa-avenue-full-zip-jacket--black--3.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#786566",
+      "imgs": [
+        "sherpa-avenue-full-zip-jacket--frosted-pearl--1.webp",
+        "sherpa-avenue-full-zip-jacket--frosted-pearl--2.webp",
+        "sherpa-avenue-full-zip-jacket--frosted-pearl--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 72
+}

@@ -1,0 +1,47 @@
+{
+  "id": "airbrush-high-waist-bootcut-legging-regular",
+  "name": "Airbrush High-Waist Bootcut Legging (Regular)",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airbrush Bootcut Legging is a must-have. Made from our signature Airbrush performance fabric, this style features a sleek silhouette that flatters from every angle with a high-rise fit complete with a wide waistband. They’re the perfect style for dressing up or down, making them a staple piece that no wardrobe is complete without. Pair them with your favorite cropped tee, bra, or blazer, and.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51118r-airbrush-high-waist-bootcut-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-high-waist-bootcut-legging-regular--black--1.webp",
+        "airbrush-high-waist-bootcut-legging-regular--black--2.webp",
+        "airbrush-high-waist-bootcut-legging-regular--black--3.webp",
+        "airbrush-high-waist-bootcut-legging-regular--black--4.webp",
+        "airbrush-high-waist-bootcut-legging-regular--black--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "airbrush-high-waist-bootcut-legging-regular--navy--1.webp",
+        "airbrush-high-waist-bootcut-legging-regular--navy--2.webp",
+        "airbrush-high-waist-bootcut-legging-regular--navy--3.webp",
+        "airbrush-high-waist-bootcut-legging-regular--navy--4.webp",
+        "airbrush-high-waist-bootcut-legging-regular--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "airbrush-high-waist-bootcut-legging-regular--ivory--1.webp",
+        "airbrush-high-waist-bootcut-legging-regular--ivory--2.webp",
+        "airbrush-high-waist-bootcut-legging-regular--ivory--3.webp",
+        "airbrush-high-waist-bootcut-legging-regular--ivory--4.webp",
+        "airbrush-high-waist-bootcut-legging-regular--ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 220
+}

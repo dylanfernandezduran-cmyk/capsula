@@ -1,0 +1,35 @@
+{
+  "id": "airlift-high-waist-7-8-lotus-legging",
+  "name": "Airlift High-Waist 7/8 Lotus Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Let your flow bloom with the Airlift Lotus Legging. This chic style is made of our signature performance fabric and features a bonded waistband with a high compression fit. The fabric has a subtle sheen to it and this style is designed with silhouette-enhancing flocking details that add a wow factor. Pair it with the matching Lotus Bra and you'll be a studio standout in any class.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54237r-airlift-high-waist-7-8-lotus-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-7-8-lotus-legging--black--1.webp",
+        "airlift-high-waist-7-8-lotus-legging--black--2.webp",
+        "airlift-high-waist-7-8-lotus-legging--black--3.webp",
+        "airlift-high-waist-7-8-lotus-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "airlift-high-waist-7-8-lotus-legging--bamboo-green--1.webp",
+        "airlift-high-waist-7-8-lotus-legging--bamboo-green--2.webp",
+        "airlift-high-waist-7-8-lotus-legging--bamboo-green--3.webp",
+        "airlift-high-waist-7-8-lotus-legging--bamboo-green--4.webp",
+        "airlift-high-waist-7-8-lotus-legging--bamboo-green--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 234
+}

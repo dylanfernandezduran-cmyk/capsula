@@ -1,0 +1,30 @@
+{
+  "id": "5-seamless-ribbed-favorite-short",
+  "name": "5\" Seamless Ribbed Favorite Short",
+  "brand": "Alo Yoga",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 1200,
+  "desc": "5\" Seamless Ribbed Favorite Short de Alo Yoga.",
+  "official": "https://www.aloyoga.com/products/w6290r-seamless-ribbed-forever-short-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "5-seamless-ribbed-favorite-short--black--1.webp",
+        "5-seamless-ribbed-favorite-short--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#d5d5d5",
+      "imgs": [
+        "5-seamless-ribbed-favorite-short--navy--1.webp",
+        "5-seamless-ribbed-favorite-short--navy--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 92
+}

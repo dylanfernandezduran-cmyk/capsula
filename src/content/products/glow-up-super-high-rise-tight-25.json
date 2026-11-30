@@ -1,0 +1,113 @@
+{
+  "id": "glow-up-super-high-rise-tight-25",
+  "name": "lululemon Glow Up™ Super-High-Rise Tight 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Confident to your core. These training tights combine sleek fabric and smoothing waistband technology to keep you feeling sculpted and supported.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-glow-up%E2%84%A2-super-high-rise-tight-25%22/prod11800851.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--black--1.webp",
+        "glow-up-super-high-rise-tight-25--black--2.webp",
+        "glow-up-super-high-rise-tight-25--black--3.webp",
+        "glow-up-super-high-rise-tight-25--black--4.webp",
+        "glow-up-super-high-rise-tight-25--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--true-navy--1.webp",
+        "glow-up-super-high-rise-tight-25--true-navy--2.webp",
+        "glow-up-super-high-rise-tight-25--true-navy--3.webp",
+        "glow-up-super-high-rise-tight-25--true-navy--4.webp",
+        "glow-up-super-high-rise-tight-25--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Lavender Lux",
+      "hex": "#888888",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--lavender-lux--1.webp",
+        "glow-up-super-high-rise-tight-25--lavender-lux--2.webp",
+        "glow-up-super-high-rise-tight-25--lavender-lux--3.webp",
+        "glow-up-super-high-rise-tight-25--lavender-lux--4.webp",
+        "glow-up-super-high-rise-tight-25--lavender-lux--5.webp"
+      ]
+    },
+    {
+      "n": "Graphite Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--graphite-grey--1.webp",
+        "glow-up-super-high-rise-tight-25--graphite-grey--2.webp",
+        "glow-up-super-high-rise-tight-25--graphite-grey--3.webp",
+        "glow-up-super-high-rise-tight-25--graphite-grey--4.webp",
+        "glow-up-super-high-rise-tight-25--graphite-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Pool Party",
+      "hex": "#888888",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--pool-party--1.webp",
+        "glow-up-super-high-rise-tight-25--pool-party--2.webp",
+        "glow-up-super-high-rise-tight-25--pool-party--3.webp",
+        "glow-up-super-high-rise-tight-25--pool-party--4.webp",
+        "glow-up-super-high-rise-tight-25--pool-party--5.webp"
+      ]
+    },
+    {
+      "n": "Raspberry coulis",
+      "hex": "#888888",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--raspberry-coulis--1.webp",
+        "glow-up-super-high-rise-tight-25--raspberry-coulis--2.webp",
+        "glow-up-super-high-rise-tight-25--raspberry-coulis--3.webp",
+        "glow-up-super-high-rise-tight-25--raspberry-coulis--4.webp",
+        "glow-up-super-high-rise-tight-25--raspberry-coulis--5.webp"
+      ]
+    },
+    {
+      "n": "Snake Structure Emboss Black",
+      "hex": "#161616",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--snake-structure-emboss-black--1.webp",
+        "glow-up-super-high-rise-tight-25--snake-structure-emboss-black--2.webp",
+        "glow-up-super-high-rise-tight-25--snake-structure-emboss-black--3.webp",
+        "glow-up-super-high-rise-tight-25--snake-structure-emboss-black--4.webp",
+        "glow-up-super-high-rise-tight-25--snake-structure-emboss-black--5.webp"
+      ]
+    },
+    {
+      "n": "Deep Marina",
+      "hex": "#888888",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--deep-marina--1.webp",
+        "glow-up-super-high-rise-tight-25--deep-marina--2.webp",
+        "glow-up-super-high-rise-tight-25--deep-marina--3.webp",
+        "glow-up-super-high-rise-tight-25--deep-marina--4.webp",
+        "glow-up-super-high-rise-tight-25--deep-marina--5.webp"
+      ]
+    },
+    {
+      "n": "Burgundy Bay",
+      "hex": "#888888",
+      "imgs": [
+        "glow-up-super-high-rise-tight-25--burgundy-bay--1.webp",
+        "glow-up-super-high-rise-tight-25--burgundy-bay--2.webp",
+        "glow-up-super-high-rise-tight-25--burgundy-bay--3.webp",
+        "glow-up-super-high-rise-tight-25--burgundy-bay--4.webp",
+        "glow-up-super-high-rise-tight-25--burgundy-bay--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 360
+}

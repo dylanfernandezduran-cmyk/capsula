@@ -1,0 +1,35 @@
+{
+  "id": "airlift-high-waist-evolve-legging",
+  "name": "Airlift High-Waist Evolve Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift High-Waist Evolve Legging is a core silhouette reimagined with a fashion POV. Made from our signature Airlift performance fabric, this style was designed with a curved front waistband that was designed to flatter and frame the waist to create a clean, contoured look that feels both supportive and effortless. This piece also features a high-waist fit and seam line details that add a.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54318r-airlift-high-waist-evolve-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-evolve-legging--black--1.webp",
+        "airlift-high-waist-evolve-legging--black--2.webp",
+        "airlift-high-waist-evolve-legging--black--3.webp",
+        "airlift-high-waist-evolve-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "airlift-high-waist-evolve-legging--olive-tree--1.webp",
+        "airlift-high-waist-evolve-legging--olive-tree--2.webp",
+        "airlift-high-waist-evolve-legging--olive-tree--3.webp",
+        "airlift-high-waist-evolve-legging--olive-tree--4.webp",
+        "airlift-high-waist-evolve-legging--olive-tree--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 241
+}

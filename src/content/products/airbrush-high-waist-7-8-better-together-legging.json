@@ -1,0 +1,61 @@
+{
+  "id": "airbrush-high-waist-7-8-better-together-legging",
+  "name": "Airbrush High-Waist 7/8 Better Together Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airbrush Better Together Legging gives the illusion of layers, without actually needing to wear more than one piece. Made of our signature, medium compression Airbrush fabric, this style features a chic,.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54309r-airbrush-high-waist-7-8-better-together-legging-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#6d7a52",
+      "imgs": [
+        "airbrush-high-waist-7-8-better-together-legging--black-white--1.webp",
+        "airbrush-high-waist-7-8-better-together-legging--black-white--2.webp"
+      ]
+    },
+    {
+      "n": "Navy/White",
+      "hex": "#89ada6",
+      "imgs": [
+        "airbrush-high-waist-7-8-better-together-legging--navy-white--1.webp",
+        "airbrush-high-waist-7-8-better-together-legging--navy-white--2.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-7-8-better-together-legging--candy-heart-pink-white--1.webp",
+        "airbrush-high-waist-7-8-better-together-legging--candy-heart-pink-white--2.webp",
+        "airbrush-high-waist-7-8-better-together-legging--candy-heart-pink-white--4.webp",
+        "airbrush-high-waist-7-8-better-together-legging--candy-heart-pink-white--5.webp"
+      ]
+    },
+    {
+      "n": "Light Provence Blue/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-7-8-better-together-legging--light-provence-blue-white--1.webp",
+        "airbrush-high-waist-7-8-better-together-legging--light-provence-blue-white--2.webp",
+        "airbrush-high-waist-7-8-better-together-legging--light-provence-blue-white--3.webp",
+        "airbrush-high-waist-7-8-better-together-legging--light-provence-blue-white--4.webp"
+      ]
+    },
+    {
+      "n": "Sun Kissed Brown/Black",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-high-waist-7-8-better-together-legging--sun-kissed-brown-black--1.webp",
+        "airbrush-high-waist-7-8-better-together-legging--sun-kissed-brown-black--2.webp",
+        "airbrush-high-waist-7-8-better-together-legging--sun-kissed-brown-black--3.webp",
+        "airbrush-high-waist-7-8-better-together-legging--sun-kissed-brown-black--4.webp",
+        "airbrush-high-waist-7-8-better-together-legging--sun-kissed-brown-black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 12
+}

@@ -1,0 +1,85 @@
+{
+  "id": "make-waves-hoodie",
+  "name": "Make Waves Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Smile and wave. Crafted from the same soft on the outside, fleecy on the inside French terry fabric as our best-selling Accolade essentials, this oversized hoodie turns heads and keeps you cozy from studio to street. Done in a neutral palette that looks fresh in every season, and finished with a seamed wave pattern that looks even better with the matching sweatpants.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3039r-make-waves-hoodie-charcoal-green-tonal",
+  "colors": [
+    {
+      "n": "Charcoal Green Tonal",
+      "hex": "#888888",
+      "imgs": [
+        "make-waves-hoodie--charcoal-green-tonal--1.webp",
+        "make-waves-hoodie--charcoal-green-tonal--2.webp",
+        "make-waves-hoodie--charcoal-green-tonal--3.webp",
+        "make-waves-hoodie--charcoal-green-tonal--4.webp"
+      ]
+    },
+    {
+      "n": "Sunset Pink Tonal",
+      "hex": "#888888",
+      "imgs": [
+        "make-waves-hoodie--sunset-pink-tonal--1.webp",
+        "make-waves-hoodie--sunset-pink-tonal--2.webp",
+        "make-waves-hoodie--sunset-pink-tonal--3.webp",
+        "make-waves-hoodie--sunset-pink-tonal--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory/Bone/Gravel",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "make-waves-hoodie--ivory-bone-gravel--1.webp",
+        "make-waves-hoodie--ivory-bone-gravel--2.webp",
+        "make-waves-hoodie--ivory-bone-gravel--3.webp"
+      ]
+    },
+    {
+      "n": "Espresso Tonal",
+      "hex": "#3C2A21",
+      "imgs": [
+        "make-waves-hoodie--espresso-tonal--1.webp",
+        "make-waves-hoodie--espresso-tonal--2.webp",
+        "make-waves-hoodie--espresso-tonal--3.webp",
+        "make-waves-hoodie--espresso-tonal--4.webp",
+        "make-waves-hoodie--espresso-tonal--5.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey Tonal",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "make-waves-hoodie--athletic-heather-grey-tonal--1.webp",
+        "make-waves-hoodie--athletic-heather-grey-tonal--2.webp",
+        "make-waves-hoodie--athletic-heather-grey-tonal--3.webp",
+        "make-waves-hoodie--athletic-heather-grey-tonal--4.webp",
+        "make-waves-hoodie--athletic-heather-grey-tonal--5.webp"
+      ]
+    },
+    {
+      "n": "Vintage Black Tonal",
+      "hex": "#161616",
+      "imgs": [
+        "make-waves-hoodie--vintage-black-tonal--1.webp",
+        "make-waves-hoodie--vintage-black-tonal--2.webp",
+        "make-waves-hoodie--vintage-black-tonal--3.webp",
+        "make-waves-hoodie--vintage-black-tonal--4.webp"
+      ]
+    },
+    {
+      "n": "Navy Tonal",
+      "hex": "#1A2744",
+      "imgs": [
+        "make-waves-hoodie--navy-tonal--1.webp",
+        "make-waves-hoodie--navy-tonal--2.webp",
+        "make-waves-hoodie--navy-tonal--3.webp",
+        "make-waves-hoodie--navy-tonal--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 164
+}

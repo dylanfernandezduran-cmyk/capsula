@@ -1,0 +1,24 @@
+{
+  "id": "airbrush-high-waist-race-pace-capri",
+  "name": "Airbrush High-Waist Race Pace Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airbrush High-Waist Race Pace Capri blends a sleek, body-contouring fit with a mid-length cut that’s super chic and nostalgic. Whether you’re flowing, training, or lounging in between, this is the style for you. Made from our signature Airbrush performance fabric, this style features an adjustable drawcord waistband and contrast piping, bringing a grounded, effortless energy to your everyday.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54235r-airbrush-high-waist-race-pace-capri-light-provence-blue-white",
+  "colors": [
+    {
+      "n": "Light Provence Blue/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-race-pace-capri--light-provence-blue-white--1.webp",
+        "airbrush-high-waist-race-pace-capri--light-provence-blue-white--2.webp",
+        "airbrush-high-waist-race-pace-capri--light-provence-blue-white--3.webp",
+        "airbrush-high-waist-race-pace-capri--light-provence-blue-white--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 224
+}

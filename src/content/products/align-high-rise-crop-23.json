@@ -1,0 +1,277 @@
+{
+  "id": "align-high-rise-crop-23",
+  "name": "lululemon Align™ High-Rise Crop 23\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "When feeling nothing is everything. The lululemon Align™ collection is so weightless and buttery soft, all you feel is your practice.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-high-rise-crop-23%22/prod9610029.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-high-rise-crop-23--black--1.webp",
+        "align-high-rise-crop-23--black--3.webp",
+        "align-high-rise-crop-23--black--4.webp",
+        "align-high-rise-crop-23--black--5.webp"
+      ]
+    },
+    {
+      "n": "Graphite Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "align-high-rise-crop-23--graphite-grey--1.webp",
+        "align-high-rise-crop-23--graphite-grey--2.webp",
+        "align-high-rise-crop-23--graphite-grey--3.webp",
+        "align-high-rise-crop-23--graphite-grey--4.webp",
+        "align-high-rise-crop-23--graphite-grey--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "align-high-rise-crop-23--true-navy--1.webp",
+        "align-high-rise-crop-23--true-navy--2.webp",
+        "align-high-rise-crop-23--true-navy--3.webp",
+        "align-high-rise-crop-23--true-navy--4.webp",
+        "align-high-rise-crop-23--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Heritage 365 Camo Deep Coal Multi",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--heritage-365-camo-deep-coal-multi--1.webp",
+        "align-high-rise-crop-23--heritage-365-camo-deep-coal-multi--2.webp",
+        "align-high-rise-crop-23--heritage-365-camo-deep-coal-multi--3.webp",
+        "align-high-rise-crop-23--heritage-365-camo-deep-coal-multi--4.webp",
+        "align-high-rise-crop-23--heritage-365-camo-deep-coal-multi--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--espresso--1.webp",
+        "align-high-rise-crop-23--espresso--2.webp",
+        "align-high-rise-crop-23--espresso--3.webp",
+        "align-high-rise-crop-23--espresso--4.webp",
+        "align-high-rise-crop-23--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Spray Leopard Black Multi",
+      "hex": "#161616",
+      "imgs": [
+        "align-high-rise-crop-23--spray-leopard-black-multi--1.webp",
+        "align-high-rise-crop-23--spray-leopard-black-multi--2.webp",
+        "align-high-rise-crop-23--spray-leopard-black-multi--3.webp",
+        "align-high-rise-crop-23--spray-leopard-black-multi--4.webp",
+        "align-high-rise-crop-23--spray-leopard-black-multi--5.webp"
+      ]
+    },
+    {
+      "n": "Passionate",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--passionate--1.webp",
+        "align-high-rise-crop-23--passionate--2.webp",
+        "align-high-rise-crop-23--passionate--3.webp",
+        "align-high-rise-crop-23--passionate--4.webp",
+        "align-high-rise-crop-23--passionate--5.webp"
+      ]
+    },
+    {
+      "n": "Galactic Cobalt",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--galactic-cobalt--1.webp",
+        "align-high-rise-crop-23--galactic-cobalt--2.webp",
+        "align-high-rise-crop-23--galactic-cobalt--3.webp",
+        "align-high-rise-crop-23--galactic-cobalt--4.webp",
+        "align-high-rise-crop-23--galactic-cobalt--5.webp"
+      ]
+    },
+    {
+      "n": "Leopard Daisy Desert Red Magenta Smoke",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "align-high-rise-crop-23--leopard-daisy-desert-red-magenta-smoke--1.webp",
+        "align-high-rise-crop-23--leopard-daisy-desert-red-magenta-smoke--2.webp",
+        "align-high-rise-crop-23--leopard-daisy-desert-red-magenta-smoke--3.webp",
+        "align-high-rise-crop-23--leopard-daisy-desert-red-magenta-smoke--4.webp",
+        "align-high-rise-crop-23--leopard-daisy-desert-red-magenta-smoke--5.webp"
+      ]
+    },
+    {
+      "n": "Ocean Wave",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--ocean-wave--1.webp",
+        "align-high-rise-crop-23--ocean-wave--2.webp",
+        "align-high-rise-crop-23--ocean-wave--3.webp",
+        "align-high-rise-crop-23--ocean-wave--4.webp",
+        "align-high-rise-crop-23--ocean-wave--5.webp"
+      ]
+    },
+    {
+      "n": "Walnut Crunch",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--walnut-crunch--1.webp",
+        "align-high-rise-crop-23--walnut-crunch--2.webp",
+        "align-high-rise-crop-23--walnut-crunch--3.webp",
+        "align-high-rise-crop-23--walnut-crunch--4.webp",
+        "align-high-rise-crop-23--walnut-crunch--5.webp"
+      ]
+    },
+    {
+      "n": "Deep Marina",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--deep-marina--1.webp",
+        "align-high-rise-crop-23--deep-marina--2.webp",
+        "align-high-rise-crop-23--deep-marina--3.webp",
+        "align-high-rise-crop-23--deep-marina--4.webp",
+        "align-high-rise-crop-23--deep-marina--5.webp"
+      ]
+    },
+    {
+      "n": "Prep Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "align-high-rise-crop-23--prep-blue--1.webp",
+        "align-high-rise-crop-23--prep-blue--2.webp",
+        "align-high-rise-crop-23--prep-blue--3.webp",
+        "align-high-rise-crop-23--prep-blue--4.webp",
+        "align-high-rise-crop-23--prep-blue--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Pearl",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "align-high-rise-crop-23--pink-pearl--1.webp",
+        "align-high-rise-crop-23--pink-pearl--2.webp",
+        "align-high-rise-crop-23--pink-pearl--3.webp",
+        "align-high-rise-crop-23--pink-pearl--4.webp",
+        "align-high-rise-crop-23--pink-pearl--5.webp"
+      ]
+    },
+    {
+      "n": "Stamp Dot Coconut Ivory Walnut Crunch",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "align-high-rise-crop-23--stamp-dot-coconut-ivory-walnut-crunch--1.webp",
+        "align-high-rise-crop-23--stamp-dot-coconut-ivory-walnut-crunch--2.webp",
+        "align-high-rise-crop-23--stamp-dot-coconut-ivory-walnut-crunch--3.webp",
+        "align-high-rise-crop-23--stamp-dot-coconut-ivory-walnut-crunch--4.webp",
+        "align-high-rise-crop-23--stamp-dot-coconut-ivory-walnut-crunch--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Flare",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "align-high-rise-crop-23--pink-flare--1.webp",
+        "align-high-rise-crop-23--pink-flare--2.webp",
+        "align-high-rise-crop-23--pink-flare--3.webp",
+        "align-high-rise-crop-23--pink-flare--4.webp",
+        "align-high-rise-crop-23--pink-flare--5.webp"
+      ]
+    },
+    {
+      "n": "Dusty Diamond",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--dusty-diamond--1.webp",
+        "align-high-rise-crop-23--dusty-diamond--2.webp",
+        "align-high-rise-crop-23--dusty-diamond--3.webp",
+        "align-high-rise-crop-23--dusty-diamond--4.webp",
+        "align-high-rise-crop-23--dusty-diamond--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--mahogany-muse--1.webp",
+        "align-high-rise-crop-23--mahogany-muse--2.webp",
+        "align-high-rise-crop-23--mahogany-muse--3.webp",
+        "align-high-rise-crop-23--mahogany-muse--4.webp",
+        "align-high-rise-crop-23--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Dreamy Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "align-high-rise-crop-23--dreamy-blue--1.webp",
+        "align-high-rise-crop-23--dreamy-blue--2.webp",
+        "align-high-rise-crop-23--dreamy-blue--3.webp",
+        "align-high-rise-crop-23--dreamy-blue--4.webp",
+        "align-high-rise-crop-23--dreamy-blue--5.webp"
+      ]
+    },
+    {
+      "n": "Cypress Forest",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--cypress-forest--1.webp",
+        "align-high-rise-crop-23--cypress-forest--2.webp",
+        "align-high-rise-crop-23--cypress-forest--3.webp",
+        "align-high-rise-crop-23--cypress-forest--4.webp",
+        "align-high-rise-crop-23--cypress-forest--5.webp"
+      ]
+    },
+    {
+      "n": "Bleu Nuit",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--bleu-nuit--1.webp",
+        "align-high-rise-crop-23--bleu-nuit--2.webp",
+        "align-high-rise-crop-23--bleu-nuit--3.webp",
+        "align-high-rise-crop-23--bleu-nuit--4.webp",
+        "align-high-rise-crop-23--bleu-nuit--5.webp"
+      ]
+    },
+    {
+      "n": "Cranberry Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "align-high-rise-crop-23--cranberry-brown--1.webp",
+        "align-high-rise-crop-23--cranberry-brown--2.webp",
+        "align-high-rise-crop-23--cranberry-brown--3.webp",
+        "align-high-rise-crop-23--cranberry-brown--4.webp",
+        "align-high-rise-crop-23--cranberry-brown--5.webp"
+      ]
+    },
+    {
+      "n": "Moonlit Green",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "align-high-rise-crop-23--moonlit-green--1.webp",
+        "align-high-rise-crop-23--moonlit-green--2.webp",
+        "align-high-rise-crop-23--moonlit-green--3.webp",
+        "align-high-rise-crop-23--moonlit-green--4.webp",
+        "align-high-rise-crop-23--moonlit-green--5.webp"
+      ]
+    },
+    {
+      "n": "Spruce Shadow",
+      "hex": "#888888",
+      "imgs": [
+        "align-high-rise-crop-23--spruce-shadow--1.webp",
+        "align-high-rise-crop-23--spruce-shadow--2.webp",
+        "align-high-rise-crop-23--spruce-shadow--3.webp",
+        "align-high-rise-crop-23--spruce-shadow--4.webp",
+        "align-high-rise-crop-23--spruce-shadow--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 352
+}

@@ -1,0 +1,47 @@
+{
+  "id": "triumph-restore-hoodie",
+  "name": "Triumph Restore Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Just like our Triumph Restore Crew Neck—only in hoodie form. This closet staple is made with our best-selling Triumph fabric, and cut for a casually-cool, oversized fit. Key details include a drawcord hood, kangaroo-style pouch, and fleecy texture that seals in warmth without a bulky feel.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3243r-triumph-restore-hoodie-black-womens-1",
+  "colors": [
+    {
+      "n": "Grey Triblend",
+      "hex": "#888888",
+      "imgs": [
+        "triumph-restore-hoodie--grey-triblend--1.webp",
+        "triumph-restore-hoodie--grey-triblend--2.webp",
+        "triumph-restore-hoodie--grey-triblend--3.webp",
+        "triumph-restore-hoodie--grey-triblend--4.webp",
+        "triumph-restore-hoodie--grey-triblend--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "triumph-restore-hoodie--black--1.webp",
+        "triumph-restore-hoodie--black--2.webp",
+        "triumph-restore-hoodie--black--3.webp",
+        "triumph-restore-hoodie--black--4.webp",
+        "triumph-restore-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Bone",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "triumph-restore-hoodie--bone--1.webp",
+        "triumph-restore-hoodie--bone--2.webp",
+        "triumph-restore-hoodie--bone--3.webp",
+        "triumph-restore-hoodie--bone--4.webp",
+        "triumph-restore-hoodie--bone--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 194
+}

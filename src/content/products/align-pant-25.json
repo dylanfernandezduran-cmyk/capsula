@@ -1,0 +1,167 @@
+{
+  "id": "align-pant-25",
+  "name": "lululemon Align™ High-Rise Pant 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Legging de tiro alto en Nulu™, tan suave que se siente como no llevar nada. Largo 25\", con bolsillo oculto en la pretina.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-high-rise-pant-25%22/prod2020012.html",
+  "colors": [
+    {
+      "n": "Mahogany Muse",
+      "hex": "#e1e1e6",
+      "imgs": [
+        "align-pant-25--c0--1.webp",
+        "align-pant-25--c0--2.webp",
+        "align-pant-25--c0--3.webp",
+        "align-pant-25--c0--4.webp"
+      ]
+    },
+    {
+      "n": "Heritage 365 Camo Deep Coal Multi",
+      "hex": "#888888",
+      "imgs": [
+        "align-pant-25--heritage-365-camo-deep-coal-multi--1.webp",
+        "align-pant-25--heritage-365-camo-deep-coal-multi--2.webp",
+        "align-pant-25--heritage-365-camo-deep-coal-multi--3.webp",
+        "align-pant-25--heritage-365-camo-deep-coal-multi--4.webp",
+        "align-pant-25--heritage-365-camo-deep-coal-multi--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "align-pant-25--true-navy--1.webp",
+        "align-pant-25--true-navy--2.webp",
+        "align-pant-25--true-navy--3.webp",
+        "align-pant-25--true-navy--4.webp",
+        "align-pant-25--true-navy--5.webp"
+      ]
+    },
+    {
+      "n": "Graphite Grey",
+      "hex": "#8A8A8A",
+      "imgs": [
+        "align-pant-25--graphite-grey--1.webp",
+        "align-pant-25--graphite-grey--2.webp",
+        "align-pant-25--graphite-grey--3.webp",
+        "align-pant-25--graphite-grey--4.webp",
+        "align-pant-25--graphite-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-pant-25--black--1.webp",
+        "align-pant-25--black--2.webp",
+        "align-pant-25--black--3.webp",
+        "align-pant-25--black--4.webp",
+        "align-pant-25--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ripple Emboss Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-pant-25--ripple-emboss-black--1.webp",
+        "align-pant-25--ripple-emboss-black--2.webp",
+        "align-pant-25--ripple-emboss-black--3.webp",
+        "align-pant-25--ripple-emboss-black--4.webp",
+        "align-pant-25--ripple-emboss-black--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#888888",
+      "imgs": [
+        "align-pant-25--espresso--1.webp",
+        "align-pant-25--espresso--2.webp",
+        "align-pant-25--espresso--3.webp",
+        "align-pant-25--espresso--4.webp",
+        "align-pant-25--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Ancient Copper",
+      "hex": "#888888",
+      "imgs": [
+        "align-pant-25--ancient-copper--1.webp",
+        "align-pant-25--ancient-copper--2.webp",
+        "align-pant-25--ancient-copper--3.webp",
+        "align-pant-25--ancient-copper--4.webp",
+        "align-pant-25--ancient-copper--5.webp"
+      ]
+    },
+    {
+      "n": "Allspice",
+      "hex": "#888888",
+      "imgs": [
+        "align-pant-25--allspice--1.webp",
+        "align-pant-25--allspice--2.webp",
+        "align-pant-25--allspice--3.webp",
+        "align-pant-25--allspice--4.webp",
+        "align-pant-25--allspice--5.webp"
+      ]
+    },
+    {
+      "n": "Lava Cake",
+      "hex": "#888888",
+      "imgs": [
+        "align-pant-25--lava-cake--1.webp",
+        "align-pant-25--lava-cake--2.webp",
+        "align-pant-25--lava-cake--3.webp",
+        "align-pant-25--lava-cake--4.webp",
+        "align-pant-25--lava-cake--5.webp"
+      ]
+    },
+    {
+      "n": "Blissful Pink",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "align-pant-25--blissful-pink--1.webp",
+        "align-pant-25--blissful-pink--2.webp",
+        "align-pant-25--blissful-pink--3.webp",
+        "align-pant-25--blissful-pink--4.webp",
+        "align-pant-25--blissful-pink--5.webp"
+      ]
+    },
+    {
+      "n": "Fog Green",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "align-pant-25--fog-green--1.webp",
+        "align-pant-25--fog-green--2.webp",
+        "align-pant-25--fog-green--3.webp",
+        "align-pant-25--fog-green--4.webp",
+        "align-pant-25--fog-green--5.webp"
+      ]
+    },
+    {
+      "n": "Mystic",
+      "hex": "#888888",
+      "imgs": [
+        "align-pant-25--mystic--1.webp",
+        "align-pant-25--mystic--2.webp",
+        "align-pant-25--mystic--3.webp",
+        "align-pant-25--mystic--4.webp",
+        "align-pant-25--mystic--5.webp"
+      ]
+    },
+    {
+      "n": "Infinity Dye Starlight Asphalt Grey Anchor Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--1.webp",
+        "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--2.webp",
+        "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--3.webp",
+        "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--4.webp",
+        "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 96
+}

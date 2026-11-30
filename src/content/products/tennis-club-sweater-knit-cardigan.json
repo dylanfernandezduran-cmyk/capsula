@@ -1,0 +1,56 @@
+{
+  "id": "tennis-club-sweater-knit-cardigan",
+  "name": "Tennis Club Sweater Knit Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "This is not your grandpa’s cardigan: Cut to fit the female form with a roomy drape, it has dropped shoulders, a four-button front, ribbed cuffs, and a hip-length hem. Striped trim gives it a classic yet cute look. And the best part? There's a whole Tennis Club capsule collection to style it with.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3847r-tennis-club-sweater-knit-cardigan-black-ivory",
+  "colors": [
+    {
+      "n": "Black/Ivory",
+      "hex": "#161616",
+      "imgs": [
+        "tennis-club-sweater-knit-cardigan--black-ivory--1.webp",
+        "tennis-club-sweater-knit-cardigan--black-ivory--2.webp",
+        "tennis-club-sweater-knit-cardigan--black-ivory--3.webp",
+        "tennis-club-sweater-knit-cardigan--black-ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Oatmeal/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "tennis-club-sweater-knit-cardigan--oatmeal-white--1.webp",
+        "tennis-club-sweater-knit-cardigan--oatmeal-white--2.webp",
+        "tennis-club-sweater-knit-cardigan--oatmeal-white--3.webp",
+        "tennis-club-sweater-knit-cardigan--oatmeal-white--4.webp",
+        "tennis-club-sweater-knit-cardigan--oatmeal-white--5.webp"
+      ]
+    },
+    {
+      "n": "Light Provence Blue/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "tennis-club-sweater-knit-cardigan--light-provence-blue-white--1.webp",
+        "tennis-club-sweater-knit-cardigan--light-provence-blue-white--2.webp",
+        "tennis-club-sweater-knit-cardigan--light-provence-blue-white--3.webp",
+        "tennis-club-sweater-knit-cardigan--light-provence-blue-white--4.webp"
+      ]
+    },
+    {
+      "n": "Emerald Isle/Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "tennis-club-sweater-knit-cardigan--emerald-isle-ivory--1.webp",
+        "tennis-club-sweater-knit-cardigan--emerald-isle-ivory--2.webp",
+        "tennis-club-sweater-knit-cardigan--emerald-isle-ivory--3.webp",
+        "tennis-club-sweater-knit-cardigan--emerald-isle-ivory--4.webp",
+        "tennis-club-sweater-knit-cardigan--emerald-isle-ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 192
+}

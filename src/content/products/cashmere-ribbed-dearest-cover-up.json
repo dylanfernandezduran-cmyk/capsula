@@ -1,0 +1,44 @@
+{
+  "id": "cashmere-ribbed-dearest-cover-up",
+  "name": "Cashmere Ribbed Dearest Cover Up",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Cozy up with the Cashmere Ribbed Dearest Cover Up. This luxe style is made of a soft cashmere and features a horizontal ribbed texture that brings a little dimension to any look. It has an easy, relaxed fit and a subtle boat neckline that drapes in the most flattering way. Pair it with the matching jogger for a head-to-toe look that's equal parts cozy and chic.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31142r-cashmere-ribbed-dearest-cover-up-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-ribbed-dearest-cover-up--black--1.webp",
+        "cashmere-ribbed-dearest-cover-up--black--2.webp",
+        "cashmere-ribbed-dearest-cover-up--black--3.webp",
+        "cashmere-ribbed-dearest-cover-up--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cashmere-ribbed-dearest-cover-up--ivory--1.webp",
+        "cashmere-ribbed-dearest-cover-up--ivory--2.webp",
+        "cashmere-ribbed-dearest-cover-up--ivory--3.webp",
+        "cashmere-ribbed-dearest-cover-up--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Gravel",
+      "hex": "#6B6560",
+      "imgs": [
+        "cashmere-ribbed-dearest-cover-up--gravel--1.webp",
+        "cashmere-ribbed-dearest-cover-up--gravel--2.webp",
+        "cashmere-ribbed-dearest-cover-up--gravel--3.webp",
+        "cashmere-ribbed-dearest-cover-up--gravel--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 141
+}

@@ -1,0 +1,36 @@
+{
+  "id": "wunder-train-no-line-piped-high-rise-tight-25",
+  "name": "Wunder Train No-Line Piped High-Rise Tight 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Train hard, not hot. Made from fast-drying Everlux™ fabric, these workout tights feature piped trim on the sides for a contoured look.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/wunder-train-no-line-piped-high-rise-tight-25%22/cymedo6pyq.html",
+  "colors": [
+    {
+      "n": "Walnut Crunch/Light Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "wunder-train-no-line-piped-high-rise-tight-25--walnut-crunch-light-ivory--1.webp",
+        "wunder-train-no-line-piped-high-rise-tight-25--walnut-crunch-light-ivory--2.webp",
+        "wunder-train-no-line-piped-high-rise-tight-25--walnut-crunch-light-ivory--3.webp",
+        "wunder-train-no-line-piped-high-rise-tight-25--walnut-crunch-light-ivory--4.webp",
+        "wunder-train-no-line-piped-high-rise-tight-25--walnut-crunch-light-ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Black/Light Ivory",
+      "hex": "#161616",
+      "imgs": [
+        "wunder-train-no-line-piped-high-rise-tight-25--black-light-ivory--1.webp",
+        "wunder-train-no-line-piped-high-rise-tight-25--black-light-ivory--2.webp",
+        "wunder-train-no-line-piped-high-rise-tight-25--black-light-ivory--3.webp",
+        "wunder-train-no-line-piped-high-rise-tight-25--black-light-ivory--4.webp",
+        "wunder-train-no-line-piped-high-rise-tight-25--black-light-ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 340
+}

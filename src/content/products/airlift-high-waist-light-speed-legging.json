@@ -1,0 +1,46 @@
+{
+  "id": "airlift-high-waist-light-speed-legging",
+  "name": "Airlift High-Waist Light Speed Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Made for every mile and every move. The Airlift Light Speed Legging is lightweight, sculpting, and ready to run. It’s designed with a high-rise drawcord waistband for a secure fit that moves with you stride for stride, and the hidden key pocket keeps all your essentials secure. It’s all about clean lines, zero distractions, and running down the next finish line. Pair it with the Airlift Light.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54239r-airlift-high-waist-light-speed-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-light-speed-legging--black--1.webp",
+        "airlift-high-waist-light-speed-legging--black--2.webp",
+        "airlift-high-waist-light-speed-legging--black--3.webp",
+        "airlift-high-waist-light-speed-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Anthracite",
+      "hex": "#3A3A3A",
+      "imgs": [
+        "airlift-high-waist-light-speed-legging--anthracite--1.webp",
+        "airlift-high-waist-light-speed-legging--anthracite--2.webp",
+        "airlift-high-waist-light-speed-legging--anthracite--3.webp",
+        "airlift-high-waist-light-speed-legging--anthracite--4.webp",
+        "airlift-high-waist-light-speed-legging--anthracite--5.webp"
+      ]
+    },
+    {
+      "n": "Lunar Grey",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-light-speed-legging--lunar-grey--1.webp",
+        "airlift-high-waist-light-speed-legging--lunar-grey--2.webp",
+        "airlift-high-waist-light-speed-legging--lunar-grey--3.webp",
+        "airlift-high-waist-light-speed-legging--lunar-grey--4.webp",
+        "airlift-high-waist-light-speed-legging--lunar-grey--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 244
+}

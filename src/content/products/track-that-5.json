@@ -1,0 +1,24 @@
+{
+  "id": "track-that-5",
+  "name": "Track That High-Rise Lined Short 5\"",
+  "brand": "lululemon",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 1200,
+  "desc": "Short de running de 5 pulgadas, tiro alto, liner y bolsillo lateral con cierre.",
+  "official": "https://shop.lululemon.com/p/track-that-hr-lined-short-5/upj4vakvw7",
+  "colors": [
+    {
+      "n": "Blanco",
+      "hex": "#dcdcdc",
+      "imgs": [
+        "track-that-5--c0--1.webp",
+        "track-that-5--c0--2.webp",
+        "track-that-5--c0--3.webp",
+        "track-that-5--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 111
+}

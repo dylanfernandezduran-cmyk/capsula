@@ -1,0 +1,91 @@
+{
+  "id": "brushed-softstreme-half-zip",
+  "name": "Brushed Softstreme Half Zip",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Peak comfort, peak softness, peak casual. With a brushed interior, this Softstreme™ half zip is the kind of layer you'll want to wear with everything.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/brushed-softstreme-half-zip/prod11680498.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "brushed-softstreme-half-zip--black--1.webp",
+        "brushed-softstreme-half-zip--black--2.webp",
+        "brushed-softstreme-half-zip--black--3.webp",
+        "brushed-softstreme-half-zip--black--4.webp",
+        "brushed-softstreme-half-zip--black--5.webp"
+      ]
+    },
+    {
+      "n": "Army Green",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "brushed-softstreme-half-zip--army-green--1.webp",
+        "brushed-softstreme-half-zip--army-green--2.webp",
+        "brushed-softstreme-half-zip--army-green--3.webp",
+        "brushed-softstreme-half-zip--army-green--4.webp",
+        "brushed-softstreme-half-zip--army-green--5.webp"
+      ]
+    },
+    {
+      "n": "Bone",
+      "hex": "#888888",
+      "imgs": [
+        "brushed-softstreme-half-zip--bone--1.webp",
+        "brushed-softstreme-half-zip--bone--2.webp",
+        "brushed-softstreme-half-zip--bone--3.webp",
+        "brushed-softstreme-half-zip--bone--4.webp",
+        "brushed-softstreme-half-zip--bone--5.webp"
+      ]
+    },
+    {
+      "n": "Light Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "brushed-softstreme-half-zip--light-ivory--1.webp",
+        "brushed-softstreme-half-zip--light-ivory--2.webp",
+        "brushed-softstreme-half-zip--light-ivory--3.webp",
+        "brushed-softstreme-half-zip--light-ivory--4.webp",
+        "brushed-softstreme-half-zip--light-ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Pearl",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "brushed-softstreme-half-zip--pink-pearl--1.webp",
+        "brushed-softstreme-half-zip--pink-pearl--2.webp",
+        "brushed-softstreme-half-zip--pink-pearl--3.webp",
+        "brushed-softstreme-half-zip--pink-pearl--4.webp",
+        "brushed-softstreme-half-zip--pink-pearl--5.webp"
+      ]
+    },
+    {
+      "n": "Meadow Haze",
+      "hex": "#888888",
+      "imgs": [
+        "brushed-softstreme-half-zip--meadow-haze--1.webp",
+        "brushed-softstreme-half-zip--meadow-haze--2.webp",
+        "brushed-softstreme-half-zip--meadow-haze--3.webp",
+        "brushed-softstreme-half-zip--meadow-haze--4.webp",
+        "brushed-softstreme-half-zip--meadow-haze--5.webp"
+      ]
+    },
+    {
+      "n": "Sweet Sorbet",
+      "hex": "#888888",
+      "imgs": [
+        "brushed-softstreme-half-zip--sweet-sorbet--1.webp",
+        "brushed-softstreme-half-zip--sweet-sorbet--2.webp",
+        "brushed-softstreme-half-zip--sweet-sorbet--3.webp",
+        "brushed-softstreme-half-zip--sweet-sorbet--4.webp",
+        "brushed-softstreme-half-zip--sweet-sorbet--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 278
+}

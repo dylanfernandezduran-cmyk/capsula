@@ -1,0 +1,24 @@
+{
+  "id": "airlift-high-waist-glimmer-houndstooth-legging",
+  "name": "Airlift High-Waist Glimmer Houndstooth Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Make big moves in a workout-to-wear-out ready statement legging. With a tonal houndstooth print, foil overlay and sculpting, high-waisted fit, the Airlift High-Waist Glimmer Houndstooth Legging is a fave for any practice and perfect for street. A light-catching allover glimmer detail really makes this pair pop! Pair it with the matching bra and a cool oversized jacket. Signature Airlift in an.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51251r-airlift-high-waist-glimmer-houndstooth-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-glimmer-houndstooth-legging--black--1.webp",
+        "airlift-high-waist-glimmer-houndstooth-legging--black--2.webp",
+        "airlift-high-waist-glimmer-houndstooth-legging--black--3.webp",
+        "airlift-high-waist-glimmer-houndstooth-legging--black--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 374
+}

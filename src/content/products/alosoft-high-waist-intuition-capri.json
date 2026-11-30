@@ -1,0 +1,46 @@
+{
+  "id": "alosoft-high-waist-intuition-capri",
+  "name": "Alosoft High-Waist Intuition Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Trust your feelings: the Alosoft High-Waist Intuition Capri is a must-have style. It's made from our signature buttery-soft Alosoft fabric, which is breathable, ultra-light, and perfect for low-impact movement. It's designed with a soft V-shaped waistband with subtle ruching that's oh-so flattering. Pair it with the matching Intuition Bra for a head-to-toe look that goes seamlessly from yoga.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54401r-alosoft-high-waist-intuition-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alosoft-high-waist-intuition-capri--black--1.webp",
+        "alosoft-high-waist-intuition-capri--black--2.webp",
+        "alosoft-high-waist-intuition-capri--black--3.webp",
+        "alosoft-high-waist-intuition-capri--black--4.webp",
+        "alosoft-high-waist-intuition-capri--black--5.webp"
+      ]
+    },
+    {
+      "n": "Vintage Athletic Heather",
+      "hex": "#B0A89A",
+      "imgs": [
+        "alosoft-high-waist-intuition-capri--vintage-athletic-heather--1.webp",
+        "alosoft-high-waist-intuition-capri--vintage-athletic-heather--2.webp",
+        "alosoft-high-waist-intuition-capri--vintage-athletic-heather--3.webp",
+        "alosoft-high-waist-intuition-capri--vintage-athletic-heather--4.webp",
+        "alosoft-high-waist-intuition-capri--vintage-athletic-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Marshmallow Heather",
+      "hex": "#E8C4C8",
+      "imgs": [
+        "alosoft-high-waist-intuition-capri--pink-marshmallow-heather--1.webp",
+        "alosoft-high-waist-intuition-capri--pink-marshmallow-heather--3.webp",
+        "alosoft-high-waist-intuition-capri--pink-marshmallow-heather--4.webp",
+        "alosoft-high-waist-intuition-capri--pink-marshmallow-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 266
+}

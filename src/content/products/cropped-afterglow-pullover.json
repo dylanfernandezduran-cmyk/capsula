@@ -1,0 +1,24 @@
+{
+  "id": "cropped-afterglow-pullover",
+  "name": "Cropped Afterglow Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "From workout class to dinner and drinks, the Cropped Afterglow Pullover has got you covered. With its waist-grazing silhouette and slightly reflective fabrication, it’s a quick way to look chic on the go. We’ll never say no to a matching tracksuit—pair it with the Afterglow Wide Leg Track Pant for an effortlessly cool look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3874r-cropped-afterglow-pullover-winter-ivy",
+  "colors": [
+    {
+      "n": "Winter Ivy",
+      "hex": "#888888",
+      "imgs": [
+        "cropped-afterglow-pullover--winter-ivy--1.webp",
+        "cropped-afterglow-pullover--winter-ivy--2.webp",
+        "cropped-afterglow-pullover--winter-ivy--3.webp",
+        "cropped-afterglow-pullover--winter-ivy--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 364
+}

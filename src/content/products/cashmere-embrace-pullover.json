@@ -1,0 +1,56 @@
+{
+  "id": "cashmere-embrace-pullover",
+  "name": "Cashmere Embrace Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Knit from 100% cashmere, the Embrace Pullover embodies quiet luxury at its most effortless. The silhouette is relaxed yet refined, with a soft drape that moves naturally with the body. Incredibly plush to the touch and featherlight in feel, it’s a timeless essential designed to elevate everyday comfort into something truly indulgent.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31025p-cashmere-embrace-pullover-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-embrace-pullover--black--1.webp",
+        "cashmere-embrace-pullover--black--2.webp",
+        "cashmere-embrace-pullover--black--3.webp",
+        "cashmere-embrace-pullover--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cashmere-embrace-pullover--ivory--1.webp",
+        "cashmere-embrace-pullover--ivory--2.webp",
+        "cashmere-embrace-pullover--ivory--3.webp",
+        "cashmere-embrace-pullover--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Oat Heather",
+      "hex": "#888888",
+      "imgs": [
+        "cashmere-embrace-pullover--oat-heather--1.webp",
+        "cashmere-embrace-pullover--oat-heather--2.webp",
+        "cashmere-embrace-pullover--oat-heather--3.webp",
+        "cashmere-embrace-pullover--oat-heather--4.webp",
+        "cashmere-embrace-pullover--oat-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pink",
+      "hex": "#888888",
+      "imgs": [
+        "cashmere-embrace-pullover--frosted-pink--1.webp",
+        "cashmere-embrace-pullover--frosted-pink--2.webp",
+        "cashmere-embrace-pullover--frosted-pink--3.webp",
+        "cashmere-embrace-pullover--frosted-pink--4.webp",
+        "cashmere-embrace-pullover--frosted-pink--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 134
+}

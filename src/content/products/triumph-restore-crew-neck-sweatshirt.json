@@ -1,0 +1,34 @@
+{
+  "id": "triumph-restore-crew-neck-sweatshirt",
+  "name": "Triumph Restore Crew Neck Sweatshirt",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "We took our signature Triumph fabric to the next level. It’s the same ultra-soft feel, just in a slightly oversized fit. Made for lounging out or going out, this crewneck has a versatile vibe that can be styled up or down. Looking to dodge the paparazzi? Add the Triumph Restore Hoodie to your cart while you’re at it.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3242r-triumph-restore-crew-neck-sweatshirt-black-womens-1",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "triumph-restore-crew-neck-sweatshirt--black--1.webp",
+        "triumph-restore-crew-neck-sweatshirt--black--2.webp",
+        "triumph-restore-crew-neck-sweatshirt--black--3.webp",
+        "triumph-restore-crew-neck-sweatshirt--black--4.webp"
+      ]
+    },
+    {
+      "n": "Grey Triblend",
+      "hex": "#888888",
+      "imgs": [
+        "triumph-restore-crew-neck-sweatshirt--grey-triblend--1.webp",
+        "triumph-restore-crew-neck-sweatshirt--grey-triblend--2.webp",
+        "triumph-restore-crew-neck-sweatshirt--grey-triblend--3.webp",
+        "triumph-restore-crew-neck-sweatshirt--grey-triblend--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 193
+}

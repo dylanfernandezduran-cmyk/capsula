@@ -1,0 +1,80 @@
+{
+  "id": "softstreme-full-zip-hoodie",
+  "name": "Softstreme Full-Zip Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Lend some luxe to your weekend look. Feel-it-to-believe it Softstreme™ fabric brings slinky softness to this hoodie while the gathered bubble hem adds a playful pop of volume.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/softstreme-full-zip-hoodie/prod11680538.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "softstreme-full-zip-hoodie--black--1.webp",
+        "softstreme-full-zip-hoodie--black--2.webp",
+        "softstreme-full-zip-hoodie--black--3.webp",
+        "softstreme-full-zip-hoodie--black--4.webp",
+        "softstreme-full-zip-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Light Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "softstreme-full-zip-hoodie--light-ivory--1.webp",
+        "softstreme-full-zip-hoodie--light-ivory--2.webp",
+        "softstreme-full-zip-hoodie--light-ivory--3.webp",
+        "softstreme-full-zip-hoodie--light-ivory--4.webp",
+        "softstreme-full-zip-hoodie--light-ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Red Clay",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "softstreme-full-zip-hoodie--red-clay--1.webp",
+        "softstreme-full-zip-hoodie--red-clay--2.webp",
+        "softstreme-full-zip-hoodie--red-clay--3.webp",
+        "softstreme-full-zip-hoodie--red-clay--4.webp",
+        "softstreme-full-zip-hoodie--red-clay--5.webp"
+      ]
+    },
+    {
+      "n": "Pink Pearl",
+      "hex": "#E4B6B5",
+      "imgs": [
+        "softstreme-full-zip-hoodie--pink-pearl--1.webp",
+        "softstreme-full-zip-hoodie--pink-pearl--2.webp",
+        "softstreme-full-zip-hoodie--pink-pearl--3.webp",
+        "softstreme-full-zip-hoodie--pink-pearl--4.webp",
+        "softstreme-full-zip-hoodie--pink-pearl--5.webp"
+      ]
+    },
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "softstreme-full-zip-hoodie--mahogany-muse--1.webp",
+        "softstreme-full-zip-hoodie--mahogany-muse--2.webp",
+        "softstreme-full-zip-hoodie--mahogany-muse--3.webp",
+        "softstreme-full-zip-hoodie--mahogany-muse--4.webp",
+        "softstreme-full-zip-hoodie--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Sand Dollar",
+      "hex": "#888888",
+      "imgs": [
+        "softstreme-full-zip-hoodie--sand-dollar--1.webp",
+        "softstreme-full-zip-hoodie--sand-dollar--2.webp",
+        "softstreme-full-zip-hoodie--sand-dollar--3.webp",
+        "softstreme-full-zip-hoodie--sand-dollar--4.webp",
+        "softstreme-full-zip-hoodie--sand-dollar--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 298
+}

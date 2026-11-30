@@ -1,0 +1,54 @@
+{
+  "id": "origin-track",
+  "name": "High-Waist Origin Wide Leg Track Pant",
+  "brand": "Alo Yoga",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "Pantalón wide-leg de tiro alto en tejido tipo track, con pretina elástica y caída recta y ligera.",
+  "official": "https://www.aloyoga.com/products/w54204r-high-waist-origin-wide-leg-track-pant-ivory",
+  "colors": [
+    {
+      "n": "Ivory",
+      "hex": "#EFEBE3",
+      "imgs": [
+        "origin-track-ivory-1.webp",
+        "origin-track-ivory-2.webp",
+        "origin-track-ivory-3.webp",
+        "origin-track-ivory-4.webp"
+      ]
+    },
+    {
+      "n": "Negro",
+      "hex": "#171717",
+      "imgs": [
+        "origin-track-black-1.webp",
+        "origin-track-black-2.webp",
+        "origin-track-black-3.webp",
+        "origin-track-black-4.webp"
+      ]
+    },
+    {
+      "n": "Charcoal Green",
+      "hex": "#4A5346",
+      "imgs": [
+        "origin-track-charcoal-green-1.webp",
+        "origin-track-charcoal-green-2.webp",
+        "origin-track-charcoal-green-3.webp",
+        "origin-track-charcoal-green-4.webp"
+      ]
+    },
+    {
+      "n": "Navy / Black",
+      "hex": "#1B2433",
+      "imgs": [
+        "origin-track-navy-black-1.webp",
+        "origin-track-navy-black-2.webp",
+        "origin-track-navy-black-3.webp",
+        "origin-track-navy-black-4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 5
+}

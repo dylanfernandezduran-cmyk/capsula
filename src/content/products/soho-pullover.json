@@ -1,0 +1,45 @@
+{
+  "id": "soho-pullover",
+  "name": "Soho Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "A studio-to-street must-have, the Soho Pullover is seriously soft. This look is pre-washed to give it that lived-in cozy feel, and will continue to distress and pill with each wash and wear. Made from our signature Alolux fabric, it features a long body and long sleeves. Luxe, cashmere-like feel with moisture-wicking properties makes this the perfect warm-up for heading to practice.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3295r-soho-pullover-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "soho-pullover--black--1.webp",
+        "soho-pullover--black--2.webp",
+        "soho-pullover--black--3.webp",
+        "soho-pullover--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "soho-pullover--ivory--1.webp",
+        "soho-pullover--ivory--2.webp",
+        "soho-pullover--ivory--3.webp",
+        "soho-pullover--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "soho-pullover--athletic-heather-grey--1.webp",
+        "soho-pullover--athletic-heather-grey--2.webp",
+        "soho-pullover--athletic-heather-grey--3.webp",
+        "soho-pullover--athletic-heather-grey--4.webp",
+        "soho-pullover--athletic-heather-grey--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 184
+}

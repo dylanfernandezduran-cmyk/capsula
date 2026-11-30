@@ -1,0 +1,50 @@
+{
+  "id": "cropped-fan-favorite-full-zip-jacket",
+  "name": "Cropped Fan Favorite Full Zip Jacket",
+  "brand": "Alo Yoga",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 1299,
+  "desc": "The Cropped Fan Favorite Full Zip Jacket is defined by its clean lines and considered proportions. Designed to sit just right at the waist, it brings a modern edge to everyday layering. The structured collar and.",
+  "official": "https://www.aloyoga.com/products/w4778r-cropped-fan-favorite-full-zip-jacket-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#261f1d",
+      "imgs": [
+        "cropped-fan-favorite-full-zip-jacket--black--1.webp",
+        "cropped-fan-favorite-full-zip-jacket--black--2.webp",
+        "cropped-fan-favorite-full-zip-jacket--black--3.webp"
+      ]
+    },
+    {
+      "n": "California Blue",
+      "hex": "#b1a0ad",
+      "imgs": [
+        "cropped-fan-favorite-full-zip-jacket--california-blue--1.webp",
+        "cropped-fan-favorite-full-zip-jacket--california-blue--2.webp",
+        "cropped-fan-favorite-full-zip-jacket--california-blue--3.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#9c7c67",
+      "imgs": [
+        "cropped-fan-favorite-full-zip-jacket--olive-tree--1.webp",
+        "cropped-fan-favorite-full-zip-jacket--olive-tree--2.webp",
+        "cropped-fan-favorite-full-zip-jacket--olive-tree--3.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink",
+      "hex": "#aa846c",
+      "imgs": [
+        "cropped-fan-favorite-full-zip-jacket--vintage-pink--1.webp",
+        "cropped-fan-favorite-full-zip-jacket--vintage-pink--2.webp",
+        "cropped-fan-favorite-full-zip-jacket--vintage-pink--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 58
+}

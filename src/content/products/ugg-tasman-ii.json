@@ -1,0 +1,28 @@
+{
+  "id": "ugg-tasman-ii",
+  "name": "Tasman II",
+  "brand": "UGG",
+  "category": "slippers",
+  "categoryLabel": "Pantuflas",
+  "price": 2500,
+  "desc": "Our Tasman is a longtime fan favorite continuously rediscovered generation after generation. The Tasman II features an updated lush sheepskin lining, with the ultra-lightweight, durable outsole and suede upper you already know from our original Tasman. It goes with anything and has an easy slip-on silhouette that will stay timeless forever.",
+  "official": "https://au.ugg.com/products/w-tasman-ii-1174470-che-che",
+  "colors": [
+    {
+      "n": "Chestnut",
+      "hex": "#6B3E2A",
+      "imgs": [
+        "ugg-tasman-ii--chestnut--1.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "ugg-tasman-ii--black--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 403
+}

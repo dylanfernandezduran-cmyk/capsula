@@ -1,0 +1,50 @@
+{
+  "id": "aspen-love-puffer-jacket",
+  "name": "Aspen Love Puffer Jacket",
+  "brand": "Alo Yoga",
+  "category": "jackets",
+  "categoryLabel": "Chaquetas",
+  "price": 2000,
+  "desc": "Your new outerwear obsession: the Aspen Love Puffer Jacket. Crafted with high-tech ripstop fabric, this regular-length puffer locks in warmth during cold weather months. Snap front buttons and side zip pockets keep.",
+  "official": "https://www.aloyoga.com/products/w4433r-aspen-love-puffer-jacket-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#32332e",
+      "imgs": [
+        "aspen-love-puffer-jacket--black--1.webp",
+        "aspen-love-puffer-jacket--black--2.webp",
+        "aspen-love-puffer-jacket--black--3.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#b6a4a5",
+      "imgs": [
+        "aspen-love-puffer-jacket--frosted-pearl--1.webp",
+        "aspen-love-puffer-jacket--frosted-pearl--2.webp",
+        "aspen-love-puffer-jacket--frosted-pearl--3.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#dad6ca",
+      "imgs": [
+        "aspen-love-puffer-jacket--ivory--1.webp",
+        "aspen-love-puffer-jacket--ivory--2.webp",
+        "aspen-love-puffer-jacket--ivory--3.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost",
+      "hex": "#b0b3bb",
+      "imgs": [
+        "aspen-love-puffer-jacket--winter-frost--1.webp",
+        "aspen-love-puffer-jacket--winter-frost--2.webp",
+        "aspen-love-puffer-jacket--winter-frost--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 56
+}

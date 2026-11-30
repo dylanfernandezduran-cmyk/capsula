@@ -1,0 +1,24 @@
+{
+  "id": "alosoft-high-waist-spotlight-legging",
+  "name": "Alosoft High-Waist Spotlight Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Leggings fit for a ballerina. The Alosoft Spotlight Legging is made from our signature Alosoft fabric and features adjustable ribbon strap details that add a playful twist that’s fit for any studio. They’re lightweight, breathable, and look good as you move through flows. Pair it with the Alosoft Spotlight Bra for a look that’s sure to wow.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51420r-alosoft-high-waist-spotlight-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "alosoft-high-waist-spotlight-legging--black--1.webp",
+        "alosoft-high-waist-spotlight-legging--black--2.webp",
+        "alosoft-high-waist-spotlight-legging--black--3.webp",
+        "alosoft-high-waist-spotlight-legging--black--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 381
+}

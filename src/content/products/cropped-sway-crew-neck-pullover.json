@@ -1,0 +1,57 @@
+{
+  "id": "cropped-sway-crew-neck-pullover",
+  "name": "Cropped Sway Crew Neck Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Your favorite fabric now comes in a classic style. Buttery-soft and always sleek, the Cropped Sway Crew Neck Pullover is perfect for studio-to-street wear. Throw it over your morning Pilates look or use it as a coverup when the temps drop just below 73°.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3937r-cropped-sway-crew-neck-pullover-black",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "cropped-sway-crew-neck-pullover--athletic-heather-grey--1.webp",
+        "cropped-sway-crew-neck-pullover--athletic-heather-grey--2.webp",
+        "cropped-sway-crew-neck-pullover--athletic-heather-grey--3.webp",
+        "cropped-sway-crew-neck-pullover--athletic-heather-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cropped-sway-crew-neck-pullover--black--1.webp",
+        "cropped-sway-crew-neck-pullover--black--2.webp",
+        "cropped-sway-crew-neck-pullover--black--3.webp",
+        "cropped-sway-crew-neck-pullover--black--4.webp",
+        "cropped-sway-crew-neck-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "cropped-sway-crew-neck-pullover--navy--1.webp",
+        "cropped-sway-crew-neck-pullover--navy--2.webp",
+        "cropped-sway-crew-neck-pullover--navy--3.webp",
+        "cropped-sway-crew-neck-pullover--navy--4.webp",
+        "cropped-sway-crew-neck-pullover--navy--5.webp"
+      ]
+    },
+    {
+      "n": "White Heather",
+      "hex": "#E8E8E8",
+      "imgs": [
+        "cropped-sway-crew-neck-pullover--white-heather--1.webp",
+        "cropped-sway-crew-neck-pullover--white-heather--2.webp",
+        "cropped-sway-crew-neck-pullover--white-heather--3.webp",
+        "cropped-sway-crew-neck-pullover--white-heather--4.webp",
+        "cropped-sway-crew-neck-pullover--white-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 157
+}

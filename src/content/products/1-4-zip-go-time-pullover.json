@@ -1,0 +1,57 @@
+{
+  "id": "1-4-zip-go-time-pullover",
+  "name": "1/4 Zip Go Time Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Lightweight, easy to wear, and endlessly versatile. The Go Time Pullover is made of a breathable ripstop with an adjustable bungee hem, a 1/4 zip detail, an oversized hood, and a zippered front pocket. Throw it on as an easy layer over any look and pair it with the matching Go Time Short for a sporty, breezy look that keeps up with every move you make.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31047r-1-4-zip-go-time-pullover-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "1-4-zip-go-time-pullover--black--1.webp",
+        "1-4-zip-go-time-pullover--black--2.webp",
+        "1-4-zip-go-time-pullover--black--3.webp",
+        "1-4-zip-go-time-pullover--black--4.webp",
+        "1-4-zip-go-time-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "Azure Blue",
+      "hex": "#3B6FA0",
+      "imgs": [
+        "1-4-zip-go-time-pullover--azure-blue--1.webp",
+        "1-4-zip-go-time-pullover--azure-blue--2.webp",
+        "1-4-zip-go-time-pullover--azure-blue--3.webp",
+        "1-4-zip-go-time-pullover--azure-blue--4.webp",
+        "1-4-zip-go-time-pullover--azure-blue--5.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "1-4-zip-go-time-pullover--white--1.webp",
+        "1-4-zip-go-time-pullover--white--2.webp",
+        "1-4-zip-go-time-pullover--white--3.webp",
+        "1-4-zip-go-time-pullover--white--4.webp",
+        "1-4-zip-go-time-pullover--white--5.webp"
+      ]
+    },
+    {
+      "n": "Satsuma Breeze",
+      "hex": "#888888",
+      "imgs": [
+        "1-4-zip-go-time-pullover--satsuma-breeze--1.webp",
+        "1-4-zip-go-time-pullover--satsuma-breeze--2.webp",
+        "1-4-zip-go-time-pullover--satsuma-breeze--4.webp",
+        "1-4-zip-go-time-pullover--satsuma-breeze--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 123
+}

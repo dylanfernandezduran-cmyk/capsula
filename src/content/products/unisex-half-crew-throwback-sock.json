@@ -1,0 +1,45 @@
+{
+  "id": "unisex-half-crew-throwback-sock",
+  "name": "Unisex Half-Crew Throwback Sock",
+  "brand": "Alo Yoga",
+  "category": "accesorios",
+  "categoryLabel": "Accesorios",
+  "price": 800,
+  "desc": "Instant classic. The Unisex Half-Crew Throwback Sock has all the features of a fave: a super-soft feel, comfy cushioning and classic stripe detail. Wear it tall or scrunched with leggings or shorts and your go-to.",
+  "official": "https://www.aloyoga.com/products/a0480u-unisex-half-crew-throwback-sock-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#d7d7d4",
+      "imgs": [
+        "unisex-half-crew-throwback-sock--black-white--1.webp"
+      ]
+    },
+    {
+      "n": "White/Black",
+      "hex": "#dbdbd9",
+      "imgs": [
+        "unisex-half-crew-throwback-sock--white-black--1.webp",
+        "unisex-half-crew-throwback-sock--white-black--2.webp"
+      ]
+    },
+    {
+      "n": "White/Titanium",
+      "hex": "#e2e2e2",
+      "imgs": [
+        "unisex-half-crew-throwback-sock--white-titanium--1.webp",
+        "unisex-half-crew-throwback-sock--white-titanium--2.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey/White",
+      "hex": "#d3d3d4",
+      "imgs": [
+        "unisex-half-crew-throwback-sock--athletic-heather-grey-white--1.webp",
+        "unisex-half-crew-throwback-sock--athletic-heather-grey-white--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 67
+}

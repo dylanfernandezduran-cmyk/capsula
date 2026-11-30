@@ -10,11 +10,24 @@ media:
 content:
   - name: products
     label: Productos
-    type: file
-    path: src/data/products.json
-    list: true
+    type: collection
+    path: src/content/products
+    format: json
+    large: true
+    subfolders: false
+    create:
+      label: Agregar producto
+    filename:
+      template: "{id}.json"
+      field: create
     view:
-      fields: [name, brand, price]
+      fields: [name, brand, category, price]
+      primary: name
+      sort: [name, brand, category, price, order]
+      search: [name, brand, category, id]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: id
         label: ID
@@ -22,8 +35,8 @@ content:
         required: true
         pattern:
           regex: '^[a-z0-9]+(?:-[a-z0-9]+)*$'
-          message: Solo minúsculas, números y guiones (ejemplo: alo-accolade-hoodie)
-        description: Identificador único en minúsculas. No lo cambies después de publicar el producto.
+          message: "Solo minúsculas, números y guiones (ejemplo: alo-accolade-hoodie)"
+        description: Identificador único en minúsculas. Es el nombre del archivo y de la ficha. No lo cambies después de publicar el producto.
 
       - name: name
         label: Nombre
@@ -119,13 +132,14 @@ content:
             required: true
             pattern:
               regex: '^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$'
-              message: Usa un color hex como #111111
+              message: "Usa un color hex como #111111"
           - name: imgs
             label: Fotos
             type: image
-            list:
-              min: 1
-            description: La primera foto es la principal en la tienda.
+            options:
+              multiple: true
+              unique: true
+            description: Puedes subir varias fotos a la vez. La primera es la principal en la tienda.
 
       - name: official
         label: Ficha oficial (URL)
@@ -151,6 +165,12 @@ content:
         options:
           values:
             - { value: mujer, label: Mujer }
+
+      - name: order
+        label: Orden
+        type: number
+        hidden: true
+        description: Posición en el catálogo. Si lo dejas vacío, el producto nuevo se agrega al final.
 
 # Keep any extra keys on a product if a future field is added in JSON
 # before it is declared here, so a save does not strip them.

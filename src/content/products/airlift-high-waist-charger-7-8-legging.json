@@ -1,0 +1,47 @@
+{
+  "id": "airlift-high-waist-charger-7-8-legging",
+  "name": "Airlift High Waist Charger 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "All the iconic details you love about ALO are now in an even more iconic set. The Airlift Charger Legging is made of our signature high-compression Airlift performance fabric and features chic contrast piping along the legs and the waistband. The secret to being the next It-girl at sculpt class? Pairing these leggings with the Airlift Charger Bra, of course. Our 7/8 length is perfect for petite.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54220r-airlift-high-waist-charger-7-8-legging-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-charger-7-8-legging--black-white--1.webp",
+        "airlift-high-waist-charger-7-8-legging--black-white--2.webp",
+        "airlift-high-waist-charger-7-8-legging--black-white--3.webp",
+        "airlift-high-waist-charger-7-8-legging--black-white--4.webp",
+        "airlift-high-waist-charger-7-8-legging--black-white--5.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airlift-high-waist-charger-7-8-legging--candy-heart-pink-white--1.webp",
+        "airlift-high-waist-charger-7-8-legging--candy-heart-pink-white--2.webp",
+        "airlift-high-waist-charger-7-8-legging--candy-heart-pink-white--3.webp",
+        "airlift-high-waist-charger-7-8-legging--candy-heart-pink-white--4.webp",
+        "airlift-high-waist-charger-7-8-legging--candy-heart-pink-white--5.webp"
+      ]
+    },
+    {
+      "n": "Bright Red/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airlift-high-waist-charger-7-8-legging--bright-red-white--1.webp",
+        "airlift-high-waist-charger-7-8-legging--bright-red-white--2.webp",
+        "airlift-high-waist-charger-7-8-legging--bright-red-white--3.webp",
+        "airlift-high-waist-charger-7-8-legging--bright-red-white--4.webp",
+        "airlift-high-waist-charger-7-8-legging--bright-red-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 231
+}

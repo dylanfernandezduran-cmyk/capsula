@@ -1,0 +1,42 @@
+{
+  "id": "essentials-womens-slim-sweatpant",
+  "name": "Womens Slim Sweatpant",
+  "brand": "Fear of God ESSENTIALS",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "The Women's Slim Sweatpant crafted from 380GSM core fleece, delivering a substantial feel with balanced comfort and structure. The women's fit is cut in a slim silhouette with a straight leg, and shorter rise. The design is accented with a embroidered Essentials signature logo on the leg. Finishing details include an encased elastic waistband with drawcords, side-seam pockets, and an Essentials label at the center front.",
+  "official": "https://fearofgod.com/products/essentials-womens-slim-sweatpant-rw00643-marble-heather",
+  "colors": [
+    {
+      "n": "Marble Heather",
+      "hex": "#D8D4CE",
+      "imgs": [
+        "essentials-womens-slim-sweatpant--marble-heather--1.webp",
+        "essentials-womens-slim-sweatpant--marble-heather--2.webp",
+        "essentials-womens-slim-sweatpant--marble-heather--3.webp",
+        "essentials-womens-slim-sweatpant--marble-heather--4.webp"
+      ]
+    },
+    {
+      "n": "Pyrite Heather",
+      "hex": "#8A8478",
+      "imgs": [
+        "essentials-womens-slim-sweatpant--pyrite-heather--1.webp",
+        "essentials-womens-slim-sweatpant--pyrite-heather--2.webp",
+        "essentials-womens-slim-sweatpant--pyrite-heather--3.webp"
+      ]
+    },
+    {
+      "n": "Ink Black",
+      "hex": "#1A1A1A",
+      "imgs": [
+        "essentials-womens-slim-sweatpant--ink-black--1.webp",
+        "essentials-womens-slim-sweatpant--ink-black--2.webp",
+        "essentials-womens-slim-sweatpant--ink-black--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 400
+}

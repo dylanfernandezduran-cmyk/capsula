@@ -1,0 +1,23 @@
+{
+  "id": "fast-and-free-hat",
+  "name": "Women's Fast and Free Running Hat",
+  "brand": "lululemon",
+  "category": "gorras",
+  "categoryLabel": "Gorras",
+  "price": 800,
+  "desc": "Gorra de running ligera, de secado rápido, con cierre ajustable y detalles reflectantes.",
+  "official": "https://shop.lululemon.com/p/fast-and-free-run-hat-w/lza0rpjl8k",
+  "colors": [
+    {
+      "n": "Negro",
+      "hex": "#bdbdbb",
+      "imgs": [
+        "fast-and-free-hat--c0--1.webp",
+        "fast-and-free-hat--c0--2.webp",
+        "fast-and-free-hat--c0--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 122
+}

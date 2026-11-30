@@ -1,0 +1,56 @@
+{
+  "id": "make-waves-crew-neck-pullover",
+  "name": "Make Waves Crew Neck Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Just like the best-selling Make Waves Hoodie, only in the form of a crewneck. Made with our signature Accolade fabric, the French terry interior delivers that ultra-soft, fleece-like feel, while the oversized fit keeps you wrapped in cozy comfort. For the full vibe, pair it with the Make Waves Sweatpants for the ultimate laid-back look.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3048r-make-waves-crew-neck-pullover-sunset-pink-tonal",
+  "colors": [
+    {
+      "n": "Sunset Pink Tonal",
+      "hex": "#888888",
+      "imgs": [
+        "make-waves-crew-neck-pullover--sunset-pink-tonal--1.webp",
+        "make-waves-crew-neck-pullover--sunset-pink-tonal--2.webp",
+        "make-waves-crew-neck-pullover--sunset-pink-tonal--3.webp",
+        "make-waves-crew-neck-pullover--sunset-pink-tonal--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey Tonal",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "make-waves-crew-neck-pullover--athletic-heather-grey-tonal--1.webp",
+        "make-waves-crew-neck-pullover--athletic-heather-grey-tonal--2.webp",
+        "make-waves-crew-neck-pullover--athletic-heather-grey-tonal--3.webp",
+        "make-waves-crew-neck-pullover--athletic-heather-grey-tonal--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory/Bone/Gravel",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "make-waves-crew-neck-pullover--ivory-bone-gravel--1.webp",
+        "make-waves-crew-neck-pullover--ivory-bone-gravel--2.webp",
+        "make-waves-crew-neck-pullover--ivory-bone-gravel--3.webp",
+        "make-waves-crew-neck-pullover--ivory-bone-gravel--4.webp",
+        "make-waves-crew-neck-pullover--ivory-bone-gravel--5.webp"
+      ]
+    },
+    {
+      "n": "Dark Heather Grey Tonal",
+      "hex": "#6A6A6A",
+      "imgs": [
+        "make-waves-crew-neck-pullover--dark-heather-grey-tonal--1.webp",
+        "make-waves-crew-neck-pullover--dark-heather-grey-tonal--2.webp",
+        "make-waves-crew-neck-pullover--dark-heather-grey-tonal--3.webp",
+        "make-waves-crew-neck-pullover--dark-heather-grey-tonal--4.webp",
+        "make-waves-crew-neck-pullover--dark-heather-grey-tonal--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 163
+}

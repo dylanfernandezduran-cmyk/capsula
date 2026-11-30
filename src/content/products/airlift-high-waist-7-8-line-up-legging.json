@@ -1,0 +1,80 @@
+{
+  "id": "airlift-high-waist-7-8-line-up-legging",
+  "name": "Airlift High-Waist 7/8 Line Up Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift Line Up Legging goes everywhere and makes it look easy. Made from our signature Airlift fabric, this high-compression style features cool flocking details and sweetheart shaping on the back for a.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51154r-airlift-high-waist-7-8-line-up-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#2b3f38",
+      "imgs": [
+        "airlift-high-waist-7-8-line-up-legging--black--1.webp",
+        "airlift-high-waist-7-8-line-up-legging--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#a19991",
+      "imgs": [
+        "airlift-high-waist-7-8-line-up-legging--navy--1.webp",
+        "airlift-high-waist-7-8-line-up-legging--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#37474c",
+      "imgs": [
+        "airlift-high-waist-7-8-line-up-legging--midnight-green--1.webp",
+        "airlift-high-waist-7-8-line-up-legging--midnight-green--2.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost",
+      "hex": "#D8DEE6",
+      "imgs": [
+        "airlift-high-waist-7-8-line-up-legging--winter-frost--1.webp",
+        "airlift-high-waist-7-8-line-up-legging--winter-frost--2.webp",
+        "airlift-high-waist-7-8-line-up-legging--winter-frost--3.webp",
+        "airlift-high-waist-7-8-line-up-legging--winter-frost--4.webp",
+        "airlift-high-waist-7-8-line-up-legging--winter-frost--5.webp"
+      ]
+    },
+    {
+      "n": "Light Provence Blue",
+      "hex": "#9BB5D1",
+      "imgs": [
+        "airlift-high-waist-7-8-line-up-legging--light-provence-blue--1.webp",
+        "airlift-high-waist-7-8-line-up-legging--light-provence-blue--2.webp",
+        "airlift-high-waist-7-8-line-up-legging--light-provence-blue--3.webp",
+        "airlift-high-waist-7-8-line-up-legging--light-provence-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Summer Romance Red",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-high-waist-7-8-line-up-legging--summer-romance-red--1.webp",
+        "airlift-high-waist-7-8-line-up-legging--summer-romance-red--2.webp",
+        "airlift-high-waist-7-8-line-up-legging--summer-romance-red--3.webp",
+        "airlift-high-waist-7-8-line-up-legging--summer-romance-red--4.webp",
+        "airlift-high-waist-7-8-line-up-legging--summer-romance-red--5.webp"
+      ]
+    },
+    {
+      "n": "Java Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "airlift-high-waist-7-8-line-up-legging--java-brown--1.webp",
+        "airlift-high-waist-7-8-line-up-legging--java-brown--2.webp",
+        "airlift-high-waist-7-8-line-up-legging--java-brown--3.webp",
+        "airlift-high-waist-7-8-line-up-legging--java-brown--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 9
+}

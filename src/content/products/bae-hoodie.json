@@ -1,0 +1,45 @@
+{
+  "id": "bae-hoodie",
+  "name": "Bae Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "A cute and comfy counterpart to your high-waisted favorites, the Bae Hoodie has a relaxed fit, long scrunchable sleeves, ribbed cuffs and a slightly cropped ribbed hem that highlights the natural waist. The pocketless design is streamlined and bulk-free, and the French terry is an absolute pleasure to pull on: smooth on outside and fleecy on the inside.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3814r-bae-hoodie-black",
+  "colors": [
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "bae-hoodie--ivory--1.webp",
+        "bae-hoodie--ivory--2.webp",
+        "bae-hoodie--ivory--3.webp",
+        "bae-hoodie--ivory--4.webp",
+        "bae-hoodie--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "bae-hoodie--black--1.webp",
+        "bae-hoodie--black--2.webp",
+        "bae-hoodie--black--3.webp",
+        "bae-hoodie--black--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "bae-hoodie--athletic-heather-grey--1.webp",
+        "bae-hoodie--athletic-heather-grey--2.webp",
+        "bae-hoodie--athletic-heather-grey--3.webp",
+        "bae-hoodie--athletic-heather-grey--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 130
+}

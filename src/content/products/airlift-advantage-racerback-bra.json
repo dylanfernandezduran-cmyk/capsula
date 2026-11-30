@@ -1,0 +1,46 @@
+{
+  "id": "airlift-advantage-racerback-bra",
+  "name": "Airlift Advantage Racerback Bra",
+  "brand": "Alo Yoga",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1000,
+  "desc": "Meet your edge on the competition. The Airlift Advantage Racerback Bra is a courtside-cool, low-impact bra crafted from second-skin Airlift. Clean, sleek and perfect for practice or the pavement. Complete the look.",
+  "official": "https://www.aloyoga.com/products/w9555r-airlift-advantage-racerback-bra-deep-gravel",
+  "colors": [
+    {
+      "n": "Deep Gravel",
+      "hex": "#a6835e",
+      "imgs": [
+        "airlift-advantage-racerback-bra--deep-gravel--1.webp",
+        "airlift-advantage-racerback-bra--deep-gravel--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#9e816a",
+      "imgs": [
+        "airlift-advantage-racerback-bra--black--1.webp",
+        "airlift-advantage-racerback-bra--black--2.webp"
+      ]
+    },
+    {
+      "n": "California Blue",
+      "hex": "#6c8063",
+      "imgs": [
+        "airlift-advantage-racerback-bra--california-blue--1.webp",
+        "airlift-advantage-racerback-bra--california-blue--2.webp"
+      ]
+    },
+    {
+      "n": "Light Provence Blue",
+      "hex": "#8f896b",
+      "imgs": [
+        "airlift-advantage-racerback-bra--light-provence-blue--1.webp",
+        "airlift-advantage-racerback-bra--light-provence-blue--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 29
+}

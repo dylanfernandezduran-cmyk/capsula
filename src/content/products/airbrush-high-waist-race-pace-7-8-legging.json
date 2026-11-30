@@ -1,0 +1,36 @@
+{
+  "id": "airbrush-high-waist-race-pace-7-8-legging",
+  "name": "Airbrush High-Waist Race Pace 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Meet your new studio staple. The Airbrush High-Waist Race Pace 7/8 Legging features a drawcord waistband, contrast piping, and our signature medium-compression performance fabric. This style was made to move with you just as much as it was made to make you stand out from sculpt class to coffee breaks. Pair it with the Race Pace Short Sleeve for a sleek look.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54250r-airbrush-high-waist-race-pace-7-8-legging-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-high-waist-race-pace-7-8-legging--black-white--1.webp",
+        "airbrush-high-waist-race-pace-7-8-legging--black-white--2.webp",
+        "airbrush-high-waist-race-pace-7-8-legging--black-white--3.webp",
+        "airbrush-high-waist-race-pace-7-8-legging--black-white--4.webp",
+        "airbrush-high-waist-race-pace-7-8-legging--black-white--5.webp"
+      ]
+    },
+    {
+      "n": "Clover Green/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airbrush-high-waist-race-pace-7-8-legging--clover-green-white--1.webp",
+        "airbrush-high-waist-race-pace-7-8-legging--clover-green-white--2.webp",
+        "airbrush-high-waist-race-pace-7-8-legging--clover-green-white--3.webp",
+        "airbrush-high-waist-race-pace-7-8-legging--clover-green-white--4.webp",
+        "airbrush-high-waist-race-pace-7-8-legging--clover-green-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 223
+}

@@ -1,0 +1,24 @@
+{
+  "id": "airlift-strength-extreme-high-waist-7-8-legging",
+  "name": "Airlift Strength Extreme High-Waist 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift Strength Extreme High-Waist Legging is Airlift at its most supportive. This style is the high-compression performance fabric you know and love, but with a higher rise that has that perfect held-in feel and a silhouette that stays exactly where you put it, whether you’re flowing, lifting, or moving fast between plans. Pair it with the matching Airlift Strength Bra for a look you’ll.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51361r-airlift-strength-extreme-high-waist-7-8-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-strength-extreme-high-waist-7-8-legging--black--1.webp",
+        "airlift-strength-extreme-high-waist-7-8-legging--black--2.webp",
+        "airlift-strength-extreme-high-waist-7-8-legging--black--3.webp",
+        "airlift-strength-extreme-high-waist-7-8-legging--black--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 260
+}

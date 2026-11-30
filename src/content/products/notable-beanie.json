@@ -1,0 +1,46 @@
+{
+  "id": "notable-beanie",
+  "name": "Notable Beanie",
+  "brand": "Alo Yoga",
+  "category": "gorras",
+  "categoryLabel": "Gorras",
+  "price": 800,
+  "desc": "Sometimes a good beanie is your best hair day. Especially if you have this one in your collection—the ribbed fabric is warm and cozy, and the ALO logo is unmistakably cool. Wear it to finish off all your favorite.",
+  "official": "https://www.aloyoga.com/products/a0499u-notable-beanie-athletic-heather-grey",
+  "colors": [
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#dbdbdb",
+      "imgs": [
+        "notable-beanie--athletic-heather-grey--1.webp",
+        "notable-beanie--athletic-heather-grey--2.webp"
+      ]
+    },
+    {
+      "n": "Black/Black",
+      "hex": "#dadada",
+      "imgs": [
+        "notable-beanie--black-black--1.webp",
+        "notable-beanie--black-black--2.webp"
+      ]
+    },
+    {
+      "n": "Bright Red",
+      "hex": "#d4d3d3",
+      "imgs": [
+        "notable-beanie--bright-red--1.webp",
+        "notable-beanie--bright-red--2.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#b88c82",
+      "imgs": [
+        "notable-beanie--candy-heart-pink--1.webp",
+        "notable-beanie--candy-heart-pink--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 64
+}

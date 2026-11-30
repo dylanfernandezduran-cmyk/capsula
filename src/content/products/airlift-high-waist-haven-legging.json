@@ -1,0 +1,25 @@
+{
+  "id": "airlift-high-waist-haven-legging",
+  "name": "Airlift High-Waist Haven Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift High-Waist Haven Legging turns a classic silhouette into a power move. A bonded waistband pairs with sleek contrast piping that sharpens and defines. It’s made from our signature high-compression performance fabric so that you stay cool and supported through every rep. Pair it with the matching Airlift Haven Bra for a light and flexible look that was made to elevate your everyday.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54288r-airlift-high-waist-haven-legging-anthracite-white",
+  "colors": [
+    {
+      "n": "Anthracite/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airlift-high-waist-haven-legging--anthracite-white--1.webp",
+        "airlift-high-waist-haven-legging--anthracite-white--2.webp",
+        "airlift-high-waist-haven-legging--anthracite-white--3.webp",
+        "airlift-high-waist-haven-legging--anthracite-white--4.webp",
+        "airlift-high-waist-haven-legging--anthracite-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 242
+}

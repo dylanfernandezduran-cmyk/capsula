@@ -1,0 +1,21 @@
+{
+  "id": "on-cloud-x-5",
+  "name": "Cloud X 5",
+  "brand": "On",
+  "category": "sneakers",
+  "categoryLabel": "Tenis",
+  "price": 2500,
+  "desc": "Energize every studio session. Move freely, with confidence, thanks to the new sculpted footbed and flexible midsole.",
+  "official": "https://www.on.com/en-us/products/cloud-x-w-3wg3006/womens/pearl-oyster-shoes-3WG30066221",
+  "colors": [
+    {
+      "n": "Pearl | Oyster",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "on-cloud-x-5--pearl-oyster--1.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 424
+}

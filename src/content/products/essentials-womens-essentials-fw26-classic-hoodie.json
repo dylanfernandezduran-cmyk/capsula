@@ -1,0 +1,36 @@
+{
+  "id": "essentials-womens-essentials-fw26-classic-hoodie",
+  "name": "Womens Essentials FW26 Classic Hoodie",
+  "brand": "Fear of God ESSENTIALS",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1200,
+  "desc": "The Women’s Classic Hoodie is crafted from 380GSM core fleece, offering a balance of comfort, weight, and structure. The hoodie is designed with a feminine cropped silhouette while maintaining the signature Fear of God relaxed proportions. A bold soft-touch Essentials Fear of God logo defines the back, while a kangaroo front pocket adds everyday functionality. Rib-knit cuffs and waistband provide a clean, refined finish, complemented by an Essentials Fear of God label on the hood.",
+  "official": "https://fearofgod.com/products/womens-classic-hoodie-rw01468-oatmeal-heather",
+  "colors": [
+    {
+      "n": "Oatmeal Heather",
+      "hex": "#D4C8B4",
+      "imgs": [
+        "essentials-womens-essentials-fw26-classic-hoodie--oatmeal-heather--1.webp",
+        "essentials-womens-essentials-fw26-classic-hoodie--oatmeal-heather--2.webp",
+        "essentials-womens-essentials-fw26-classic-hoodie--oatmeal-heather--3.webp",
+        "essentials-womens-essentials-fw26-classic-hoodie--oatmeal-heather--4.webp",
+        "essentials-womens-essentials-fw26-classic-hoodie--oatmeal-heather--5.webp"
+      ]
+    },
+    {
+      "n": "Warm Heather",
+      "hex": "#C4A88A",
+      "imgs": [
+        "essentials-womens-essentials-fw26-classic-hoodie--warm-heather--1.webp",
+        "essentials-womens-essentials-fw26-classic-hoodie--warm-heather--2.webp",
+        "essentials-womens-essentials-fw26-classic-hoodie--warm-heather--3.webp",
+        "essentials-womens-essentials-fw26-classic-hoodie--warm-heather--4.webp",
+        "essentials-womens-essentials-fw26-classic-hoodie--warm-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 390
+}

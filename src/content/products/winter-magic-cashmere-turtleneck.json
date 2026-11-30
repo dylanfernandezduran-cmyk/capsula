@@ -1,0 +1,25 @@
+{
+  "id": "winter-magic-cashmere-turtleneck",
+  "name": "Winter Magic Cashmere Turtleneck",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "You’ll never need to sacrifice style for comfort with the Winter Magic Cashmere Turtleneck. Fit to pair with the matching pants or the Courchevel Silk Slip Dress alike, this quintessential knit is a winter wardrobe essential. It’s the perfect base layer for any alpine outfit that will keep you warm and luxe every time you wear it.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3921p-winter-magic-cashmere-turtleneck-ivory",
+  "colors": [
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "winter-magic-cashmere-turtleneck--ivory--1.webp",
+        "winter-magic-cashmere-turtleneck--ivory--2.webp",
+        "winter-magic-cashmere-turtleneck--ivory--3.webp",
+        "winter-magic-cashmere-turtleneck--ivory--4.webp",
+        "winter-magic-cashmere-turtleneck--ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 371
+}

@@ -1,0 +1,34 @@
+{
+  "id": "essentials-womens-embossed-fw26-cropped-zip-up-hoodie",
+  "name": "Womens Embossed FW26 Cropped Zip-Up Hoodie",
+  "brand": "Fear of God ESSENTIALS",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1200,
+  "desc": "The Womens Modern Cropped Zip Up Hoodie is crafted from 480GSM fleece, delivering a substantial feel. The hoodie is designed with relaxed, boxy proportions and dropped shoulders. A Fear of God Essentials embossed 3D logo spans the front, while additional details include a front double full-zip,, side pockets, rib-knit cuffs and waist hem. The look is finished with a signature Essentials Fear of God label on the hood.",
+  "official": "https://fearofgod.com/products/womens-modern-cropped-zip-up-hoodie-rw01481-ash-heather",
+  "colors": [
+    {
+      "n": "Ash Heather",
+      "hex": "#B0AAA4",
+      "imgs": [
+        "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--ash-heather--1.webp",
+        "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--ash-heather--2.webp",
+        "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--ash-heather--3.webp"
+      ]
+    },
+    {
+      "n": "Warm Heather",
+      "hex": "#C4A88A",
+      "imgs": [
+        "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--warm-heather--1.webp",
+        "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--warm-heather--2.webp",
+        "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--warm-heather--3.webp",
+        "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--warm-heather--4.webp",
+        "essentials-womens-embossed-fw26-cropped-zip-up-hoodie--warm-heather--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 388
+}

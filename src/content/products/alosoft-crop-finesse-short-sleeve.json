@@ -1,0 +1,38 @@
+{
+  "id": "alosoft-crop-finesse-short-sleeve",
+  "name": "Alosoft Crop Finesse Short Sleeve",
+  "brand": "Alo Yoga",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "Strong in the studio, sweet on the street. The Alosoft Crop Finesse Short Sleeve has all the performance qualities you love, plus a baby tee silhouette and super-soft feel. It’s a yoga wardrobe staple.",
+  "official": "https://www.aloyoga.com/products/w1406r-alosoft-crop-finesse-short-sleeve-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#dbdbdb",
+      "imgs": [
+        "alosoft-crop-finesse-short-sleeve--black--1.webp",
+        "alosoft-crop-finesse-short-sleeve--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#6c4b36",
+      "imgs": [
+        "alosoft-crop-finesse-short-sleeve--navy--1.webp",
+        "alosoft-crop-finesse-short-sleeve--navy--2.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#504443",
+      "imgs": [
+        "alosoft-crop-finesse-short-sleeve--white--1.webp",
+        "alosoft-crop-finesse-short-sleeve--white--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 32
+}

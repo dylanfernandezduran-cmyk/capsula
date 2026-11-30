@@ -1,0 +1,22 @@
+{
+  "id": "utility-mat-bag",
+  "name": "Utility Mat Bag",
+  "brand": "Alo Yoga",
+  "category": "accesorios",
+  "categoryLabel": "Accesorios",
+  "price": 800,
+  "desc": "A yoga class necessity. The Yoga Mat Bag is studio-street smart with a soft, adjustable shoulder strap and a top handle for easy carrying. Easily attach your keys with the carabiner hook and store small essentials in.",
+  "official": "https://www.aloyoga.com/products/a0158u-utility-mat-bag-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "utility-mat-bag--black--1.webp",
+        "utility-mat-bag--black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 80
+}

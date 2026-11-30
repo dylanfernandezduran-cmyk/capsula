@@ -1,0 +1,25 @@
+{
+  "id": "cashmere-wool-full-length-rugby-polo",
+  "name": "Cashmere Wool Full Length Rugby Polo",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Cashmere Wool Rugby Polo is a cold weather essential every wardrobe needs. This style is made of an ultra-luxe wool cashmere blend that has a soft-to-the-touch feel. It has an easy fit with a full-length silhouette, a subtle V-neck design, and a fun collar. It's the perfect piece to layer or wear on its own with your favorite trousers.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31163r-cashmere-wool-full-length-rugby-polo-espresso-ivory-moonshadow-blue",
+  "colors": [
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "cashmere-wool-full-length-rugby-polo--espresso--1.webp",
+        "cashmere-wool-full-length-rugby-polo--espresso--2.webp",
+        "cashmere-wool-full-length-rugby-polo--espresso--3.webp",
+        "cashmere-wool-full-length-rugby-polo--espresso--4.webp",
+        "cashmere-wool-full-length-rugby-polo--espresso--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 145
+}

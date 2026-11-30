@@ -1,0 +1,47 @@
+{
+  "id": "pinstripe-hoodie",
+  "name": "Pinstripe Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "A streetwear essential, elevated. The Pinstripe Hoodie is made of a heavyweight fleece that pairs a relaxed, oversized fit with a plush interior and chic pinstripe pattern. It’s finished with a kangaroo pocket and ribbed trim for a clean, structured feel that looks as good layered as it does solo. Pair it with the matching Pinstripe Short or Jogger for a head-to-toe outfit.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3051r-pinstripe-hoodie-black-pinstripe",
+  "colors": [
+    {
+      "n": "Black Pinstripe",
+      "hex": "#161616",
+      "imgs": [
+        "pinstripe-hoodie--black-pinstripe--1.webp",
+        "pinstripe-hoodie--black-pinstripe--2.webp",
+        "pinstripe-hoodie--black-pinstripe--3.webp",
+        "pinstripe-hoodie--black-pinstripe--4.webp",
+        "pinstripe-hoodie--black-pinstripe--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso Pinstripe",
+      "hex": "#3C2A21",
+      "imgs": [
+        "pinstripe-hoodie--espresso-pinstripe--1.webp",
+        "pinstripe-hoodie--espresso-pinstripe--2.webp",
+        "pinstripe-hoodie--espresso-pinstripe--3.webp",
+        "pinstripe-hoodie--espresso-pinstripe--4.webp",
+        "pinstripe-hoodie--espresso-pinstripe--5.webp"
+      ]
+    },
+    {
+      "n": "Bone Pinstripe",
+      "hex": "#E8E0D4",
+      "imgs": [
+        "pinstripe-hoodie--bone-pinstripe--1.webp",
+        "pinstripe-hoodie--bone-pinstripe--2.webp",
+        "pinstripe-hoodie--bone-pinstripe--3.webp",
+        "pinstripe-hoodie--bone-pinstripe--4.webp",
+        "pinstripe-hoodie--bone-pinstripe--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 171
+}

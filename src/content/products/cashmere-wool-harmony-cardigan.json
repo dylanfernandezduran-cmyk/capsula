@@ -1,0 +1,46 @@
+{
+  "id": "cashmere-wool-harmony-cardigan",
+  "name": "Cashmere Wool Harmony Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Cashmere Wool Harmony Cardigan is the elevated everyday essential every wardrobe needs. This chic style has an easy fit with a waist-grazing silhouette and is made from an ultra-soft wool-cashmere blend with a ribbed texture that feels just as comfortable as it looks. Throw it on over an activewear set or wear it with the Harmony Trouser for a sleek look you'll never want to take off.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31093r-cashmere-wool-harmony-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-wool-harmony-cardigan--black--1.webp",
+        "cashmere-wool-harmony-cardigan--black--2.webp",
+        "cashmere-wool-harmony-cardigan--black--3.webp",
+        "cashmere-wool-harmony-cardigan--black--4.webp",
+        "cashmere-wool-harmony-cardigan--black--5.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "cashmere-wool-harmony-cardigan--rich-bordeaux--1.webp",
+        "cashmere-wool-harmony-cardigan--rich-bordeaux--2.webp",
+        "cashmere-wool-harmony-cardigan--rich-bordeaux--3.webp",
+        "cashmere-wool-harmony-cardigan--rich-bordeaux--4.webp",
+        "cashmere-wool-harmony-cardigan--rich-bordeaux--5.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "cashmere-wool-harmony-cardigan--midnight-green--1.webp",
+        "cashmere-wool-harmony-cardigan--midnight-green--2.webp",
+        "cashmere-wool-harmony-cardigan--midnight-green--3.webp",
+        "cashmere-wool-harmony-cardigan--midnight-green--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 146
+}

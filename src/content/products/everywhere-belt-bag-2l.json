@@ -1,0 +1,24 @@
+{
+  "id": "everywhere-belt-bag-2l",
+  "name": "Everywhere Belt Bag Large 2L",
+  "brand": "lululemon",
+  "category": "accesorios",
+  "categoryLabel": "Accesorios",
+  "price": 800,
+  "desc": "La misma forma de la Everywhere, con un litro extra para lo esencial.",
+  "official": "https://shop.lululemon.com/p/everywhere-belt-bag-large/y6a8u335ag",
+  "colors": [
+    {
+      "n": "Pink Pearl/Rose Gold",
+      "hex": "#e8cacc",
+      "imgs": [
+        "everywhere-belt-bag-2l--c0--1.webp",
+        "everywhere-belt-bag-2l--c0--2.webp",
+        "everywhere-belt-bag-2l--c0--3.webp",
+        "everywhere-belt-bag-2l--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 108
+}

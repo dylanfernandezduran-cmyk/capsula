@@ -1,0 +1,55 @@
+{
+  "id": "conjunto-airbrush-heart-throb",
+  "name": "Conjunto Airbrush Heart Throb",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: Airbrush Heart Throb Bra + Airbrush High-Waist Heart Throb Legging, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/w9680r-airbrush-heart-throb-bra-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#ac9186",
+      "imgs": [
+        "conjunto-airbrush-heart-throb--black-white--1.webp",
+        "conjunto-airbrush-heart-throb--black-white--2.webp",
+        "conjunto-airbrush-heart-throb--black-white--3.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl/White",
+      "hex": "#958380",
+      "imgs": [
+        "conjunto-airbrush-heart-throb--frosted-pearl-white--1.webp",
+        "conjunto-airbrush-heart-throb--frosted-pearl-white--2.webp",
+        "conjunto-airbrush-heart-throb--frosted-pearl-white--3.webp"
+      ]
+    },
+    {
+      "n": "Navy/White",
+      "hex": "#705748",
+      "imgs": [
+        "conjunto-airbrush-heart-throb--navy-white--1.webp",
+        "conjunto-airbrush-heart-throb--navy-white--2.webp",
+        "conjunto-airbrush-heart-throb--navy-white--3.webp"
+      ]
+    },
+    {
+      "n": "White/Black",
+      "hex": "#6d6560",
+      "imgs": [
+        "conjunto-airbrush-heart-throb--white-black--1.webp",
+        "conjunto-airbrush-heart-throb--white-black--2.webp",
+        "conjunto-airbrush-heart-throb--white-black--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/w51298r-airbrush-high-waist-heart-throb-legging-black-white",
+  "set_pieces": [
+    "Airbrush Heart Throb Bra",
+    "Airbrush High-Waist Heart Throb Legging"
+  ],
+  "gender": "mujer",
+  "order": 82
+}

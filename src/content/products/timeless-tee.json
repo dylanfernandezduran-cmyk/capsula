@@ -1,0 +1,22 @@
+{
+  "id": "timeless-tee",
+  "name": "Timeless Tee",
+  "brand": "Alo Yoga",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "The Timeless Tee is the definition of an elevated basic that every wardrobe needs. This style is made from a soft cotton blend that has a slight stretch. It’s designed to have a slightly fitted look with a.",
+  "official": "https://www.aloyoga.com/products/w1509r-timeless-tee-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "timeless-tee--black--1.webp",
+        "timeless-tee--black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 39
+}

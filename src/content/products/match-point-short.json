@@ -1,0 +1,38 @@
+{
+  "id": "match-point-short",
+  "name": "Match Point Short",
+  "brand": "Alo Yoga",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 1200,
+  "desc": "Game, set, match. The Match Point Short is a performance staple. It’s made from a lightweight swishy fabric and has a relaxed fit and built-in brief that was made to keep up while you’re pushing the limits on the.",
+  "official": "https://www.aloyoga.com/products/w6334r-match-point-short-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#2b2724",
+      "imgs": [
+        "match-point-short--black--1.webp",
+        "match-point-short--black--2.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#8e898c",
+      "imgs": [
+        "match-point-short--frosted-pearl--1.webp",
+        "match-point-short--frosted-pearl--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#21270e",
+      "imgs": [
+        "match-point-short--navy--1.webp",
+        "match-point-short--navy--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 51
+}

@@ -1,0 +1,83 @@
+{
+  "id": "airlift-winter-warm-high-waist-legging",
+  "name": "Airlift Winter Warm High-Waist Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Soft enough to curl up in, sculpting enough to sweat in, and chic enough to step out in. The Airlift Winter Warm High-Waist Legging is the foundation piece your seasonal wardrobe has been missing. Made from our signature Airlift fabric, this style features a soft, brushed interior that adds extra warmth when the temps are particularly low. Consider them your go-to piece for cool mornings at the.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51220r-warm-airlift-high-waist-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-winter-warm-high-waist-legging--black--1.webp",
+        "airlift-winter-warm-high-waist-legging--black--2.webp",
+        "airlift-winter-warm-high-waist-legging--black--3.webp",
+        "airlift-winter-warm-high-waist-legging--black--4.webp",
+        "airlift-winter-warm-high-waist-legging--black--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "airlift-winter-warm-high-waist-legging--espresso--1.webp",
+        "airlift-winter-warm-high-waist-legging--espresso--3.webp",
+        "airlift-winter-warm-high-waist-legging--espresso--4.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost",
+      "hex": "#D8DEE6",
+      "imgs": [
+        "airlift-winter-warm-high-waist-legging--winter-frost--1.webp",
+        "airlift-winter-warm-high-waist-legging--winter-frost--2.webp",
+        "airlift-winter-warm-high-waist-legging--winter-frost--3.webp",
+        "airlift-winter-warm-high-waist-legging--winter-frost--4.webp",
+        "airlift-winter-warm-high-waist-legging--winter-frost--5.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "airlift-winter-warm-high-waist-legging--rich-bordeaux--1.webp",
+        "airlift-winter-warm-high-waist-legging--rich-bordeaux--2.webp",
+        "airlift-winter-warm-high-waist-legging--rich-bordeaux--3.webp",
+        "airlift-winter-warm-high-waist-legging--rich-bordeaux--4.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#4A4744",
+      "imgs": [
+        "airlift-winter-warm-high-waist-legging--deep-gravel--1.webp",
+        "airlift-winter-warm-high-waist-legging--deep-gravel--2.webp",
+        "airlift-winter-warm-high-waist-legging--deep-gravel--4.webp"
+      ]
+    },
+    {
+      "n": "Moonshadow Blue",
+      "hex": "#4A5F73",
+      "imgs": [
+        "airlift-winter-warm-high-waist-legging--moonshadow-blue--1.webp",
+        "airlift-winter-warm-high-waist-legging--moonshadow-blue--2.webp",
+        "airlift-winter-warm-high-waist-legging--moonshadow-blue--3.webp",
+        "airlift-winter-warm-high-waist-legging--moonshadow-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "airlift-winter-warm-high-waist-legging--midnight-green--1.webp",
+        "airlift-winter-warm-high-waist-legging--midnight-green--2.webp",
+        "airlift-winter-warm-high-waist-legging--midnight-green--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 261
+}

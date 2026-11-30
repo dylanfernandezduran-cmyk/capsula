@@ -1,0 +1,41 @@
+{
+  "id": "airbrush-high-waist-bootcut-legging-short",
+  "name": "Airbrush High-Waist Bootcut Legging (Short)",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airbrush Bootcut 7/8 Legging is a must-have. Made from our signature Airbrush performance fabric, this style features a sleek silhouette that flatters from every angle with a high-rise fit complete with a wide.",
+  "official": "https://www.aloyoga.com/es-mx/products/w51119r-airbrush-high-waist-7-8-bootcut-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "airbrush-high-waist-bootcut-legging-short--black--1.webp",
+        "airbrush-high-waist-bootcut-legging-short--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#cfc7bd",
+      "imgs": [
+        "airbrush-high-waist-bootcut-legging-short--navy--1.webp",
+        "airbrush-high-waist-bootcut-legging-short--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "airbrush-high-waist-bootcut-legging-short--ivory--1.webp",
+        "airbrush-high-waist-bootcut-legging-short--ivory--2.webp",
+        "airbrush-high-waist-bootcut-legging-short--ivory--3.webp",
+        "airbrush-high-waist-bootcut-legging-short--ivory--4.webp",
+        "airbrush-high-waist-bootcut-legging-short--ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 19
+}

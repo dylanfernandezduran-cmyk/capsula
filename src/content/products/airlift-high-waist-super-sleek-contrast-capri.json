@@ -1,0 +1,25 @@
+{
+  "id": "airlift-high-waist-super-sleek-contrast-capri",
+  "name": "Airlift High-Waist Super Sleek Contrast Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "We’re leaning into capris right now. The Airlift Super Sleek Contrast Capri was made for sweat-inducing workouts, chic coffee runs, and everything in between. Made from our signature Airlift fabric, this high-compression style features a bonded waistband and no front seam for a snug and sleek look. Pair it with the Super Sleek Bra for an easy and effortless fit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54232r-airlift-high-waist-super-sleek-contrast-capri-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-super-sleek-contrast-capri--black-white--1.webp",
+        "airlift-high-waist-super-sleek-contrast-capri--black-white--2.webp",
+        "airlift-high-waist-super-sleek-contrast-capri--black-white--3.webp",
+        "airlift-high-waist-super-sleek-contrast-capri--black-white--4.webp",
+        "airlift-high-waist-super-sleek-contrast-capri--black-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 376
+}

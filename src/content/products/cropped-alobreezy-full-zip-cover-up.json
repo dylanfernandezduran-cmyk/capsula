@@ -1,0 +1,47 @@
+{
+  "id": "cropped-alobreezy-full-zip-cover-up",
+  "name": "Cropped AloBreezy Full-Zip Cover Up",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Looking for the perfect jacket for all your between-season looks? The Cropped AloBreezy Full-Zip is it. This waist-grazing silhouette is made of a lightweight, stretchy material that’s perfect for those days when a light layer is all you need.",
+  "official": "https://www.aloyoga.com/es-mx/products/w4721r-cropped-breezy-full-zip-cover-up-black",
+  "colors": [
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "cropped-alobreezy-full-zip-cover-up--white--1.webp",
+        "cropped-alobreezy-full-zip-cover-up--white--2.webp",
+        "cropped-alobreezy-full-zip-cover-up--white--3.webp",
+        "cropped-alobreezy-full-zip-cover-up--white--4.webp",
+        "cropped-alobreezy-full-zip-cover-up--white--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cropped-alobreezy-full-zip-cover-up--black--1.webp",
+        "cropped-alobreezy-full-zip-cover-up--black--2.webp",
+        "cropped-alobreezy-full-zip-cover-up--black--3.webp",
+        "cropped-alobreezy-full-zip-cover-up--black--4.webp",
+        "cropped-alobreezy-full-zip-cover-up--black--5.webp"
+      ]
+    },
+    {
+      "n": "Sunshine",
+      "hex": "#888888",
+      "imgs": [
+        "cropped-alobreezy-full-zip-cover-up--sunshine--1.webp",
+        "cropped-alobreezy-full-zip-cover-up--sunshine--2.webp",
+        "cropped-alobreezy-full-zip-cover-up--sunshine--3.webp",
+        "cropped-alobreezy-full-zip-cover-up--sunshine--4.webp",
+        "cropped-alobreezy-full-zip-cover-up--sunshine--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 155
+}

@@ -1,0 +1,51 @@
+{
+  "id": "essentials-womens-modern-cropped-hoodie",
+  "name": "Womens Modern Cropped Hoodie",
+  "brand": "Fear of God ESSENTIALS",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1200,
+  "desc": "The Womens Modern Cropped Hoodie is crafted from 380GSM core fleece, delivering a substantial feel with balanced comfort and structure. The hoodie features a modern fit with boxy proportions, cropped length, and slouchy sleeves. The embroidered Essentials signature logo is branded on the front. Details include a double-layer hoodie, rib-knit cuffs, waist-hem, and Essentials label on the hood.",
+  "official": "https://fearofgod.com/products/essentials-womens-modern-cropped-hoodie-rw01598-marble-heather",
+  "colors": [
+    {
+      "n": "Marble Heather",
+      "hex": "#D8D4CE",
+      "imgs": [
+        "essentials-womens-modern-cropped-hoodie--marble-heather--1.webp",
+        "essentials-womens-modern-cropped-hoodie--marble-heather--2.webp",
+        "essentials-womens-modern-cropped-hoodie--marble-heather--3.webp",
+        "essentials-womens-modern-cropped-hoodie--marble-heather--4.webp"
+      ]
+    },
+    {
+      "n": "Pyrite Heather",
+      "hex": "#8A8478",
+      "imgs": [
+        "essentials-womens-modern-cropped-hoodie--pyrite-heather--1.webp",
+        "essentials-womens-modern-cropped-hoodie--pyrite-heather--2.webp",
+        "essentials-womens-modern-cropped-hoodie--pyrite-heather--3.webp"
+      ]
+    },
+    {
+      "n": "Night Sea",
+      "hex": "#1C2A38",
+      "imgs": [
+        "essentials-womens-modern-cropped-hoodie--night-sea--1.webp",
+        "essentials-womens-modern-cropped-hoodie--night-sea--2.webp",
+        "essentials-womens-modern-cropped-hoodie--night-sea--3.webp"
+      ]
+    },
+    {
+      "n": "Ink Black",
+      "hex": "#1A1A1A",
+      "imgs": [
+        "essentials-womens-modern-cropped-hoodie--ink-black--1.webp",
+        "essentials-womens-modern-cropped-hoodie--ink-black--2.webp",
+        "essentials-womens-modern-cropped-hoodie--ink-black--3.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 392
+}

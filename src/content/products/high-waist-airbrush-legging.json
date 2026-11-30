@@ -1,0 +1,96 @@
+{
+  "id": "high-waist-airbrush-legging",
+  "name": "High-Waist Airbrush Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Meet the legging that deserves a place in your rotation. Crafted from our signature Airbrush fabric, the Airbrush Legging feels like a second skin and looks like you meant to wear them out. They have a high-rise fit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w5473r-high-waist-airbrush-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#e0e0e0",
+      "imgs": [
+        "high-waist-airbrush-legging--black--1.webp",
+        "high-waist-airbrush-legging--black--2.webp"
+      ]
+    },
+    {
+      "n": "Anthracite",
+      "hex": "#3A3A3A",
+      "imgs": [
+        "high-waist-airbrush-legging--anthracite--1.webp",
+        "high-waist-airbrush-legging--anthracite--2.webp",
+        "high-waist-airbrush-legging--anthracite--3.webp",
+        "high-waist-airbrush-legging--anthracite--4.webp",
+        "high-waist-airbrush-legging--anthracite--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "high-waist-airbrush-legging--ivory--1.webp",
+        "high-waist-airbrush-legging--ivory--2.webp",
+        "high-waist-airbrush-legging--ivory--3.webp",
+        "high-waist-airbrush-legging--ivory--4.webp",
+        "high-waist-airbrush-legging--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "high-waist-airbrush-legging--white--1.webp",
+        "high-waist-airbrush-legging--white--2.webp",
+        "high-waist-airbrush-legging--white--3.webp",
+        "high-waist-airbrush-legging--white--4.webp"
+      ]
+    },
+    {
+      "n": "Candy Heart Pink",
+      "hex": "#E8A0B0",
+      "imgs": [
+        "high-waist-airbrush-legging--candy-heart-pink--1.webp",
+        "high-waist-airbrush-legging--candy-heart-pink--2.webp",
+        "high-waist-airbrush-legging--candy-heart-pink--3.webp",
+        "high-waist-airbrush-legging--candy-heart-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Light Provence Blue",
+      "hex": "#9BB5D1",
+      "imgs": [
+        "high-waist-airbrush-legging--light-provence-blue--1.webp",
+        "high-waist-airbrush-legging--light-provence-blue--2.webp",
+        "high-waist-airbrush-legging--light-provence-blue--3.webp",
+        "high-waist-airbrush-legging--light-provence-blue--4.webp",
+        "high-waist-airbrush-legging--light-provence-blue--5.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "high-waist-airbrush-legging--bamboo-green--1.webp",
+        "high-waist-airbrush-legging--bamboo-green--2.webp",
+        "high-waist-airbrush-legging--bamboo-green--3.webp",
+        "high-waist-airbrush-legging--bamboo-green--4.webp"
+      ]
+    },
+    {
+      "n": "Frosted Pearl",
+      "hex": "#EDE6DC",
+      "imgs": [
+        "high-waist-airbrush-legging--frosted-pearl--1.webp",
+        "high-waist-airbrush-legging--frosted-pearl--2.webp",
+        "high-waist-airbrush-legging--frosted-pearl--3.webp",
+        "high-waist-airbrush-legging--frosted-pearl--4.webp",
+        "high-waist-airbrush-legging--frosted-pearl--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 13
+}

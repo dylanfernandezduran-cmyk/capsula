@@ -1,0 +1,79 @@
+{
+  "id": "hazy-mock-neck-pullover",
+  "name": "Hazy Mock Neck Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "This sweater is our latest obsession. It’s soft, cozy and designed with the perfect oversized fit. Wear it during the day with a pair of cargo pants, or pair it with a pair of sweat shorts for a luxe, laid-back lounge look. It’s the pullover that can pull off anything.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3845r-hazy-mock-neck-pullover-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "hazy-mock-neck-pullover--black--1.webp",
+        "hazy-mock-neck-pullover--black--2.webp",
+        "hazy-mock-neck-pullover--black--3.webp",
+        "hazy-mock-neck-pullover--black--4.webp",
+        "hazy-mock-neck-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "hazy-mock-neck-pullover--athletic-heather-grey--1.webp",
+        "hazy-mock-neck-pullover--athletic-heather-grey--2.webp",
+        "hazy-mock-neck-pullover--athletic-heather-grey--3.webp",
+        "hazy-mock-neck-pullover--athletic-heather-grey--4.webp",
+        "hazy-mock-neck-pullover--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "hazy-mock-neck-pullover--ivory--1.webp",
+        "hazy-mock-neck-pullover--ivory--2.webp",
+        "hazy-mock-neck-pullover--ivory--3.webp",
+        "hazy-mock-neck-pullover--ivory--4.webp",
+        "hazy-mock-neck-pullover--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "hazy-mock-neck-pullover--espresso--1.webp",
+        "hazy-mock-neck-pullover--espresso--2.webp",
+        "hazy-mock-neck-pullover--espresso--3.webp",
+        "hazy-mock-neck-pullover--espresso--4.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "hazy-mock-neck-pullover--midnight-green--1.webp",
+        "hazy-mock-neck-pullover--midnight-green--2.webp",
+        "hazy-mock-neck-pullover--midnight-green--3.webp",
+        "hazy-mock-neck-pullover--midnight-green--4.webp",
+        "hazy-mock-neck-pullover--midnight-green--5.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#4A4744",
+      "imgs": [
+        "hazy-mock-neck-pullover--deep-gravel--1.webp",
+        "hazy-mock-neck-pullover--deep-gravel--2.webp",
+        "hazy-mock-neck-pullover--deep-gravel--3.webp",
+        "hazy-mock-neck-pullover--deep-gravel--4.webp",
+        "hazy-mock-neck-pullover--deep-gravel--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 161
+}

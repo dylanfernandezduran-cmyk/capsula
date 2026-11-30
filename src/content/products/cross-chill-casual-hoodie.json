@@ -1,0 +1,47 @@
+{
+  "id": "cross-chill-casual-hoodie",
+  "name": "Cross Chill Casual Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "It's what's on the inside that counts. Cut from water-resistant fabric, this hoodie has a warm fleece lining that surrounds you in softness.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/cross-chill-casual-hoodie/evvgk7zt49.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cross-chill-casual-hoodie--black--1.webp",
+        "cross-chill-casual-hoodie--black--2.webp",
+        "cross-chill-casual-hoodie--black--3.webp",
+        "cross-chill-casual-hoodie--black--4.webp",
+        "cross-chill-casual-hoodie--black--5.webp"
+      ]
+    },
+    {
+      "n": "Remixed Marine",
+      "hex": "#888888",
+      "imgs": [
+        "cross-chill-casual-hoodie--remixed-marine--1.webp",
+        "cross-chill-casual-hoodie--remixed-marine--2.webp",
+        "cross-chill-casual-hoodie--remixed-marine--3.webp",
+        "cross-chill-casual-hoodie--remixed-marine--4.webp",
+        "cross-chill-casual-hoodie--remixed-marine--5.webp"
+      ]
+    },
+    {
+      "n": "Light Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cross-chill-casual-hoodie--light-ivory--1.webp",
+        "cross-chill-casual-hoodie--light-ivory--2.webp",
+        "cross-chill-casual-hoodie--light-ivory--3.webp",
+        "cross-chill-casual-hoodie--light-ivory--4.webp",
+        "cross-chill-casual-hoodie--light-ivory--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 281
+}

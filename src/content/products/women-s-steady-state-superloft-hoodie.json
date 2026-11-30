@@ -1,0 +1,36 @@
+{
+  "id": "women-s-steady-state-superloft-hoodie",
+  "name": "Women's Steady State SuperLoft Hoodie",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Where soft meets loft. Made of cotton-blend SuperLoft™ fabric, this sweatshirt is soft on the outside with a brushed fleece interior for coziness you'll want to wear on repeat.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/womens-steady-state-superloft-hoodie/jxqpptndes.html",
+  "colors": [
+    {
+      "n": "Heathered Core Ultra Light Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "women-s-steady-state-superloft-hoodie--heathered-core-ultra-light-grey--1.webp",
+        "women-s-steady-state-superloft-hoodie--heathered-core-ultra-light-grey--2.webp",
+        "women-s-steady-state-superloft-hoodie--heathered-core-ultra-light-grey--3.webp",
+        "women-s-steady-state-superloft-hoodie--heathered-core-ultra-light-grey--4.webp",
+        "women-s-steady-state-superloft-hoodie--heathered-core-ultra-light-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "women-s-steady-state-superloft-hoodie--black--1.webp",
+        "women-s-steady-state-superloft-hoodie--black--2.webp",
+        "women-s-steady-state-superloft-hoodie--black--3.webp",
+        "women-s-steady-state-superloft-hoodie--black--4.webp",
+        "women-s-steady-state-superloft-hoodie--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 303
+}

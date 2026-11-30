@@ -1,0 +1,46 @@
+{
+  "id": "wool-cashmere-cropped-new-class-turtleneck-sweater",
+  "name": "Wool Cashmere Cropped New Class Turtleneck Sweater",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "What’s a closet without a little cashmere? The Wool Cashmere Cropped New Class Turtleneck Sweater is a classic, sophisticated silhouette crafted from a luxuriously soft fabric. It has a waist-grazing fit that pairs well with any high-waisted bottoms and a high neckline that keeps you cozy during any cold-weather outings. Layer it under your favorite coat or wear it on its own—either way, you’ll.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31006r-cashmere-new-class-turtleneck-sweater-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--black--1.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--black--2.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--black--3.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--black--4.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--black--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--ivory--1.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--ivory--2.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--ivory--3.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Chai Latte",
+      "hex": "#888888",
+      "imgs": [
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--chai-latte--1.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--chai-latte--2.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--chai-latte--3.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--chai-latte--4.webp",
+        "wool-cashmere-cropped-new-class-turtleneck-sweater--chai-latte--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 199
+}

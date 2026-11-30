@@ -1,0 +1,46 @@
+{
+  "id": "16-high-waist-airbrush-capri",
+  "name": "16\" High-Waist Airbrush Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Classic, cute, and in your favorite fabric. The 16\" Airbrush Capri is made from our signature medium compression performance fabric with a matte finish and a smooth, cotton-like feel. This style has a 16\" inseam and a high waist fit that's both flattering and sleek. Pair it with your favorite Airbrush bra for a head-to-toe look that seamlessly goes from workout to errands with no outfit change.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54385r-16-high-waist-airbrush-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "16-high-waist-airbrush-capri--black--1.webp",
+        "16-high-waist-airbrush-capri--black--2.webp",
+        "16-high-waist-airbrush-capri--black--3.webp",
+        "16-high-waist-airbrush-capri--black--4.webp",
+        "16-high-waist-airbrush-capri--black--5.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "16-high-waist-airbrush-capri--white--1.webp",
+        "16-high-waist-airbrush-capri--white--2.webp",
+        "16-high-waist-airbrush-capri--white--3.webp",
+        "16-high-waist-airbrush-capri--white--4.webp"
+      ]
+    },
+    {
+      "n": "Emerald Isle",
+      "hex": "#888888",
+      "imgs": [
+        "16-high-waist-airbrush-capri--emerald-isle--1.webp",
+        "16-high-waist-airbrush-capri--emerald-isle--2.webp",
+        "16-high-waist-airbrush-capri--emerald-isle--3.webp",
+        "16-high-waist-airbrush-capri--emerald-isle--4.webp",
+        "16-high-waist-airbrush-capri--emerald-isle--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 209
+}

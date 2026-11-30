@@ -1,0 +1,36 @@
+{
+  "id": "airlift-high-waist-alignment-legging",
+  "name": "Airlift High-Waist Alignment Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Find your flow in the Airlift Alignment Legging. This piece is made from our signature high-compression Airlift fabric and features a contrast logo waistband that adds a little something to your sleek look. Pair it with the Alignment Bra for the perfect outfit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54180r-airlift-high-waist-alignment-legging-black-white-2",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-alignment-legging--black-white--1.webp",
+        "airlift-high-waist-alignment-legging--black-white--2.webp",
+        "airlift-high-waist-alignment-legging--black-white--3.webp",
+        "airlift-high-waist-alignment-legging--black-white--4.webp",
+        "airlift-high-waist-alignment-legging--black-white--5.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "airlift-high-waist-alignment-legging--vintage-pink-white--1.webp",
+        "airlift-high-waist-alignment-legging--vintage-pink-white--2.webp",
+        "airlift-high-waist-alignment-legging--vintage-pink-white--3.webp",
+        "airlift-high-waist-alignment-legging--vintage-pink-white--4.webp",
+        "airlift-high-waist-alignment-legging--vintage-pink-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 238
+}

@@ -1,0 +1,47 @@
+{
+  "id": "wool-blend-base-layer-tight-28",
+  "name": "Wool-Blend Base Layer Tight 28\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Layering on lock. These soft, lightweight tights are blended with merino wool for increased thermoregulation and warmth when worn under other layers.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/wool-blend-base-layer-tight-28%22/prod20005455.html",
+  "colors": [
+    {
+      "n": "Black/Light Ivory",
+      "hex": "#161616",
+      "imgs": [
+        "wool-blend-base-layer-tight-28--black-light-ivory--1.webp",
+        "wool-blend-base-layer-tight-28--black-light-ivory--2.webp",
+        "wool-blend-base-layer-tight-28--black-light-ivory--3.webp",
+        "wool-blend-base-layer-tight-28--black-light-ivory--4.webp",
+        "wool-blend-base-layer-tight-28--black-light-ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Palm Deco/Rainforest Green",
+      "hex": "#2F4F3A",
+      "imgs": [
+        "wool-blend-base-layer-tight-28--palm-deco-rainforest-green--1.webp",
+        "wool-blend-base-layer-tight-28--palm-deco-rainforest-green--2.webp",
+        "wool-blend-base-layer-tight-28--palm-deco-rainforest-green--3.webp",
+        "wool-blend-base-layer-tight-28--palm-deco-rainforest-green--4.webp",
+        "wool-blend-base-layer-tight-28--palm-deco-rainforest-green--5.webp"
+      ]
+    },
+    {
+      "n": "Light Ivory/Black",
+      "hex": "#161616",
+      "imgs": [
+        "wool-blend-base-layer-tight-28--light-ivory-black--1.webp",
+        "wool-blend-base-layer-tight-28--light-ivory-black--2.webp",
+        "wool-blend-base-layer-tight-28--light-ivory-black--3.webp",
+        "wool-blend-base-layer-tight-28--light-ivory-black--4.webp",
+        "wool-blend-base-layer-tight-28--light-ivory-black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 334
+}

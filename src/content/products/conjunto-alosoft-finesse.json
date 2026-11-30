@@ -1,0 +1,28 @@
+{
+  "id": "conjunto-alosoft-finesse",
+  "name": "Conjunto Alosoft Finesse",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: Alosoft Crop Finesse Short Sleeve + Alosoft High-Waist 7/8 Highlight Legging, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/w1406r-alosoft-crop-finesse-short-sleeve-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#dbdbdb",
+      "imgs": [
+        "conjunto-alosoft-finesse--black--1.webp",
+        "conjunto-alosoft-finesse--black--2.webp",
+        "conjunto-alosoft-finesse--black--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/w51104r-alosoft-high-waist-7-8-highlight-legging-black",
+  "set_pieces": [
+    "Alosoft Crop Finesse Short Sleeve",
+    "Alosoft High-Waist 7/8 Highlight Legging"
+  ],
+  "gender": "mujer",
+  "order": 90
+}

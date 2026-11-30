@@ -1,0 +1,36 @@
+{
+  "id": "cold-weather-running-thermal-half-zip",
+  "name": "Cold-Weather Running Thermal Half Zip",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Recommit to cold weather runs. Featuring warm, sweat-wicking fabric, water-repellent overlays, and reflective details, this half zip helps frosty miles fly by.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/cold-weather-running-thermal-half-zip/nrgdx49kqs.html",
+  "colors": [
+    {
+      "n": "Bleu Nuit",
+      "hex": "#888888",
+      "imgs": [
+        "cold-weather-running-thermal-half-zip--bleu-nuit--1.webp",
+        "cold-weather-running-thermal-half-zip--bleu-nuit--2.webp",
+        "cold-weather-running-thermal-half-zip--bleu-nuit--3.webp",
+        "cold-weather-running-thermal-half-zip--bleu-nuit--4.webp",
+        "cold-weather-running-thermal-half-zip--bleu-nuit--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cold-weather-running-thermal-half-zip--black--1.webp",
+        "cold-weather-running-thermal-half-zip--black--2.webp",
+        "cold-weather-running-thermal-half-zip--black--3.webp",
+        "cold-weather-running-thermal-half-zip--black--4.webp",
+        "cold-weather-running-thermal-half-zip--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 279
+}

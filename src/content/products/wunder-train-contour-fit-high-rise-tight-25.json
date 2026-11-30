@@ -1,0 +1,36 @@
+{
+  "id": "wunder-train-contour-fit-high-rise-tight-25",
+  "name": "Wunder Train Contour Fit High-Rise Tight 25\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Train hard, not hot. Made from Everlux™ fabric, the Wunder Train Contour Fit collection manages heat and sweat, while the adjusted hip-to-waist ratio fits your curves.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/wunder-train-contour-fit-high-rise-tight-25%22/prod10990041.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "wunder-train-contour-fit-high-rise-tight-25--black--1.webp",
+        "wunder-train-contour-fit-high-rise-tight-25--black--2.webp",
+        "wunder-train-contour-fit-high-rise-tight-25--black--3.webp",
+        "wunder-train-contour-fit-high-rise-tight-25--black--4.webp",
+        "wunder-train-contour-fit-high-rise-tight-25--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "wunder-train-contour-fit-high-rise-tight-25--true-navy--1.webp",
+        "wunder-train-contour-fit-high-rise-tight-25--true-navy--2.webp",
+        "wunder-train-contour-fit-high-rise-tight-25--true-navy--3.webp",
+        "wunder-train-contour-fit-high-rise-tight-25--true-navy--4.webp",
+        "wunder-train-contour-fit-high-rise-tight-25--true-navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 335
+}

@@ -1,0 +1,24 @@
+{
+  "id": "sway-game-day-rugby-coverup",
+  "name": "Sway Game Day Rugby Coverup",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Cool, chic, and ready for anything. The Sway Game Day Rugby Coverup is the preppy essential you need. It's made of a soft cotton blend with a semi-structured feel and has an easy fit with a cropped silhouette. Whether you're going out or staying in, it's the perfect style to pair with leggings, trousers, shorts, or sweats.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31096r-rugby-shirt-navy-ivory",
+  "colors": [
+    {
+      "n": "Navy/Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "sway-game-day-rugby-coverup--navy-ivory--1.webp",
+        "sway-game-day-rugby-coverup--navy-ivory--2.webp",
+        "sway-game-day-rugby-coverup--navy-ivory--3.webp",
+        "sway-game-day-rugby-coverup--navy-ivory--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 186
+}

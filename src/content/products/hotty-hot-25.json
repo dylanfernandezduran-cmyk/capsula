@@ -1,0 +1,24 @@
+{
+  "id": "hotty-hot-25",
+  "name": "Hotty Hot High-Rise Lined Short 2.5\"",
+  "brand": "lululemon",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 1200,
+  "desc": "Hotty Hot de 2.5 pulgadas, con liner, cordón continuo y bolsillo secreto.",
+  "official": "https://shop.lululemon.com/p/hotty-hot-short-hr/zmvnnefy6j",
+  "colors": [
+    {
+      "n": "Blanco",
+      "hex": "#dfdfdf",
+      "imgs": [
+        "hotty-hot-25--c0--1.webp",
+        "hotty-hot-25--c0--2.webp",
+        "hotty-hot-25--c0--3.webp",
+        "hotty-hot-25--c0--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 110
+}

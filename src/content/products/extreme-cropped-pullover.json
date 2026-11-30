@@ -1,0 +1,24 @@
+{
+  "id": "extreme-cropped-pullover",
+  "name": "Extreme Cropped Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Short, sweet, and ultra-chic. The Extreme Cropped Pullover is a wardrobe must-have. Wear this cropped silhouette with an edgy pair of trousers, or pair it with your favorite tennis skirt for an on-court look that serves.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3905r-extreme-cropped-pullover-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "extreme-cropped-pullover--black--1.webp",
+        "extreme-cropped-pullover--black--2.webp",
+        "extreme-cropped-pullover--black--3.webp",
+        "extreme-cropped-pullover--black--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 160
+}

@@ -1,0 +1,30 @@
+{
+  "id": "ribbed-en-pointe-tank",
+  "name": "Ribbed En Pointe Tank",
+  "brand": "Alo Yoga",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 1500,
+  "desc": "This tank is so en pointe. The ribbed fabric adds a subtle touch of texture, and the side cinching lets you customize the crop of the hemline. With a comfy, built-in shelf bra and a double-layered front, you can.",
+  "official": "https://www.aloyoga.com/products/w9777r-ribbed-en-pointe-tank-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#dbdbdb",
+      "imgs": [
+        "ribbed-en-pointe-tank--black--1.webp",
+        "ribbed-en-pointe-tank--black--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#a0856c",
+      "imgs": [
+        "ribbed-en-pointe-tank--espresso--1.webp",
+        "ribbed-en-pointe-tank--espresso--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 40
+}

@@ -1,0 +1,66 @@
+{
+  "id": "sheer-cashmere-cropped-cardigan",
+  "name": "Sheer Cashmere Cropped Cardigan",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Sweater weather is year-round—especially when it’s this sweater. The Sheer Cashmere Cropped Cardigan was made for sunny days. This style is made of a lightweight, slightly sheer cashmere, which is the throw-on-and-go piece your wardrobe has been missing. Use it to complete the perfect chill day in look or add it to the weekly rotation of pre-pilates class jackets (you know the one).",
+  "official": "https://www.aloyoga.com/es-mx/products/w3946r-sheer-cashmere-cropped-cardigan-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "sheer-cashmere-cropped-cardigan--black--1.webp",
+        "sheer-cashmere-cropped-cardigan--black--2.webp",
+        "sheer-cashmere-cropped-cardigan--black--3.webp",
+        "sheer-cashmere-cropped-cardigan--black--4.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "sheer-cashmere-cropped-cardigan--athletic-heather-grey--1.webp",
+        "sheer-cashmere-cropped-cardigan--athletic-heather-grey--2.webp",
+        "sheer-cashmere-cropped-cardigan--athletic-heather-grey--3.webp",
+        "sheer-cashmere-cropped-cardigan--athletic-heather-grey--4.webp",
+        "sheer-cashmere-cropped-cardigan--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "sheer-cashmere-cropped-cardigan--ivory--1.webp",
+        "sheer-cashmere-cropped-cardigan--ivory--2.webp",
+        "sheer-cashmere-cropped-cardigan--ivory--3.webp",
+        "sheer-cashmere-cropped-cardigan--ivory--4.webp",
+        "sheer-cashmere-cropped-cardigan--ivory--5.webp"
+      ]
+    },
+    {
+      "n": "Taupe",
+      "hex": "#888888",
+      "imgs": [
+        "sheer-cashmere-cropped-cardigan--taupe--1.webp",
+        "sheer-cashmere-cropped-cardigan--taupe--2.webp",
+        "sheer-cashmere-cropped-cardigan--taupe--3.webp",
+        "sheer-cashmere-cropped-cardigan--taupe--4.webp"
+      ]
+    },
+    {
+      "n": "Pink Wild Rose",
+      "hex": "#888888",
+      "imgs": [
+        "sheer-cashmere-cropped-cardigan--pink-wild-rose--1.webp",
+        "sheer-cashmere-cropped-cardigan--pink-wild-rose--2.webp",
+        "sheer-cashmere-cropped-cardigan--pink-wild-rose--3.webp",
+        "sheer-cashmere-cropped-cardigan--pink-wild-rose--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 180
+}

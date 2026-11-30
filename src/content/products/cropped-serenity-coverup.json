@@ -1,0 +1,136 @@
+{
+  "id": "cropped-serenity-coverup",
+  "name": "Cropped Serenity Coverup",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Elevate your post-workout look with the Cropped Serenity Coverup. With its ribbed mock neck and oversized, boxy silhouette, this style is the perfect piece that works for every recovery moment. Pair it with the.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3875r-cropped-serenity-coverup-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#cdb3a7",
+      "imgs": [
+        "cropped-serenity-coverup--black--1.webp",
+        "cropped-serenity-coverup--black--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#806554",
+      "imgs": [
+        "cropped-serenity-coverup--espresso--1.webp",
+        "cropped-serenity-coverup--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#797266",
+      "imgs": [
+        "cropped-serenity-coverup--ivory--1.webp",
+        "cropped-serenity-coverup--ivory--2.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#897060",
+      "imgs": [
+        "cropped-serenity-coverup--deep-gravel--1.webp",
+        "cropped-serenity-coverup--deep-gravel--2.webp"
+      ]
+    },
+    {
+      "n": "Light Cocoa",
+      "hex": "#A67B5B",
+      "imgs": [
+        "cropped-serenity-coverup--light-cocoa--1.webp",
+        "cropped-serenity-coverup--light-cocoa--2.webp",
+        "cropped-serenity-coverup--light-cocoa--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "cropped-serenity-coverup--navy--2.webp",
+        "cropped-serenity-coverup--navy--3.webp",
+        "cropped-serenity-coverup--navy--4.webp",
+        "cropped-serenity-coverup--navy--5.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#9A9A9A",
+      "imgs": [
+        "cropped-serenity-coverup--athletic-heather-grey--2.webp",
+        "cropped-serenity-coverup--athletic-heather-grey--4.webp",
+        "cropped-serenity-coverup--athletic-heather-grey--5.webp"
+      ]
+    },
+    {
+      "n": "Winter Frost",
+      "hex": "#D8DEE6",
+      "imgs": [
+        "cropped-serenity-coverup--winter-frost--1.webp",
+        "cropped-serenity-coverup--winter-frost--2.webp",
+        "cropped-serenity-coverup--winter-frost--3.webp",
+        "cropped-serenity-coverup--winter-frost--5.webp"
+      ]
+    },
+    {
+      "n": "Oatmeal Heather",
+      "hex": "#D9CDB8",
+      "imgs": [
+        "cropped-serenity-coverup--oatmeal-heather--1.webp",
+        "cropped-serenity-coverup--oatmeal-heather--2.webp",
+        "cropped-serenity-coverup--oatmeal-heather--3.webp",
+        "cropped-serenity-coverup--oatmeal-heather--4.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "cropped-serenity-coverup--olive-tree--1.webp",
+        "cropped-serenity-coverup--olive-tree--2.webp",
+        "cropped-serenity-coverup--olive-tree--3.webp",
+        "cropped-serenity-coverup--olive-tree--4.webp",
+        "cropped-serenity-coverup--olive-tree--5.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "cropped-serenity-coverup--rich-bordeaux--1.webp",
+        "cropped-serenity-coverup--rich-bordeaux--3.webp",
+        "cropped-serenity-coverup--rich-bordeaux--4.webp",
+        "cropped-serenity-coverup--rich-bordeaux--5.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "cropped-serenity-coverup--bamboo-green--1.webp",
+        "cropped-serenity-coverup--bamboo-green--2.webp",
+        "cropped-serenity-coverup--bamboo-green--4.webp",
+        "cropped-serenity-coverup--bamboo-green--5.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#1F3D32",
+      "imgs": [
+        "cropped-serenity-coverup--midnight-green--1.webp",
+        "cropped-serenity-coverup--midnight-green--2.webp",
+        "cropped-serenity-coverup--midnight-green--3.webp",
+        "cropped-serenity-coverup--midnight-green--4.webp",
+        "cropped-serenity-coverup--midnight-green--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 47
+}

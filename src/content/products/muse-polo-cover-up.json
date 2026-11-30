@@ -1,0 +1,40 @@
+{
+  "id": "muse-polo-cover-up",
+  "name": "Muse Polo Cover Up",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Muse Polo Cover Up takes lounge looks to the next level. This cozy style is made of a plush, soft fabric with a wide rib and features an easy, relaxed fit that layers over any look. It has a V-neckline and a.",
+  "official": "https://www.aloyoga.com/es-mx/products/w31149r-muse-polo-cover-up-black",
+  "colors": [
+    {
+      "n": "Ivory",
+      "hex": "#c4c0b7",
+      "imgs": [
+        "muse-polo-cover-up--ivory--1.webp",
+        "muse-polo-cover-up--ivory--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#cfcfcf",
+      "imgs": [
+        "muse-polo-cover-up--black--1.webp",
+        "muse-polo-cover-up--black--2.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#4A4744",
+      "imgs": [
+        "muse-polo-cover-up--deep-gravel--1.webp",
+        "muse-polo-cover-up--deep-gravel--2.webp",
+        "muse-polo-cover-up--deep-gravel--3.webp",
+        "muse-polo-cover-up--deep-gravel--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 75
+}

@@ -1,0 +1,34 @@
+{
+  "id": "airbrush-mid-rise-7-8-legging",
+  "name": "Airbrush Mid-Rise 7/8 Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "Your favorite legging is now in a new rise. The Airbrush Mid-Rise Legging is made from our signature medium compression performance fabric with a matte finish. This style features a mid-rise waistband for a nostalgic look that sits perfectly on the hips. Plus, our 7/8 length is perfect for petite girls or for taller girls who want to show a little ankle. Pair it with your favorite top or sports.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54451r-airbrush-mid-rise-7-8-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airbrush-mid-rise-7-8-legging--black--1.webp",
+        "airbrush-mid-rise-7-8-legging--black--2.webp",
+        "airbrush-mid-rise-7-8-legging--black--3.webp",
+        "airbrush-mid-rise-7-8-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "California Blue",
+      "hex": "#6FA0C8",
+      "imgs": [
+        "airbrush-mid-rise-7-8-legging--california-blue--1.webp",
+        "airbrush-mid-rise-7-8-legging--california-blue--2.webp",
+        "airbrush-mid-rise-7-8-legging--california-blue--3.webp",
+        "airbrush-mid-rise-7-8-legging--california-blue--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 228
+}

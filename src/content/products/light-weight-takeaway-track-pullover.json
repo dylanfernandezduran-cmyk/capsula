@@ -1,0 +1,75 @@
+{
+  "id": "light-weight-takeaway-track-pullover",
+  "name": "Light Weight Takeaway Track Pullover",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "The Light Weight Takeaway Track Pullover has just the right amount of retro vibes, done in a lightweight, softly swishy fabric with a quarter-zip neck. It has a cool relaxed cut, stretchy cuffs, zippered pockets and an adjustable bungee hem. Don't sleep on the matching pants, too.",
+  "official": "https://www.aloyoga.com/es-mx/products/m3259r-light-weight-takeaway-track-pullover-black-womens",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "light-weight-takeaway-track-pullover--black--1.webp",
+        "light-weight-takeaway-track-pullover--black--2.webp",
+        "light-weight-takeaway-track-pullover--black--3.webp",
+        "light-weight-takeaway-track-pullover--black--4.webp",
+        "light-weight-takeaway-track-pullover--black--5.webp"
+      ]
+    },
+    {
+      "n": "Gravel",
+      "hex": "#6B6560",
+      "imgs": [
+        "light-weight-takeaway-track-pullover--gravel--1.webp",
+        "light-weight-takeaway-track-pullover--gravel--2.webp",
+        "light-weight-takeaway-track-pullover--gravel--3.webp",
+        "light-weight-takeaway-track-pullover--gravel--4.webp"
+      ]
+    },
+    {
+      "n": "Desert Sage",
+      "hex": "#888888",
+      "imgs": [
+        "light-weight-takeaway-track-pullover--desert-sage--1.webp",
+        "light-weight-takeaway-track-pullover--desert-sage--2.webp",
+        "light-weight-takeaway-track-pullover--desert-sage--3.webp",
+        "light-weight-takeaway-track-pullover--desert-sage--4.webp"
+      ]
+    },
+    {
+      "n": "White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "light-weight-takeaway-track-pullover--white--1.webp",
+        "light-weight-takeaway-track-pullover--white--2.webp",
+        "light-weight-takeaway-track-pullover--white--3.webp",
+        "light-weight-takeaway-track-pullover--white--4.webp"
+      ]
+    },
+    {
+      "n": "Monument",
+      "hex": "#888888",
+      "imgs": [
+        "light-weight-takeaway-track-pullover--monument--1.webp",
+        "light-weight-takeaway-track-pullover--monument--2.webp",
+        "light-weight-takeaway-track-pullover--monument--3.webp",
+        "light-weight-takeaway-track-pullover--monument--4.webp"
+      ]
+    },
+    {
+      "n": "Java Brown",
+      "hex": "#5C4033",
+      "imgs": [
+        "light-weight-takeaway-track-pullover--java-brown--1.webp",
+        "light-weight-takeaway-track-pullover--java-brown--2.webp",
+        "light-weight-takeaway-track-pullover--java-brown--3.webp",
+        "light-weight-takeaway-track-pullover--java-brown--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 162
+}

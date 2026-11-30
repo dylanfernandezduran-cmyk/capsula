@@ -1,0 +1,25 @@
+{
+  "id": "airlift-winter-warm-1-4-zip-long-sleeve",
+  "name": "Airlift Winter Warm 1/4 Zip Long Sleeve",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1299,
+  "desc": "Fleecy and warm on the inside, sleek and sheeny on the outside, this is the ultimate layer for hitting the slopes or walking to your winter workout. It has a quarter-zip neck, thumbholes and a full-length hem that tucks like a dream. Fitwise, it skims the body for a flattering fit without being tight. And one last thing: there are Airlift Winter Warm High-Waist Leggings, should you want to.",
+  "official": "https://www.aloyoga.com/es-mx/products/w3788r-airlift-winter-warm-1-4-zip-long-sleeve-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-winter-warm-1-4-zip-long-sleeve--black--1.webp",
+        "airlift-winter-warm-1-4-zip-long-sleeve--black--2.webp",
+        "airlift-winter-warm-1-4-zip-long-sleeve--black--3.webp",
+        "airlift-winter-warm-1-4-zip-long-sleeve--black--4.webp",
+        "airlift-winter-warm-1-4-zip-long-sleeve--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 126
+}

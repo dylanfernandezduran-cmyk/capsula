@@ -1,0 +1,25 @@
+{
+  "id": "women-s-steady-state-superloft-oversized-crew",
+  "name": "Women's Steady State SuperLoft Oversized Crew",
+  "brand": "lululemon",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Relax, there's room. This sweatshirt combines an oversized fit and soft SuperLoft™ fabric to create the kind of cozy you'll want to wear on repeat.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/womens-steady-state-superloft-oversized-crew/jyux85d7om.html",
+  "colors": [
+    {
+      "n": "Heathered Core Ultra Light Grey",
+      "hex": "#8B1E1E",
+      "imgs": [
+        "women-s-steady-state-superloft-oversized-crew--heathered-core-ultra-light-grey--1.webp",
+        "women-s-steady-state-superloft-oversized-crew--heathered-core-ultra-light-grey--2.webp",
+        "women-s-steady-state-superloft-oversized-crew--heathered-core-ultra-light-grey--3.webp",
+        "women-s-steady-state-superloft-oversized-crew--heathered-core-ultra-light-grey--4.webp",
+        "women-s-steady-state-superloft-oversized-crew--heathered-core-ultra-light-grey--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 304
+}

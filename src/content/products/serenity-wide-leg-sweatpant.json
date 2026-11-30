@@ -1,0 +1,46 @@
+{
+  "id": "serenity-wide-leg-sweatpant",
+  "name": "Serenity Wide Leg Sweatpant",
+  "brand": "Alo Yoga",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "Elevate your post-workout look with the Serenity Wide Leg Sweatpant. Made of our signature Accolade fabric, this style has all the necessary details like zippered pockets, an interior drawcord, and a ribbed.",
+  "official": "https://www.aloyoga.com/products/w54162r-serenity-wide-leg-sweatpant-espresso",
+  "colors": [
+    {
+      "n": "Espresso",
+      "hex": "#8d6845",
+      "imgs": [
+        "serenity-wide-leg-sweatpant--espresso--1.webp",
+        "serenity-wide-leg-sweatpant--espresso--2.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#695a4d",
+      "imgs": [
+        "serenity-wide-leg-sweatpant--ivory--1.webp",
+        "serenity-wide-leg-sweatpant--ivory--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#6f5941",
+      "imgs": [
+        "serenity-wide-leg-sweatpant--black--1.webp",
+        "serenity-wide-leg-sweatpant--black--2.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#9f8b7c",
+      "imgs": [
+        "serenity-wide-leg-sweatpant--deep-gravel--1.webp",
+        "serenity-wide-leg-sweatpant--deep-gravel--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 69
+}

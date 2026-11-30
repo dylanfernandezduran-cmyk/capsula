@@ -1,0 +1,38 @@
+{
+  "id": "sway-bootcut-sweatpant",
+  "name": "Sway Bootcut Sweatpant",
+  "brand": "Alo Yoga",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 1500,
+  "desc": "With all the makings of a perfect chill pant, the Sway Bootcut Sweatpant elevates any lounge look with tailored lines and an elongating boot cut. The buttery-soft, cotton modal fabric moves with you while an external.",
+  "official": "https://www.aloyoga.com/products/w51304r-sway-bootcut-sweatpant-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#997b5f",
+      "imgs": [
+        "sway-bootcut-sweatpant--black--1.webp",
+        "sway-bootcut-sweatpant--black--2.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey",
+      "hex": "#cfbb96",
+      "imgs": [
+        "sway-bootcut-sweatpant--athletic-heather-grey--1.webp",
+        "sway-bootcut-sweatpant--athletic-heather-grey--2.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#d4d4d4",
+      "imgs": [
+        "sway-bootcut-sweatpant--deep-gravel--1.webp",
+        "sway-bootcut-sweatpant--deep-gravel--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 71
+}

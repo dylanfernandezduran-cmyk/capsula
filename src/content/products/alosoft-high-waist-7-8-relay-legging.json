@@ -1,0 +1,47 @@
+{
+  "id": "alosoft-high-waist-7-8-relay-legging",
+  "name": "Alosoft High-Waist 7/8 Relay Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Relay Legging is checking all of our boxes. That buttery-soft feel? Comes from our signature Alosoft fabric. That ultra-sleek look? Thanks to the subtle ribbing details and logo waistband that you love (you know the one). And there’s nothing better for beach runs or a day of errands than pairing it with the Relay Bra for the full fit.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54177r-alosoft-high-waist-7-8-relay-legging-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#161616",
+      "imgs": [
+        "alosoft-high-waist-7-8-relay-legging--black-white--1.webp",
+        "alosoft-high-waist-7-8-relay-legging--black-white--2.webp",
+        "alosoft-high-waist-7-8-relay-legging--black-white--3.webp",
+        "alosoft-high-waist-7-8-relay-legging--black-white--4.webp",
+        "alosoft-high-waist-7-8-relay-legging--black-white--5.webp"
+      ]
+    },
+    {
+      "n": "Athletic Heather Grey/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "alosoft-high-waist-7-8-relay-legging--athletic-heather-grey-white--1.webp",
+        "alosoft-high-waist-7-8-relay-legging--athletic-heather-grey-white--2.webp",
+        "alosoft-high-waist-7-8-relay-legging--athletic-heather-grey-white--3.webp",
+        "alosoft-high-waist-7-8-relay-legging--athletic-heather-grey-white--4.webp",
+        "alosoft-high-waist-7-8-relay-legging--athletic-heather-grey-white--5.webp"
+      ]
+    },
+    {
+      "n": "Satsuma Breeze/White",
+      "hex": "#F4F4F4",
+      "imgs": [
+        "alosoft-high-waist-7-8-relay-legging--satsuma-breeze-white--1.webp",
+        "alosoft-high-waist-7-8-relay-legging--satsuma-breeze-white--2.webp",
+        "alosoft-high-waist-7-8-relay-legging--satsuma-breeze-white--3.webp",
+        "alosoft-high-waist-7-8-relay-legging--satsuma-breeze-white--4.webp",
+        "alosoft-high-waist-7-8-relay-legging--satsuma-breeze-white--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 263
+}

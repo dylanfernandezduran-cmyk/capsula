@@ -1,0 +1,37 @@
+{
+  "id": "conjunto-airbrush-better-together",
+  "name": "Conjunto Airbrush Better Together",
+  "brand": "Alo Yoga",
+  "category": "sets",
+  "categoryLabel": "Conjuntos",
+  "price": 2500,
+  "desc": "Conjunto oficial de Alo Yoga: Airbrush Better Together Bra + Airbrush High-Waist 7/8 Better Together Legging, en el mismo color. Fotos oficiales de cada prenda.",
+  "official": "https://www.aloyoga.com/products/w9918r-airbrush-better-together-bra-black-white",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#af7556",
+      "imgs": [
+        "conjunto-airbrush-better-together--black-white--1.webp",
+        "conjunto-airbrush-better-together--black-white--2.webp",
+        "conjunto-airbrush-better-together--black-white--3.webp"
+      ]
+    },
+    {
+      "n": "Navy/White",
+      "hex": "#967769",
+      "imgs": [
+        "conjunto-airbrush-better-together--navy-white--1.webp",
+        "conjunto-airbrush-better-together--navy-white--2.webp",
+        "conjunto-airbrush-better-together--navy-white--3.webp"
+      ]
+    }
+  ],
+  "official_bottom": "https://www.aloyoga.com/products/w54309r-airbrush-high-waist-7-8-better-together-legging-black-white",
+  "set_pieces": [
+    "Airbrush Better Together Bra",
+    "Airbrush High-Waist 7/8 Better Together Legging"
+  ],
+  "gender": "mujer",
+  "order": 83
+}

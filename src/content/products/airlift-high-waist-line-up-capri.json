@@ -1,0 +1,34 @@
+{
+  "id": "airlift-high-waist-line-up-capri",
+  "name": "Airlift High-Waist Line Up Capri",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The 90s called and we answered. Everyone’s favorite Airlift Line Up now comes in an always-nostalgic capri. This style is made of our signature smoothing and sleek Airlift and still features that ever-so-chic Line Up Legging flocking that everyone knows and loves. This ahead-of-the-trends update is sure to put you at the head of the class.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54284r-airlift-high-waist-line-up-capri-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-line-up-capri--black--1.webp",
+        "airlift-high-waist-line-up-capri--black--2.webp",
+        "airlift-high-waist-line-up-capri--black--3.webp",
+        "airlift-high-waist-line-up-capri--black--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "airlift-high-waist-line-up-capri--navy--1.webp",
+        "airlift-high-waist-line-up-capri--navy--2.webp",
+        "airlift-high-waist-line-up-capri--navy--3.webp",
+        "airlift-high-waist-line-up-capri--navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 245
+}

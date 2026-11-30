@@ -1,0 +1,30 @@
+{
+  "id": "3-high-waist-airlift-short",
+  "name": "3\" High-Waist Airlift Short",
+  "brand": "Alo Yoga",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 1200,
+  "desc": "3\" High-Waist Airlift Short de Alo Yoga.",
+  "official": "https://www.aloyoga.com/products/w6136r-high-waist-airlift-short-california-blue",
+  "colors": [
+    {
+      "n": "California Blue",
+      "hex": "#b29e77",
+      "imgs": [
+        "3-high-waist-airlift-short--california-blue--1.webp",
+        "3-high-waist-airlift-short--california-blue--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#c6bbaf",
+      "imgs": [
+        "3-high-waist-airlift-short--black--1.webp",
+        "3-high-waist-airlift-short--black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 93
+}

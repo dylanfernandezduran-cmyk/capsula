@@ -1,0 +1,36 @@
+{
+  "id": "align-no-line-high-rise-crop-21",
+  "name": "lululemon Align No Line™ High-Rise Crop 21\"",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "When feeling nothing is everything. The lululemon Align™ collection is so weightless and buttery soft, all you feel is your practice. We removed the front-rise seam for a smooth look and feel.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align-no-line%E2%84%A2-high-rise-crop-21%22/hff1a0vntw.html",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "align-no-line-high-rise-crop-21--black--1.webp",
+        "align-no-line-high-rise-crop-21--black--2.webp",
+        "align-no-line-high-rise-crop-21--black--3.webp",
+        "align-no-line-high-rise-crop-21--black--4.webp",
+        "align-no-line-high-rise-crop-21--black--5.webp"
+      ]
+    },
+    {
+      "n": "True Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "align-no-line-high-rise-crop-21--true-navy--1.webp",
+        "align-no-line-high-rise-crop-21--true-navy--2.webp",
+        "align-no-line-high-rise-crop-21--true-navy--3.webp",
+        "align-no-line-high-rise-crop-21--true-navy--4.webp",
+        "align-no-line-high-rise-crop-21--true-navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 345
+}

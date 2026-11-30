@@ -1,0 +1,54 @@
+{
+  "id": "cashmere-superfine-knit-hoodie",
+  "name": "Cashmere Superfine Knit Hoodie",
+  "brand": "Alo Yoga",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 1800,
+  "desc": "Take any cozy look to the next level with the Cashmere Superfine Knit Hoodie. This style is made from luxurious cashmere that feels as soft as it looks. It’s the perfect piece for layering on cooler days or wearing draped over your shoulders for some added outfit dimension.",
+  "official": "https://www.aloyoga.com/es-mx/products/u3064r-cashmere-superfine-knit-hoodie-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "cashmere-superfine-knit-hoodie--black--1.webp",
+        "cashmere-superfine-knit-hoodie--black--2.webp",
+        "cashmere-superfine-knit-hoodie--black--3.webp",
+        "cashmere-superfine-knit-hoodie--black--4.webp"
+      ]
+    },
+    {
+      "n": "Ivory",
+      "hex": "#F5F0E6",
+      "imgs": [
+        "cashmere-superfine-knit-hoodie--ivory--1.webp",
+        "cashmere-superfine-knit-hoodie--ivory--2.webp",
+        "cashmere-superfine-knit-hoodie--ivory--3.webp",
+        "cashmere-superfine-knit-hoodie--ivory--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "cashmere-superfine-knit-hoodie--navy--1.webp",
+        "cashmere-superfine-knit-hoodie--navy--2.webp",
+        "cashmere-superfine-knit-hoodie--navy--3.webp",
+        "cashmere-superfine-knit-hoodie--navy--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "cashmere-superfine-knit-hoodie--espresso--1.webp",
+        "cashmere-superfine-knit-hoodie--espresso--2.webp",
+        "cashmere-superfine-knit-hoodie--espresso--3.webp",
+        "cashmere-superfine-knit-hoodie--espresso--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 142
+}

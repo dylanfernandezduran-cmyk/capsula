@@ -1,0 +1,89 @@
+{
+  "id": "alo-softsculpt-define-legging",
+  "name": "ALO Softsculpt Define Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The ALO Softsculpt Define Legging is giving a new meaning to definition. This style features no front seam and an invisible interior scrunch, so it sculpts and lifts in a subtle, yet noticeable way. Made from our.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54598r-alo-softsculpt-define-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#d9d9d9",
+      "imgs": [
+        "alo-softsculpt-define-legging--black--1.webp",
+        "alo-softsculpt-define-legging--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#dad9d9",
+      "imgs": [
+        "alo-softsculpt-define-legging--navy--1.webp",
+        "alo-softsculpt-define-legging--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#304142",
+      "imgs": [
+        "alo-softsculpt-define-legging--midnight-green--1.webp",
+        "alo-softsculpt-define-legging--midnight-green--2.webp"
+      ]
+    },
+    {
+      "n": "Summer Romance Red",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-define-legging--summer-romance-red--1.webp",
+        "alo-softsculpt-define-legging--summer-romance-red--2.webp",
+        "alo-softsculpt-define-legging--summer-romance-red--3.webp",
+        "alo-softsculpt-define-legging--summer-romance-red--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "alo-softsculpt-define-legging--espresso--1.webp",
+        "alo-softsculpt-define-legging--espresso--2.webp",
+        "alo-softsculpt-define-legging--espresso--3.webp",
+        "alo-softsculpt-define-legging--espresso--4.webp"
+      ]
+    },
+    {
+      "n": "California Blue",
+      "hex": "#6FA0C8",
+      "imgs": [
+        "alo-softsculpt-define-legging--california-blue--1.webp",
+        "alo-softsculpt-define-legging--california-blue--2.webp",
+        "alo-softsculpt-define-legging--california-blue--3.webp",
+        "alo-softsculpt-define-legging--california-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-define-legging--rich-bordeaux--1.webp",
+        "alo-softsculpt-define-legging--rich-bordeaux--2.webp",
+        "alo-softsculpt-define-legging--rich-bordeaux--3.webp",
+        "alo-softsculpt-define-legging--rich-bordeaux--4.webp",
+        "alo-softsculpt-define-legging--rich-bordeaux--5.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "alo-softsculpt-define-legging--bamboo-green--1.webp",
+        "alo-softsculpt-define-legging--bamboo-green--2.webp",
+        "alo-softsculpt-define-legging--bamboo-green--3.webp",
+        "alo-softsculpt-define-legging--bamboo-green--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 17
+}

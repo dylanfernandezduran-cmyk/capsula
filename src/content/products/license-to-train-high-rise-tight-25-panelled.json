@@ -1,0 +1,47 @@
+{
+  "id": "license-to-train-high-rise-tight-25-panelled",
+  "name": "License to Train High-Rise Tight 25\" *Panelled",
+  "brand": "lululemon",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1500,
+  "desc": "Superhero support for your super-powered workouts. Made with contrasting panels of ribbed and satiny Everlux™, these streamlined training tights have no front-rise seam and a built-in panel below the waistband for a smooth look and a held-in feel.",
+  "official": "https://www.lululemon.co.uk/en-gb/p/license-to-train-high-rise-tight-25%22-panelled/m5n7o7xtmq.html",
+  "colors": [
+    {
+      "n": "Mahogany Muse",
+      "hex": "#888888",
+      "imgs": [
+        "license-to-train-high-rise-tight-25-panelled--mahogany-muse--1.webp",
+        "license-to-train-high-rise-tight-25-panelled--mahogany-muse--2.webp",
+        "license-to-train-high-rise-tight-25-panelled--mahogany-muse--3.webp",
+        "license-to-train-high-rise-tight-25-panelled--mahogany-muse--4.webp",
+        "license-to-train-high-rise-tight-25-panelled--mahogany-muse--5.webp"
+      ]
+    },
+    {
+      "n": "Cypress Forest",
+      "hex": "#888888",
+      "imgs": [
+        "license-to-train-high-rise-tight-25-panelled--cypress-forest--1.webp",
+        "license-to-train-high-rise-tight-25-panelled--cypress-forest--2.webp",
+        "license-to-train-high-rise-tight-25-panelled--cypress-forest--3.webp",
+        "license-to-train-high-rise-tight-25-panelled--cypress-forest--4.webp",
+        "license-to-train-high-rise-tight-25-panelled--cypress-forest--5.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "license-to-train-high-rise-tight-25-panelled--black--1.webp",
+        "license-to-train-high-rise-tight-25-panelled--black--2.webp",
+        "license-to-train-high-rise-tight-25-panelled--black--3.webp",
+        "license-to-train-high-rise-tight-25-panelled--black--4.webp",
+        "license-to-train-high-rise-tight-25-panelled--black--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 323
+}

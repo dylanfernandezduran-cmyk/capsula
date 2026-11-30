@@ -1,0 +1,85 @@
+{
+  "id": "alo-softsculpt-foldover-flare-legging-regular",
+  "name": "ALO Softsculpt Foldover Flare Legging (Regular)",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "An icon returns—foldover leggings are so back. The ALO Softsculpt Foldover Flare Legging is crafted from our naturally-breathable signature fabric and features a foldover waistband that’s both flattering and.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54304r-alo-softsculpt-foldover-flare-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#7b6154",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-regular--black--1.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--black--2.webp"
+      ]
+    },
+    {
+      "n": "Espresso",
+      "hex": "#3C2A21",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-regular--espresso--1.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--espresso--2.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--espresso--3.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--espresso--4.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--espresso--5.webp"
+      ]
+    },
+    {
+      "n": "Olive Tree",
+      "hex": "#556B2F",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-regular--olive-tree--1.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--olive-tree--2.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--olive-tree--3.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--olive-tree--4.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--olive-tree--5.webp"
+      ]
+    },
+    {
+      "n": "Summer Romance Red",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-regular--summer-romance-red--1.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--summer-romance-red--2.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--summer-romance-red--3.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--summer-romance-red--4.webp"
+      ]
+    },
+    {
+      "n": "Rich Bordeaux",
+      "hex": "#888888",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-regular--rich-bordeaux--1.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--rich-bordeaux--2.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--rich-bordeaux--3.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--rich-bordeaux--4.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--rich-bordeaux--5.webp"
+      ]
+    },
+    {
+      "n": "Bamboo Green",
+      "hex": "#8A9A5B",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-regular--bamboo-green--2.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--bamboo-green--3.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--bamboo-green--4.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#1A2744",
+      "imgs": [
+        "alo-softsculpt-foldover-flare-legging-regular--navy--1.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--navy--2.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--navy--3.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--navy--4.webp",
+        "alo-softsculpt-foldover-flare-legging-regular--navy--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 20
+}

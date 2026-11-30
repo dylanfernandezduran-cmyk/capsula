@@ -1,0 +1,30 @@
+{
+  "id": "gymshark-conditioning-club-hoodie",
+  "name": "Conditioning Club Hoodie",
+  "brand": "Gymshark",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 899,
+  "desc": "STEP BY STEP, REP AFTER REP Race track or weight rack, these graphic prints show up when you do, step by step, rep after rep. Comfortable materials for in and out the gym Ribbed cuffs and hem to keep its shape Rep your hybrid training with a silver graphic to the back SIZE & FIT Oversized fit Model is 5'10\" and wears size S MATERIALS & CARE 100% Cotton SKU: B6C7Z-KDM6",
+  "official": "https://www.gymshark.com/products/gymshark-conditioning-club-hoodie-pullovers-pink-aw26",
+  "colors": [
+    {
+      "n": "Strength Pink",
+      "hex": "#D4A0B0",
+      "imgs": [
+        "gymshark-conditioning-club-hoodie--strength-pink--1.webp",
+        "gymshark-conditioning-club-hoodie--strength-pink--2.webp"
+      ]
+    },
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "gymshark-conditioning-club-hoodie--black--1.webp",
+        "gymshark-conditioning-club-hoodie--black--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 413
+}

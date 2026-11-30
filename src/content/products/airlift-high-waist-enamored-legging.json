@@ -1,0 +1,35 @@
+{
+  "id": "airlift-high-waist-enamored-legging",
+  "name": "Airlift High-Waist Enamored Legging",
+  "brand": "Alo Yoga",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 1299,
+  "desc": "The Airlift Enamored Legging knows how to keep up with all your moves. This sleek style is made of our signature high-compression performance fabric and features a high-waisted fit, seam line details, and a 28\" inseam. It's the perfect style to wear to an early morning studio session and straight to coffee afterwards. Pair it with the matching bra, and you'll have a head-to-toe look that goes.",
+  "official": "https://www.aloyoga.com/es-mx/products/w54519r-airlift-high-waist-enamored-legging-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#161616",
+      "imgs": [
+        "airlift-high-waist-enamored-legging--black--1.webp",
+        "airlift-high-waist-enamored-legging--black--2.webp",
+        "airlift-high-waist-enamored-legging--black--3.webp",
+        "airlift-high-waist-enamored-legging--black--4.webp"
+      ]
+    },
+    {
+      "n": "Deep Gravel",
+      "hex": "#4A4744",
+      "imgs": [
+        "airlift-high-waist-enamored-legging--deep-gravel--1.webp",
+        "airlift-high-waist-enamored-legging--deep-gravel--2.webp",
+        "airlift-high-waist-enamored-legging--deep-gravel--3.webp",
+        "airlift-high-waist-enamored-legging--deep-gravel--4.webp",
+        "airlift-high-waist-enamored-legging--deep-gravel--5.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 240
+}

@@ -1,0 +1,38 @@
+{
+  "id": "airlift-line-up-bra",
+  "name": "Airlift Line Up Bra",
+  "brand": "Alo Yoga",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 1000,
+  "desc": "Our ultralight Airlift fabric, in an essential silhouette. The Airlift Line Up Bra sets it up to knock ‘em down during a super-sweaty hot yoga sesh or on the street. Flocking details, removable cups, and skinny.",
+  "official": "https://www.aloyoga.com/products/w9681r-airlift-line-up-bra-black",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#1f2c2f",
+      "imgs": [
+        "airlift-line-up-bra--black--1.webp",
+        "airlift-line-up-bra--black--2.webp"
+      ]
+    },
+    {
+      "n": "Navy",
+      "hex": "#786355",
+      "imgs": [
+        "airlift-line-up-bra--navy--1.webp",
+        "airlift-line-up-bra--navy--2.webp"
+      ]
+    },
+    {
+      "n": "Midnight Green",
+      "hex": "#9f7663",
+      "imgs": [
+        "airlift-line-up-bra--midnight-green--1.webp",
+        "airlift-line-up-bra--midnight-green--2.webp"
+      ]
+    }
+  ],
+  "gender": "mujer",
+  "order": 25
+}
