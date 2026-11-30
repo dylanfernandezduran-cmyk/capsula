@@ -1,6 +1,9 @@
+# Uploads go to public/images. output is empty so imgs stores bare
+# filenames (foo.webp), which is what the site and sync-catalog expect.
+# Existing catalog values are already filenames, not /images/foo.webp.
 media:
   input: public/images
-  output: /images
+  output: ""
   extensions: [webp, jpg, jpeg, png, avif]
   rename: safe
 
@@ -33,12 +36,14 @@ content:
         required: true
         options:
           values:
-            - Alo Yoga
-            - lululemon
-            - Fear of God ESSENTIALS
-            - UGG
-            - Gymshark
-            - On
+            # Quote every value. Unquoted "On" is a YAML boolean (true),
+            # so the On brand would vanish from the select and fail validation.
+            - { value: "Alo Yoga", label: "Alo Yoga" }
+            - { value: "lululemon", label: "lululemon" }
+            - { value: "Fear of God ESSENTIALS", label: "Fear of God ESSENTIALS" }
+            - { value: "UGG", label: "UGG" }
+            - { value: "Gymshark", label: "Gymshark" }
+            - { value: "On", label: "On" }
 
       - name: category
         label: Categoría
@@ -146,3 +151,9 @@ content:
         options:
           values:
             - { value: mujer, label: Mujer }
+
+# Keep any extra keys on a product if a future field is added in JSON
+# before it is declared here, so a save does not strip them.
+settings:
+  content:
+    merge: true

@@ -28,7 +28,30 @@ const LABELS = {
 };
 
 function fileName(value) {
-  return String(value ?? "").replace(/^\/?images\//, "").trim();
+  let s = String(value ?? "").trim();
+  if (!s) return "";
+  s = s.replace(/^https?:\/\/[^/]+/i, "");
+  s = s.replace(/^\/(?:iconic-club\/)?images\//, "").replace(/^images\//, "");
+  s = s.replace(/^\/+/, "");
+  const slash = s.lastIndexOf("/");
+  if (slash !== -1) s = s.slice(slash + 1);
+  return s;
+}
+
+
+
+const examples = {
+  "x.webp": "x.webp",
+  "/images/x.webp": "x.webp",
+  "images/x.webp": "x.webp",
+  "/iconic-club/images/x.webp": "x.webp",
+  "https://iconic-club.github.io/images/x.webp": "x.webp",
+};
+for (const [input, expected] of Object.entries(examples)) {
+  const got = fileName(input);
+  if (got !== expected) {
+    throw new Error(`fileName(${JSON.stringify(input)}) => ${JSON.stringify(got)}, expected ${JSON.stringify(expected)}`);
+  }
 }
 
 const products = JSON.parse(readFileSync(srcPath, "utf8"));

@@ -12,7 +12,12 @@ export function href(path: string): string {
 
 /** Filename or /images/filename from the CMS; always serve from /images. */
 export function productImage(file: string | undefined): string {
-  const name = (file ?? "").replace(/^\/?images\//, "").trim();
+  let name = (file ?? "").trim();
+  name = name.replace(/^https?:\/\/[^/]+/i, "");
+  name = name.replace(/^\/(?:iconic-club\/)?images\//, "").replace(/^images\//, "");
+  name = name.replace(/^\/+/, "");
+  const slash = name.lastIndexOf("/");
+  if (slash !== -1) name = name.slice(slash + 1);
   if (!name) return "";
   return asset(`/images/${name}`);
 }
