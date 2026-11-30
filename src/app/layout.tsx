@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Bodoni_Moda, Inter } from "next/font/google";
+import { Barlow_Condensed, Bodoni_Moda, Inter } from "next/font/google";
 import { Providers } from "@/components/Providers";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -23,6 +23,13 @@ const bodoni = Bodoni_Moda({
   display: "swap",
 });
 
+const condensed = Barlow_Condensed({
+  subsets: ["latin"],
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-condensed",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   title: {
     default: `${SITE_NAME} · prendas auténticas de las marcas del lookbook`,
@@ -33,7 +40,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es-MX" className={`${inter.variable} ${bodoni.variable} h-full antialiased`}>
+    <html lang="es-MX" className={`${inter.variable} ${bodoni.variable} ${condensed.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-ivory text-chocolate">
         <Providers>
           <GenderGate />

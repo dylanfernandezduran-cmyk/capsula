@@ -1,42 +1,161 @@
 "use client";
 
+/*
+  Editorial gate photos (Pexels License — free to use, attribution not required):
+  Mujer: Cottonbro Studio, “Low-angle photo of woman with dark eyeshadow”
+    https://www.pexels.com/photo/low-angle-photo-of-woman-with-dark-eyeshadow-5119214/
+  Hombre: Collis Torrington (@photosbycollis), Pexels #3170635
+    https://www.pexels.com/photo/3170635/
+    https://www.pexels.com/@photosbycollis/
+*/
+
+import { useLayoutEffect, useRef } from "react";
+import gsap from "gsap";
 import { useGender } from "@/context/GenderProvider";
+import { asset } from "@/lib/paths";
 import { SITE_NAME } from "@/lib/site";
+import type { Gender } from "@/lib/types";
+
+const PANELS: {
+  gender: Gender;
+  label: string;
+  kicker: string;
+  position: string;
+}[] = [
+  { gender: "mujer", label: "Mujer", kicker: "Ir a", position: "object-[center_88%] md:object-[center_78%]" },
+  { gender: "hombre", label: "Hombre", kicker: "Ir a", position: "object-[center_48%] md:object-[center_34%]" },
+];
 
 export function GenderGate() {
   const { gender, ready, setGender } = useGender();
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    if (!ready || gender) return;
+    const root = rootRef.current;
+    if (!root) return;
+
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const wordmark = root.querySelector("[data-gate-wordmark]");
+    const photos = root.querySelectorAll("[data-gate-photo]");
+    const copy = root.querySelectorAll("[data-gate-copy]");
+
+    if (reduce) {
+      gsap.set([wordmark, photos, copy], { opacity: 1, y: 0, yPercent: 0, scale: 1, clearProps: "clipPath" });
+      return;
+    }
+
+    const ctx = gsap.context(() => {
+      const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+      tl.fromTo(wordmark, { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.8 }, 0.15);
+      tl.fromTo(
+        photos,
+        { scale: 1.18, opacity: 0.6 },
+        { scale: 1, opacity: 1, duration: 1.35, stagger: 0.12, ease: "power2.out" },
+        0,
+      );
+      tl.fromTo(
+        copy,
+        { yPercent: 120, opacity: 0 },
+        { yPercent: 0, opacity: 1, duration: 0.9, stagger: 0.1 },
+        0.45,
+      );
+    }, root);
+
+    return () => {
+      ctx.revert();
+    };
+  }, [ready, gender]);
 
   if (ready && gender) return null;
 
   return (
     <div
-      className="fixed inset-0 z-[100] bg-ivory text-chocolate flex flex-col items-center justify-center px-8"
+      ref={rootRef}
+      className="fixed inset-0 z-[100] bg-black text-white"
       role="dialog"
       aria-modal="true"
       aria-label="Elegir vestidor"
     >
       {ready ? (
         <>
-          <p className="wordmark text-[1.15rem] md:text-[1.4rem] leading-none">{SITE_NAME}</p>
-          <p className="label text-mute mt-10">Elige tu vestidor</p>
-          <div className="mt-10 flex flex-col items-center gap-7 md:mt-14 md:gap-10">
-            <button
-              type="button"
-              className="display text-4xl md:text-6xl leading-none hover:opacity-50 transition-opacity"
-              onClick={() => setGender("mujer")}
-            >
-              Mujer
-            </button>
-            <button
-              type="button"
-              className="display text-4xl md:text-6xl leading-none hover:opacity-50 transition-opacity"
-              onClick={() => setGender("hombre")}
-            >
-              Hombre
-            </button>
+          <p
+            data-gate-wordmark
+            className="pointer-events-none absolute top-0 left-0 right-0 z-20 pt-[max(1.15rem,env(safe-area-inset-top))] text-center wordmark text-[1.05rem] md:text-[1.35rem] tracking-[0.18em] text-white"
+          >
+            {SITE_NAME}
+          </p>
+
+          <div className="flex h-full flex-col md:flex-row">
+            {PANELS.map((panel) => (
+              <button
+                key={panel.gender}
+                type="button"
+                className="group relative min-h-0 flex-1 overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-inset"
+                onClick={() => setGender(panel.gender)}
+                aria-label={`Ir a ${panel.label}`}
+              >
+                <div data-gate-photo className="absolute inset-0 h-full w-full will-change-transform">
+                  <GatePicture name={panel.gender} className={panel.position} />
+                </div>
+                <div
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/35"
+                  aria-hidden
+                />
+                <span className="relative z-10 flex h-full flex-col items-center justify-end px-5 pb-8 md:pb-[11%]">
+                  <span className="overflow-hidden">
+                    <span
+                      data-gate-copy
+                      className="block label text-[11px] md:text-xs tracking-[0.28em] text-white/80"
+                    >
+                      {panel.kicker}
+                    </span>
+                  </span>
+                  <span className="overflow-hidden mt-1.5 md:mt-2">
+                    <span
+                      data-gate-copy
+                      className="block font-[family-name:var(--font-condensed)] font-extrabold uppercase leading-[0.82] tracking-[-0.03em] text-[24vw] md:text-[9vw]"
+                    >
+                      {panel.label}
+                    </span>
+                  </span>
+                </span>
+              </button>
+            ))}
           </div>
         </>
       ) : null}
     </div>
+  );
+}
+
+function GatePicture({ name, className }: { name: Gender; className: string }) {
+  const src = (ext: "avif" | "webp" | "jpg", w?: number) =>
+    asset(w ? `/images/gate-${name}-${w}.${ext}` : `/images/gate-${name}.jpg`);
+
+  return (
+    <picture>
+      <source
+        type="image/avif"
+        srcSet={`${src("avif", 800)} 800w, ${src("avif", 1600)} 1600w, ${src("avif", 2400)} 2400w`}
+        sizes="(min-width: 768px) 50vw, 100vw"
+      />
+      <source
+        type="image/webp"
+        srcSet={`${src("webp", 800)} 800w, ${src("webp", 1600)} 1600w, ${src("webp", 2400)} 2400w`}
+        sizes="(min-width: 768px) 50vw, 100vw"
+      />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={src("jpg")}
+        alt=""
+        width={1600}
+        height={2400}
+        decoding="async"
+        fetchPriority="high"
+        aria-hidden="true"
+        className={`h-full w-full object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-110 motion-safe:group-active:scale-110 motion-reduce:transform-none ${className}`}
+      />
+    </picture>
   );
 }
