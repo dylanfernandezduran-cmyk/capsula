@@ -4436,40 +4436,112 @@
     "brand": "Alo Yoga",
     "category": "tops",
     "categoryLabel": "Tops",
-    "price": 1500,
-    "desc": "Elevate your layers with the ALO Softsculpt Precision 1/4 Zip Long Sleeve. Designed in our signature medium-compression fabric, it offers a second-skin feel with natural breathability and a subtle sheen. The fabric.",
-    "official": "https://www.aloyoga.com/products/w3967r-alo-softsculpt-precision-1-4-zip-long-sleeve-black",
+    "price": 1299,
+    "desc": "Elevate your layers with the ALO Softsculpt Precision 1/4 Zip Long Sleeve. Designed in our signature medium-compression fabric, it offers a second-skin feel with natural breathability and a subtle sheen. The fabric has an ultra-soft feel that’s comfortable enough for studio sessions and recovery moments alike. The slightly cropped silhouette pairs streamlined performance with chic style, while.",
+    "official": "https://www.aloyoga.com/es-mx/products/w3967r-alo-softsculpt-precision-1-4-zip-long-sleeve-black",
     "colors": [
       {
         "n": "Black",
-        "hex": "#3d4431",
+        "hex": "#161616",
         "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--black--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--black--2.webp"
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--5.webp"
         ]
       },
       {
-        "n": "Midnight Green",
-        "hex": "#61615f",
+        "n": "White",
+        "hex": "#F4F4F4",
         "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--midnight-green--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--midnight-green--2.webp"
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--5.webp"
         ]
       },
       {
-        "n": "Moonshadow Blue",
-        "hex": "#958388",
+        "n": "Sun Kissed Brown",
+        "hex": "#8B5E3C",
         "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--moonshadow-blue--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--moonshadow-blue--2.webp"
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--5.webp"
         ]
       },
       {
         "n": "Navy",
-        "hex": "#313145",
+        "hex": "#1A2744",
         "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--navy--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--navy--2.webp"
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--5.webp"
+        ]
+      },
+      {
+        "n": "Espresso",
+        "hex": "#3C2A21",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--5.webp"
+        ]
+      },
+      {
+        "n": "Java Brown",
+        "hex": "#5C4033",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--4.webp"
+        ]
+      },
+      {
+        "n": "Bamboo Green",
+        "hex": "#8A9A5B",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--4.webp"
+        ]
+      },
+      {
+        "n": "Rich Bordeaux",
+        "hex": "#5C1A26",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--4.webp"
+        ]
+      },
+      {
+        "n": "Midnight Green",
+        "hex": "#1F3D32",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--4.webp"
+        ]
+      },
+      {
+        "n": "Moonshadow Blue",
+        "hex": "#4A5F73",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--4.webp"
         ]
       }
     ],
@@ -5133,12 +5205,13 @@
     "colors": [
       {
         "n": "Mahogany Muse",
-        "hex": "#e1e1e6",
+        "hex": "#5E2B26",
         "imgs": [
-          "align-pant-25--c0--1.webp",
-          "align-pant-25--c0--2.webp",
-          "align-pant-25--c0--3.webp",
-          "align-pant-25--c0--4.webp"
+          "align-high-rise-pant-25--mahogany-muse--1.webp",
+          "align-high-rise-pant-25--mahogany-muse--2.webp",
+          "align-high-rise-pant-25--mahogany-muse--3.webp",
+          "align-high-rise-pant-25--mahogany-muse--4.webp",
+          "align-high-rise-pant-25--mahogany-muse--5.webp"
         ]
       },
       {
@@ -5282,6 +5355,248 @@
           "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--3.webp",
           "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--4.webp",
           "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--5.webp"
+        ]
+      },
+      {
+        "n": "Mini Filigree Lace Grey Multi",
+        "hex": "#8A8A8A",
+        "imgs": [
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--1.webp",
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--2.webp",
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--3.webp",
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--4.webp",
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--5.webp"
+        ]
+      },
+      {
+        "n": "Steel Blue",
+        "hex": "#3B6FA0",
+        "imgs": [
+          "align-high-rise-pant-25--steel-blue--1.webp",
+          "align-high-rise-pant-25--steel-blue--2.webp",
+          "align-high-rise-pant-25--steel-blue--3.webp",
+          "align-high-rise-pant-25--steel-blue--4.webp",
+          "align-high-rise-pant-25--steel-blue--5.webp"
+        ]
+      },
+      {
+        "n": "Pink Pearl",
+        "hex": "#E4B6B5",
+        "imgs": [
+          "align-high-rise-pant-25--pink-pearl--1.webp",
+          "align-high-rise-pant-25--pink-pearl--2.webp",
+          "align-high-rise-pant-25--pink-pearl--3.webp",
+          "align-high-rise-pant-25--pink-pearl--4.webp",
+          "align-high-rise-pant-25--pink-pearl--5.webp"
+        ]
+      },
+      {
+        "n": "Nomad",
+        "hex": "#C2A98A",
+        "imgs": [
+          "align-high-rise-pant-25--nomad--1.webp",
+          "align-high-rise-pant-25--nomad--2.webp",
+          "align-high-rise-pant-25--nomad--3.webp",
+          "align-high-rise-pant-25--nomad--4.webp",
+          "align-high-rise-pant-25--nomad--5.webp"
+        ]
+      },
+      {
+        "n": "White",
+        "hex": "#F4F4F4",
+        "imgs": [
+          "align-high-rise-pant-25--white--1.webp",
+          "align-high-rise-pant-25--white--2.webp",
+          "align-high-rise-pant-25--white--3.webp",
+          "align-high-rise-pant-25--white--4.webp",
+          "align-high-rise-pant-25--white--5.webp"
+        ]
+      },
+      {
+        "n": "Cranberry Charm",
+        "hex": "#8A2337",
+        "imgs": [
+          "align-high-rise-pant-25--cranberry-charm--1.webp",
+          "align-high-rise-pant-25--cranberry-charm--2.webp",
+          "align-high-rise-pant-25--cranberry-charm--3.webp",
+          "align-high-rise-pant-25--cranberry-charm--4.webp",
+          "align-high-rise-pant-25--cranberry-charm--5.webp"
+        ]
+      },
+      {
+        "n": "Floral Camo Black Multi",
+        "hex": "#161616",
+        "imgs": [
+          "align-high-rise-pant-25--floral-camo-black-multi--1.webp",
+          "align-high-rise-pant-25--floral-camo-black-multi--2.webp",
+          "align-high-rise-pant-25--floral-camo-black-multi--3.webp",
+          "align-high-rise-pant-25--floral-camo-black-multi--4.webp",
+          "align-high-rise-pant-25--floral-camo-black-multi--5.webp"
+        ]
+      },
+      {
+        "n": "Stamp Dot Beach Ball Blue True Navy",
+        "hex": "#1A2744",
+        "imgs": [
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--1.webp",
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--2.webp",
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--3.webp",
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--4.webp",
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--5.webp"
+        ]
+      },
+      {
+        "n": "Beach Ball Blue",
+        "hex": "#3B6FA0",
+        "imgs": [
+          "align-high-rise-pant-25--beach-ball-blue--1.webp",
+          "align-high-rise-pant-25--beach-ball-blue--2.webp",
+          "align-high-rise-pant-25--beach-ball-blue--3.webp",
+          "align-high-rise-pant-25--beach-ball-blue--4.webp",
+          "align-high-rise-pant-25--beach-ball-blue--5.webp"
+        ]
+      },
+      {
+        "n": "Pink Flare",
+        "hex": "#E4B6B5",
+        "imgs": [
+          "align-high-rise-pant-25--pink-flare--1.webp",
+          "align-high-rise-pant-25--pink-flare--2.webp",
+          "align-high-rise-pant-25--pink-flare--3.webp",
+          "align-high-rise-pant-25--pink-flare--4.webp",
+          "align-high-rise-pant-25--pink-flare--5.webp"
+        ]
+      },
+      {
+        "n": "Deep Forest",
+        "hex": "#24392D",
+        "imgs": [
+          "align-high-rise-pant-25--deep-forest--1.webp",
+          "align-high-rise-pant-25--deep-forest--2.webp",
+          "align-high-rise-pant-25--deep-forest--3.webp",
+          "align-high-rise-pant-25--deep-forest--4.webp",
+          "align-high-rise-pant-25--deep-forest--5.webp"
+        ]
+      },
+      {
+        "n": "Raspberry Rave",
+        "hex": "#C2185B",
+        "imgs": [
+          "align-high-rise-pant-25--raspberry-rave--1.webp",
+          "align-high-rise-pant-25--raspberry-rave--2.webp",
+          "align-high-rise-pant-25--raspberry-rave--3.webp",
+          "align-high-rise-pant-25--raspberry-rave--4.webp",
+          "align-high-rise-pant-25--raspberry-rave--5.webp"
+        ]
+      },
+      {
+        "n": "Cypress Forest",
+        "hex": "#2F4A3A",
+        "imgs": [
+          "align-high-rise-pant-25--cypress-forest--1.webp",
+          "align-high-rise-pant-25--cypress-forest--2.webp",
+          "align-high-rise-pant-25--cypress-forest--3.webp",
+          "align-high-rise-pant-25--cypress-forest--4.webp",
+          "align-high-rise-pant-25--cypress-forest--5.webp"
+        ]
+      },
+      {
+        "n": "Rocket Red",
+        "hex": "#8B1E1E",
+        "imgs": [
+          "align-high-rise-pant-25--rocket-red--1.webp",
+          "align-high-rise-pant-25--rocket-red--2.webp",
+          "align-high-rise-pant-25--rocket-red--3.webp",
+          "align-high-rise-pant-25--rocket-red--4.webp",
+          "align-high-rise-pant-25--rocket-red--5.webp"
+        ]
+      },
+      {
+        "n": "Shallot",
+        "hex": "#C9A1A0",
+        "imgs": [
+          "align-high-rise-pant-25--shallot--1.webp",
+          "align-high-rise-pant-25--shallot--2.webp",
+          "align-high-rise-pant-25--shallot--3.webp",
+          "align-high-rise-pant-25--shallot--4.webp",
+          "align-high-rise-pant-25--shallot--5.webp"
+        ]
+      },
+      {
+        "n": "Smoky Velvet",
+        "hex": "#5A4A55",
+        "imgs": [
+          "align-high-rise-pant-25--smoky-velvet--1.webp",
+          "align-high-rise-pant-25--smoky-velvet--2.webp",
+          "align-high-rise-pant-25--smoky-velvet--3.webp",
+          "align-high-rise-pant-25--smoky-velvet--4.webp",
+          "align-high-rise-pant-25--smoky-velvet--5.webp"
+        ]
+      },
+      {
+        "n": "Phantom Camo Black Multi",
+        "hex": "#161616",
+        "imgs": [
+          "align-high-rise-pant-25--phantom-camo-black-multi--1.webp",
+          "align-high-rise-pant-25--phantom-camo-black-multi--2.webp",
+          "align-high-rise-pant-25--phantom-camo-black-multi--3.webp",
+          "align-high-rise-pant-25--phantom-camo-black-multi--4.webp",
+          "align-high-rise-pant-25--phantom-camo-black-multi--5.webp"
+        ]
+      },
+      {
+        "n": "Moonlit Green",
+        "hex": "#2F4F3A",
+        "imgs": [
+          "align-high-rise-pant-25--moonlit-green--1.webp",
+          "align-high-rise-pant-25--moonlit-green--2.webp",
+          "align-high-rise-pant-25--moonlit-green--3.webp",
+          "align-high-rise-pant-25--moonlit-green--4.webp",
+          "align-high-rise-pant-25--moonlit-green--5.webp"
+        ]
+      },
+      {
+        "n": "Cranberry Brown",
+        "hex": "#5C4033",
+        "imgs": [
+          "align-high-rise-pant-25--cranberry-brown--1.webp",
+          "align-high-rise-pant-25--cranberry-brown--2.webp",
+          "align-high-rise-pant-25--cranberry-brown--3.webp",
+          "align-high-rise-pant-25--cranberry-brown--4.webp",
+          "align-high-rise-pant-25--cranberry-brown--5.webp"
+        ]
+      },
+      {
+        "n": "Bleu Nuit",
+        "hex": "#1E2A44",
+        "imgs": [
+          "align-high-rise-pant-25--bleu-nuit--1.webp",
+          "align-high-rise-pant-25--bleu-nuit--2.webp",
+          "align-high-rise-pant-25--bleu-nuit--3.webp",
+          "align-high-rise-pant-25--bleu-nuit--4.webp",
+          "align-high-rise-pant-25--bleu-nuit--5.webp"
+        ]
+      },
+      {
+        "n": "Fuchsia Taffy Tone",
+        "hex": "#D4508F",
+        "imgs": [
+          "align-high-rise-pant-25--fuchsia-taffy-tone--1.webp",
+          "align-high-rise-pant-25--fuchsia-taffy-tone--2.webp",
+          "align-high-rise-pant-25--fuchsia-taffy-tone--3.webp",
+          "align-high-rise-pant-25--fuchsia-taffy-tone--4.webp",
+          "align-high-rise-pant-25--fuchsia-taffy-tone--5.webp"
+        ]
+      },
+      {
+        "n": "Spruce Shadow",
+        "hex": "#2E4440",
+        "imgs": [
+          "align-high-rise-pant-25--spruce-shadow--1.webp",
+          "align-high-rise-pant-25--spruce-shadow--2.webp",
+          "align-high-rise-pant-25--spruce-shadow--3.webp",
+          "align-high-rise-pant-25--spruce-shadow--4.webp",
+          "align-high-rise-pant-25--spruce-shadow--5.webp"
         ]
       }
     ],
@@ -6714,123 +7029,6 @@
           "1-4-zip-go-time-pullover--satsuma-breeze--2.webp",
           "1-4-zip-go-time-pullover--satsuma-breeze--4.webp",
           "1-4-zip-go-time-pullover--satsuma-breeze--5.webp"
-        ]
-      }
-    ],
-    "gender": "mujer"
-  },
-  {
-    "id": "alo-softsculpt-precision-1-4-zip-long-sleeve-2",
-    "name": "ALO Softsculpt Precision 1/4 Zip Long Sleeve",
-    "brand": "Alo Yoga",
-    "category": "hoodies",
-    "categoryLabel": "Sudaderas",
-    "price": 1299,
-    "desc": "Elevate your layers with the ALO Softsculpt Precision 1/4 Zip Long Sleeve. Designed in our signature medium-compression fabric, it offers a second-skin feel with natural breathability and a subtle sheen. The fabric has an ultra-soft feel that’s comfortable enough for studio sessions and recovery moments alike. The slightly cropped silhouette pairs streamlined performance with chic style, while.",
-    "official": "https://www.aloyoga.com/es-mx/products/w3967r-alo-softsculpt-precision-1-4-zip-long-sleeve-black",
-    "colors": [
-      {
-        "n": "Black",
-        "hex": "#161616",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--5.webp"
-        ]
-      },
-      {
-        "n": "White",
-        "hex": "#F4F4F4",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--5.webp"
-        ]
-      },
-      {
-        "n": "Sun Kissed Brown",
-        "hex": "#8B5E3C",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--5.webp"
-        ]
-      },
-      {
-        "n": "Navy",
-        "hex": "#1A2744",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--5.webp"
-        ]
-      },
-      {
-        "n": "Espresso",
-        "hex": "#3C2A21",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--5.webp"
-        ]
-      },
-      {
-        "n": "Java Brown",
-        "hex": "#5C4033",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--4.webp"
-        ]
-      },
-      {
-        "n": "Bamboo Green",
-        "hex": "#8A9A5B",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--4.webp"
-        ]
-      },
-      {
-        "n": "Rich Bordeaux",
-        "hex": "#5C1A26",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--4.webp"
-        ]
-      },
-      {
-        "n": "Midnight Green",
-        "hex": "#1F3D32",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--4.webp"
-        ]
-      },
-      {
-        "n": "Moonshadow Blue",
-        "hex": "#4A5F73",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--4.webp"
         ]
       }
     ],
@@ -18931,283 +19129,6 @@
           "align-high-rise-crop-23--spruce-shadow--3.webp",
           "align-high-rise-crop-23--spruce-shadow--4.webp",
           "align-high-rise-crop-23--spruce-shadow--5.webp"
-        ]
-      }
-    ],
-    "gender": "mujer"
-  },
-  {
-    "id": "align-high-rise-pant-25",
-    "name": "lululemon Align™ High-Rise Pant 25\"",
-    "brand": "lululemon",
-    "category": "leggings",
-    "categoryLabel": "Leggings",
-    "price": 1500,
-    "desc": "Your practice has never felt so good. These pants are designed to minimize distractions and maximize comfort as you flow through yoga.",
-    "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-high-rise-pant-25%22/prod8360162.html",
-    "colors": [
-      {
-        "n": "Mystic",
-        "hex": "#6D6E86",
-        "imgs": [
-          "align-high-rise-pant-25--mystic--1.webp",
-          "align-high-rise-pant-25--mystic--2.webp",
-          "align-high-rise-pant-25--mystic--3.webp",
-          "align-high-rise-pant-25--mystic--4.webp",
-          "align-high-rise-pant-25--mystic--5.webp"
-        ]
-      },
-      {
-        "n": "Mini Filigree Lace Grey Multi",
-        "hex": "#8A8A8A",
-        "imgs": [
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--1.webp",
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--2.webp",
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--3.webp",
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--4.webp",
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--5.webp"
-        ]
-      },
-      {
-        "n": "Steel Blue",
-        "hex": "#3B6FA0",
-        "imgs": [
-          "align-high-rise-pant-25--steel-blue--1.webp",
-          "align-high-rise-pant-25--steel-blue--2.webp",
-          "align-high-rise-pant-25--steel-blue--3.webp",
-          "align-high-rise-pant-25--steel-blue--4.webp",
-          "align-high-rise-pant-25--steel-blue--5.webp"
-        ]
-      },
-      {
-        "n": "Pink Pearl",
-        "hex": "#E4B6B5",
-        "imgs": [
-          "align-high-rise-pant-25--pink-pearl--1.webp",
-          "align-high-rise-pant-25--pink-pearl--2.webp",
-          "align-high-rise-pant-25--pink-pearl--3.webp",
-          "align-high-rise-pant-25--pink-pearl--4.webp",
-          "align-high-rise-pant-25--pink-pearl--5.webp"
-        ]
-      },
-      {
-        "n": "Nomad",
-        "hex": "#C2A98A",
-        "imgs": [
-          "align-high-rise-pant-25--nomad--1.webp",
-          "align-high-rise-pant-25--nomad--2.webp",
-          "align-high-rise-pant-25--nomad--3.webp",
-          "align-high-rise-pant-25--nomad--4.webp",
-          "align-high-rise-pant-25--nomad--5.webp"
-        ]
-      },
-      {
-        "n": "White",
-        "hex": "#F4F4F4",
-        "imgs": [
-          "align-high-rise-pant-25--white--1.webp",
-          "align-high-rise-pant-25--white--2.webp",
-          "align-high-rise-pant-25--white--3.webp",
-          "align-high-rise-pant-25--white--4.webp",
-          "align-high-rise-pant-25--white--5.webp"
-        ]
-      },
-      {
-        "n": "Cranberry Charm",
-        "hex": "#8A2337",
-        "imgs": [
-          "align-high-rise-pant-25--cranberry-charm--1.webp",
-          "align-high-rise-pant-25--cranberry-charm--2.webp",
-          "align-high-rise-pant-25--cranberry-charm--3.webp",
-          "align-high-rise-pant-25--cranberry-charm--4.webp",
-          "align-high-rise-pant-25--cranberry-charm--5.webp"
-        ]
-      },
-      {
-        "n": "Floral Camo Black Multi",
-        "hex": "#161616",
-        "imgs": [
-          "align-high-rise-pant-25--floral-camo-black-multi--1.webp",
-          "align-high-rise-pant-25--floral-camo-black-multi--2.webp",
-          "align-high-rise-pant-25--floral-camo-black-multi--3.webp",
-          "align-high-rise-pant-25--floral-camo-black-multi--4.webp",
-          "align-high-rise-pant-25--floral-camo-black-multi--5.webp"
-        ]
-      },
-      {
-        "n": "Stamp Dot Beach Ball Blue True Navy",
-        "hex": "#1A2744",
-        "imgs": [
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--1.webp",
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--2.webp",
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--3.webp",
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--4.webp",
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--5.webp"
-        ]
-      },
-      {
-        "n": "Beach Ball Blue",
-        "hex": "#3B6FA0",
-        "imgs": [
-          "align-high-rise-pant-25--beach-ball-blue--1.webp",
-          "align-high-rise-pant-25--beach-ball-blue--2.webp",
-          "align-high-rise-pant-25--beach-ball-blue--3.webp",
-          "align-high-rise-pant-25--beach-ball-blue--4.webp",
-          "align-high-rise-pant-25--beach-ball-blue--5.webp"
-        ]
-      },
-      {
-        "n": "Pink Flare",
-        "hex": "#E4B6B5",
-        "imgs": [
-          "align-high-rise-pant-25--pink-flare--1.webp",
-          "align-high-rise-pant-25--pink-flare--2.webp",
-          "align-high-rise-pant-25--pink-flare--3.webp",
-          "align-high-rise-pant-25--pink-flare--4.webp",
-          "align-high-rise-pant-25--pink-flare--5.webp"
-        ]
-      },
-      {
-        "n": "Mahogany Muse",
-        "hex": "#5E2B26",
-        "imgs": [
-          "align-high-rise-pant-25--mahogany-muse--1.webp",
-          "align-high-rise-pant-25--mahogany-muse--2.webp",
-          "align-high-rise-pant-25--mahogany-muse--3.webp",
-          "align-high-rise-pant-25--mahogany-muse--4.webp",
-          "align-high-rise-pant-25--mahogany-muse--5.webp"
-        ]
-      },
-      {
-        "n": "Deep Forest",
-        "hex": "#24392D",
-        "imgs": [
-          "align-high-rise-pant-25--deep-forest--1.webp",
-          "align-high-rise-pant-25--deep-forest--2.webp",
-          "align-high-rise-pant-25--deep-forest--3.webp",
-          "align-high-rise-pant-25--deep-forest--4.webp",
-          "align-high-rise-pant-25--deep-forest--5.webp"
-        ]
-      },
-      {
-        "n": "Raspberry Rave",
-        "hex": "#C2185B",
-        "imgs": [
-          "align-high-rise-pant-25--raspberry-rave--1.webp",
-          "align-high-rise-pant-25--raspberry-rave--2.webp",
-          "align-high-rise-pant-25--raspberry-rave--3.webp",
-          "align-high-rise-pant-25--raspberry-rave--4.webp",
-          "align-high-rise-pant-25--raspberry-rave--5.webp"
-        ]
-      },
-      {
-        "n": "Cypress Forest",
-        "hex": "#2F4A3A",
-        "imgs": [
-          "align-high-rise-pant-25--cypress-forest--1.webp",
-          "align-high-rise-pant-25--cypress-forest--2.webp",
-          "align-high-rise-pant-25--cypress-forest--3.webp",
-          "align-high-rise-pant-25--cypress-forest--4.webp",
-          "align-high-rise-pant-25--cypress-forest--5.webp"
-        ]
-      },
-      {
-        "n": "Rocket Red",
-        "hex": "#8B1E1E",
-        "imgs": [
-          "align-high-rise-pant-25--rocket-red--1.webp",
-          "align-high-rise-pant-25--rocket-red--2.webp",
-          "align-high-rise-pant-25--rocket-red--3.webp",
-          "align-high-rise-pant-25--rocket-red--4.webp",
-          "align-high-rise-pant-25--rocket-red--5.webp"
-        ]
-      },
-      {
-        "n": "Shallot",
-        "hex": "#C9A1A0",
-        "imgs": [
-          "align-high-rise-pant-25--shallot--1.webp",
-          "align-high-rise-pant-25--shallot--2.webp",
-          "align-high-rise-pant-25--shallot--3.webp",
-          "align-high-rise-pant-25--shallot--4.webp",
-          "align-high-rise-pant-25--shallot--5.webp"
-        ]
-      },
-      {
-        "n": "Smoky Velvet",
-        "hex": "#5A4A55",
-        "imgs": [
-          "align-high-rise-pant-25--smoky-velvet--1.webp",
-          "align-high-rise-pant-25--smoky-velvet--2.webp",
-          "align-high-rise-pant-25--smoky-velvet--3.webp",
-          "align-high-rise-pant-25--smoky-velvet--4.webp",
-          "align-high-rise-pant-25--smoky-velvet--5.webp"
-        ]
-      },
-      {
-        "n": "Phantom Camo Black Multi",
-        "hex": "#161616",
-        "imgs": [
-          "align-high-rise-pant-25--phantom-camo-black-multi--1.webp",
-          "align-high-rise-pant-25--phantom-camo-black-multi--2.webp",
-          "align-high-rise-pant-25--phantom-camo-black-multi--3.webp",
-          "align-high-rise-pant-25--phantom-camo-black-multi--4.webp",
-          "align-high-rise-pant-25--phantom-camo-black-multi--5.webp"
-        ]
-      },
-      {
-        "n": "Moonlit Green",
-        "hex": "#2F4F3A",
-        "imgs": [
-          "align-high-rise-pant-25--moonlit-green--1.webp",
-          "align-high-rise-pant-25--moonlit-green--2.webp",
-          "align-high-rise-pant-25--moonlit-green--3.webp",
-          "align-high-rise-pant-25--moonlit-green--4.webp",
-          "align-high-rise-pant-25--moonlit-green--5.webp"
-        ]
-      },
-      {
-        "n": "Cranberry Brown",
-        "hex": "#5C4033",
-        "imgs": [
-          "align-high-rise-pant-25--cranberry-brown--1.webp",
-          "align-high-rise-pant-25--cranberry-brown--2.webp",
-          "align-high-rise-pant-25--cranberry-brown--3.webp",
-          "align-high-rise-pant-25--cranberry-brown--4.webp",
-          "align-high-rise-pant-25--cranberry-brown--5.webp"
-        ]
-      },
-      {
-        "n": "Bleu Nuit",
-        "hex": "#1E2A44",
-        "imgs": [
-          "align-high-rise-pant-25--bleu-nuit--1.webp",
-          "align-high-rise-pant-25--bleu-nuit--2.webp",
-          "align-high-rise-pant-25--bleu-nuit--3.webp",
-          "align-high-rise-pant-25--bleu-nuit--4.webp",
-          "align-high-rise-pant-25--bleu-nuit--5.webp"
-        ]
-      },
-      {
-        "n": "Fuchsia Taffy Tone",
-        "hex": "#D4508F",
-        "imgs": [
-          "align-high-rise-pant-25--fuchsia-taffy-tone--1.webp",
-          "align-high-rise-pant-25--fuchsia-taffy-tone--2.webp",
-          "align-high-rise-pant-25--fuchsia-taffy-tone--3.webp",
-          "align-high-rise-pant-25--fuchsia-taffy-tone--4.webp",
-          "align-high-rise-pant-25--fuchsia-taffy-tone--5.webp"
-        ]
-      },
-      {
-        "n": "Spruce Shadow",
-        "hex": "#2E4440",
-        "imgs": [
-          "align-high-rise-pant-25--spruce-shadow--1.webp",
-          "align-high-rise-pant-25--spruce-shadow--2.webp",
-          "align-high-rise-pant-25--spruce-shadow--3.webp",
-          "align-high-rise-pant-25--spruce-shadow--4.webp",
-          "align-high-rise-pant-25--spruce-shadow--5.webp"
         ]
       }
     ],
