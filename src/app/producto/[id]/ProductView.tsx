@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import type { Product } from "@/lib/types";
 import { productImage } from "@/lib/paths";
@@ -17,7 +17,10 @@ import clsx from "clsx";
 export function ProductView({ product }: { product: Product }) {
   const { addToCart, toggleFav, isFav } = useStore();
   const [color, setColor] = useState(product.colors[0]?.n ?? "");
-  const [size, setSize] = useState(sizesForProduct(product)[0]);
+  const initialSizes = sizesForProduct(product);
+  // Con una sola talla (Unitalla) se preselecciona; si no, la clienta debe escogerla.
+  const [size, setSize] = useState(initialSizes.length === 1 ? initialSizes[0] : "");
+  const [sizeError, setSizeError] = useState(false);
   const [shot, setShot] = useState(0);
   const way = product.colors.find((c) => c.n === color) ?? product.colors[0];
   const imgs = way?.imgs ?? [];
@@ -27,6 +30,15 @@ export function ProductView({ product }: { product: Product }) {
   const activity = activityOf(product);
   const activityMeta = ACTIVITIES.find((a) => a.slug === activity);
 
+  // Respeta el color elegido en la tarjeta (?color=...).
+  useEffect(() => {
+    const wanted = new URLSearchParams(window.location.search).get("color");
+    if (wanted && product.colors.some((c) => c.n === wanted)) {
+      setColor(wanted);
+      setShot(0);
+    }
+  }, [product]);
+
   const related = useMemo(() => {
     return products
       .filter((p) => p.id !== product.id && (p.category === product.category || p.brand === product.brand))
@@ -34,6 +46,10 @@ export function ProductView({ product }: { product: Product }) {
   }, [product]);
 
   function add() {
+    if (!size) {
+      setSizeError(true);
+      return;
+    }
     addToCart({ id: product.id, color: way?.n ?? color, size, qty: 1 });
   }
 
@@ -114,7 +130,11 @@ export function ProductView({ product }: { product: Product }) {
                 <button
                   key={s}
                   type="button"
-                  onClick={() => setSize(s)}
+                  aria-pressed={size === s}
+                  onClick={() => {
+                    setSize(s);
+                    setSizeError(false);
+                  }}
                   className={clsx(
                     "text-sm pb-0.5 border-b",
                     size === s ? "border-chocolate" : "border-transparent text-mute",
@@ -124,6 +144,11 @@ export function ProductView({ product }: { product: Product }) {
                 </button>
               ))}
             </div>
+            {sizeError && (
+              <p role="alert" className="mt-3 text-sm text-wine">
+                Escoge tu talla para añadirla al bolso.
+              </p>
+            )}
             <p className="mt-2 text-[11px] text-mute">
               Tallas de demostración · no hay inventario por talla.
             </p>
@@ -131,7 +156,7 @@ export function ProductView({ product }: { product: Product }) {
 
           <div className="mt-8 flex gap-3">
             <button type="button" onClick={add} className="btn-ghost flex-1 h-12">
-              Añadir al bolso
+              {size ? "Añadir al bolso" : "Escoge tu talla"}
             </button>
             <button
               type="button"
@@ -213,7 +238,7 @@ export function ProductView({ product }: { product: Product }) {
 
       {related.length > 0 && (
         <section className="px-5 md:px-8 py-16 border-t border-line">
-          <h2 className="display text-2xl md:text-3xl mb-10">Cerca de ella</h2>
+          <h2 className="display text-2xl md:text-3xl mb-10">También te puede gustar</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {related.map((p) => (
               <ProductCard key={p.id} product={p} />

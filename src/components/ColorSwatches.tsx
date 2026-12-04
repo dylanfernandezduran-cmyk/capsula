@@ -28,6 +28,8 @@ export function ColorSwatches({
   const showAll = expanded || overflow === 0;
   const visible = showAll ? colors : colors.slice(0, MAX_VISIBLE);
 
+  const moreLabel = `${overflow} ${overflow === 1 ? "color más" : "colores más"}`;
+
   const overflowClass = clsx(
     "inline-flex items-center justify-center rounded-full border border-chocolate/25 bg-ivory text-chocolate font-medium leading-none tabular-nums tracking-tight",
     "transition-transform hover:border-chocolate/50",
@@ -63,8 +65,8 @@ export function ColorSwatches({
           {moreHref ? (
             <Link
               href={moreHref}
-              aria-label={`${overflow} colores más`}
-              title={`${overflow} colores más`}
+              aria-label={moreLabel}
+              title={moreLabel}
               className={overflowClass}
             >
               +{overflow}
@@ -72,9 +74,9 @@ export function ColorSwatches({
           ) : (
             <button
               type="button"
-              aria-label={`Mostrar ${overflow} colores más`}
+              aria-label={`Mostrar ${moreLabel}`}
               aria-expanded={false}
-              title={`${overflow} colores más`}
+              title={moreLabel}
               onClick={() => setExpanded(true)}
               className={overflowClass}
             >

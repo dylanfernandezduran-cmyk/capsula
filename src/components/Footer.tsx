@@ -8,7 +8,7 @@ export function Footer() {
         <div className="md:col-span-6">
           <p className="wordmark text-3xl md:text-4xl">{SITE_NAME}</p>
           <p className="editorial text-lg md:text-xl mt-6 max-w-md leading-snug">
-            Un lookbook independiente de prendas auténticas de las marcas de la casa.
+            Una tienda independiente de prendas auténticas de tus marcas favoritas.
           </p>
           <p className="mt-6 max-w-md text-sm text-mute leading-relaxed">
             Esta no es la tienda oficial de ninguna de las marcas, ni está
@@ -40,11 +40,8 @@ export function Footer() {
             </ul>
           </div>
           <div>
-            <p className="label text-chocolate mb-3">Video de portada</p>
-            <p>
-              «Two Female Tennis Player Standing at Court» de cottonbro studio,
-              Pexels nº 5741120, bajo licencia Pexels (uso libre, crédito incluido).
-            </p>
+            <p className="label text-chocolate mb-3">Fotografía de portada</p>
+            <p>Estudio de pilates. Las fotografías de producto son oficiales de cada marca.</p>
           </div>
         </div>
       </div>

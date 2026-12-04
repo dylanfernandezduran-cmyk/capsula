@@ -115,7 +115,7 @@
     },
     {
       "n": "Paradise Pink",
-      "hex": "#888888",
+      "hex": "#E86A92",
       "imgs": [
         "accolade-crew--paradise-pink--1.webp",
         "accolade-crew--paradise-pink--2.webp",
@@ -136,7 +136,7 @@
     },
     {
       "n": "Sunshine",
-      "hex": "#888888",
+      "hex": "#F6D04D",
       "imgs": [
         "accolade-crew--sunshine--1.webp",
         "accolade-crew--sunshine--2.webp",
@@ -147,7 +147,7 @@
     },
     {
       "n": "Plum Kiss",
-      "hex": "#888888",
+      "hex": "#6E2F4F",
       "imgs": [
         "accolade-crew--plum-kiss--1.webp",
         "accolade-crew--plum-kiss--2.webp",
@@ -169,7 +169,7 @@
     },
     {
       "n": "Sun Kissed Brown",
-      "hex": "#888888",
+      "hex": "#8B5E3C",
       "imgs": [
         "accolade-crew--sun-kissed-brown--1.webp",
         "accolade-crew--sun-kissed-brown--2.webp",
@@ -180,7 +180,7 @@
     },
     {
       "n": "Warm Butter",
-      "hex": "#888888",
+      "hex": "#F0DCA0",
       "imgs": [
         "accolade-crew--warm-butter--1.webp",
         "accolade-crew--warm-butter--2.webp",

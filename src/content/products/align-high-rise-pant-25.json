@@ -10,7 +10,7 @@
   "colors": [
     {
       "n": "Mystic",
-      "hex": "#888888",
+      "hex": "#6D6E86",
       "imgs": [
         "align-high-rise-pant-25--mystic--1.webp",
         "align-high-rise-pant-25--mystic--2.webp",
@@ -54,7 +54,7 @@
     },
     {
       "n": "Nomad",
-      "hex": "#888888",
+      "hex": "#C2A98A",
       "imgs": [
         "align-high-rise-pant-25--nomad--1.webp",
         "align-high-rise-pant-25--nomad--2.webp",
@@ -76,7 +76,7 @@
     },
     {
       "n": "Cranberry Charm",
-      "hex": "#888888",
+      "hex": "#8A2337",
       "imgs": [
         "align-high-rise-pant-25--cranberry-charm--1.webp",
         "align-high-rise-pant-25--cranberry-charm--2.webp",
@@ -131,7 +131,7 @@
     },
     {
       "n": "Mahogany Muse",
-      "hex": "#888888",
+      "hex": "#5E2B26",
       "imgs": [
         "align-high-rise-pant-25--mahogany-muse--1.webp",
         "align-high-rise-pant-25--mahogany-muse--2.webp",
@@ -142,7 +142,7 @@
     },
     {
       "n": "Deep Forest",
-      "hex": "#888888",
+      "hex": "#24392D",
       "imgs": [
         "align-high-rise-pant-25--deep-forest--1.webp",
         "align-high-rise-pant-25--deep-forest--2.webp",
@@ -153,7 +153,7 @@
     },
     {
       "n": "Raspberry Rave",
-      "hex": "#888888",
+      "hex": "#C2185B",
       "imgs": [
         "align-high-rise-pant-25--raspberry-rave--1.webp",
         "align-high-rise-pant-25--raspberry-rave--2.webp",
@@ -164,7 +164,7 @@
     },
     {
       "n": "Cypress Forest",
-      "hex": "#888888",
+      "hex": "#2F4A3A",
       "imgs": [
         "align-high-rise-pant-25--cypress-forest--1.webp",
         "align-high-rise-pant-25--cypress-forest--2.webp",
@@ -186,7 +186,7 @@
     },
     {
       "n": "Shallot",
-      "hex": "#888888",
+      "hex": "#C9A1A0",
       "imgs": [
         "align-high-rise-pant-25--shallot--1.webp",
         "align-high-rise-pant-25--shallot--2.webp",
@@ -197,7 +197,7 @@
     },
     {
       "n": "Smoky Velvet",
-      "hex": "#888888",
+      "hex": "#5A4A55",
       "imgs": [
         "align-high-rise-pant-25--smoky-velvet--1.webp",
         "align-high-rise-pant-25--smoky-velvet--2.webp",
@@ -241,7 +241,7 @@
     },
     {
       "n": "Bleu Nuit",
-      "hex": "#888888",
+      "hex": "#1E2A44",
       "imgs": [
         "align-high-rise-pant-25--bleu-nuit--1.webp",
         "align-high-rise-pant-25--bleu-nuit--2.webp",
@@ -252,7 +252,7 @@
     },
     {
       "n": "Fuchsia Taffy Tone",
-      "hex": "#888888",
+      "hex": "#D4508F",
       "imgs": [
         "align-high-rise-pant-25--fuchsia-taffy-tone--1.webp",
         "align-high-rise-pant-25--fuchsia-taffy-tone--2.webp",
@@ -263,7 +263,7 @@
     },
     {
       "n": "Spruce Shadow",
-      "hex": "#888888",
+      "hex": "#2E4440",
       "imgs": [
         "align-high-rise-pant-25--spruce-shadow--1.webp",
         "align-high-rise-pant-25--spruce-shadow--2.webp",
