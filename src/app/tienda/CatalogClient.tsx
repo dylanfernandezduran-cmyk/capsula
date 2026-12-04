@@ -16,7 +16,16 @@ import { IconClose, IconSearch, IconSliders } from "@/components/icons";
 import { isMxFootwear, isUsFootwear, sizesForProduct } from "@/lib/format";
 
 type SizeFilter = "all" | "XS-XL" | "US-5-10" | "MX-22-29" | "Unitalla";
-type PriceFilter = "all" | "800" | "1200" | "1500" | "1800" | "2000+";
+type PriceFilter = "all" | "900" | "1300" | "1700" | "2000" | "2500+";
+
+/** Rangos alineados con los precios reales del catálogo (min y max inclusivos). */
+const PRICE_RANGES: { id: Exclude<PriceFilter, "all">; label: string; min: number; max: number }[] = [
+  { id: "900", label: "Hasta $900", min: 0, max: 900 },
+  { id: "1300", label: "$1,000 – $1,300", min: 901, max: 1300 },
+  { id: "1700", label: "$1,500 – $1,700", min: 1301, max: 1700 },
+  { id: "2000", label: "$1,800 – $2,000", min: 1701, max: 2000 },
+  { id: "2500+", label: "$2,500 o más", min: 2001, max: Infinity },
+];
 
 function applyFilters(
   q: string,
@@ -40,11 +49,10 @@ function applyFilters(
     if (size === "XS-XL" && (sizesForProduct(p)[0] === "Unitalla" || isUsFootwear(p.category, p.brand) || isMxFootwear(p.category, p.brand))) return false;
     if (size === "US-5-10" && !isUsFootwear(p.category, p.brand)) return false;
     if (size === "MX-22-29" && !isMxFootwear(p.category, p.brand)) return false;
-    if (price === "800" && p.price > 800) return false;
-    if (price === "1200" && (p.price < 801 || p.price > 1200)) return false;
-    if (price === "1500" && (p.price < 1201 || p.price > 1500)) return false;
-    if (price === "1800" && (p.price < 1501 || p.price > 1800)) return false;
-    if (price === "2000+" && p.price < 2000) return false;
+    if (price !== "all") {
+      const r = PRICE_RANGES.find((x) => x.id === price);
+      if (r && (p.price < r.min || p.price > r.max)) return false;
+    }
     return true;
   });
 }
@@ -203,21 +211,11 @@ export function CatalogClient({
         <Chip active={price === "all"} onClick={() => setPrice("all")}>
           Todos
         </Chip>
-        <Chip active={price === "800"} onClick={() => setPrice("800")}>
-          $800
-        </Chip>
-        <Chip active={price === "1200"} onClick={() => setPrice("1200")}>
-          $1,200
-        </Chip>
-        <Chip active={price === "1500"} onClick={() => setPrice("1500")}>
-          $1,500
-        </Chip>
-        <Chip active={price === "1800"} onClick={() => setPrice("1800")}>
-          $1,800
-        </Chip>
-        <Chip active={price === "2000+"} onClick={() => setPrice("2000+")}>
-          $2,000+
-        </Chip>
+        {PRICE_RANGES.map((r) => (
+          <Chip key={r.id} active={price === r.id} onClick={() => setPrice(r.id)}>
+            {r.label}
+          </Chip>
+        ))}
       </FilterRow>
     </div>
   );

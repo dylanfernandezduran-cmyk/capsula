@@ -10,7 +10,7 @@
   "colors": [
     {
       "n": "Blue Breeze",
-      "hex": "#888888",
+      "hex": "#A9C6DE",
       "imgs": [
         "axis-hooded-pullover--blue-breeze--1.webp",
         "axis-hooded-pullover--blue-breeze--2.webp",
@@ -20,7 +20,7 @@
     },
     {
       "n": "Monument",
-      "hex": "#888888",
+      "hex": "#5F6266",
       "imgs": [
         "axis-hooded-pullover--monument--1.webp",
         "axis-hooded-pullover--monument--2.webp",

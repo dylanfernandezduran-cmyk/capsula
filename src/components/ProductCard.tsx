@@ -31,10 +31,14 @@ export function ProductCard({
   const primary = way?.imgs[0];
   const hover = way?.imgs[1];
   const fav = isFav(product.id);
+  const href =
+    color && color !== product.colors[0]?.n
+      ? `/producto/${product.id}?color=${encodeURIComponent(color)}`
+      : `/producto/${product.id}`;
 
   return (
     <article className={clsx("group relative", variant === "rail" && "w-[72vw] sm:w-72 shrink-0")}>
-      <Link href={`/producto/${product.id}`} className="block">
+      <Link href={href} className="block">
         <div
           className={clsx(
             "relative overflow-hidden",
@@ -91,7 +95,7 @@ export function ProductCard({
       </button>
       <div className="mt-2.5 flex items-start justify-between gap-3">
         <Link
-          href={`/producto/${product.id}`}
+          href={href}
           className="display min-w-0 text-[12px] md:text-[13px] leading-snug"
         >
           {product.name}
@@ -105,7 +109,7 @@ export function ProductCard({
             value={color}
             onChange={setColor}
             size="sm"
-            moreHref={`/producto/${product.id}`}
+            moreHref={href}
           />
         </div>
       )}

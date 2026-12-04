@@ -103,7 +103,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "groove-flare--espresso--1.webp",
           "groove-flare--espresso--2.webp",
@@ -277,7 +277,7 @@
       },
       {
         "n": "Paradise Pink",
-        "hex": "#888888",
+        "hex": "#E86A92",
         "imgs": [
           "accolade-crew--paradise-pink--1.webp",
           "accolade-crew--paradise-pink--2.webp",
@@ -298,7 +298,7 @@
       },
       {
         "n": "Sunshine",
-        "hex": "#888888",
+        "hex": "#F6D04D",
         "imgs": [
           "accolade-crew--sunshine--1.webp",
           "accolade-crew--sunshine--2.webp",
@@ -309,7 +309,7 @@
       },
       {
         "n": "Plum Kiss",
-        "hex": "#888888",
+        "hex": "#6E2F4F",
         "imgs": [
           "accolade-crew--plum-kiss--1.webp",
           "accolade-crew--plum-kiss--2.webp",
@@ -331,7 +331,7 @@
       },
       {
         "n": "Sun Kissed Brown",
-        "hex": "#888888",
+        "hex": "#8B5E3C",
         "imgs": [
           "accolade-crew--sun-kissed-brown--1.webp",
           "accolade-crew--sun-kissed-brown--2.webp",
@@ -342,7 +342,7 @@
       },
       {
         "n": "Warm Butter",
-        "hex": "#888888",
+        "hex": "#F0DCA0",
         "imgs": [
           "accolade-crew--warm-butter--1.webp",
           "accolade-crew--warm-butter--2.webp",
@@ -617,7 +617,7 @@
       },
       {
         "n": "Emerald Isle",
-        "hex": "#888888",
+        "hex": "#1F6B4F",
         "imgs": [
           "7-8-high-waist-airlift-legging--emerald-isle--1.webp",
           "7-8-high-waist-airlift-legging--emerald-isle--2.webp",
@@ -628,7 +628,7 @@
       },
       {
         "n": "Sun Kissed Brown",
-        "hex": "#888888",
+        "hex": "#8B5E3C",
         "imgs": [
           "7-8-high-waist-airlift-legging--sun-kissed-brown--1.webp",
           "7-8-high-waist-airlift-legging--sun-kissed-brown--2.webp",
@@ -639,7 +639,7 @@
       },
       {
         "n": "Paradise Pink",
-        "hex": "#888888",
+        "hex": "#E86A92",
         "imgs": [
           "7-8-high-waist-airlift-legging--paradise-pink--1.webp",
           "7-8-high-waist-airlift-legging--paradise-pink--2.webp",
@@ -670,7 +670,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "7-8-high-waist-airlift-legging--rich-bordeaux--1.webp",
           "7-8-high-waist-airlift-legging--rich-bordeaux--2.webp",
@@ -691,7 +691,7 @@
       },
       {
         "n": "Pink Wild Rose",
-        "hex": "#888888",
+        "hex": "#E39AAE",
         "imgs": [
           "7-8-high-waist-airlift-legging--pink-wild-rose--1.webp",
           "7-8-high-waist-airlift-legging--pink-wild-rose--2.webp",
@@ -824,7 +824,7 @@
       },
       {
         "n": "Sun Kissed Brown",
-        "hex": "#888888",
+        "hex": "#8B5E3C",
         "imgs": [
           "high-waist-airlift-legging--sun-kissed-brown--1.webp",
           "high-waist-airlift-legging--sun-kissed-brown--2.webp",
@@ -835,7 +835,7 @@
       },
       {
         "n": "Paradise Pink",
-        "hex": "#888888",
+        "hex": "#E86A92",
         "imgs": [
           "high-waist-airlift-legging--paradise-pink--1.webp",
           "high-waist-airlift-legging--paradise-pink--2.webp",
@@ -854,7 +854,7 @@
       },
       {
         "n": "Pink Wild Rose",
-        "hex": "#888888",
+        "hex": "#E39AAE",
         "imgs": [
           "high-waist-airlift-legging--pink-wild-rose--1.webp",
           "high-waist-airlift-legging--pink-wild-rose--2.webp",
@@ -989,7 +989,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "airlift-high-waist-7-8-line-up-legging--summer-romance-red--1.webp",
           "airlift-high-waist-7-8-line-up-legging--summer-romance-red--2.webp",
@@ -1419,7 +1419,7 @@
       },
       {
         "n": "Emerald Isle",
-        "hex": "#888888",
+        "hex": "#1F6B4F",
         "imgs": [
           "7-8-high-waist-airbrush-legging--emerald-isle--1.webp",
           "7-8-high-waist-airbrush-legging--emerald-isle--2.webp",
@@ -1485,7 +1485,7 @@
       },
       {
         "n": "Paradise Pink",
-        "hex": "#888888",
+        "hex": "#E86A92",
         "imgs": [
           "alo-softsculpt-high-waist-legging--paradise-pink--1.webp",
           "alo-softsculpt-high-waist-legging--paradise-pink--2.webp",
@@ -1496,7 +1496,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "alo-softsculpt-high-waist-legging--summer-romance-red--1.webp",
           "alo-softsculpt-high-waist-legging--summer-romance-red--3.webp",
@@ -1582,7 +1582,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "alo-softsculpt-high-waist-7-8-legging--summer-romance-red--1.webp",
           "alo-softsculpt-high-waist-7-8-legging--summer-romance-red--3.webp",
@@ -1628,7 +1628,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "alo-softsculpt-define-legging--summer-romance-red--1.webp",
           "alo-softsculpt-define-legging--summer-romance-red--2.webp",
@@ -1658,7 +1658,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "alo-softsculpt-define-legging--rich-bordeaux--1.webp",
           "alo-softsculpt-define-legging--rich-bordeaux--2.webp",
@@ -1719,7 +1719,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "alo-softsculpt-7-8-define-legging--summer-romance-red--1.webp",
           "alo-softsculpt-7-8-define-legging--summer-romance-red--2.webp",
@@ -1741,7 +1741,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "alo-softsculpt-7-8-define-legging--rich-bordeaux--1.webp",
           "alo-softsculpt-7-8-define-legging--rich-bordeaux--2.webp",
@@ -1846,7 +1846,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "alo-softsculpt-foldover-flare-legging-regular--summer-romance-red--1.webp",
           "alo-softsculpt-foldover-flare-legging-regular--summer-romance-red--2.webp",
@@ -1856,7 +1856,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "alo-softsculpt-foldover-flare-legging-regular--rich-bordeaux--1.webp",
           "alo-softsculpt-foldover-flare-legging-regular--rich-bordeaux--2.webp",
@@ -2833,7 +2833,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "accolade-1-4-zip-pullover--rich-bordeaux--1.webp",
           "accolade-1-4-zip-pullover--rich-bordeaux--2.webp",
@@ -3127,7 +3127,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "cropped-serenity-coverup--rich-bordeaux--1.webp",
           "cropped-serenity-coverup--rich-bordeaux--3.webp",
@@ -4436,40 +4436,112 @@
     "brand": "Alo Yoga",
     "category": "tops",
     "categoryLabel": "Tops",
-    "price": 1500,
-    "desc": "Elevate your layers with the ALO Softsculpt Precision 1/4 Zip Long Sleeve. Designed in our signature medium-compression fabric, it offers a second-skin feel with natural breathability and a subtle sheen. The fabric.",
-    "official": "https://www.aloyoga.com/products/w3967r-alo-softsculpt-precision-1-4-zip-long-sleeve-black",
+    "price": 1299,
+    "desc": "Elevate your layers with the ALO Softsculpt Precision 1/4 Zip Long Sleeve. Designed in our signature medium-compression fabric, it offers a second-skin feel with natural breathability and a subtle sheen. The fabric has an ultra-soft feel that’s comfortable enough for studio sessions and recovery moments alike. The slightly cropped silhouette pairs streamlined performance with chic style, while.",
+    "official": "https://www.aloyoga.com/es-mx/products/w3967r-alo-softsculpt-precision-1-4-zip-long-sleeve-black",
     "colors": [
       {
         "n": "Black",
-        "hex": "#3d4431",
+        "hex": "#161616",
         "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--black--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--black--2.webp"
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--5.webp"
         ]
       },
       {
-        "n": "Midnight Green",
-        "hex": "#61615f",
+        "n": "White",
+        "hex": "#F4F4F4",
         "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--midnight-green--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--midnight-green--2.webp"
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--5.webp"
         ]
       },
       {
-        "n": "Moonshadow Blue",
-        "hex": "#958388",
+        "n": "Sun Kissed Brown",
+        "hex": "#8B5E3C",
         "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--moonshadow-blue--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--moonshadow-blue--2.webp"
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--5.webp"
         ]
       },
       {
         "n": "Navy",
-        "hex": "#313145",
+        "hex": "#1A2744",
         "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--navy--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve--navy--2.webp"
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--5.webp"
+        ]
+      },
+      {
+        "n": "Espresso",
+        "hex": "#3C2A21",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--4.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--5.webp"
+        ]
+      },
+      {
+        "n": "Java Brown",
+        "hex": "#5C4033",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--4.webp"
+        ]
+      },
+      {
+        "n": "Bamboo Green",
+        "hex": "#8A9A5B",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--4.webp"
+        ]
+      },
+      {
+        "n": "Rich Bordeaux",
+        "hex": "#5C1A26",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--4.webp"
+        ]
+      },
+      {
+        "n": "Midnight Green",
+        "hex": "#1F3D32",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--4.webp"
+        ]
+      },
+      {
+        "n": "Moonshadow Blue",
+        "hex": "#4A5F73",
+        "imgs": [
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--1.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--2.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--3.webp",
+          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--4.webp"
         ]
       }
     ],
@@ -5133,17 +5205,18 @@
     "colors": [
       {
         "n": "Mahogany Muse",
-        "hex": "#e1e1e6",
+        "hex": "#5E2B26",
         "imgs": [
-          "align-pant-25--c0--1.webp",
-          "align-pant-25--c0--2.webp",
-          "align-pant-25--c0--3.webp",
-          "align-pant-25--c0--4.webp"
+          "align-high-rise-pant-25--mahogany-muse--1.webp",
+          "align-high-rise-pant-25--mahogany-muse--2.webp",
+          "align-high-rise-pant-25--mahogany-muse--3.webp",
+          "align-high-rise-pant-25--mahogany-muse--4.webp",
+          "align-high-rise-pant-25--mahogany-muse--5.webp"
         ]
       },
       {
         "n": "Heritage 365 Camo Deep Coal Multi",
-        "hex": "#888888",
+        "hex": "#3A3A36",
         "imgs": [
           "align-pant-25--heritage-365-camo-deep-coal-multi--1.webp",
           "align-pant-25--heritage-365-camo-deep-coal-multi--2.webp",
@@ -5198,7 +5271,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "align-pant-25--espresso--1.webp",
           "align-pant-25--espresso--2.webp",
@@ -5209,7 +5282,7 @@
       },
       {
         "n": "Ancient Copper",
-        "hex": "#888888",
+        "hex": "#9A5A3C",
         "imgs": [
           "align-pant-25--ancient-copper--1.webp",
           "align-pant-25--ancient-copper--2.webp",
@@ -5220,7 +5293,7 @@
       },
       {
         "n": "Allspice",
-        "hex": "#888888",
+        "hex": "#8B4A2B",
         "imgs": [
           "align-pant-25--allspice--1.webp",
           "align-pant-25--allspice--2.webp",
@@ -5231,7 +5304,7 @@
       },
       {
         "n": "Lava Cake",
-        "hex": "#888888",
+        "hex": "#4E2A23",
         "imgs": [
           "align-pant-25--lava-cake--1.webp",
           "align-pant-25--lava-cake--2.webp",
@@ -5264,7 +5337,7 @@
       },
       {
         "n": "Mystic",
-        "hex": "#888888",
+        "hex": "#6D6E86",
         "imgs": [
           "align-pant-25--mystic--1.webp",
           "align-pant-25--mystic--2.webp",
@@ -5282,6 +5355,248 @@
           "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--3.webp",
           "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--4.webp",
           "align-pant-25--infinity-dye-starlight-asphalt-grey-anchor-black--5.webp"
+        ]
+      },
+      {
+        "n": "Mini Filigree Lace Grey Multi",
+        "hex": "#8A8A8A",
+        "imgs": [
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--1.webp",
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--2.webp",
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--3.webp",
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--4.webp",
+          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--5.webp"
+        ]
+      },
+      {
+        "n": "Steel Blue",
+        "hex": "#3B6FA0",
+        "imgs": [
+          "align-high-rise-pant-25--steel-blue--1.webp",
+          "align-high-rise-pant-25--steel-blue--2.webp",
+          "align-high-rise-pant-25--steel-blue--3.webp",
+          "align-high-rise-pant-25--steel-blue--4.webp",
+          "align-high-rise-pant-25--steel-blue--5.webp"
+        ]
+      },
+      {
+        "n": "Pink Pearl",
+        "hex": "#E4B6B5",
+        "imgs": [
+          "align-high-rise-pant-25--pink-pearl--1.webp",
+          "align-high-rise-pant-25--pink-pearl--2.webp",
+          "align-high-rise-pant-25--pink-pearl--3.webp",
+          "align-high-rise-pant-25--pink-pearl--4.webp",
+          "align-high-rise-pant-25--pink-pearl--5.webp"
+        ]
+      },
+      {
+        "n": "Nomad",
+        "hex": "#C2A98A",
+        "imgs": [
+          "align-high-rise-pant-25--nomad--1.webp",
+          "align-high-rise-pant-25--nomad--2.webp",
+          "align-high-rise-pant-25--nomad--3.webp",
+          "align-high-rise-pant-25--nomad--4.webp",
+          "align-high-rise-pant-25--nomad--5.webp"
+        ]
+      },
+      {
+        "n": "White",
+        "hex": "#F4F4F4",
+        "imgs": [
+          "align-high-rise-pant-25--white--1.webp",
+          "align-high-rise-pant-25--white--2.webp",
+          "align-high-rise-pant-25--white--3.webp",
+          "align-high-rise-pant-25--white--4.webp",
+          "align-high-rise-pant-25--white--5.webp"
+        ]
+      },
+      {
+        "n": "Cranberry Charm",
+        "hex": "#8A2337",
+        "imgs": [
+          "align-high-rise-pant-25--cranberry-charm--1.webp",
+          "align-high-rise-pant-25--cranberry-charm--2.webp",
+          "align-high-rise-pant-25--cranberry-charm--3.webp",
+          "align-high-rise-pant-25--cranberry-charm--4.webp",
+          "align-high-rise-pant-25--cranberry-charm--5.webp"
+        ]
+      },
+      {
+        "n": "Floral Camo Black Multi",
+        "hex": "#161616",
+        "imgs": [
+          "align-high-rise-pant-25--floral-camo-black-multi--1.webp",
+          "align-high-rise-pant-25--floral-camo-black-multi--2.webp",
+          "align-high-rise-pant-25--floral-camo-black-multi--3.webp",
+          "align-high-rise-pant-25--floral-camo-black-multi--4.webp",
+          "align-high-rise-pant-25--floral-camo-black-multi--5.webp"
+        ]
+      },
+      {
+        "n": "Stamp Dot Beach Ball Blue True Navy",
+        "hex": "#1A2744",
+        "imgs": [
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--1.webp",
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--2.webp",
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--3.webp",
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--4.webp",
+          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--5.webp"
+        ]
+      },
+      {
+        "n": "Beach Ball Blue",
+        "hex": "#3B6FA0",
+        "imgs": [
+          "align-high-rise-pant-25--beach-ball-blue--1.webp",
+          "align-high-rise-pant-25--beach-ball-blue--2.webp",
+          "align-high-rise-pant-25--beach-ball-blue--3.webp",
+          "align-high-rise-pant-25--beach-ball-blue--4.webp",
+          "align-high-rise-pant-25--beach-ball-blue--5.webp"
+        ]
+      },
+      {
+        "n": "Pink Flare",
+        "hex": "#E4B6B5",
+        "imgs": [
+          "align-high-rise-pant-25--pink-flare--1.webp",
+          "align-high-rise-pant-25--pink-flare--2.webp",
+          "align-high-rise-pant-25--pink-flare--3.webp",
+          "align-high-rise-pant-25--pink-flare--4.webp",
+          "align-high-rise-pant-25--pink-flare--5.webp"
+        ]
+      },
+      {
+        "n": "Deep Forest",
+        "hex": "#24392D",
+        "imgs": [
+          "align-high-rise-pant-25--deep-forest--1.webp",
+          "align-high-rise-pant-25--deep-forest--2.webp",
+          "align-high-rise-pant-25--deep-forest--3.webp",
+          "align-high-rise-pant-25--deep-forest--4.webp",
+          "align-high-rise-pant-25--deep-forest--5.webp"
+        ]
+      },
+      {
+        "n": "Raspberry Rave",
+        "hex": "#C2185B",
+        "imgs": [
+          "align-high-rise-pant-25--raspberry-rave--1.webp",
+          "align-high-rise-pant-25--raspberry-rave--2.webp",
+          "align-high-rise-pant-25--raspberry-rave--3.webp",
+          "align-high-rise-pant-25--raspberry-rave--4.webp",
+          "align-high-rise-pant-25--raspberry-rave--5.webp"
+        ]
+      },
+      {
+        "n": "Cypress Forest",
+        "hex": "#2F4A3A",
+        "imgs": [
+          "align-high-rise-pant-25--cypress-forest--1.webp",
+          "align-high-rise-pant-25--cypress-forest--2.webp",
+          "align-high-rise-pant-25--cypress-forest--3.webp",
+          "align-high-rise-pant-25--cypress-forest--4.webp",
+          "align-high-rise-pant-25--cypress-forest--5.webp"
+        ]
+      },
+      {
+        "n": "Rocket Red",
+        "hex": "#8B1E1E",
+        "imgs": [
+          "align-high-rise-pant-25--rocket-red--1.webp",
+          "align-high-rise-pant-25--rocket-red--2.webp",
+          "align-high-rise-pant-25--rocket-red--3.webp",
+          "align-high-rise-pant-25--rocket-red--4.webp",
+          "align-high-rise-pant-25--rocket-red--5.webp"
+        ]
+      },
+      {
+        "n": "Shallot",
+        "hex": "#C9A1A0",
+        "imgs": [
+          "align-high-rise-pant-25--shallot--1.webp",
+          "align-high-rise-pant-25--shallot--2.webp",
+          "align-high-rise-pant-25--shallot--3.webp",
+          "align-high-rise-pant-25--shallot--4.webp",
+          "align-high-rise-pant-25--shallot--5.webp"
+        ]
+      },
+      {
+        "n": "Smoky Velvet",
+        "hex": "#5A4A55",
+        "imgs": [
+          "align-high-rise-pant-25--smoky-velvet--1.webp",
+          "align-high-rise-pant-25--smoky-velvet--2.webp",
+          "align-high-rise-pant-25--smoky-velvet--3.webp",
+          "align-high-rise-pant-25--smoky-velvet--4.webp",
+          "align-high-rise-pant-25--smoky-velvet--5.webp"
+        ]
+      },
+      {
+        "n": "Phantom Camo Black Multi",
+        "hex": "#161616",
+        "imgs": [
+          "align-high-rise-pant-25--phantom-camo-black-multi--1.webp",
+          "align-high-rise-pant-25--phantom-camo-black-multi--2.webp",
+          "align-high-rise-pant-25--phantom-camo-black-multi--3.webp",
+          "align-high-rise-pant-25--phantom-camo-black-multi--4.webp",
+          "align-high-rise-pant-25--phantom-camo-black-multi--5.webp"
+        ]
+      },
+      {
+        "n": "Moonlit Green",
+        "hex": "#2F4F3A",
+        "imgs": [
+          "align-high-rise-pant-25--moonlit-green--1.webp",
+          "align-high-rise-pant-25--moonlit-green--2.webp",
+          "align-high-rise-pant-25--moonlit-green--3.webp",
+          "align-high-rise-pant-25--moonlit-green--4.webp",
+          "align-high-rise-pant-25--moonlit-green--5.webp"
+        ]
+      },
+      {
+        "n": "Cranberry Brown",
+        "hex": "#5C4033",
+        "imgs": [
+          "align-high-rise-pant-25--cranberry-brown--1.webp",
+          "align-high-rise-pant-25--cranberry-brown--2.webp",
+          "align-high-rise-pant-25--cranberry-brown--3.webp",
+          "align-high-rise-pant-25--cranberry-brown--4.webp",
+          "align-high-rise-pant-25--cranberry-brown--5.webp"
+        ]
+      },
+      {
+        "n": "Bleu Nuit",
+        "hex": "#1E2A44",
+        "imgs": [
+          "align-high-rise-pant-25--bleu-nuit--1.webp",
+          "align-high-rise-pant-25--bleu-nuit--2.webp",
+          "align-high-rise-pant-25--bleu-nuit--3.webp",
+          "align-high-rise-pant-25--bleu-nuit--4.webp",
+          "align-high-rise-pant-25--bleu-nuit--5.webp"
+        ]
+      },
+      {
+        "n": "Fuchsia Taffy Tone",
+        "hex": "#D4508F",
+        "imgs": [
+          "align-high-rise-pant-25--fuchsia-taffy-tone--1.webp",
+          "align-high-rise-pant-25--fuchsia-taffy-tone--2.webp",
+          "align-high-rise-pant-25--fuchsia-taffy-tone--3.webp",
+          "align-high-rise-pant-25--fuchsia-taffy-tone--4.webp",
+          "align-high-rise-pant-25--fuchsia-taffy-tone--5.webp"
+        ]
+      },
+      {
+        "n": "Spruce Shadow",
+        "hex": "#2E4440",
+        "imgs": [
+          "align-high-rise-pant-25--spruce-shadow--1.webp",
+          "align-high-rise-pant-25--spruce-shadow--2.webp",
+          "align-high-rise-pant-25--spruce-shadow--3.webp",
+          "align-high-rise-pant-25--spruce-shadow--4.webp",
+          "align-high-rise-pant-25--spruce-shadow--5.webp"
         ]
       }
     ],
@@ -5320,7 +5635,7 @@
       },
       {
         "n": "Heritage 365 Camo Deep Coal Multi",
-        "hex": "#888888",
+        "hex": "#3A3A36",
         "imgs": [
           "align-pant-28--heritage-365-camo-deep-coal-multi--1.webp",
           "align-pant-28--heritage-365-camo-deep-coal-multi--2.webp",
@@ -5341,7 +5656,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "align-pant-28--espresso--1.webp",
           "align-pant-28--espresso--2.webp",
@@ -5395,7 +5710,7 @@
       },
       {
         "n": "Java",
-        "hex": "#888888",
+        "hex": "#4A3528",
         "imgs": [
           "align-pant-28--java--1.webp",
           "align-pant-28--java--2.webp",
@@ -5428,7 +5743,7 @@
       },
       {
         "n": "Coal",
-        "hex": "#888888",
+        "hex": "#2B2B2B",
         "imgs": [
           "align-pant-28--coal--1.webp",
           "align-pant-28--coal--2.webp",
@@ -5439,7 +5754,7 @@
       },
       {
         "n": "Willow Leaf",
-        "hex": "#888888",
+        "hex": "#9AAE7C",
         "imgs": [
           "align-pant-28--willow-leaf--1.webp",
           "align-pant-28--willow-leaf--2.webp",
@@ -5461,7 +5776,7 @@
       },
       {
         "n": "Cherry Ember",
-        "hex": "#888888",
+        "hex": "#8E1F2A",
         "imgs": [
           "align-pant-28--cherry-ember--1.webp",
           "align-pant-28--cherry-ember--2.webp",
@@ -5483,7 +5798,7 @@
       },
       {
         "n": "Ivy Grove",
-        "hex": "#888888",
+        "hex": "#3D5A40",
         "imgs": [
           "align-pant-28--ivy-grove--1.webp",
           "align-pant-28--ivy-grove--2.webp",
@@ -5494,7 +5809,7 @@
       },
       {
         "n": "Ocean Wave",
-        "hex": "#888888",
+        "hex": "#3E7FA0",
         "imgs": [
           "align-pant-28--ocean-wave--1.webp",
           "align-pant-28--ocean-wave--2.webp",
@@ -5538,7 +5853,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "align-pant-28--cypress-forest--1.webp",
           "align-pant-28--cypress-forest--2.webp",
@@ -5549,7 +5864,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "align-pant-28--dusty-diamond--1.webp",
           "align-pant-28--dusty-diamond--2.webp",
@@ -5571,7 +5886,7 @@
       },
       {
         "n": "Deep Forest",
-        "hex": "#888888",
+        "hex": "#24392D",
         "imgs": [
           "align-pant-28--deep-forest--1.webp",
           "align-pant-28--deep-forest--2.webp",
@@ -5582,7 +5897,7 @@
       },
       {
         "n": "Zebra Camo Sage Multi",
-        "hex": "#888888",
+        "hex": "#8F9A80",
         "imgs": [
           "align-pant-28--zebra-camo-sage-multi--1.webp",
           "align-pant-28--zebra-camo-sage-multi--2.webp",
@@ -5593,7 +5908,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "align-pant-28--raspberry-rave--1.webp",
           "align-pant-28--raspberry-rave--2.webp",
@@ -5604,7 +5919,7 @@
       },
       {
         "n": "Smoky Velvet",
-        "hex": "#888888",
+        "hex": "#5A4A55",
         "imgs": [
           "align-pant-28--smoky-velvet--1.webp",
           "align-pant-28--smoky-velvet--2.webp",
@@ -5615,7 +5930,7 @@
       },
       {
         "n": "Shallot",
-        "hex": "#888888",
+        "hex": "#C9A1A0",
         "imgs": [
           "align-pant-28--shallot--1.webp",
           "align-pant-28--shallot--2.webp",
@@ -5648,7 +5963,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "align-pant-28--spruce-shadow--1.webp",
           "align-pant-28--spruce-shadow--2.webp",
@@ -5670,7 +5985,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "align-pant-28--bleu-nuit--1.webp",
           "align-pant-28--bleu-nuit--2.webp",
@@ -5772,7 +6087,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "wunder-train-25--espresso--1.webp",
           "wunder-train-25--espresso--2.webp",
@@ -5783,7 +6098,7 @@
       },
       {
         "n": "Passionate",
-        "hex": "#888888",
+        "hex": "#B0213F",
         "imgs": [
           "wunder-train-25--passionate--1.webp",
           "wunder-train-25--passionate--2.webp",
@@ -5872,7 +6187,7 @@
       },
       {
         "n": "Walnut Crunch",
-        "hex": "#888888",
+        "hex": "#6A4A35",
         "imgs": [
           "wunder-train-pockets-25--walnut-crunch--1.webp",
           "wunder-train-pockets-25--walnut-crunch--2.webp",
@@ -5883,7 +6198,7 @@
       },
       {
         "n": "Deep Marina",
-        "hex": "#888888",
+        "hex": "#1F3F5B",
         "imgs": [
           "wunder-train-pockets-25--deep-marina--1.webp",
           "wunder-train-pockets-25--deep-marina--2.webp",
@@ -5916,7 +6231,7 @@
       },
       {
         "n": "Ivy Grove",
-        "hex": "#888888",
+        "hex": "#3D5A40",
         "imgs": [
           "wunder-train-pockets-25--ivy-grove--1.webp",
           "wunder-train-pockets-25--ivy-grove--2.webp",
@@ -5927,7 +6242,7 @@
       },
       {
         "n": "Cranberry Charm",
-        "hex": "#888888",
+        "hex": "#8A2337",
         "imgs": [
           "wunder-train-pockets-25--cranberry-charm--1.webp",
           "wunder-train-pockets-25--cranberry-charm--2.webp",
@@ -5949,7 +6264,7 @@
       },
       {
         "n": "Remixed Marine",
-        "hex": "#888888",
+        "hex": "#24406B",
         "imgs": [
           "wunder-train-pockets-25--remixed-marine--1.webp",
           "wunder-train-pockets-25--remixed-marine--2.webp",
@@ -5971,7 +6286,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "wunder-train-pockets-25--dusty-diamond--1.webp",
           "wunder-train-pockets-25--dusty-diamond--2.webp",
@@ -5982,7 +6297,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "wunder-train-pockets-25--mahogany-muse--1.webp",
           "wunder-train-pockets-25--mahogany-muse--2.webp",
@@ -6004,7 +6319,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "wunder-train-pockets-25--spruce-shadow--1.webp",
           "wunder-train-pockets-25--spruce-shadow--2.webp",
@@ -6015,7 +6330,7 @@
       },
       {
         "n": "Fuchsia Taffy Tone",
-        "hex": "#888888",
+        "hex": "#D4508F",
         "imgs": [
           "wunder-train-pockets-25--fuchsia-taffy-tone--1.webp",
           "wunder-train-pockets-25--fuchsia-taffy-tone--2.webp",
@@ -6026,7 +6341,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "wunder-train-pockets-25--bleu-nuit--1.webp",
           "wunder-train-pockets-25--bleu-nuit--2.webp",
@@ -6335,7 +6650,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "scuba-evolve-fz--bleu-nuit--1.webp",
           "scuba-evolve-fz--bleu-nuit--2.webp",
@@ -6346,7 +6661,7 @@
       },
       {
         "n": "Remixed Marine",
-        "hex": "#888888",
+        "hex": "#24406B",
         "imgs": [
           "scuba-evolve-fz--remixed-marine--1.webp",
           "scuba-evolve-fz--remixed-marine--2.webp",
@@ -6708,129 +7023,12 @@
       },
       {
         "n": "Satsuma Breeze",
-        "hex": "#888888",
+        "hex": "#F28C38",
         "imgs": [
           "1-4-zip-go-time-pullover--satsuma-breeze--1.webp",
           "1-4-zip-go-time-pullover--satsuma-breeze--2.webp",
           "1-4-zip-go-time-pullover--satsuma-breeze--4.webp",
           "1-4-zip-go-time-pullover--satsuma-breeze--5.webp"
-        ]
-      }
-    ],
-    "gender": "mujer"
-  },
-  {
-    "id": "alo-softsculpt-precision-1-4-zip-long-sleeve-2",
-    "name": "ALO Softsculpt Precision 1/4 Zip Long Sleeve",
-    "brand": "Alo Yoga",
-    "category": "hoodies",
-    "categoryLabel": "Sudaderas",
-    "price": 1299,
-    "desc": "Elevate your layers with the ALO Softsculpt Precision 1/4 Zip Long Sleeve. Designed in our signature medium-compression fabric, it offers a second-skin feel with natural breathability and a subtle sheen. The fabric has an ultra-soft feel that’s comfortable enough for studio sessions and recovery moments alike. The slightly cropped silhouette pairs streamlined performance with chic style, while.",
-    "official": "https://www.aloyoga.com/es-mx/products/w3967r-alo-softsculpt-precision-1-4-zip-long-sleeve-black",
-    "colors": [
-      {
-        "n": "Black",
-        "hex": "#161616",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--black--5.webp"
-        ]
-      },
-      {
-        "n": "White",
-        "hex": "#F4F4F4",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--white--5.webp"
-        ]
-      },
-      {
-        "n": "Sun Kissed Brown",
-        "hex": "#888888",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--sun-kissed-brown--5.webp"
-        ]
-      },
-      {
-        "n": "Navy",
-        "hex": "#1A2744",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--navy--5.webp"
-        ]
-      },
-      {
-        "n": "Espresso",
-        "hex": "#3C2A21",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--4.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--espresso--5.webp"
-        ]
-      },
-      {
-        "n": "Java Brown",
-        "hex": "#5C4033",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--java-brown--4.webp"
-        ]
-      },
-      {
-        "n": "Bamboo Green",
-        "hex": "#8A9A5B",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--bamboo-green--4.webp"
-        ]
-      },
-      {
-        "n": "Rich Bordeaux",
-        "hex": "#888888",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--rich-bordeaux--4.webp"
-        ]
-      },
-      {
-        "n": "Midnight Green",
-        "hex": "#1F3D32",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--midnight-green--4.webp"
-        ]
-      },
-      {
-        "n": "Moonshadow Blue",
-        "hex": "#4A5F73",
-        "imgs": [
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--1.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--2.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--3.webp",
-          "alo-softsculpt-precision-1-4-zip-long-sleeve-2--moonshadow-blue--4.webp"
         ]
       }
     ],
@@ -6975,7 +7173,7 @@
     "colors": [
       {
         "n": "Blue Breeze",
-        "hex": "#888888",
+        "hex": "#A9C6DE",
         "imgs": [
           "axis-hooded-pullover--blue-breeze--1.webp",
           "axis-hooded-pullover--blue-breeze--2.webp",
@@ -6985,7 +7183,7 @@
       },
       {
         "n": "Monument",
-        "hex": "#888888",
+        "hex": "#5F6266",
         "imgs": [
           "axis-hooded-pullover--monument--1.webp",
           "axis-hooded-pullover--monument--2.webp",
@@ -7260,7 +7458,7 @@
       },
       {
         "n": "Oat Heather",
-        "hex": "#888888",
+        "hex": "#D9CFC0",
         "imgs": [
           "cashmere-embrace-pullover--oat-heather--1.webp",
           "cashmere-embrace-pullover--oat-heather--2.webp",
@@ -7271,7 +7469,7 @@
       },
       {
         "n": "Frosted Pink",
-        "hex": "#888888",
+        "hex": "#F1D4D4",
         "imgs": [
           "cashmere-embrace-pullover--frosted-pink--1.webp",
           "cashmere-embrace-pullover--frosted-pink--2.webp",
@@ -7295,7 +7493,7 @@
     "colors": [
       {
         "n": "Alpine Cocoa Heather",
-        "hex": "#888888",
+        "hex": "#6B5546",
         "imgs": [
           "cashmere-northstar-long-cardigan--alpine-cocoa-heather--2.webp",
           "cashmere-northstar-long-cardigan--alpine-cocoa-heather--3.webp",
@@ -7338,7 +7536,7 @@
       },
       {
         "n": "Alpine Cocoa Heather",
-        "hex": "#888888",
+        "hex": "#6B5546",
         "imgs": [
           "cashmere-northstar-polo--alpine-cocoa-heather--1.webp",
           "cashmere-northstar-polo--alpine-cocoa-heather--2.webp",
@@ -7349,7 +7547,7 @@
       },
       {
         "n": "Oat Heather",
-        "hex": "#888888",
+        "hex": "#D9CFC0",
         "imgs": [
           "cashmere-northstar-polo--oat-heather--1.webp",
           "cashmere-northstar-polo--oat-heather--2.webp",
@@ -7359,7 +7557,7 @@
       },
       {
         "n": "Frosted Pink",
-        "hex": "#888888",
+        "hex": "#F1D4D4",
         "imgs": [
           "cashmere-northstar-polo--frosted-pink--1.webp",
           "cashmere-northstar-polo--frosted-pink--2.webp",
@@ -7492,7 +7690,7 @@
       },
       {
         "n": "Macadamia Blush",
-        "hex": "#888888",
+        "hex": "#E6C9B8",
         "imgs": [
           "cashmere-plush-waffle-full-zip-hoodie--macadamia-blush--1.webp",
           "cashmere-plush-waffle-full-zip-hoodie--macadamia-blush--2.webp",
@@ -7758,7 +7956,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "cashmere-wool-harmony-cardigan--rich-bordeaux--1.webp",
           "cashmere-wool-harmony-cardigan--rich-bordeaux--2.webp",
@@ -8002,7 +8200,7 @@
       },
       {
         "n": "Rich Bordeaux Multi",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "chunky-knit-rewind-hoodie--rich-bordeaux-multi--1.webp",
           "chunky-knit-rewind-hoodie--rich-bordeaux-multi--2.webp",
@@ -8199,7 +8397,7 @@
       },
       {
         "n": "Candlelight Yellow",
-        "hex": "#888888",
+        "hex": "#F2D27A",
         "imgs": [
           "cropped-accolade-crewneck--candlelight-yellow--1.webp",
           "cropped-accolade-crewneck--candlelight-yellow--2.webp",
@@ -8210,7 +8408,7 @@
       },
       {
         "n": "Bright Red",
-        "hex": "#888888",
+        "hex": "#C8202F",
         "imgs": [
           "cropped-accolade-crewneck--bright-red--1.webp",
           "cropped-accolade-crewneck--bright-red--2.webp",
@@ -8243,7 +8441,7 @@
       },
       {
         "n": "Sunshine",
-        "hex": "#888888",
+        "hex": "#F6D04D",
         "imgs": [
           "cropped-accolade-crewneck--sunshine--1.webp",
           "cropped-accolade-crewneck--sunshine--2.webp",
@@ -8300,7 +8498,7 @@
       },
       {
         "n": "Sunshine",
-        "hex": "#888888",
+        "hex": "#F6D04D",
         "imgs": [
           "cropped-alobreezy-full-zip-cover-up--sunshine--1.webp",
           "cropped-alobreezy-full-zip-cover-up--sunshine--2.webp",
@@ -8523,7 +8721,7 @@
       },
       {
         "n": "Monument",
-        "hex": "#888888",
+        "hex": "#5F6266",
         "imgs": [
           "double-take-long-sleeve-1-4-zip--monument--1.webp",
           "double-take-long-sleeve-1-4-zip--monument--2.webp",
@@ -8668,7 +8866,7 @@
       },
       {
         "n": "Desert Sage",
-        "hex": "#888888",
+        "hex": "#A7AE91",
         "imgs": [
           "light-weight-takeaway-track-pullover--desert-sage--1.webp",
           "light-weight-takeaway-track-pullover--desert-sage--2.webp",
@@ -8688,7 +8886,7 @@
       },
       {
         "n": "Monument",
-        "hex": "#888888",
+        "hex": "#5F6266",
         "imgs": [
           "light-weight-takeaway-track-pullover--monument--1.webp",
           "light-weight-takeaway-track-pullover--monument--2.webp",
@@ -8721,7 +8919,7 @@
     "colors": [
       {
         "n": "Sunset Pink Tonal",
-        "hex": "#888888",
+        "hex": "#E9A3A0",
         "imgs": [
           "make-waves-crew-neck-pullover--sunset-pink-tonal--1.webp",
           "make-waves-crew-neck-pullover--sunset-pink-tonal--2.webp",
@@ -8776,7 +8974,7 @@
     "colors": [
       {
         "n": "Charcoal Green Tonal",
-        "hex": "#888888",
+        "hex": "#3F4A40",
         "imgs": [
           "make-waves-hoodie--charcoal-green-tonal--1.webp",
           "make-waves-hoodie--charcoal-green-tonal--2.webp",
@@ -8786,7 +8984,7 @@
       },
       {
         "n": "Sunset Pink Tonal",
-        "hex": "#888888",
+        "hex": "#E9A3A0",
         "imgs": [
           "make-waves-hoodie--sunset-pink-tonal--1.webp",
           "make-waves-hoodie--sunset-pink-tonal--2.webp",
@@ -8996,7 +9194,7 @@
       },
       {
         "n": "Warm Butter",
-        "hex": "#888888",
+        "hex": "#F0DCA0",
         "imgs": [
           "mini-cable-sweater-cardigan--warm-butter--1.webp",
           "mini-cable-sweater-cardigan--warm-butter--2.webp",
@@ -9243,7 +9441,7 @@
       },
       {
         "n": "Light Grey Heather",
-        "hex": "#888888",
+        "hex": "#C8C8C8",
         "imgs": [
           "pointelle-sweater-be-mine-cardigan--light-grey-heather--1.webp",
           "pointelle-sweater-be-mine-cardigan--light-grey-heather--2.webp",
@@ -9681,7 +9879,7 @@
       },
       {
         "n": "Taupe",
-        "hex": "#888888",
+        "hex": "#8F7F70",
         "imgs": [
           "sheer-cashmere-cropped-cardigan--taupe--1.webp",
           "sheer-cashmere-cropped-cardigan--taupe--2.webp",
@@ -9691,7 +9889,7 @@
       },
       {
         "n": "Pink Wild Rose",
-        "hex": "#888888",
+        "hex": "#E39AAE",
         "imgs": [
           "sheer-cashmere-cropped-cardigan--pink-wild-rose--1.webp",
           "sheer-cashmere-cropped-cardigan--pink-wild-rose--2.webp",
@@ -9745,7 +9943,7 @@
       },
       {
         "n": "Taupe",
-        "hex": "#888888",
+        "hex": "#8F7F70",
         "imgs": [
           "sheer-cashmere-long-cardigan--taupe--1.webp",
           "sheer-cashmere-long-cardigan--taupe--2.webp",
@@ -9767,7 +9965,7 @@
       },
       {
         "n": "Sun Kissed Brown",
-        "hex": "#888888",
+        "hex": "#8B5E3C",
         "imgs": [
           "sheer-cashmere-long-cardigan--sun-kissed-brown--1.webp",
           "sheer-cashmere-long-cardigan--sun-kissed-brown--2.webp",
@@ -9802,7 +10000,7 @@
       },
       {
         "n": "Sandy Beige",
-        "hex": "#888888",
+        "hex": "#D5C0A0",
         "imgs": [
           "silk-cashmere-heatwave-long-cardigan--sandy-beige--1.webp",
           "silk-cashmere-heatwave-long-cardigan--sandy-beige--2.webp",
@@ -9947,7 +10145,7 @@
       },
       {
         "n": "Bright Red",
-        "hex": "#888888",
+        "hex": "#C8202F",
         "imgs": [
           "supernatural-sweater-cardigan--bright-red--1.webp",
           "supernatural-sweater-cardigan--bright-red--2.webp",
@@ -10027,7 +10225,7 @@
       },
       {
         "n": "Warm Butter",
-        "hex": "#888888",
+        "hex": "#F0DCA0",
         "imgs": [
           "sweater-knit-crossover-long-sleeve--warm-butter--1.webp",
           "sweater-knit-crossover-long-sleeve--warm-butter--2.webp",
@@ -10091,7 +10289,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "sweater-knit-unwind-long-sleeve--rich-bordeaux--1.webp",
           "sweater-knit-unwind-long-sleeve--rich-bordeaux--2.webp",
@@ -10137,7 +10335,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "sweater-sunlit-cardigan--summer-romance-red--1.webp",
           "sweater-sunlit-cardigan--summer-romance-red--2.webp",
@@ -10306,7 +10504,7 @@
       },
       {
         "n": "Grey Triblend",
-        "hex": "#888888",
+        "hex": "#9A9A9A",
         "imgs": [
           "triumph-restore-crew-neck-sweatshirt--grey-triblend--1.webp",
           "triumph-restore-crew-neck-sweatshirt--grey-triblend--2.webp",
@@ -10329,7 +10527,7 @@
     "colors": [
       {
         "n": "Grey Triblend",
-        "hex": "#888888",
+        "hex": "#9A9A9A",
         "imgs": [
           "triumph-restore-hoodie--grey-triblend--1.webp",
           "triumph-restore-hoodie--grey-triblend--2.webp",
@@ -10415,7 +10613,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "unisex-wool-cashmere-new-class-crewneck-sweater--rich-bordeaux--1.webp",
           "unisex-wool-cashmere-new-class-crewneck-sweater--rich-bordeaux--2.webp",
@@ -10561,7 +10759,7 @@
       },
       {
         "n": "Chai Latte",
-        "hex": "#888888",
+        "hex": "#B89878",
         "imgs": [
           "wool-cashmere-cropped-new-class-crewneck-sweater--chai-latte--1.webp",
           "wool-cashmere-cropped-new-class-crewneck-sweater--chai-latte--2.webp",
@@ -10626,7 +10824,7 @@
       },
       {
         "n": "Chai Latte",
-        "hex": "#888888",
+        "hex": "#B89878",
         "imgs": [
           "wool-cashmere-cropped-new-class-turtleneck-sweater--chai-latte--1.webp",
           "wool-cashmere-cropped-new-class-turtleneck-sweater--chai-latte--2.webp",
@@ -10880,7 +11078,7 @@
     "colors": [
       {
         "n": "Celestial Blue Granite Heather",
-        "hex": "#888888",
+        "hex": "#7F9BB5",
         "imgs": [
           "wool-cashmere-new-class-hoodie--celestial-blue-granite-heather--1.webp",
           "wool-cashmere-new-class-hoodie--celestial-blue-granite-heather--2.webp",
@@ -10976,7 +11174,7 @@
       },
       {
         "n": "Chai Latte",
-        "hex": "#888888",
+        "hex": "#B89878",
         "imgs": [
           "wool-cashmere-new-class-oversized-v-neck-sweater--chai-latte--1.webp",
           "wool-cashmere-new-class-oversized-v-neck-sweater--chai-latte--2.webp",
@@ -11077,7 +11275,7 @@
       },
       {
         "n": "Candlelight Yellow",
-        "hex": "#888888",
+        "hex": "#F2D27A",
         "imgs": [
           "wool-cashmere-ribbed-noble-crewneck-sweater--candlelight-yellow--1.webp",
           "wool-cashmere-ribbed-noble-crewneck-sweater--candlelight-yellow--2.webp",
@@ -11132,7 +11330,7 @@
       },
       {
         "n": "Chai Latte",
-        "hex": "#888888",
+        "hex": "#B89878",
         "imgs": [
           "wool-cashmere-ribbed-noble-full-zip-hoodie--chai-latte--1.webp",
           "wool-cashmere-ribbed-noble-full-zip-hoodie--chai-latte--2.webp",
@@ -11142,7 +11340,7 @@
       },
       {
         "n": "Paradise Pink",
-        "hex": "#888888",
+        "hex": "#E86A92",
         "imgs": [
           "wool-cashmere-ribbed-noble-full-zip-hoodie--paradise-pink--1.webp",
           "wool-cashmere-ribbed-noble-full-zip-hoodie--paradise-pink--2.webp",
@@ -11198,7 +11396,7 @@
       },
       {
         "n": "Emerald Isle",
-        "hex": "#888888",
+        "hex": "#1F6B4F",
         "imgs": [
           "16-high-waist-airbrush-capri--emerald-isle--1.webp",
           "16-high-waist-airbrush-capri--emerald-isle--2.webp",
@@ -11323,7 +11521,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "alo-softsculpt-foldover-flare-legging-short--summer-romance-red--1.webp",
           "alo-softsculpt-foldover-flare-legging-short--summer-romance-red--2.webp",
@@ -11334,7 +11532,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "alo-softsculpt-foldover-flare-legging-short--rich-bordeaux--1.webp",
           "alo-softsculpt-foldover-flare-legging-short--rich-bordeaux--2.webp",
@@ -11445,7 +11643,7 @@
       },
       {
         "n": "Paradise Pink",
-        "hex": "#888888",
+        "hex": "#E86A92",
         "imgs": [
           "alo-softsculpt-high-waist-amp-it-up-legging--paradise-pink--1.webp",
           "alo-softsculpt-high-waist-amp-it-up-legging--paradise-pink--2.webp",
@@ -11515,7 +11713,7 @@
       },
       {
         "n": "Green Olive",
-        "hex": "#888888",
+        "hex": "#6B6B3A",
         "imgs": [
           "alo-softsculpt-high-waist-bootcut-legging-short--green-olive--1.webp",
           "alo-softsculpt-high-waist-bootcut-legging-short--green-olive--2.webp",
@@ -11547,7 +11745,7 @@
       },
       {
         "n": "Summer Romance Red",
-        "hex": "#888888",
+        "hex": "#C0303F",
         "imgs": [
           "alo-softsculpt-low-rise-foldover-capri--summer-romance-red--1.webp",
           "alo-softsculpt-low-rise-foldover-capri--summer-romance-red--3.webp",
@@ -11570,7 +11768,7 @@
     "colors": [
       {
         "n": "Paradise Pink",
-        "hex": "#888888",
+        "hex": "#E86A92",
         "imgs": [
           "alo-softsculpt-shoreline-capri--paradise-pink--2.webp",
           "alo-softsculpt-shoreline-capri--paradise-pink--3.webp",
@@ -12142,7 +12340,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "airlift-high-waist-7-8-rebel-legging--rich-bordeaux--1.webp",
           "airlift-high-waist-7-8-rebel-legging--rich-bordeaux--2.webp",
@@ -12177,7 +12375,7 @@
       },
       {
         "n": "Paradise Pink",
-        "hex": "#888888",
+        "hex": "#E86A92",
         "imgs": [
           "airlift-high-waist-7-8-speedwork-legging--paradise-pink--1.webp",
           "airlift-high-waist-7-8-speedwork-legging--paradise-pink--2.webp",
@@ -12223,7 +12421,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "airlift-high-waist-7-8-techlux-legging--rich-bordeaux--1.webp",
           "airlift-high-waist-7-8-techlux-legging--rich-bordeaux--2.webp",
@@ -12453,7 +12651,7 @@
       },
       {
         "n": "Lunar Grey",
-        "hex": "#888888",
+        "hex": "#A3A5A8",
         "imgs": [
           "airlift-high-waist-light-speed-legging--lunar-grey--1.webp",
           "airlift-high-waist-light-speed-legging--lunar-grey--2.webp",
@@ -12554,7 +12752,7 @@
       },
       {
         "n": "Emerald Isle",
-        "hex": "#888888",
+        "hex": "#1F6B4F",
         "imgs": [
           "airlift-high-waist-skyglow-legging--emerald-isle--1.webp",
           "airlift-high-waist-skyglow-legging--emerald-isle--2.webp",
@@ -12633,7 +12831,7 @@
       },
       {
         "n": "Bright Red",
-        "hex": "#888888",
+        "hex": "#C8202F",
         "imgs": [
           "airlift-high-waist-sleek-legging--bright-red--1.webp",
           "airlift-high-waist-sleek-legging--bright-red--2.webp",
@@ -12643,7 +12841,7 @@
       },
       {
         "n": "Brownstone",
-        "hex": "#888888",
+        "hex": "#6E4B3A",
         "imgs": [
           "airlift-high-waist-sleek-legging--brownstone--1.webp",
           "airlift-high-waist-sleek-legging--brownstone--2.webp",
@@ -13009,7 +13207,7 @@
       },
       {
         "n": "Rich Bordeaux",
-        "hex": "#888888",
+        "hex": "#5C1A26",
         "imgs": [
           "airlift-winter-warm-high-waist-legging--rich-bordeaux--1.webp",
           "airlift-winter-warm-high-waist-legging--rich-bordeaux--2.webp",
@@ -13194,7 +13392,7 @@
       },
       {
         "n": "Satsuma Breeze",
-        "hex": "#888888",
+        "hex": "#F28C38",
         "imgs": [
           "alosoft-high-waist-iconic-90-s-capri--satsuma-breeze--1.webp",
           "alosoft-high-waist-iconic-90-s-capri--satsuma-breeze--2.webp",
@@ -13640,7 +13838,7 @@
     "colors": [
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "becalm-oversized-sweatshirt--mahogany-muse--1.webp",
           "becalm-oversized-sweatshirt--mahogany-muse--2.webp",
@@ -13662,7 +13860,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "becalm-oversized-sweatshirt--dusty-diamond--1.webp",
           "becalm-oversized-sweatshirt--dusty-diamond--2.webp",
@@ -13708,7 +13906,7 @@
       },
       {
         "n": "Bone",
-        "hex": "#888888",
+        "hex": "#E8E0D0",
         "imgs": [
           "brushed-softstreme-half-zip--bone--1.webp",
           "brushed-softstreme-half-zip--bone--2.webp",
@@ -13741,7 +13939,7 @@
       },
       {
         "n": "Meadow Haze",
-        "hex": "#888888",
+        "hex": "#B7C2A0",
         "imgs": [
           "brushed-softstreme-half-zip--meadow-haze--1.webp",
           "brushed-softstreme-half-zip--meadow-haze--2.webp",
@@ -13752,7 +13950,7 @@
       },
       {
         "n": "Sweet Sorbet",
-        "hex": "#888888",
+        "hex": "#F4A7A3",
         "imgs": [
           "brushed-softstreme-half-zip--sweet-sorbet--1.webp",
           "brushed-softstreme-half-zip--sweet-sorbet--2.webp",
@@ -13776,7 +13974,7 @@
     "colors": [
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "cold-weather-running-thermal-half-zip--bleu-nuit--1.webp",
           "cold-weather-running-thermal-half-zip--bleu-nuit--2.webp",
@@ -13822,7 +14020,7 @@
       },
       {
         "n": "Nomad/Sheer Oak",
-        "hex": "#888888",
+        "hex": "#C2A98A",
         "imgs": [
           "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--nomad-sheer-oak--1.webp",
           "cotton-fleece-relaxed-fit-half-zip-slnsh-collection--nomad-sheer-oak--2.webp",
@@ -13857,7 +14055,7 @@
       },
       {
         "n": "Remixed Marine",
-        "hex": "#888888",
+        "hex": "#24406B",
         "imgs": [
           "cross-chill-casual-hoodie--remixed-marine--1.webp",
           "cross-chill-casual-hoodie--remixed-marine--2.webp",
@@ -13916,7 +14114,7 @@
     "colors": [
       {
         "n": "Sun Fade Espresso",
-        "hex": "#888888",
+        "hex": "#5A4436",
         "imgs": [
           "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-espresso--1.webp",
           "faded-french-terry-full-zip-hoodie-slnsh-collection--sun-fade-espresso--2.webp",
@@ -14034,7 +14232,7 @@
     "colors": [
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "it-s-rulu-cropped-half-zip-waffle--sassy-sage--1.webp",
           "it-s-rulu-cropped-half-zip-waffle--sassy-sage--2.webp",
@@ -14069,7 +14267,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "lightweight-softstreme-full-zip-hoodie--mahogany-muse--1.webp",
           "lightweight-softstreme-full-zip-hoodie--mahogany-muse--2.webp",
@@ -14080,7 +14278,7 @@
       },
       {
         "n": "Downtown Tan",
-        "hex": "#888888",
+        "hex": "#B08C68",
         "imgs": [
           "lightweight-softstreme-full-zip-hoodie--downtown-tan--1.webp",
           "lightweight-softstreme-full-zip-hoodie--downtown-tan--2.webp",
@@ -14091,7 +14289,7 @@
       },
       {
         "n": "Seafoam",
-        "hex": "#888888",
+        "hex": "#9FD8C8",
         "imgs": [
           "lightweight-softstreme-full-zip-hoodie--seafoam--1.webp",
           "lightweight-softstreme-full-zip-hoodie--seafoam--2.webp",
@@ -14299,7 +14497,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "scuba-evolve-oversized-half-zip-hoodie--mahogany-muse--1.webp",
           "scuba-evolve-oversized-half-zip-hoodie--mahogany-muse--2.webp",
@@ -14332,7 +14530,7 @@
       },
       {
         "n": "Remixed Marine",
-        "hex": "#888888",
+        "hex": "#24406B",
         "imgs": [
           "scuba-evolve-oversized-half-zip-hoodie--remixed-marine--1.webp",
           "scuba-evolve-oversized-half-zip-hoodie--remixed-marine--2.webp",
@@ -14376,7 +14574,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "scuba-evolve-oversized-half-zip-hoodie--bleu-nuit--1.webp",
           "scuba-evolve-oversized-half-zip-hoodie--bleu-nuit--2.webp",
@@ -14468,7 +14666,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "smooth-spacer-oversized-full-zip--sassy-sage--1.webp",
           "smooth-spacer-oversized-full-zip--sassy-sage--2.webp",
@@ -14490,7 +14688,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "smooth-spacer-oversized-full-zip--spruce-shadow--1.webp",
           "smooth-spacer-oversized-full-zip--spruce-shadow--2.webp",
@@ -14536,7 +14734,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "smooth-spacer-relaxed-collared-half-zip--sassy-sage--1.webp",
           "smooth-spacer-relaxed-collared-half-zip--sassy-sage--2.webp",
@@ -14547,7 +14745,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "smooth-spacer-relaxed-collared-half-zip--spruce-shadow--1.webp",
           "smooth-spacer-relaxed-collared-half-zip--spruce-shadow--2.webp",
@@ -14650,7 +14848,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "softstreme-full-zip-hoodie--mahogany-muse--1.webp",
           "softstreme-full-zip-hoodie--mahogany-muse--2.webp",
@@ -14661,7 +14859,7 @@
       },
       {
         "n": "Sand Dollar",
-        "hex": "#888888",
+        "hex": "#DCCFB8",
         "imgs": [
           "softstreme-full-zip-hoodie--sand-dollar--1.webp",
           "softstreme-full-zip-hoodie--sand-dollar--2.webp",
@@ -14685,7 +14883,7 @@
     "colors": [
       {
         "n": "Pinecone",
-        "hex": "#888888",
+        "hex": "#5B4636",
         "imgs": [
           "women-s-big-cozy-half-zip--pinecone--1.webp",
           "women-s-big-cozy-half-zip--pinecone--2.webp",
@@ -14707,7 +14905,7 @@
       },
       {
         "n": "Sand Dollar",
-        "hex": "#888888",
+        "hex": "#DCCFB8",
         "imgs": [
           "women-s-big-cozy-half-zip--sand-dollar--1.webp",
           "women-s-big-cozy-half-zip--sand-dollar--2.webp",
@@ -14731,7 +14929,7 @@
     "colors": [
       {
         "n": "Sand Dollar",
-        "hex": "#888888",
+        "hex": "#DCCFB8",
         "imgs": [
           "women-s-big-cozy-hoodie--sand-dollar--1.webp",
           "women-s-big-cozy-hoodie--sand-dollar--2.webp",
@@ -14799,7 +14997,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "women-s-steady-state-superloft-crew--mahogany-muse--1.webp",
           "women-s-steady-state-superloft-crew--mahogany-muse--2.webp",
@@ -14856,7 +15054,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "women-s-steady-state-superloft-full-zip-hoodie--mahogany-muse--1.webp",
           "women-s-steady-state-superloft-full-zip-hoodie--mahogany-muse--2.webp",
@@ -14867,7 +15065,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "women-s-steady-state-superloft-full-zip-hoodie--dusty-diamond--1.webp",
           "women-s-steady-state-superloft-full-zip-hoodie--dusty-diamond--2.webp",
@@ -15016,7 +15214,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--mahogany-muse--1.webp",
           "women-s-steady-state-superloft-oversized-funnel-neck-half-zip--mahogany-muse--2.webp",
@@ -15075,7 +15273,7 @@
     "colors": [
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "cold-weather-running-thermal-tight-29--bleu-nuit--1.webp",
           "cold-weather-running-thermal-tight-29--bleu-nuit--2.webp",
@@ -15145,7 +15343,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-crop-23-updated-design--mahogany-muse--1.webp",
           "fast-and-free-6-pocket-high-rise-crop-23-updated-design--mahogany-muse--2.webp",
@@ -15167,7 +15365,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-crop-23-updated-design--sassy-sage--1.webp",
           "fast-and-free-6-pocket-high-rise-crop-23-updated-design--sassy-sage--2.webp",
@@ -15202,7 +15400,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--raspberry-rave--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--raspberry-rave--2.webp",
@@ -15213,7 +15411,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--dusty-diamond--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--dusty-diamond--2.webp",
@@ -15224,7 +15422,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--mahogany-muse--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--mahogany-muse--2.webp",
@@ -15268,7 +15466,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--sassy-sage--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--sassy-sage--2.webp",
@@ -15290,7 +15488,7 @@
       },
       {
         "n": "Fuchsia Taffy Tone",
-        "hex": "#888888",
+        "hex": "#D4508F",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--fuchsia-taffy-tone--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--fuchsia-taffy-tone--2.webp",
@@ -15301,7 +15499,7 @@
       },
       {
         "n": "Remixed Marine",
-        "hex": "#888888",
+        "hex": "#24406B",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--remixed-marine--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--remixed-marine--2.webp",
@@ -15323,7 +15521,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--spruce-shadow--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-25-updated-design--spruce-shadow--2.webp",
@@ -15369,7 +15567,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--raspberry-rave--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--raspberry-rave--2.webp",
@@ -15391,7 +15589,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--mahogany-muse--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--mahogany-muse--2.webp",
@@ -15402,7 +15600,7 @@
       },
       {
         "n": "Remixed Marine",
-        "hex": "#888888",
+        "hex": "#24406B",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--remixed-marine--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--remixed-marine--2.webp",
@@ -15424,7 +15622,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--dusty-diamond--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--dusty-diamond--2.webp",
@@ -15435,7 +15633,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--sassy-sage--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--sassy-sage--2.webp",
@@ -15446,7 +15644,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--spruce-shadow--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--spruce-shadow--2.webp",
@@ -15468,7 +15666,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--bleu-nuit--1.webp",
           "fast-and-free-6-pocket-high-rise-tight-28-updated-design--bleu-nuit--2.webp",
@@ -15503,7 +15701,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--sassy-sage--1.webp",
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--sassy-sage--2.webp",
@@ -15514,7 +15712,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--mahogany-muse--1.webp",
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--mahogany-muse--2.webp",
@@ -15536,7 +15734,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--bleu-nuit--1.webp",
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--bleu-nuit--2.webp",
@@ -15547,7 +15745,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--spruce-shadow--1.webp",
           "fast-and-free-6-pocket-thermal-tight-28-updated-design--spruce-shadow--2.webp",
@@ -15617,7 +15815,7 @@
       },
       {
         "n": "Burgundy Bay",
-        "hex": "#888888",
+        "hex": "#6B1F2E",
         "imgs": [
           "fast-and-free-high-rise-thermal-tight-28-5-pocket--burgundy-bay--1.webp",
           "fast-and-free-high-rise-thermal-tight-28-5-pocket--burgundy-bay--2.webp",
@@ -15663,7 +15861,7 @@
       },
       {
         "n": "Sequoia/Twig",
-        "hex": "#888888",
+        "hex": "#7A4A35",
         "imgs": [
           "get-low-high-rise-training-tight-25--sequoia-twig--1.webp",
           "get-low-high-rise-training-tight-25--sequoia-twig--2.webp",
@@ -15685,7 +15883,7 @@
       },
       {
         "n": "Dark Court Purple/Dusty Lilac",
-        "hex": "#888888",
+        "hex": "#4B2E5A",
         "imgs": [
           "get-low-high-rise-training-tight-25--dark-court-purple-dusty-lilac--1.webp",
           "get-low-high-rise-training-tight-25--dark-court-purple-dusty-lilac--2.webp",
@@ -15707,7 +15905,7 @@
       },
       {
         "n": "Walnut Crunch/Walnut Crunch",
-        "hex": "#888888",
+        "hex": "#6A4A35",
         "imgs": [
           "get-low-high-rise-training-tight-25--walnut-crunch-walnut-crunch--1.webp",
           "get-low-high-rise-training-tight-25--walnut-crunch-walnut-crunch--2.webp",
@@ -15718,7 +15916,7 @@
       },
       {
         "n": "Cranberry Charm/Cranberry Charm",
-        "hex": "#888888",
+        "hex": "#8A2337",
         "imgs": [
           "get-low-high-rise-training-tight-25--cranberry-charm-cranberry-charm--1.webp",
           "get-low-high-rise-training-tight-25--cranberry-charm-cranberry-charm--2.webp",
@@ -15786,7 +15984,7 @@
       },
       {
         "n": "Burgundy Bay/Burgundy Bay",
-        "hex": "#888888",
+        "hex": "#6B1F2E",
         "imgs": [
           "groove-high-rise-tight-25-stripe-trim--burgundy-bay-burgundy-bay--1.webp",
           "groove-high-rise-tight-25-stripe-trim--burgundy-bay-burgundy-bay--3.webp",
@@ -15796,7 +15994,7 @@
       },
       {
         "n": "Cypress Forest/Burgundy Bay",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "groove-high-rise-tight-25-stripe-trim--cypress-forest-burgundy-bay--1.webp",
           "groove-high-rise-tight-25-stripe-trim--cypress-forest-burgundy-bay--2.webp",
@@ -15820,7 +16018,7 @@
     "colors": [
       {
         "n": "Willow Leaf",
-        "hex": "#888888",
+        "hex": "#9AAE7C",
         "imgs": [
           "groove-high-rise-wide-leg-pant-regular--willow-leaf--1.webp",
           "groove-high-rise-wide-leg-pant-regular--willow-leaf--2.webp",
@@ -15864,7 +16062,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "groove-high-rise-wide-leg-pant-regular--cypress-forest--1.webp",
           "groove-high-rise-wide-leg-pant-regular--cypress-forest--2.webp",
@@ -15875,7 +16073,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "groove-high-rise-wide-leg-pant-regular--mahogany-muse--1.webp",
           "groove-high-rise-wide-leg-pant-regular--mahogany-muse--2.webp",
@@ -15897,7 +16095,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "groove-high-rise-wide-leg-pant-regular--dusty-diamond--1.webp",
           "groove-high-rise-wide-leg-pant-regular--dusty-diamond--2.webp",
@@ -15908,7 +16106,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "groove-high-rise-wide-leg-pant-regular--bleu-nuit--1.webp",
           "groove-high-rise-wide-leg-pant-regular--bleu-nuit--2.webp",
@@ -15943,7 +16141,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "groove-low-rise-relaxed-cinch-pant-regular--dusty-diamond--1.webp",
           "groove-low-rise-relaxed-cinch-pant-regular--dusty-diamond--2.webp",
@@ -15954,7 +16152,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "groove-low-rise-relaxed-cinch-pant-regular--mahogany-muse--1.webp",
           "groove-low-rise-relaxed-cinch-pant-regular--mahogany-muse--2.webp",
@@ -15976,7 +16174,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "groove-low-rise-relaxed-cinch-pant-regular--cypress-forest--1.webp",
           "groove-low-rise-relaxed-cinch-pant-regular--cypress-forest--2.webp",
@@ -15998,7 +16196,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "groove-low-rise-relaxed-cinch-pant-regular--bleu-nuit--1.webp",
           "groove-low-rise-relaxed-cinch-pant-regular--bleu-nuit--2.webp",
@@ -16033,7 +16231,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "groove-no-line-high-rise-flared-pant--mahogany-muse--1.webp",
           "groove-no-line-high-rise-flared-pant--mahogany-muse--2.webp",
@@ -16090,7 +16288,7 @@
       },
       {
         "n": "Autumn Rust",
-        "hex": "#888888",
+        "hex": "#A0522D",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--autumn-rust--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--autumn-rust--2.webp",
@@ -16112,7 +16310,7 @@
       },
       {
         "n": "Walnut Crunch",
-        "hex": "#888888",
+        "hex": "#6A4A35",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--walnut-crunch--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--walnut-crunch--2.webp",
@@ -16123,7 +16321,7 @@
       },
       {
         "n": "Cranberry Charm",
-        "hex": "#888888",
+        "hex": "#8A2337",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--cranberry-charm--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--cranberry-charm--2.webp",
@@ -16134,7 +16332,7 @@
       },
       {
         "n": "Ivy Grove",
-        "hex": "#888888",
+        "hex": "#3D5A40",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--ivy-grove--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--ivy-grove--2.webp",
@@ -16145,7 +16343,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--sassy-sage--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--sassy-sage--2.webp",
@@ -16156,7 +16354,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--dusty-diamond--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--dusty-diamond--2.webp",
@@ -16178,7 +16376,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--raspberry-rave--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--raspberry-rave--2.webp",
@@ -16189,7 +16387,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--mahogany-muse--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--mahogany-muse--2.webp",
@@ -16200,7 +16398,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-regular--spruce-shadow--1.webp",
           "groove-nulu-high-rise-flared-pant-regular--spruce-shadow--2.webp",
@@ -16246,7 +16444,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--espresso--1.webp",
           "groove-nulu-high-rise-flared-pant-short--espresso--2.webp",
@@ -16290,7 +16488,7 @@
       },
       {
         "n": "Lotus Lavender",
-        "hex": "#888888",
+        "hex": "#B9A6CF",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--lotus-lavender--1.webp",
           "groove-nulu-high-rise-flared-pant-short--lotus-lavender--2.webp",
@@ -16301,7 +16499,7 @@
       },
       {
         "n": "Cranberry Charm",
-        "hex": "#888888",
+        "hex": "#8A2337",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--cranberry-charm--1.webp",
           "groove-nulu-high-rise-flared-pant-short--cranberry-charm--2.webp",
@@ -16312,7 +16510,7 @@
       },
       {
         "n": "Nomad",
-        "hex": "#888888",
+        "hex": "#C2A98A",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--nomad--1.webp",
           "groove-nulu-high-rise-flared-pant-short--nomad--2.webp",
@@ -16323,7 +16521,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--dusty-diamond--1.webp",
           "groove-nulu-high-rise-flared-pant-short--dusty-diamond--2.webp",
@@ -16334,7 +16532,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--mahogany-muse--1.webp",
           "groove-nulu-high-rise-flared-pant-short--mahogany-muse--2.webp",
@@ -16345,7 +16543,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--raspberry-rave--1.webp",
           "groove-nulu-high-rise-flared-pant-short--raspberry-rave--2.webp",
@@ -16367,7 +16565,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--spruce-shadow--1.webp",
           "groove-nulu-high-rise-flared-pant-short--spruce-shadow--2.webp",
@@ -16378,7 +16576,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "groove-nulu-high-rise-flared-pant-short--cypress-forest--1.webp",
           "groove-nulu-high-rise-flared-pant-short--cypress-forest--2.webp",
@@ -16437,7 +16635,7 @@
     "colors": [
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "license-to-train-high-rise-tight-25-panelled--mahogany-muse--1.webp",
           "license-to-train-high-rise-tight-25-panelled--mahogany-muse--2.webp",
@@ -16448,7 +16646,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "license-to-train-high-rise-tight-25-panelled--cypress-forest--1.webp",
           "license-to-train-high-rise-tight-25-panelled--cypress-forest--2.webp",
@@ -16625,7 +16823,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "swift-speed-high-rise-tight-25--raspberry-rave--1.webp",
           "swift-speed-high-rise-tight-25--raspberry-rave--2.webp",
@@ -16647,7 +16845,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "swift-speed-high-rise-tight-25--dusty-diamond--1.webp",
           "swift-speed-high-rise-tight-25--dusty-diamond--2.webp",
@@ -16658,7 +16856,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "swift-speed-high-rise-tight-25--sassy-sage--1.webp",
           "swift-speed-high-rise-tight-25--sassy-sage--2.webp",
@@ -16669,7 +16867,7 @@
       },
       {
         "n": "Smoky Velvet",
-        "hex": "#888888",
+        "hex": "#5A4A55",
         "imgs": [
           "swift-speed-high-rise-tight-25--smoky-velvet--1.webp",
           "swift-speed-high-rise-tight-25--smoky-velvet--2.webp",
@@ -16680,7 +16878,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "swift-speed-high-rise-tight-25--spruce-shadow--1.webp",
           "swift-speed-high-rise-tight-25--spruce-shadow--2.webp",
@@ -16691,7 +16889,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "swift-speed-high-rise-tight-25--bleu-nuit--1.webp",
           "swift-speed-high-rise-tight-25--bleu-nuit--2.webp",
@@ -16724,7 +16922,7 @@
       },
       {
         "n": "Ivy Grove",
-        "hex": "#888888",
+        "hex": "#3D5A40",
         "imgs": [
           "swift-speed-high-rise-tight-25--ivy-grove--1.webp",
           "swift-speed-high-rise-tight-25--ivy-grove--2.webp",
@@ -16735,7 +16933,7 @@
       },
       {
         "n": "Walnut Crunch",
-        "hex": "#888888",
+        "hex": "#6A4A35",
         "imgs": [
           "swift-speed-high-rise-tight-25--walnut-crunch--1.webp",
           "swift-speed-high-rise-tight-25--walnut-crunch--2.webp",
@@ -16746,7 +16944,7 @@
       },
       {
         "n": "Willow Leaf",
-        "hex": "#888888",
+        "hex": "#9AAE7C",
         "imgs": [
           "swift-speed-high-rise-tight-25--willow-leaf--1.webp",
           "swift-speed-high-rise-tight-25--willow-leaf--2.webp",
@@ -16757,7 +16955,7 @@
       },
       {
         "n": "Riverside",
-        "hex": "#888888",
+        "hex": "#4D6A73",
         "imgs": [
           "swift-speed-high-rise-tight-25--riverside--1.webp",
           "swift-speed-high-rise-tight-25--riverside--2.webp",
@@ -17058,7 +17256,7 @@
       },
       {
         "n": "Heritage 365 Camo Deep Coal Multi",
-        "hex": "#888888",
+        "hex": "#3A3A36",
         "imgs": [
           "wunder-train-high-rise-tight-28--heritage-365-camo-deep-coal-multi--1.webp",
           "wunder-train-high-rise-tight-28--heritage-365-camo-deep-coal-multi--2.webp",
@@ -17091,7 +17289,7 @@
       },
       {
         "n": "Passionate",
-        "hex": "#888888",
+        "hex": "#B0213F",
         "imgs": [
           "wunder-train-high-rise-tight-28--passionate--1.webp",
           "wunder-train-high-rise-tight-28--passionate--2.webp",
@@ -17102,7 +17300,7 @@
       },
       {
         "n": "Prism Marble Multi",
-        "hex": "#888888",
+        "hex": "#C8C2D4",
         "imgs": [
           "wunder-train-high-rise-tight-28--prism-marble-multi--1.webp",
           "wunder-train-high-rise-tight-28--prism-marble-multi--2.webp",
@@ -17159,7 +17357,7 @@
       },
       {
         "n": "Deep Marina",
-        "hex": "#888888",
+        "hex": "#1F3F5B",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--deep-marina--1.webp",
           "wunder-train-no-line-high-rise-tight-25--deep-marina--2.webp",
@@ -17181,7 +17379,7 @@
       },
       {
         "n": "Walnut Crunch",
-        "hex": "#888888",
+        "hex": "#6A4A35",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--walnut-crunch--1.webp",
           "wunder-train-no-line-high-rise-tight-25--walnut-crunch--2.webp",
@@ -17192,7 +17390,7 @@
       },
       {
         "n": "Ivy Grove",
-        "hex": "#888888",
+        "hex": "#3D5A40",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--ivy-grove--1.webp",
           "wunder-train-no-line-high-rise-tight-25--ivy-grove--2.webp",
@@ -17214,7 +17412,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--raspberry-rave--1.webp",
           "wunder-train-no-line-high-rise-tight-25--raspberry-rave--2.webp",
@@ -17225,7 +17423,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--mahogany-muse--1.webp",
           "wunder-train-no-line-high-rise-tight-25--mahogany-muse--2.webp",
@@ -17247,7 +17445,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--cypress-forest--1.webp",
           "wunder-train-no-line-high-rise-tight-25--cypress-forest--2.webp",
@@ -17258,7 +17456,7 @@
       },
       {
         "n": "Deep Forest",
-        "hex": "#888888",
+        "hex": "#24392D",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--deep-forest--1.webp",
           "wunder-train-no-line-high-rise-tight-25--deep-forest--2.webp",
@@ -17269,7 +17467,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--dusty-diamond--1.webp",
           "wunder-train-no-line-high-rise-tight-25--dusty-diamond--2.webp",
@@ -17280,7 +17478,7 @@
       },
       {
         "n": "Moonlight Floral Multi",
-        "hex": "#888888",
+        "hex": "#C9C3D6",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--moonlight-floral-multi--1.webp",
           "wunder-train-no-line-high-rise-tight-25--moonlight-floral-multi--2.webp",
@@ -17313,7 +17511,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--bleu-nuit--1.webp",
           "wunder-train-no-line-high-rise-tight-25--bleu-nuit--2.webp",
@@ -17324,7 +17522,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-25--spruce-shadow--1.webp",
           "wunder-train-no-line-high-rise-tight-25--spruce-shadow--2.webp",
@@ -17370,7 +17568,7 @@
       },
       {
         "n": "Deep Marina",
-        "hex": "#888888",
+        "hex": "#1F3F5B",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--deep-marina--1.webp",
           "wunder-train-no-line-high-rise-tight-28--deep-marina--2.webp",
@@ -17392,7 +17590,7 @@
       },
       {
         "n": "Burgundy Bay",
-        "hex": "#888888",
+        "hex": "#6B1F2E",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--burgundy-bay--1.webp",
           "wunder-train-no-line-high-rise-tight-28--burgundy-bay--2.webp",
@@ -17436,7 +17634,7 @@
       },
       {
         "n": "Cranberry Charm",
-        "hex": "#888888",
+        "hex": "#8A2337",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--cranberry-charm--1.webp",
           "wunder-train-no-line-high-rise-tight-28--cranberry-charm--2.webp",
@@ -17469,7 +17667,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--raspberry-rave--1.webp",
           "wunder-train-no-line-high-rise-tight-28--raspberry-rave--2.webp",
@@ -17480,7 +17678,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--mahogany-muse--1.webp",
           "wunder-train-no-line-high-rise-tight-28--mahogany-muse--2.webp",
@@ -17491,7 +17689,7 @@
       },
       {
         "n": "Remixed Marine",
-        "hex": "#888888",
+        "hex": "#24406B",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--remixed-marine--1.webp",
           "wunder-train-no-line-high-rise-tight-28--remixed-marine--2.webp",
@@ -17502,7 +17700,7 @@
       },
       {
         "n": "Zebra Camo Sage Multi",
-        "hex": "#888888",
+        "hex": "#8F9A80",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--zebra-camo-sage-multi--1.webp",
           "wunder-train-no-line-high-rise-tight-28--zebra-camo-sage-multi--2.webp",
@@ -17513,7 +17711,7 @@
       },
       {
         "n": "Deep Forest",
-        "hex": "#888888",
+        "hex": "#24392D",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--deep-forest--1.webp",
           "wunder-train-no-line-high-rise-tight-28--deep-forest--2.webp",
@@ -17524,7 +17722,7 @@
       },
       {
         "n": "Rumble Crumble",
-        "hex": "#888888",
+        "hex": "#8A6E57",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--rumble-crumble--1.webp",
           "wunder-train-no-line-high-rise-tight-28--rumble-crumble--2.webp",
@@ -17546,7 +17744,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--bleu-nuit--1.webp",
           "wunder-train-no-line-high-rise-tight-28--bleu-nuit--2.webp",
@@ -17557,7 +17755,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "wunder-train-no-line-high-rise-tight-28--spruce-shadow--1.webp",
           "wunder-train-no-line-high-rise-tight-28--spruce-shadow--2.webp",
@@ -17651,7 +17849,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "wunder-under-smoothcover-high-rise-tight-25--espresso--1.webp",
           "wunder-under-smoothcover-high-rise-tight-25--espresso--2.webp",
@@ -17684,7 +17882,7 @@
       },
       {
         "n": "Burgundy Bay",
-        "hex": "#888888",
+        "hex": "#6B1F2E",
         "imgs": [
           "wunder-under-smoothcover-high-rise-tight-25--burgundy-bay--1.webp",
           "wunder-under-smoothcover-high-rise-tight-25--burgundy-bay--2.webp",
@@ -17730,7 +17928,7 @@
       },
       {
         "n": "Garnet",
-        "hex": "#888888",
+        "hex": "#7A1F2B",
         "imgs": [
           "wunder-under-smoothcover-high-rise-tight-28--garnet--1.webp",
           "wunder-under-smoothcover-high-rise-tight-28--garnet--2.webp",
@@ -17824,7 +18022,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "align-no-line-high-rise-pant-25--espresso--1.webp",
           "align-no-line-high-rise-pant-25--espresso--2.webp",
@@ -17857,7 +18055,7 @@
       },
       {
         "n": "Burgundy Bay",
-        "hex": "#888888",
+        "hex": "#6B1F2E",
         "imgs": [
           "align-no-line-high-rise-pant-25--burgundy-bay--1.webp",
           "align-no-line-high-rise-pant-25--burgundy-bay--2.webp",
@@ -17868,7 +18066,7 @@
       },
       {
         "n": "Ocean Wave",
-        "hex": "#888888",
+        "hex": "#3E7FA0",
         "imgs": [
           "align-no-line-high-rise-pant-25--ocean-wave--1.webp",
           "align-no-line-high-rise-pant-25--ocean-wave--2.webp",
@@ -17879,7 +18077,7 @@
       },
       {
         "n": "Cranberry Charm",
-        "hex": "#888888",
+        "hex": "#8A2337",
         "imgs": [
           "align-no-line-high-rise-pant-25--cranberry-charm--1.webp",
           "align-no-line-high-rise-pant-25--cranberry-charm--2.webp",
@@ -17901,7 +18099,7 @@
       },
       {
         "n": "Ivy Grove",
-        "hex": "#888888",
+        "hex": "#3D5A40",
         "imgs": [
           "align-no-line-high-rise-pant-25--ivy-grove--1.webp",
           "align-no-line-high-rise-pant-25--ivy-grove--2.webp",
@@ -17912,7 +18110,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "align-no-line-high-rise-pant-25--dusty-diamond--1.webp",
           "align-no-line-high-rise-pant-25--dusty-diamond--2.webp",
@@ -17923,7 +18121,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "align-no-line-high-rise-pant-25--raspberry-rave--1.webp",
           "align-no-line-high-rise-pant-25--raspberry-rave--2.webp",
@@ -17934,7 +18132,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "align-no-line-high-rise-pant-25--mahogany-muse--1.webp",
           "align-no-line-high-rise-pant-25--mahogany-muse--2.webp",
@@ -17945,7 +18143,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "align-no-line-high-rise-pant-25--sassy-sage--1.webp",
           "align-no-line-high-rise-pant-25--sassy-sage--2.webp",
@@ -17978,7 +18176,7 @@
       },
       {
         "n": "Moonlight Floral Multi",
-        "hex": "#888888",
+        "hex": "#C9C3D6",
         "imgs": [
           "align-no-line-high-rise-pant-25--moonlight-floral-multi--1.webp",
           "align-no-line-high-rise-pant-25--moonlight-floral-multi--2.webp",
@@ -17989,7 +18187,7 @@
       },
       {
         "n": "Smoky Velvet",
-        "hex": "#888888",
+        "hex": "#5A4A55",
         "imgs": [
           "align-no-line-high-rise-pant-25--smoky-velvet--1.webp",
           "align-no-line-high-rise-pant-25--smoky-velvet--2.webp",
@@ -18022,7 +18220,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "align-no-line-high-rise-pant-25--spruce-shadow--1.webp",
           "align-no-line-high-rise-pant-25--spruce-shadow--2.webp",
@@ -18033,7 +18231,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "align-no-line-high-rise-pant-25--cypress-forest--1.webp",
           "align-no-line-high-rise-pant-25--cypress-forest--2.webp",
@@ -18079,7 +18277,7 @@
       },
       {
         "n": "Ocean Wave",
-        "hex": "#888888",
+        "hex": "#3E7FA0",
         "imgs": [
           "align-no-line-high-rise-pant-28--ocean-wave--1.webp",
           "align-no-line-high-rise-pant-28--ocean-wave--2.webp",
@@ -18101,7 +18299,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "align-no-line-high-rise-pant-28--raspberry-rave--1.webp",
           "align-no-line-high-rise-pant-28--raspberry-rave--2.webp",
@@ -18112,7 +18310,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "align-no-line-high-rise-pant-28--dusty-diamond--1.webp",
           "align-no-line-high-rise-pant-28--dusty-diamond--2.webp",
@@ -18134,7 +18332,7 @@
       },
       {
         "n": "Smoky Velvet",
-        "hex": "#888888",
+        "hex": "#5A4A55",
         "imgs": [
           "align-no-line-high-rise-pant-28--smoky-velvet--1.webp",
           "align-no-line-high-rise-pant-28--smoky-velvet--2.webp",
@@ -18145,7 +18343,7 @@
       },
       {
         "n": "Sassy Sage",
-        "hex": "#888888",
+        "hex": "#9CAF88",
         "imgs": [
           "align-no-line-high-rise-pant-28--sassy-sage--1.webp",
           "align-no-line-high-rise-pant-28--sassy-sage--2.webp",
@@ -18156,7 +18354,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "align-no-line-high-rise-pant-28--cypress-forest--1.webp",
           "align-no-line-high-rise-pant-28--cypress-forest--2.webp",
@@ -18178,7 +18376,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "align-no-line-high-rise-pant-28--bleu-nuit--1.webp",
           "align-no-line-high-rise-pant-28--bleu-nuit--2.webp",
@@ -18211,7 +18409,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "align-no-line-high-rise-pant-28--spruce-shadow--1.webp",
           "align-no-line-high-rise-pant-28--spruce-shadow--2.webp",
@@ -18222,7 +18420,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "align-no-line-high-rise-pant-28--mahogany-muse--1.webp",
           "align-no-line-high-rise-pant-28--mahogany-muse--2.webp",
@@ -18233,7 +18431,7 @@
       },
       {
         "n": "Moonlight Floral Multi",
-        "hex": "#888888",
+        "hex": "#C9C3D6",
         "imgs": [
           "align-no-line-high-rise-pant-28--moonlight-floral-multi--1.webp",
           "align-no-line-high-rise-pant-28--moonlight-floral-multi--2.webp",
@@ -18244,7 +18442,7 @@
       },
       {
         "n": "Shallot",
-        "hex": "#888888",
+        "hex": "#C9A1A0",
         "imgs": [
           "align-no-line-high-rise-pant-28--shallot--1.webp",
           "align-no-line-high-rise-pant-28--shallot--2.webp",
@@ -18268,7 +18466,7 @@
     "colors": [
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "align-no-line-high-rise-pant-with-pockets-25--mahogany-muse--1.webp",
           "align-no-line-high-rise-pant-with-pockets-25--mahogany-muse--2.webp",
@@ -18279,7 +18477,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "align-no-line-high-rise-pant-with-pockets-25--dusty-diamond--1.webp",
           "align-no-line-high-rise-pant-with-pockets-25--dusty-diamond--2.webp",
@@ -18290,7 +18488,7 @@
       },
       {
         "n": "Raspberry Rave",
-        "hex": "#888888",
+        "hex": "#C2185B",
         "imgs": [
           "align-no-line-high-rise-pant-with-pockets-25--raspberry-rave--1.webp",
           "align-no-line-high-rise-pant-with-pockets-25--raspberry-rave--2.webp",
@@ -18323,7 +18521,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "align-no-line-high-rise-pant-with-pockets-25--cypress-forest--1.webp",
           "align-no-line-high-rise-pant-with-pockets-25--cypress-forest--2.webp",
@@ -18334,7 +18532,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "align-no-line-high-rise-pant-with-pockets-25--bleu-nuit--1.webp",
           "align-no-line-high-rise-pant-with-pockets-25--bleu-nuit--2.webp",
@@ -18345,7 +18543,7 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "align-no-line-high-rise-pant-with-pockets-25--spruce-shadow--1.webp",
           "align-no-line-high-rise-pant-with-pockets-25--spruce-shadow--2.webp",
@@ -18356,7 +18554,7 @@
       },
       {
         "n": "Fuchsia Taffy Tone",
-        "hex": "#888888",
+        "hex": "#D4508F",
         "imgs": [
           "align-no-line-high-rise-pant-with-pockets-25--fuchsia-taffy-tone--1.webp",
           "align-no-line-high-rise-pant-with-pockets-25--fuchsia-taffy-tone--2.webp",
@@ -18391,7 +18589,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "align-foldover-relaxed-jogger-regular--dusty-diamond--1.webp",
           "align-foldover-relaxed-jogger-regular--dusty-diamond--2.webp",
@@ -18402,7 +18600,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "align-foldover-relaxed-jogger-regular--mahogany-muse--1.webp",
           "align-foldover-relaxed-jogger-regular--mahogany-muse--2.webp",
@@ -18413,7 +18611,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "align-foldover-relaxed-jogger-regular--cypress-forest--1.webp",
           "align-foldover-relaxed-jogger-regular--cypress-forest--2.webp",
@@ -18446,7 +18644,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "align-foldover-relaxed-jogger-regular--bleu-nuit--1.webp",
           "align-foldover-relaxed-jogger-regular--bleu-nuit--2.webp",
@@ -18457,7 +18655,7 @@
       },
       {
         "n": "Pinecone",
-        "hex": "#888888",
+        "hex": "#5B4636",
         "imgs": [
           "align-foldover-relaxed-jogger-regular--pinecone--1.webp",
           "align-foldover-relaxed-jogger-regular--pinecone--2.webp",
@@ -18525,7 +18723,7 @@
       },
       {
         "n": "Butter Cream",
-        "hex": "#888888",
+        "hex": "#F3E6B8",
         "imgs": [
           "align-high-rise-crop-17--butter-cream--1.webp",
           "align-high-rise-crop-17--butter-cream--2.webp",
@@ -18582,7 +18780,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "align-high-rise-crop-21--espresso--1.webp",
           "align-high-rise-crop-21--espresso--2.webp",
@@ -18604,7 +18802,7 @@
       },
       {
         "n": "Walnut Crunch",
-        "hex": "#888888",
+        "hex": "#6A4A35",
         "imgs": [
           "align-high-rise-crop-21--walnut-crunch--1.webp",
           "align-high-rise-crop-21--walnut-crunch--2.webp",
@@ -18615,7 +18813,7 @@
       },
       {
         "n": "Lotus Lavender",
-        "hex": "#888888",
+        "hex": "#B9A6CF",
         "imgs": [
           "align-high-rise-crop-21--lotus-lavender--1.webp",
           "align-high-rise-crop-21--lotus-lavender--2.webp",
@@ -18626,7 +18824,7 @@
       },
       {
         "n": "Cranberry Charm",
-        "hex": "#888888",
+        "hex": "#8A2337",
         "imgs": [
           "align-high-rise-crop-21--cranberry-charm--1.webp",
           "align-high-rise-crop-21--cranberry-charm--2.webp",
@@ -18637,7 +18835,7 @@
       },
       {
         "n": "Ocean Wave",
-        "hex": "#888888",
+        "hex": "#3E7FA0",
         "imgs": [
           "align-high-rise-crop-21--ocean-wave--1.webp",
           "align-high-rise-crop-21--ocean-wave--2.webp",
@@ -18704,7 +18902,7 @@
       },
       {
         "n": "Heritage 365 Camo Deep Coal Multi",
-        "hex": "#888888",
+        "hex": "#3A3A36",
         "imgs": [
           "align-high-rise-crop-23--heritage-365-camo-deep-coal-multi--1.webp",
           "align-high-rise-crop-23--heritage-365-camo-deep-coal-multi--2.webp",
@@ -18715,7 +18913,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "align-high-rise-crop-23--espresso--1.webp",
           "align-high-rise-crop-23--espresso--2.webp",
@@ -18737,7 +18935,7 @@
       },
       {
         "n": "Passionate",
-        "hex": "#888888",
+        "hex": "#B0213F",
         "imgs": [
           "align-high-rise-crop-23--passionate--1.webp",
           "align-high-rise-crop-23--passionate--2.webp",
@@ -18748,7 +18946,7 @@
       },
       {
         "n": "Galactic Cobalt",
-        "hex": "#888888",
+        "hex": "#2C4FA3",
         "imgs": [
           "align-high-rise-crop-23--galactic-cobalt--1.webp",
           "align-high-rise-crop-23--galactic-cobalt--2.webp",
@@ -18770,7 +18968,7 @@
       },
       {
         "n": "Ocean Wave",
-        "hex": "#888888",
+        "hex": "#3E7FA0",
         "imgs": [
           "align-high-rise-crop-23--ocean-wave--1.webp",
           "align-high-rise-crop-23--ocean-wave--2.webp",
@@ -18781,7 +18979,7 @@
       },
       {
         "n": "Walnut Crunch",
-        "hex": "#888888",
+        "hex": "#6A4A35",
         "imgs": [
           "align-high-rise-crop-23--walnut-crunch--1.webp",
           "align-high-rise-crop-23--walnut-crunch--2.webp",
@@ -18792,7 +18990,7 @@
       },
       {
         "n": "Deep Marina",
-        "hex": "#888888",
+        "hex": "#1F3F5B",
         "imgs": [
           "align-high-rise-crop-23--deep-marina--1.webp",
           "align-high-rise-crop-23--deep-marina--2.webp",
@@ -18847,7 +19045,7 @@
       },
       {
         "n": "Dusty Diamond",
-        "hex": "#888888",
+        "hex": "#C9BEB8",
         "imgs": [
           "align-high-rise-crop-23--dusty-diamond--1.webp",
           "align-high-rise-crop-23--dusty-diamond--2.webp",
@@ -18858,7 +19056,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "align-high-rise-crop-23--mahogany-muse--1.webp",
           "align-high-rise-crop-23--mahogany-muse--2.webp",
@@ -18880,7 +19078,7 @@
       },
       {
         "n": "Cypress Forest",
-        "hex": "#888888",
+        "hex": "#2F4A3A",
         "imgs": [
           "align-high-rise-crop-23--cypress-forest--1.webp",
           "align-high-rise-crop-23--cypress-forest--2.webp",
@@ -18891,7 +19089,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "align-high-rise-crop-23--bleu-nuit--1.webp",
           "align-high-rise-crop-23--bleu-nuit--2.webp",
@@ -18924,290 +19122,13 @@
       },
       {
         "n": "Spruce Shadow",
-        "hex": "#888888",
+        "hex": "#2E4440",
         "imgs": [
           "align-high-rise-crop-23--spruce-shadow--1.webp",
           "align-high-rise-crop-23--spruce-shadow--2.webp",
           "align-high-rise-crop-23--spruce-shadow--3.webp",
           "align-high-rise-crop-23--spruce-shadow--4.webp",
           "align-high-rise-crop-23--spruce-shadow--5.webp"
-        ]
-      }
-    ],
-    "gender": "mujer"
-  },
-  {
-    "id": "align-high-rise-pant-25",
-    "name": "lululemon Align™ High-Rise Pant 25\"",
-    "brand": "lululemon",
-    "category": "leggings",
-    "categoryLabel": "Leggings",
-    "price": 1500,
-    "desc": "Your practice has never felt so good. These pants are designed to minimize distractions and maximize comfort as you flow through yoga.",
-    "official": "https://www.lululemon.co.uk/en-gb/p/lululemon-align%E2%84%A2-high-rise-pant-25%22/prod8360162.html",
-    "colors": [
-      {
-        "n": "Mystic",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--mystic--1.webp",
-          "align-high-rise-pant-25--mystic--2.webp",
-          "align-high-rise-pant-25--mystic--3.webp",
-          "align-high-rise-pant-25--mystic--4.webp",
-          "align-high-rise-pant-25--mystic--5.webp"
-        ]
-      },
-      {
-        "n": "Mini Filigree Lace Grey Multi",
-        "hex": "#8A8A8A",
-        "imgs": [
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--1.webp",
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--2.webp",
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--3.webp",
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--4.webp",
-          "align-high-rise-pant-25--mini-filigree-lace-grey-multi--5.webp"
-        ]
-      },
-      {
-        "n": "Steel Blue",
-        "hex": "#3B6FA0",
-        "imgs": [
-          "align-high-rise-pant-25--steel-blue--1.webp",
-          "align-high-rise-pant-25--steel-blue--2.webp",
-          "align-high-rise-pant-25--steel-blue--3.webp",
-          "align-high-rise-pant-25--steel-blue--4.webp",
-          "align-high-rise-pant-25--steel-blue--5.webp"
-        ]
-      },
-      {
-        "n": "Pink Pearl",
-        "hex": "#E4B6B5",
-        "imgs": [
-          "align-high-rise-pant-25--pink-pearl--1.webp",
-          "align-high-rise-pant-25--pink-pearl--2.webp",
-          "align-high-rise-pant-25--pink-pearl--3.webp",
-          "align-high-rise-pant-25--pink-pearl--4.webp",
-          "align-high-rise-pant-25--pink-pearl--5.webp"
-        ]
-      },
-      {
-        "n": "Nomad",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--nomad--1.webp",
-          "align-high-rise-pant-25--nomad--2.webp",
-          "align-high-rise-pant-25--nomad--3.webp",
-          "align-high-rise-pant-25--nomad--4.webp",
-          "align-high-rise-pant-25--nomad--5.webp"
-        ]
-      },
-      {
-        "n": "White",
-        "hex": "#F4F4F4",
-        "imgs": [
-          "align-high-rise-pant-25--white--1.webp",
-          "align-high-rise-pant-25--white--2.webp",
-          "align-high-rise-pant-25--white--3.webp",
-          "align-high-rise-pant-25--white--4.webp",
-          "align-high-rise-pant-25--white--5.webp"
-        ]
-      },
-      {
-        "n": "Cranberry Charm",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--cranberry-charm--1.webp",
-          "align-high-rise-pant-25--cranberry-charm--2.webp",
-          "align-high-rise-pant-25--cranberry-charm--3.webp",
-          "align-high-rise-pant-25--cranberry-charm--4.webp",
-          "align-high-rise-pant-25--cranberry-charm--5.webp"
-        ]
-      },
-      {
-        "n": "Floral Camo Black Multi",
-        "hex": "#161616",
-        "imgs": [
-          "align-high-rise-pant-25--floral-camo-black-multi--1.webp",
-          "align-high-rise-pant-25--floral-camo-black-multi--2.webp",
-          "align-high-rise-pant-25--floral-camo-black-multi--3.webp",
-          "align-high-rise-pant-25--floral-camo-black-multi--4.webp",
-          "align-high-rise-pant-25--floral-camo-black-multi--5.webp"
-        ]
-      },
-      {
-        "n": "Stamp Dot Beach Ball Blue True Navy",
-        "hex": "#1A2744",
-        "imgs": [
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--1.webp",
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--2.webp",
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--3.webp",
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--4.webp",
-          "align-high-rise-pant-25--stamp-dot-beach-ball-blue-true-navy--5.webp"
-        ]
-      },
-      {
-        "n": "Beach Ball Blue",
-        "hex": "#3B6FA0",
-        "imgs": [
-          "align-high-rise-pant-25--beach-ball-blue--1.webp",
-          "align-high-rise-pant-25--beach-ball-blue--2.webp",
-          "align-high-rise-pant-25--beach-ball-blue--3.webp",
-          "align-high-rise-pant-25--beach-ball-blue--4.webp",
-          "align-high-rise-pant-25--beach-ball-blue--5.webp"
-        ]
-      },
-      {
-        "n": "Pink Flare",
-        "hex": "#E4B6B5",
-        "imgs": [
-          "align-high-rise-pant-25--pink-flare--1.webp",
-          "align-high-rise-pant-25--pink-flare--2.webp",
-          "align-high-rise-pant-25--pink-flare--3.webp",
-          "align-high-rise-pant-25--pink-flare--4.webp",
-          "align-high-rise-pant-25--pink-flare--5.webp"
-        ]
-      },
-      {
-        "n": "Mahogany Muse",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--mahogany-muse--1.webp",
-          "align-high-rise-pant-25--mahogany-muse--2.webp",
-          "align-high-rise-pant-25--mahogany-muse--3.webp",
-          "align-high-rise-pant-25--mahogany-muse--4.webp",
-          "align-high-rise-pant-25--mahogany-muse--5.webp"
-        ]
-      },
-      {
-        "n": "Deep Forest",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--deep-forest--1.webp",
-          "align-high-rise-pant-25--deep-forest--2.webp",
-          "align-high-rise-pant-25--deep-forest--3.webp",
-          "align-high-rise-pant-25--deep-forest--4.webp",
-          "align-high-rise-pant-25--deep-forest--5.webp"
-        ]
-      },
-      {
-        "n": "Raspberry Rave",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--raspberry-rave--1.webp",
-          "align-high-rise-pant-25--raspberry-rave--2.webp",
-          "align-high-rise-pant-25--raspberry-rave--3.webp",
-          "align-high-rise-pant-25--raspberry-rave--4.webp",
-          "align-high-rise-pant-25--raspberry-rave--5.webp"
-        ]
-      },
-      {
-        "n": "Cypress Forest",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--cypress-forest--1.webp",
-          "align-high-rise-pant-25--cypress-forest--2.webp",
-          "align-high-rise-pant-25--cypress-forest--3.webp",
-          "align-high-rise-pant-25--cypress-forest--4.webp",
-          "align-high-rise-pant-25--cypress-forest--5.webp"
-        ]
-      },
-      {
-        "n": "Rocket Red",
-        "hex": "#8B1E1E",
-        "imgs": [
-          "align-high-rise-pant-25--rocket-red--1.webp",
-          "align-high-rise-pant-25--rocket-red--2.webp",
-          "align-high-rise-pant-25--rocket-red--3.webp",
-          "align-high-rise-pant-25--rocket-red--4.webp",
-          "align-high-rise-pant-25--rocket-red--5.webp"
-        ]
-      },
-      {
-        "n": "Shallot",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--shallot--1.webp",
-          "align-high-rise-pant-25--shallot--2.webp",
-          "align-high-rise-pant-25--shallot--3.webp",
-          "align-high-rise-pant-25--shallot--4.webp",
-          "align-high-rise-pant-25--shallot--5.webp"
-        ]
-      },
-      {
-        "n": "Smoky Velvet",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--smoky-velvet--1.webp",
-          "align-high-rise-pant-25--smoky-velvet--2.webp",
-          "align-high-rise-pant-25--smoky-velvet--3.webp",
-          "align-high-rise-pant-25--smoky-velvet--4.webp",
-          "align-high-rise-pant-25--smoky-velvet--5.webp"
-        ]
-      },
-      {
-        "n": "Phantom Camo Black Multi",
-        "hex": "#161616",
-        "imgs": [
-          "align-high-rise-pant-25--phantom-camo-black-multi--1.webp",
-          "align-high-rise-pant-25--phantom-camo-black-multi--2.webp",
-          "align-high-rise-pant-25--phantom-camo-black-multi--3.webp",
-          "align-high-rise-pant-25--phantom-camo-black-multi--4.webp",
-          "align-high-rise-pant-25--phantom-camo-black-multi--5.webp"
-        ]
-      },
-      {
-        "n": "Moonlit Green",
-        "hex": "#2F4F3A",
-        "imgs": [
-          "align-high-rise-pant-25--moonlit-green--1.webp",
-          "align-high-rise-pant-25--moonlit-green--2.webp",
-          "align-high-rise-pant-25--moonlit-green--3.webp",
-          "align-high-rise-pant-25--moonlit-green--4.webp",
-          "align-high-rise-pant-25--moonlit-green--5.webp"
-        ]
-      },
-      {
-        "n": "Cranberry Brown",
-        "hex": "#5C4033",
-        "imgs": [
-          "align-high-rise-pant-25--cranberry-brown--1.webp",
-          "align-high-rise-pant-25--cranberry-brown--2.webp",
-          "align-high-rise-pant-25--cranberry-brown--3.webp",
-          "align-high-rise-pant-25--cranberry-brown--4.webp",
-          "align-high-rise-pant-25--cranberry-brown--5.webp"
-        ]
-      },
-      {
-        "n": "Bleu Nuit",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--bleu-nuit--1.webp",
-          "align-high-rise-pant-25--bleu-nuit--2.webp",
-          "align-high-rise-pant-25--bleu-nuit--3.webp",
-          "align-high-rise-pant-25--bleu-nuit--4.webp",
-          "align-high-rise-pant-25--bleu-nuit--5.webp"
-        ]
-      },
-      {
-        "n": "Fuchsia Taffy Tone",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--fuchsia-taffy-tone--1.webp",
-          "align-high-rise-pant-25--fuchsia-taffy-tone--2.webp",
-          "align-high-rise-pant-25--fuchsia-taffy-tone--3.webp",
-          "align-high-rise-pant-25--fuchsia-taffy-tone--4.webp",
-          "align-high-rise-pant-25--fuchsia-taffy-tone--5.webp"
-        ]
-      },
-      {
-        "n": "Spruce Shadow",
-        "hex": "#888888",
-        "imgs": [
-          "align-high-rise-pant-25--spruce-shadow--1.webp",
-          "align-high-rise-pant-25--spruce-shadow--2.webp",
-          "align-high-rise-pant-25--spruce-shadow--3.webp",
-          "align-high-rise-pant-25--spruce-shadow--4.webp",
-          "align-high-rise-pant-25--spruce-shadow--5.webp"
         ]
       }
     ],
@@ -19247,7 +19168,7 @@
       },
       {
         "n": "Walnut Crunch",
-        "hex": "#888888",
+        "hex": "#6A4A35",
         "imgs": [
           "align-high-rise-pant-31--walnut-crunch--1.webp",
           "align-high-rise-pant-31--walnut-crunch--2.webp",
@@ -19269,7 +19190,7 @@
       },
       {
         "n": "Willow Leaf",
-        "hex": "#888888",
+        "hex": "#9AAE7C",
         "imgs": [
           "align-high-rise-pant-31--willow-leaf--1.webp",
           "align-high-rise-pant-31--willow-leaf--2.webp",
@@ -19326,7 +19247,7 @@
       },
       {
         "n": "Heritage 365 Camo Deep Coal Multi",
-        "hex": "#888888",
+        "hex": "#3A3A36",
         "imgs": [
           "align-high-rise-pant-with-pockets-25--heritage-365-camo-deep-coal-multi--1.webp",
           "align-high-rise-pant-with-pockets-25--heritage-365-camo-deep-coal-multi--2.webp",
@@ -19347,7 +19268,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "align-high-rise-pant-with-pockets-25--espresso--1.webp",
           "align-high-rise-pant-with-pockets-25--espresso--2.webp",
@@ -19368,7 +19289,7 @@
       },
       {
         "n": "Taupetastic",
-        "hex": "#888888",
+        "hex": "#9C8A7A",
         "imgs": [
           "align-high-rise-pant-with-pockets-25--taupetastic--1.webp",
           "align-high-rise-pant-with-pockets-25--taupetastic--2.webp",
@@ -19379,7 +19300,7 @@
       },
       {
         "n": "Ocean Wave",
-        "hex": "#888888",
+        "hex": "#3E7FA0",
         "imgs": [
           "align-high-rise-pant-with-pockets-25--ocean-wave--1.webp",
           "align-high-rise-pant-with-pockets-25--ocean-wave--2.webp",
@@ -19390,7 +19311,7 @@
       },
       {
         "n": "Grape Mist",
-        "hex": "#888888",
+        "hex": "#8C7A9E",
         "imgs": [
           "align-high-rise-pant-with-pockets-25--grape-mist--1.webp",
           "align-high-rise-pant-with-pockets-25--grape-mist--2.webp",
@@ -19401,7 +19322,7 @@
       },
       {
         "n": "Lotus Lavender",
-        "hex": "#888888",
+        "hex": "#B9A6CF",
         "imgs": [
           "align-high-rise-pant-with-pockets-25--lotus-lavender--1.webp",
           "align-high-rise-pant-with-pockets-25--lotus-lavender--2.webp",
@@ -19480,7 +19401,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "align-palazzo-pant-regular--mahogany-muse--1.webp",
           "align-palazzo-pant-regular--mahogany-muse--2.webp",
@@ -19502,7 +19423,7 @@
       },
       {
         "n": "Bleu Nuit",
-        "hex": "#888888",
+        "hex": "#1E2A44",
         "imgs": [
           "align-palazzo-pant-regular--bleu-nuit--1.webp",
           "align-palazzo-pant-regular--bleu-nuit--2.webp",
@@ -19537,7 +19458,7 @@
       },
       {
         "n": "Pinecone/Pecan Pie",
-        "hex": "#888888",
+        "hex": "#5B4636",
         "imgs": [
           "align-satin-panel-tight-25--pinecone-pecan-pie--1.webp",
           "align-satin-panel-tight-25--pinecone-pecan-pie--2.webp",
@@ -19583,7 +19504,7 @@
       },
       {
         "n": "Espresso",
-        "hex": "#888888",
+        "hex": "#3B2A22",
         "imgs": [
           "align-super-high-rise-pant-28--espresso--1.webp",
           "align-super-high-rise-pant-28--espresso--2.webp",
@@ -19616,7 +19537,7 @@
       },
       {
         "n": "Ocean Wave",
-        "hex": "#888888",
+        "hex": "#3E7FA0",
         "imgs": [
           "align-super-high-rise-pant-28--ocean-wave--1.webp",
           "align-super-high-rise-pant-28--ocean-wave--2.webp",
@@ -19638,7 +19559,7 @@
       },
       {
         "n": "Cranberry Charm",
-        "hex": "#888888",
+        "hex": "#8A2337",
         "imgs": [
           "align-super-high-rise-pant-28--cranberry-charm--1.webp",
           "align-super-high-rise-pant-28--cranberry-charm--2.webp",
@@ -19649,7 +19570,7 @@
       },
       {
         "n": "Mahogany Muse",
-        "hex": "#888888",
+        "hex": "#5E2B26",
         "imgs": [
           "align-super-high-rise-pant-28--mahogany-muse--1.webp",
           "align-super-high-rise-pant-28--mahogany-muse--2.webp",
@@ -19717,7 +19638,7 @@
       },
       {
         "n": "Pool Party",
-        "hex": "#888888",
+        "hex": "#57B8D1",
         "imgs": [
           "glow-up-super-high-rise-crop-23--pool-party--1.webp",
           "glow-up-super-high-rise-crop-23--pool-party--2.webp",
@@ -19763,7 +19684,7 @@
       },
       {
         "n": "Lavender Lux",
-        "hex": "#888888",
+        "hex": "#C5B5DD",
         "imgs": [
           "glow-up-super-high-rise-tight-25--lavender-lux--1.webp",
           "glow-up-super-high-rise-tight-25--lavender-lux--2.webp",
@@ -19785,7 +19706,7 @@
       },
       {
         "n": "Pool Party",
-        "hex": "#888888",
+        "hex": "#57B8D1",
         "imgs": [
           "glow-up-super-high-rise-tight-25--pool-party--1.webp",
           "glow-up-super-high-rise-tight-25--pool-party--2.webp",
@@ -19796,7 +19717,7 @@
       },
       {
         "n": "Raspberry coulis",
-        "hex": "#888888",
+        "hex": "#A3294A",
         "imgs": [
           "glow-up-super-high-rise-tight-25--raspberry-coulis--1.webp",
           "glow-up-super-high-rise-tight-25--raspberry-coulis--2.webp",
@@ -19818,7 +19739,7 @@
       },
       {
         "n": "Deep Marina",
-        "hex": "#888888",
+        "hex": "#1F3F5B",
         "imgs": [
           "glow-up-super-high-rise-tight-25--deep-marina--1.webp",
           "glow-up-super-high-rise-tight-25--deep-marina--2.webp",
@@ -19829,7 +19750,7 @@
       },
       {
         "n": "Burgundy Bay",
-        "hex": "#888888",
+        "hex": "#6B1F2E",
         "imgs": [
           "glow-up-super-high-rise-tight-25--burgundy-bay--1.webp",
           "glow-up-super-high-rise-tight-25--burgundy-bay--2.webp",
@@ -19899,7 +19820,7 @@
       },
       {
         "n": "Lavender Lux",
-        "hex": "#888888",
+        "hex": "#C5B5DD",
         "imgs": [
           "glow-up-super-high-rise-tight-28--lavender-lux--1.webp",
           "glow-up-super-high-rise-tight-28--lavender-lux--2.webp",
@@ -19921,7 +19842,7 @@
       },
       {
         "n": "Magenta Smoke",
-        "hex": "#888888",
+        "hex": "#A8577E",
         "imgs": [
           "glow-up-super-high-rise-tight-28--magenta-smoke--1.webp",
           "glow-up-super-high-rise-tight-28--magenta-smoke--2.webp",
@@ -19932,7 +19853,7 @@
       },
       {
         "n": "Pool Party",
-        "hex": "#888888",
+        "hex": "#57B8D1",
         "imgs": [
           "glow-up-super-high-rise-tight-28--pool-party--1.webp",
           "glow-up-super-high-rise-tight-28--pool-party--2.webp",
@@ -19943,7 +19864,7 @@
       },
       {
         "n": "Tidewater Teal",
-        "hex": "#888888",
+        "hex": "#2E7C7A",
         "imgs": [
           "glow-up-super-high-rise-tight-28--tidewater-teal--1.webp",
           "glow-up-super-high-rise-tight-28--tidewater-teal--2.webp",
@@ -19991,7 +19912,7 @@
     "colors": [
       {
         "n": "Winter Ivy",
-        "hex": "#888888",
+        "hex": "#4A5E4C",
         "imgs": [
           "cropped-afterglow-pullover--winter-ivy--1.webp",
           "cropped-afterglow-pullover--winter-ivy--2.webp",
@@ -20014,7 +19935,7 @@
     "colors": [
       {
         "n": "Spruce Green",
-        "hex": "#888888",
+        "hex": "#2F5A4A",
         "imgs": [
           "cropped-alobreezy-full-zip-hoodie--spruce-green--1.webp",
           "cropped-alobreezy-full-zip-hoodie--spruce-green--2.webp",
@@ -20038,7 +19959,7 @@
     "colors": [
       {
         "n": "Bluestone",
-        "hex": "#888888",
+        "hex": "#6C7F92",
         "imgs": [
           "domain-rib-knit-crew-sweater--bluestone--1.webp",
           "domain-rib-knit-crew-sweater--bluestone--2.webp",
@@ -20082,7 +20003,7 @@
       },
       {
         "n": "Mushroom Marl",
-        "hex": "#888888",
+        "hex": "#A89C8E",
         "imgs": [
           "marl-sweater-1-4-zip-pullover--mushroom-marl--1.webp",
           "marl-sweater-1-4-zip-pullover--mushroom-marl--2.webp",
@@ -20164,7 +20085,7 @@
     "colors": [
       {
         "n": "Bright Red",
-        "hex": "#888888",
+        "hex": "#C8202F",
         "imgs": [
           "snuggle-up-sweater-cropped-cardigan--bright-red--1.webp",
           "snuggle-up-sweater-cropped-cardigan--bright-red--2.webp",
@@ -20293,7 +20214,7 @@
       },
       {
         "n": "Brownstone",
-        "hex": "#888888",
+        "hex": "#6E4B3A",
         "imgs": [
           "airlift-high-waist-mesh-infatuation-legging--brownstone--1.webp",
           "airlift-high-waist-mesh-infatuation-legging--brownstone--2.webp",
@@ -20351,7 +20272,7 @@
     "colors": [
       {
         "n": "Smoky Quartz",
-        "hex": "#888888",
+        "hex": "#8B7D7B",
         "imgs": [
           "airlift-mesh-high-waist-divine-capri--smoky-quartz--1.webp",
           "airlift-mesh-high-waist-divine-capri--smoky-quartz--2.webp",
@@ -20422,7 +20343,7 @@
     "colors": [
       {
         "n": "Toasted Almond",
-        "hex": "#888888",
+        "hex": "#C49A6C",
         "imgs": [
           "alosoft-high-waist-head-start-legging--toasted-almond--1.webp",
           "alosoft-high-waist-head-start-legging--toasted-almond--2.webp",
@@ -20560,7 +20481,7 @@
     "colors": [
       {
         "n": "Light Grey Heather",
-        "hex": "#888888",
+        "hex": "#C8C8C8",
         "imgs": [
           "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--1.webp",
           "pointelle-sweater-high-waist-be-mine-legging--light-grey-heather--2.webp",

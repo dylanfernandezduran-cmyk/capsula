@@ -93,7 +93,7 @@ export function Hero() {
         </p>
         <div className="mt-7 flex flex-wrap items-center justify-center gap-8">
           <Link href="/tienda" className="hero-cta">
-            Shop now
+            Comprar
           </Link>
           <Link href="/pasarela" className="hero-cta">
             Lookbook
