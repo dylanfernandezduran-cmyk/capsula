@@ -1,0 +1,33 @@
+{
+  "id": "gymshark-lightweight-full-zip-pullover",
+  "name": "Lightweight Full Zip Pullover",
+  "brand": "Gymshark",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 899,
+  "desc": "Sudadera ligera con cierre completo, suave y elástica, pensada para usarse con los conjuntos ButterSmooth. Ideal para ir y venir del gym.",
+  "official": "https://www.gymshark.com/products/gymshark-lightweight-full-zip-pullover-pullovers-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-lightweight-full-zip-pullover--black--1.webp",
+        "gymshark-lightweight-full-zip-pullover--black--2.webp",
+        "gymshark-lightweight-full-zip-pullover--black--3.webp",
+        "gymshark-lightweight-full-zip-pullover--black--4.webp"
+      ]
+    },
+    {
+      "n": "Soft White",
+      "hex": "#F4F2E8",
+      "imgs": [
+        "gymshark-lightweight-full-zip-pullover--soft-white--1.webp",
+        "gymshark-lightweight-full-zip-pullover--soft-white--2.webp",
+        "gymshark-lightweight-full-zip-pullover--soft-white--3.webp",
+        "gymshark-lightweight-full-zip-pullover--soft-white--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

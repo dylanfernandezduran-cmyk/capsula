@@ -1,0 +1,33 @@
+{
+  "id": "gymshark-training-cami-tank-with-shelf",
+  "name": "Training Cami Tank With Shelf",
+  "brand": "Gymshark",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 599,
+  "desc": "Tank tipo camisola con bra integrado que da soporte y forma. Un básico con un toque extra.",
+  "official": "https://www.gymshark.com/products/gymshark-training-cami-tank-with-shelf-sleeveless-tops-blue-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-training-cami-tank-with-shelf--black--1.webp",
+        "gymshark-training-cami-tank-with-shelf--black--2.webp",
+        "gymshark-training-cami-tank-with-shelf--black--3.webp",
+        "gymshark-training-cami-tank-with-shelf--black--4.webp"
+      ]
+    },
+    {
+      "n": "Track Green",
+      "hex": "#006D50",
+      "imgs": [
+        "gymshark-training-cami-tank-with-shelf--track-green--1.webp",
+        "gymshark-training-cami-tank-with-shelf--track-green--2.webp",
+        "gymshark-training-cami-tank-with-shelf--track-green--3.webp",
+        "gymshark-training-cami-tank-with-shelf--track-green--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

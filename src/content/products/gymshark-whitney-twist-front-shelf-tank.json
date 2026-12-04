@@ -1,0 +1,93 @@
+{
+  "id": "gymshark-whitney-twist-front-shelf-tank",
+  "name": "Whitney Twist Front Shelf Tank",
+  "brand": "Gymshark",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 599,
+  "desc": "Tank Whitney con torzal al frente y bra integrado, en tela ButterSmooth elástica y súper suave.",
+  "official": "https://www.gymshark.com/products/gymshark-whitney-twist-front-shelf-tank-sleeveless-tops-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-whitney-twist-front-shelf-tank--black--1.webp",
+        "gymshark-whitney-twist-front-shelf-tank--black--2.webp",
+        "gymshark-whitney-twist-front-shelf-tank--black--3.webp",
+        "gymshark-whitney-twist-front-shelf-tank--black--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-whitney-twist-front-shelf-tank--strength-pink--1.webp",
+        "gymshark-whitney-twist-front-shelf-tank--strength-pink--2.webp",
+        "gymshark-whitney-twist-front-shelf-tank--strength-pink--3.webp",
+        "gymshark-whitney-twist-front-shelf-tank--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Haze Pink",
+      "hex": "#D0B3BF",
+      "imgs": [
+        "gymshark-whitney-twist-front-shelf-tank--haze-pink--1.webp",
+        "gymshark-whitney-twist-front-shelf-tank--haze-pink--2.webp",
+        "gymshark-whitney-twist-front-shelf-tank--haze-pink--3.webp",
+        "gymshark-whitney-twist-front-shelf-tank--haze-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso Brown",
+      "hex": "#5F3F3F",
+      "imgs": [
+        "gymshark-whitney-twist-front-shelf-tank--espresso-brown--1.webp",
+        "gymshark-whitney-twist-front-shelf-tank--espresso-brown--2.webp",
+        "gymshark-whitney-twist-front-shelf-tank--espresso-brown--3.webp",
+        "gymshark-whitney-twist-front-shelf-tank--espresso-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Pace Purple",
+      "hex": "#A193C3",
+      "imgs": [
+        "gymshark-whitney-twist-front-shelf-tank--pace-purple--1.webp",
+        "gymshark-whitney-twist-front-shelf-tank--pace-purple--2.webp",
+        "gymshark-whitney-twist-front-shelf-tank--pace-purple--3.webp",
+        "gymshark-whitney-twist-front-shelf-tank--pace-purple--4.webp"
+      ]
+    },
+    {
+      "n": "Tactical Teal",
+      "hex": "#233943",
+      "imgs": [
+        "gymshark-whitney-twist-front-shelf-tank--tactical-teal--1.webp",
+        "gymshark-whitney-twist-front-shelf-tank--tactical-teal--2.webp",
+        "gymshark-whitney-twist-front-shelf-tank--tactical-teal--3.webp",
+        "gymshark-whitney-twist-front-shelf-tank--tactical-teal--4.webp"
+      ]
+    },
+    {
+      "n": "Tranquil Blue",
+      "hex": "#B4C3E4",
+      "imgs": [
+        "gymshark-whitney-twist-front-shelf-tank--tranquil-blue--1.webp",
+        "gymshark-whitney-twist-front-shelf-tank--tranquil-blue--2.webp",
+        "gymshark-whitney-twist-front-shelf-tank--tranquil-blue--3.webp",
+        "gymshark-whitney-twist-front-shelf-tank--tranquil-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Butter Yellow",
+      "hex": "#FBEABF",
+      "imgs": [
+        "gymshark-whitney-twist-front-shelf-tank--butter-yellow--1.webp",
+        "gymshark-whitney-twist-front-shelf-tank--butter-yellow--2.webp",
+        "gymshark-whitney-twist-front-shelf-tank--butter-yellow--3.webp",
+        "gymshark-whitney-twist-front-shelf-tank--butter-yellow--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

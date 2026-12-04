@@ -15,6 +15,36 @@
         "gymshark-whitney-mid-rise-mini-flares-regular--black--1.webp",
         "gymshark-whitney-mid-rise-mini-flares-regular--black--2.webp"
       ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-whitney-mid-rise-mini-flares-regular--strength-pink--1.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--strength-pink--2.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--strength-pink--3.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso Brown",
+      "hex": "#5F3F3F",
+      "imgs": [
+        "gymshark-whitney-mid-rise-mini-flares-regular--espresso-brown--1.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--espresso-brown--2.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--espresso-brown--3.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--espresso-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Heavy Blue",
+      "hex": "#2E303E",
+      "imgs": [
+        "gymshark-whitney-mid-rise-mini-flares-regular--heavy-blue--1.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--heavy-blue--2.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--heavy-blue--3.webp",
+        "gymshark-whitney-mid-rise-mini-flares-regular--heavy-blue--4.webp"
+      ]
     }
   ],
   "gender": "mujer",

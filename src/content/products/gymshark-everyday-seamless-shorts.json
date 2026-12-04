@@ -1,0 +1,53 @@
+{
+  "id": "gymshark-everyday-seamless-shorts",
+  "name": "Everyday Seamless Shorts",
+  "brand": "Gymshark",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 599,
+  "desc": "Short seamless suave, ligero y elástico que se siente como segunda piel. Para el gym y todo lo demás.",
+  "official": "https://www.gymshark.com/products/gymshark-everyday-seamless-shorts-shorts-blue-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-everyday-seamless-shorts--black--1.webp",
+        "gymshark-everyday-seamless-shorts--black--2.webp",
+        "gymshark-everyday-seamless-shorts--black--3.webp",
+        "gymshark-everyday-seamless-shorts--black--4.webp"
+      ]
+    },
+    {
+      "n": "Poise Pink",
+      "hex": "#FAAECB",
+      "imgs": [
+        "gymshark-everyday-seamless-shorts--poise-pink--1.webp",
+        "gymshark-everyday-seamless-shorts--poise-pink--2.webp",
+        "gymshark-everyday-seamless-shorts--poise-pink--3.webp",
+        "gymshark-everyday-seamless-shorts--poise-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso Brown",
+      "hex": "#5F3F3F",
+      "imgs": [
+        "gymshark-everyday-seamless-shorts--espresso-brown--1.webp",
+        "gymshark-everyday-seamless-shorts--espresso-brown--2.webp",
+        "gymshark-everyday-seamless-shorts--espresso-brown--3.webp",
+        "gymshark-everyday-seamless-shorts--espresso-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-everyday-seamless-shorts--cherry-purple--1.webp",
+        "gymshark-everyday-seamless-shorts--cherry-purple--2.webp",
+        "gymshark-everyday-seamless-shorts--cherry-purple--3.webp",
+        "gymshark-everyday-seamless-shorts--cherry-purple--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

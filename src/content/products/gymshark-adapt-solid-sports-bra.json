@@ -1,0 +1,113 @@
+{
+  "id": "gymshark-adapt-solid-sports-bra",
+  "name": "Adapt Solid Sports Bra",
+  "brand": "Gymshark",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 599,
+  "desc": "Bra Adapt en tono liso, con repisa integrada para más soporte y forma, y copas removibles. Combínalo con los leggings Adapt.",
+  "official": "https://www.gymshark.com/products/gymshark-adapt-solid-sports-bra-sports-bras-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--black--1.webp",
+        "gymshark-adapt-solid-sports-bra--black--2.webp",
+        "gymshark-adapt-solid-sports-bra--black--3.webp",
+        "gymshark-adapt-solid-sports-bra--black--4.webp"
+      ]
+    },
+    {
+      "n": "Sprint Green",
+      "hex": "#C5DDBC",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--sprint-green--1.webp",
+        "gymshark-adapt-solid-sports-bra--sprint-green--2.webp",
+        "gymshark-adapt-solid-sports-bra--sprint-green--3.webp",
+        "gymshark-adapt-solid-sports-bra--sprint-green--4.webp"
+      ]
+    },
+    {
+      "n": "Earth Green",
+      "hex": "#3D473E",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--earth-green--1.webp",
+        "gymshark-adapt-solid-sports-bra--earth-green--2.webp",
+        "gymshark-adapt-solid-sports-bra--earth-green--3.webp",
+        "gymshark-adapt-solid-sports-bra--earth-green--4.webp"
+      ]
+    },
+    {
+      "n": "Performance Pink",
+      "hex": "#AB2468",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--performance-pink--1.webp",
+        "gymshark-adapt-solid-sports-bra--performance-pink--2.webp",
+        "gymshark-adapt-solid-sports-bra--performance-pink--3.webp",
+        "gymshark-adapt-solid-sports-bra--performance-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Motion Pink",
+      "hex": "#D85E78",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--motion-pink--1.webp",
+        "gymshark-adapt-solid-sports-bra--motion-pink--2.webp",
+        "gymshark-adapt-solid-sports-bra--motion-pink--3.webp",
+        "gymshark-adapt-solid-sports-bra--motion-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Poise Pink",
+      "hex": "#FAAECB",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--poise-pink--1.webp",
+        "gymshark-adapt-solid-sports-bra--poise-pink--2.webp",
+        "gymshark-adapt-solid-sports-bra--poise-pink--3.webp",
+        "gymshark-adapt-solid-sports-bra--poise-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Soft Brown",
+      "hex": "#634D48",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--soft-brown--1.webp",
+        "gymshark-adapt-solid-sports-bra--soft-brown--2.webp",
+        "gymshark-adapt-solid-sports-bra--soft-brown--3.webp",
+        "gymshark-adapt-solid-sports-bra--soft-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--cherry-purple--1.webp",
+        "gymshark-adapt-solid-sports-bra--cherry-purple--2.webp",
+        "gymshark-adapt-solid-sports-bra--cherry-purple--3.webp",
+        "gymshark-adapt-solid-sports-bra--cherry-purple--4.webp"
+      ]
+    },
+    {
+      "n": "Tranquil Blue",
+      "hex": "#B4C3E4",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--tranquil-blue--1.webp",
+        "gymshark-adapt-solid-sports-bra--tranquil-blue--2.webp",
+        "gymshark-adapt-solid-sports-bra--tranquil-blue--3.webp",
+        "gymshark-adapt-solid-sports-bra--tranquil-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Butter Yellow",
+      "hex": "#FBEABF",
+      "imgs": [
+        "gymshark-adapt-solid-sports-bra--butter-yellow--1.webp",
+        "gymshark-adapt-solid-sports-bra--butter-yellow--2.webp",
+        "gymshark-adapt-solid-sports-bra--butter-yellow--3.webp",
+        "gymshark-adapt-solid-sports-bra--butter-yellow--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

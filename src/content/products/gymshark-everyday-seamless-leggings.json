@@ -31,6 +31,46 @@
         "gymshark-everyday-seamless-leggings--black--1.webp",
         "gymshark-everyday-seamless-leggings--black--2.webp"
       ]
+    },
+    {
+      "n": "Onyx Grey",
+      "hex": "#434144",
+      "imgs": [
+        "gymshark-everyday-seamless-leggings--onyx-grey--1.webp",
+        "gymshark-everyday-seamless-leggings--onyx-grey--2.webp",
+        "gymshark-everyday-seamless-leggings--onyx-grey--3.webp",
+        "gymshark-everyday-seamless-leggings--onyx-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-everyday-seamless-leggings--strength-pink--1.webp",
+        "gymshark-everyday-seamless-leggings--strength-pink--2.webp",
+        "gymshark-everyday-seamless-leggings--strength-pink--3.webp",
+        "gymshark-everyday-seamless-leggings--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Heavy Blue",
+      "hex": "#2E303E",
+      "imgs": [
+        "gymshark-everyday-seamless-leggings--heavy-blue--1.webp",
+        "gymshark-everyday-seamless-leggings--heavy-blue--2.webp",
+        "gymshark-everyday-seamless-leggings--heavy-blue--3.webp",
+        "gymshark-everyday-seamless-leggings--heavy-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Stealth Blue",
+      "hex": "#37424E",
+      "imgs": [
+        "gymshark-everyday-seamless-leggings--stealth-blue--1.webp",
+        "gymshark-everyday-seamless-leggings--stealth-blue--2.webp",
+        "gymshark-everyday-seamless-leggings--stealth-blue--3.webp",
+        "gymshark-everyday-seamless-leggings--stealth-blue--4.webp"
+      ]
     }
   ],
   "gender": "mujer",

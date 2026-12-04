@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-edge-dipped-leggings",
+  "name": "Edge Dipped Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "Leggings Edge para levantar pesado, con pretina en V que marca la cintura y silueta que realza los glúteos.",
+  "official": "https://www.gymshark.com/products/gymshark-edge-dipped-leggings-leggings-black-aw26",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-edge-dipped-leggings--black-white--1.webp",
+        "gymshark-edge-dipped-leggings--black-white--2.webp",
+        "gymshark-edge-dipped-leggings--black-white--3.webp",
+        "gymshark-edge-dipped-leggings--black-white--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-edge-dipped-leggings--cherry-purple--1.webp",
+        "gymshark-edge-dipped-leggings--cherry-purple--2.webp",
+        "gymshark-edge-dipped-leggings--cherry-purple--3.webp",
+        "gymshark-edge-dipped-leggings--cherry-purple--4.webp"
+      ]
+    },
+    {
+      "n": "Tactical Teal",
+      "hex": "#233943",
+      "imgs": [
+        "gymshark-edge-dipped-leggings--tactical-teal--1.webp",
+        "gymshark-edge-dipped-leggings--tactical-teal--2.webp",
+        "gymshark-edge-dipped-leggings--tactical-teal--3.webp",
+        "gymshark-edge-dipped-leggings--tactical-teal--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

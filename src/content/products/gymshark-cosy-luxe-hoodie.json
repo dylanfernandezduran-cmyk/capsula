@@ -15,6 +15,16 @@
         "gymshark-cosy-luxe-hoodie--soft-grey-marl--1.webp",
         "gymshark-cosy-luxe-hoodie--soft-grey-marl--2.webp"
       ]
+    },
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-cosy-luxe-hoodie--black--1.webp",
+        "gymshark-cosy-luxe-hoodie--black--2.webp",
+        "gymshark-cosy-luxe-hoodie--black--3.webp",
+        "gymshark-cosy-luxe-hoodie--black--4.webp"
+      ]
     }
   ],
   "gender": "mujer",

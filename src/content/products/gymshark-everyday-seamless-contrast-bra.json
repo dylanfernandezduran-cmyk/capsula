@@ -1,0 +1,53 @@
+{
+  "id": "gymshark-everyday-seamless-contrast-bra",
+  "name": "Everyday Seamless Contrast Bra",
+  "brand": "Gymshark",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 599,
+  "desc": "Bra seamless suave y ultraligero que se siente como segunda piel, con detalles en contraste. Súper elástico.",
+  "official": "https://www.gymshark.com/products/gymshark-everyday-seamless-contrast-bra-sports-bras-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-everyday-seamless-contrast-bra--black--1.webp",
+        "gymshark-everyday-seamless-contrast-bra--black--2.webp",
+        "gymshark-everyday-seamless-contrast-bra--black--3.webp",
+        "gymshark-everyday-seamless-contrast-bra--black--4.webp"
+      ]
+    },
+    {
+      "n": "Track Green",
+      "hex": "#006D50",
+      "imgs": [
+        "gymshark-everyday-seamless-contrast-bra--track-green--1.webp",
+        "gymshark-everyday-seamless-contrast-bra--track-green--2.webp",
+        "gymshark-everyday-seamless-contrast-bra--track-green--3.webp",
+        "gymshark-everyday-seamless-contrast-bra--track-green--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-everyday-seamless-contrast-bra--cherry-purple--1.webp",
+        "gymshark-everyday-seamless-contrast-bra--cherry-purple--2.webp",
+        "gymshark-everyday-seamless-contrast-bra--cherry-purple--3.webp",
+        "gymshark-everyday-seamless-contrast-bra--cherry-purple--4.webp"
+      ]
+    },
+    {
+      "n": "Heavy Blue",
+      "hex": "#2E303E",
+      "imgs": [
+        "gymshark-everyday-seamless-contrast-bra--heavy-blue--1.webp",
+        "gymshark-everyday-seamless-contrast-bra--heavy-blue--2.webp",
+        "gymshark-everyday-seamless-contrast-bra--heavy-blue--3.webp",
+        "gymshark-everyday-seamless-contrast-bra--heavy-blue--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

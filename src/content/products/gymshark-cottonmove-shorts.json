@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-cottonmove-shorts",
+  "name": "CottonMove Shorts",
+  "brand": "Gymshark",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 599,
+  "desc": "Short en CottonMove: transpirable como algodón y elástico como seamless, con pretina cómoda.",
+  "official": "https://www.gymshark.com/products/gymshark-cotton-blend-seamless-shorts-shorts-grey-aw26",
+  "colors": [
+    {
+      "n": "Soft Grey Marl",
+      "hex": "#767A7F",
+      "imgs": [
+        "gymshark-cottonmove-shorts--soft-grey-marl--1.webp",
+        "gymshark-cottonmove-shorts--soft-grey-marl--2.webp",
+        "gymshark-cottonmove-shorts--soft-grey-marl--3.webp",
+        "gymshark-cottonmove-shorts--soft-grey-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Oat Marl",
+      "hex": "#5C230E",
+      "imgs": [
+        "gymshark-cottonmove-shorts--oat-marl--1.webp",
+        "gymshark-cottonmove-shorts--oat-marl--2.webp",
+        "gymshark-cottonmove-shorts--oat-marl--3.webp",
+        "gymshark-cottonmove-shorts--oat-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Calm Purple Marl",
+      "hex": "#7C548C",
+      "imgs": [
+        "gymshark-cottonmove-shorts--calm-purple-marl--1.webp",
+        "gymshark-cottonmove-shorts--calm-purple-marl--2.webp",
+        "gymshark-cottonmove-shorts--calm-purple-marl--3.webp",
+        "gymshark-cottonmove-shorts--calm-purple-marl--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

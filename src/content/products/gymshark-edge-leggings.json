@@ -15,6 +15,26 @@
         "gymshark-edge-leggings--black--1.webp",
         "gymshark-edge-leggings--black--2.webp"
       ]
+    },
+    {
+      "n": "Performance Pink",
+      "hex": "#AB2468",
+      "imgs": [
+        "gymshark-edge-leggings--performance-pink--1.webp",
+        "gymshark-edge-leggings--performance-pink--2.webp",
+        "gymshark-edge-leggings--performance-pink--3.webp",
+        "gymshark-edge-leggings--performance-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-edge-leggings--cherry-purple--1.webp",
+        "gymshark-edge-leggings--cherry-purple--2.webp",
+        "gymshark-edge-leggings--cherry-purple--3.webp",
+        "gymshark-edge-leggings--cherry-purple--4.webp"
+      ]
     }
   ],
   "gender": "mujer",

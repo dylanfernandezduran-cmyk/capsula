@@ -1,0 +1,73 @@
+{
+  "id": "gymshark-power-straight-leg-sweatpants",
+  "name": "Power Straight Leg Sweatpants",
+  "brand": "Gymshark",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 799,
+  "desc": "Pants Power de tela gruesa con sensación premium, cordón en la cintura y pierna recta amplia.",
+  "official": "https://www.gymshark.com/products/gymshark-power-straight-leg-pants-pants-brown-aw26",
+  "colors": [
+    {
+      "n": "Black Wash",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-power-straight-leg-sweatpants--black-wash--1.webp",
+        "gymshark-power-straight-leg-sweatpants--black-wash--2.webp",
+        "gymshark-power-straight-leg-sweatpants--black-wash--3.webp",
+        "gymshark-power-straight-leg-sweatpants--black-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Sprint Green/Wash",
+      "hex": "#C5DDBC",
+      "imgs": [
+        "gymshark-power-straight-leg-sweatpants--sprint-green-wash--1.webp",
+        "gymshark-power-straight-leg-sweatpants--sprint-green-wash--2.webp",
+        "gymshark-power-straight-leg-sweatpants--sprint-green-wash--3.webp",
+        "gymshark-power-straight-leg-sweatpants--sprint-green-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink/Wash",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-power-straight-leg-sweatpants--strength-pink-wash--1.webp",
+        "gymshark-power-straight-leg-sweatpants--strength-pink-wash--2.webp",
+        "gymshark-power-straight-leg-sweatpants--strength-pink-wash--3.webp",
+        "gymshark-power-straight-leg-sweatpants--strength-pink-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Haze Pink/Wash",
+      "hex": "#D0B3BF",
+      "imgs": [
+        "gymshark-power-straight-leg-sweatpants--haze-pink-wash--1.webp",
+        "gymshark-power-straight-leg-sweatpants--haze-pink-wash--2.webp",
+        "gymshark-power-straight-leg-sweatpants--haze-pink-wash--3.webp",
+        "gymshark-power-straight-leg-sweatpants--haze-pink-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Soft Brown/Wash",
+      "hex": "#634D48",
+      "imgs": [
+        "gymshark-power-straight-leg-sweatpants--soft-brown-wash--1.webp",
+        "gymshark-power-straight-leg-sweatpants--soft-brown-wash--2.webp",
+        "gymshark-power-straight-leg-sweatpants--soft-brown-wash--3.webp",
+        "gymshark-power-straight-leg-sweatpants--soft-brown-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Chalk Beige/Wash",
+      "hex": "#C4B8AF",
+      "imgs": [
+        "gymshark-power-straight-leg-sweatpants--chalk-beige-wash--1.webp",
+        "gymshark-power-straight-leg-sweatpants--chalk-beige-wash--2.webp",
+        "gymshark-power-straight-leg-sweatpants--chalk-beige-wash--3.webp",
+        "gymshark-power-straight-leg-sweatpants--chalk-beige-wash--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

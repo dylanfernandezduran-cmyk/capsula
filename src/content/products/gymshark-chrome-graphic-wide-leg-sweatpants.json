@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-chrome-graphic-wide-leg-sweatpants",
+  "name": "Chrome Graphic Wide Leg Sweatpants",
+  "brand": "Gymshark",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 799,
+  "desc": "Pants de pierna ancha en algodón cómodo y durable, con gráfico discreto en tonos neutros. Para días de descanso.",
+  "official": "https://www.gymshark.com/products/gymshark-chrome-graphic-wide-leg-pants-pants-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-chrome-graphic-wide-leg-sweatpants--black--1.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--black--2.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--black--3.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--black--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-chrome-graphic-wide-leg-sweatpants--cherry-purple--1.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--cherry-purple--2.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--cherry-purple--3.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--cherry-purple--4.webp"
+      ]
+    },
+    {
+      "n": "Tactical Teal",
+      "hex": "#233943",
+      "imgs": [
+        "gymshark-chrome-graphic-wide-leg-sweatpants--tactical-teal--1.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--tactical-teal--2.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--tactical-teal--3.webp",
+        "gymshark-chrome-graphic-wide-leg-sweatpants--tactical-teal--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

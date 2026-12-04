@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-running-pocket-leggings",
+  "name": "Running Pocket Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "Leggings para correr súper ligeros y elásticos, que no transparentan, con bolsillos para tus cosas.",
+  "official": "https://www.gymshark.com/products/gymshark-running-pocket-leggings-leggings-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-running-pocket-leggings--black--1.webp",
+        "gymshark-running-pocket-leggings--black--2.webp",
+        "gymshark-running-pocket-leggings--black--3.webp",
+        "gymshark-running-pocket-leggings--black--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-running-pocket-leggings--strength-pink--1.webp",
+        "gymshark-running-pocket-leggings--strength-pink--2.webp",
+        "gymshark-running-pocket-leggings--strength-pink--3.webp",
+        "gymshark-running-pocket-leggings--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Pace Purple",
+      "hex": "#A193C3",
+      "imgs": [
+        "gymshark-running-pocket-leggings--pace-purple--1.webp",
+        "gymshark-running-pocket-leggings--pace-purple--2.webp",
+        "gymshark-running-pocket-leggings--pace-purple--3.webp",
+        "gymshark-running-pocket-leggings--pace-purple--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

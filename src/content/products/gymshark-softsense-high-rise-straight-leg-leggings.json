@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-softsense-high-rise-straight-leg-leggings",
+  "name": "SoftSense High-Rise Straight Leg Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "Leggings SoftSense de pierna recta y tiro alto: sujetan cuando lo necesitas y se mueven contigo.",
+  "official": "https://www.gymshark.com/products/gymshark-softsense-straight-leg-leggings-leggings-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-softsense-high-rise-straight-leg-leggings--black--1.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--black--2.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--black--3.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--black--4.webp"
+      ]
+    },
+    {
+      "n": "Soft Brown",
+      "hex": "#634D48",
+      "imgs": [
+        "gymshark-softsense-high-rise-straight-leg-leggings--soft-brown--1.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--soft-brown--2.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--soft-brown--3.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--soft-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Shadow Blue",
+      "hex": "#464A5B",
+      "imgs": [
+        "gymshark-softsense-high-rise-straight-leg-leggings--shadow-blue--1.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--shadow-blue--2.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--shadow-blue--3.webp",
+        "gymshark-softsense-high-rise-straight-leg-leggings--shadow-blue--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

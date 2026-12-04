@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-track-pants",
+  "name": "Track Pants",
+  "brand": "Gymshark",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 799,
+  "desc": "Pants deportivo ligero y oversized con aire retro, cómodo y elástico. Para ir al gym o tus días libres.",
+  "official": "https://www.gymshark.com/products/gymshark-track-pants-pants-pink-aw26-b7b2y-kdm6",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-track-pants--black--1.webp",
+        "gymshark-track-pants--black--2.webp",
+        "gymshark-track-pants--black--3.webp",
+        "gymshark-track-pants--black--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-track-pants--strength-pink--1.webp",
+        "gymshark-track-pants--strength-pink--2.webp",
+        "gymshark-track-pants--strength-pink--3.webp",
+        "gymshark-track-pants--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Butter Yellow",
+      "hex": "#FBEABF",
+      "imgs": [
+        "gymshark-track-pants--butter-yellow--1.webp",
+        "gymshark-track-pants--butter-yellow--2.webp",
+        "gymshark-track-pants--butter-yellow--3.webp",
+        "gymshark-track-pants--butter-yellow--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

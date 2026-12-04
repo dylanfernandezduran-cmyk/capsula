@@ -1,0 +1,93 @@
+{
+  "id": "gymshark-relay-seamless-light-support-sports-bra",
+  "name": "Relay Seamless Light Support Sports Bra",
+  "brand": "Gymshark",
+  "category": "bras",
+  "categoryLabel": "Bras",
+  "price": 599,
+  "desc": "Bra Relay seamless de soporte ligero, de la colección híbrida favorita para entrenar fuerza o correr.",
+  "official": "https://www.gymshark.com/products/gymshark-relay-seamless-light-support-sports-bra-sports-bras-electric-pink-ss26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-relay-seamless-light-support-sports-bra--black--1.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--black--2.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--black--3.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--black--4.webp"
+      ]
+    },
+    {
+      "n": "Electric Pink",
+      "hex": "#D160A3",
+      "imgs": [
+        "gymshark-relay-seamless-light-support-sports-bra--electric-pink--1.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--electric-pink--2.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--electric-pink--3.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--electric-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Performance Pink",
+      "hex": "#AB2468",
+      "imgs": [
+        "gymshark-relay-seamless-light-support-sports-bra--performance-pink--1.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--performance-pink--2.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--performance-pink--3.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--performance-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Haze Pink",
+      "hex": "#D0B3BF",
+      "imgs": [
+        "gymshark-relay-seamless-light-support-sports-bra--haze-pink--1.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--haze-pink--2.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--haze-pink--3.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--haze-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-relay-seamless-light-support-sports-bra--cherry-purple--1.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--cherry-purple--2.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--cherry-purple--3.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--cherry-purple--4.webp"
+      ]
+    },
+    {
+      "n": "Pace Purple",
+      "hex": "#A193C3",
+      "imgs": [
+        "gymshark-relay-seamless-light-support-sports-bra--pace-purple--1.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--pace-purple--2.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--pace-purple--3.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--pace-purple--4.webp"
+      ]
+    },
+    {
+      "n": "Stealth Blue",
+      "hex": "#37424E",
+      "imgs": [
+        "gymshark-relay-seamless-light-support-sports-bra--stealth-blue--1.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--stealth-blue--2.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--stealth-blue--3.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--stealth-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Butter Yellow",
+      "hex": "#FBEABF",
+      "imgs": [
+        "gymshark-relay-seamless-light-support-sports-bra--butter-yellow--1.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--butter-yellow--2.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--butter-yellow--3.webp",
+        "gymshark-relay-seamless-light-support-sports-bra--butter-yellow--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "gymshark-cottonmove-midi-long-sleeve-top",
+  "name": "CottonMove Midi Long Sleeve Top",
+  "brand": "Gymshark",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 599,
+  "desc": "Manga larga midi en CottonMove: se estira como seamless y respira como algodón. Escote en V y ajuste ceñido.",
+  "official": "https://www.gymshark.com/products/gymshark-gs-seamless-long-sleeve-long-sleeve-top-ls-tops-grey-aw26",
+  "colors": [
+    {
+      "n": "Soft Grey Marl",
+      "hex": "#767A7F",
+      "imgs": [
+        "gymshark-cottonmove-midi-long-sleeve-top--soft-grey-marl--1.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--soft-grey-marl--2.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--soft-grey-marl--3.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--soft-grey-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Oat Marl",
+      "hex": "#5C230E",
+      "imgs": [
+        "gymshark-cottonmove-midi-long-sleeve-top--oat-marl--1.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--oat-marl--2.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--oat-marl--3.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--oat-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Calm Purple Marl",
+      "hex": "#7C548C",
+      "imgs": [
+        "gymshark-cottonmove-midi-long-sleeve-top--calm-purple-marl--1.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--calm-purple-marl--2.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--calm-purple-marl--3.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--calm-purple-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Deep Blue Marl",
+      "hex": "#005C7C",
+      "imgs": [
+        "gymshark-cottonmove-midi-long-sleeve-top--deep-blue-marl--1.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--deep-blue-marl--2.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--deep-blue-marl--3.webp",
+        "gymshark-cottonmove-midi-long-sleeve-top--deep-blue-marl--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

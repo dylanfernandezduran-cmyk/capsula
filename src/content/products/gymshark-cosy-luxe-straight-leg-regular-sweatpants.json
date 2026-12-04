@@ -1,0 +1,53 @@
+{
+  "id": "gymshark-cosy-luxe-straight-leg-regular-sweatpants",
+  "name": "Cosy Luxe Straight Leg Regular Sweatpants",
+  "brand": "Gymshark",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 799,
+  "desc": "Pants de pierna recta en tela CosyFeel: afelpada y súper suave por dentro, lisa por fuera, y no pierde la forma.",
+  "official": "https://www.gymshark.com/products/gymshark-cosy-luxe-straight-leg-regular-joggers-pants-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--black--1.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--black--2.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--black--3.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--black--4.webp"
+      ]
+    },
+    {
+      "n": "Soft Grey Marl",
+      "hex": "#767A7F",
+      "imgs": [
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--soft-grey-marl--1.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--soft-grey-marl--2.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--soft-grey-marl--3.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--soft-grey-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--strength-pink--1.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--strength-pink--2.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--strength-pink--3.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Stealth Blue",
+      "hex": "#37424E",
+      "imgs": [
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--stealth-blue--1.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--stealth-blue--2.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--stealth-blue--3.webp",
+        "gymshark-cosy-luxe-straight-leg-regular-sweatpants--stealth-blue--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

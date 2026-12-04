@@ -23,6 +23,46 @@
         "gymshark-vital-regular-leggings--rich-espresso-brown-marl--1.webp",
         "gymshark-vital-regular-leggings--rich-espresso-brown-marl--2.webp"
       ]
+    },
+    {
+      "n": "Black Marl",
+      "hex": "#2C2D2F",
+      "imgs": [
+        "gymshark-vital-regular-leggings--black-marl--1.webp",
+        "gymshark-vital-regular-leggings--black-marl--2.webp",
+        "gymshark-vital-regular-leggings--black-marl--3.webp",
+        "gymshark-vital-regular-leggings--black-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Obsidian Green Marl",
+      "hex": "#34443E",
+      "imgs": [
+        "gymshark-vital-regular-leggings--obsidian-green-marl--1.webp",
+        "gymshark-vital-regular-leggings--obsidian-green-marl--2.webp",
+        "gymshark-vital-regular-leggings--obsidian-green-marl--3.webp",
+        "gymshark-vital-regular-leggings--obsidian-green-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Pace Green",
+      "hex": "#CCE1A7",
+      "imgs": [
+        "gymshark-vital-regular-leggings--pace-green--1.webp",
+        "gymshark-vital-regular-leggings--pace-green--2.webp",
+        "gymshark-vital-regular-leggings--pace-green--3.webp",
+        "gymshark-vital-regular-leggings--pace-green--4.webp"
+      ]
+    },
+    {
+      "n": "Vintage Pink Marl",
+      "hex": "#944653",
+      "imgs": [
+        "gymshark-vital-regular-leggings--vintage-pink-marl--1.webp",
+        "gymshark-vital-regular-leggings--vintage-pink-marl--2.webp",
+        "gymshark-vital-regular-leggings--vintage-pink-marl--3.webp",
+        "gymshark-vital-regular-leggings--vintage-pink-marl--4.webp"
+      ]
     }
   ],
   "gender": "mujer",

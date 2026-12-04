@@ -15,6 +15,36 @@
         "gymshark-whitney-high-rise-pocket-leggings--espresso-brown--1.webp",
         "gymshark-whitney-high-rise-pocket-leggings--espresso-brown--2.webp"
       ]
+    },
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-whitney-high-rise-pocket-leggings--black--1.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--black--2.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--black--3.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--black--4.webp"
+      ]
+    },
+    {
+      "n": "Haze Pink",
+      "hex": "#D0B3BF",
+      "imgs": [
+        "gymshark-whitney-high-rise-pocket-leggings--haze-pink--1.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--haze-pink--2.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--haze-pink--3.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--haze-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Heavy Blue",
+      "hex": "#2E303E",
+      "imgs": [
+        "gymshark-whitney-high-rise-pocket-leggings--heavy-blue--1.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--heavy-blue--2.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--heavy-blue--3.webp",
+        "gymshark-whitney-high-rise-pocket-leggings--heavy-blue--4.webp"
+      ]
     }
   ],
   "gender": "mujer",

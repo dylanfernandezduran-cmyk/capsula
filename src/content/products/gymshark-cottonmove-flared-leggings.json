@@ -15,6 +15,36 @@
         "gymshark-cottonmove-flared-leggings--oat-marl--1.webp",
         "gymshark-cottonmove-flared-leggings--oat-marl--2.webp"
       ]
+    },
+    {
+      "n": "Soft Grey Marl",
+      "hex": "#767A7F",
+      "imgs": [
+        "gymshark-cottonmove-flared-leggings--soft-grey-marl--1.webp",
+        "gymshark-cottonmove-flared-leggings--soft-grey-marl--2.webp",
+        "gymshark-cottonmove-flared-leggings--soft-grey-marl--3.webp",
+        "gymshark-cottonmove-flared-leggings--soft-grey-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Gentle Pink Marl",
+      "hex": "#DC679C",
+      "imgs": [
+        "gymshark-cottonmove-flared-leggings--gentle-pink-marl--1.webp",
+        "gymshark-cottonmove-flared-leggings--gentle-pink-marl--2.webp",
+        "gymshark-cottonmove-flared-leggings--gentle-pink-marl--3.webp",
+        "gymshark-cottonmove-flared-leggings--gentle-pink-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Calm Purple Marl",
+      "hex": "#7C548C",
+      "imgs": [
+        "gymshark-cottonmove-flared-leggings--calm-purple-marl--1.webp",
+        "gymshark-cottonmove-flared-leggings--calm-purple-marl--2.webp",
+        "gymshark-cottonmove-flared-leggings--calm-purple-marl--3.webp",
+        "gymshark-cottonmove-flared-leggings--calm-purple-marl--4.webp"
+      ]
     }
   ],
   "gender": "mujer",
