@@ -351,9 +351,60 @@ header[data-on-media="false"] .header-bar {
   pointer-events: none;
   background: linear-gradient(
     to top,
-    rgba(0, 0, 0, 0.58) 0%,
-    rgba(0, 0, 0, 0.3) 22%,
-    rgba(0, 0, 0, 0.08) 48%,
-    rgba(0, 0, 0, 0.14) 100%
+    rgba(0, 0, 0, 0.62) 0%,
+    rgba(0, 0, 0, 0.34) 26%,
+    rgba(0, 0, 0, 0.06) 52%,
+    rgba(0, 0, 0, 0.22) 100%
   );
+}
+
+/* Portada de campaña: tres paneles */
+.hero-panel + .hero-panel {
+  border-left: 1px solid rgba(250, 249, 246, 0.18);
+}
+.hero-panel-img {
+  transform: scale(1.02);
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.hero-panel:hover .hero-panel-img {
+  transform: scale(1.06);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-panel-img,
+  .hero-panel:hover .hero-panel-img {
+    transform: none;
+    transition: none;
+  }
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  min-width: 190px;
+  padding: 0 28px;
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s;
+}
+.hero-btn-solid {
+  background: #faf9f6;
+  color: var(--chocolate, #3b2a22);
+  border: 1px solid #faf9f6;
+}
+.hero-btn-solid:hover {
+  background: transparent;
+  color: #faf9f6;
+}
+.hero-btn-ghost {
+  color: #faf9f6;
+  border: 1px solid rgba(250, 249, 246, 0.85);
+}
+.hero-btn-ghost:hover {
+  background: #faf9f6;
+  color: var(--chocolate, #3b2a22);
 }
