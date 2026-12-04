@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { CatalogClient } from "./CatalogClient";
 import { products } from "@/lib/products";
 
@@ -18,7 +19,9 @@ export default function TiendaPage() {
           {products.length} estilos con fotografía oficial. Precios de esta casa, no de las marcas.
         </p>
       </header>
-      <CatalogClient />
+      <Suspense fallback={null}>
+        <CatalogClient />
+      </Suspense>
     </div>
   );
 }
