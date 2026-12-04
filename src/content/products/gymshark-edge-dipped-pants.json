@@ -1,0 +1,33 @@
+{
+  "id": "gymshark-edge-dipped-pants",
+  "name": "Edge Dipped Pants",
+  "brand": "Gymshark",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 799,
+  "desc": "Pants Edge de pierna recta con pretina en V que estiliza la cintura. Del gym a la calle.",
+  "official": "https://www.gymshark.com/products/gymshark-edge-dipped-pants-pants-black-aw26",
+  "colors": [
+    {
+      "n": "Black/White",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-edge-dipped-pants--black-white--1.webp",
+        "gymshark-edge-dipped-pants--black-white--2.webp",
+        "gymshark-edge-dipped-pants--black-white--3.webp",
+        "gymshark-edge-dipped-pants--black-white--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-edge-dipped-pants--cherry-purple--1.webp",
+        "gymshark-edge-dipped-pants--cherry-purple--2.webp",
+        "gymshark-edge-dipped-pants--cherry-purple--3.webp",
+        "gymshark-edge-dipped-pants--cherry-purple--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

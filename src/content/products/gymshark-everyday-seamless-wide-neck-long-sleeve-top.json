@@ -1,0 +1,53 @@
+{
+  "id": "gymshark-everyday-seamless-wide-neck-long-sleeve-top",
+  "name": "Everyday Seamless Wide Neck Long Sleeve Top",
+  "brand": "Gymshark",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 599,
+  "desc": "Manga larga seamless de cuello amplio, suave, ligera y elástica, con ajuste de segunda piel.",
+  "official": "https://www.gymshark.com/products/gymshark-everyday-seamless-wide-neck-long-sleeve-top-ls-tops-white-aw25",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--black--1.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--black--2.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--black--3.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--black--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--strength-pink--1.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--strength-pink--2.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--strength-pink--3.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso Brown",
+      "hex": "#5F3F3F",
+      "imgs": [
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--espresso-brown--1.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--espresso-brown--2.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--espresso-brown--3.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--espresso-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Soft White",
+      "hex": "#F4F2E8",
+      "imgs": [
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--soft-white--1.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--soft-white--2.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--soft-white--3.webp",
+        "gymshark-everyday-seamless-wide-neck-long-sleeve-top--soft-white--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

@@ -17,6 +17,17 @@
         "define-black-3.webp",
         "define-black-4.webp"
       ]
+    },
+    {
+      "n": "Blanco",
+      "hex": "#F4F2EE",
+      "imgs": [
+        "define-white-1.webp",
+        "define-white-2.webp",
+        "define-white-3.webp",
+        "define-white-4.webp",
+        "define-white-5.webp"
+      ]
     }
   ],
   "gender": "mujer",

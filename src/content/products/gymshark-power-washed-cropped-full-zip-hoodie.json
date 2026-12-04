@@ -15,6 +15,46 @@
         "gymshark-power-washed-cropped-full-zip-hoodie--black-wash--1.webp",
         "gymshark-power-washed-cropped-full-zip-hoodie--black-wash--2.webp"
       ]
+    },
+    {
+      "n": "Sprint Green/Wash",
+      "hex": "#C5DDBC",
+      "imgs": [
+        "gymshark-power-washed-cropped-full-zip-hoodie--sprint-green-wash--1.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--sprint-green-wash--2.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--sprint-green-wash--3.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--sprint-green-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink/Wash",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-power-washed-cropped-full-zip-hoodie--strength-pink-wash--1.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--strength-pink-wash--2.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--strength-pink-wash--3.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--strength-pink-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Haze Pink/Wash",
+      "hex": "#D0B3BF",
+      "imgs": [
+        "gymshark-power-washed-cropped-full-zip-hoodie--haze-pink-wash--1.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--haze-pink-wash--2.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--haze-pink-wash--3.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--haze-pink-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Chalk Beige/Wash",
+      "hex": "#C4B8AF",
+      "imgs": [
+        "gymshark-power-washed-cropped-full-zip-hoodie--chalk-beige-wash--1.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--chalk-beige-wash--2.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--chalk-beige-wash--3.webp",
+        "gymshark-power-washed-cropped-full-zip-hoodie--chalk-beige-wash--4.webp"
+      ]
     }
   ],
   "gender": "mujer",

@@ -1,0 +1,53 @@
+{
+  "id": "gymshark-relay-seamless-high-rise-leggings",
+  "name": "Relay Seamless High-Rise Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "Leggings Relay seamless de tiro alto, para la chica híbrida: pesas o kilómetros, se ven y se sienten bien.",
+  "official": "https://www.gymshark.com/products/gymshark-relay-seamless-legging-leggings-electric-pink-ss26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-relay-seamless-high-rise-leggings--black--1.webp",
+        "gymshark-relay-seamless-high-rise-leggings--black--2.webp",
+        "gymshark-relay-seamless-high-rise-leggings--black--3.webp",
+        "gymshark-relay-seamless-high-rise-leggings--black--4.webp"
+      ]
+    },
+    {
+      "n": "Electric Pink",
+      "hex": "#D160A3",
+      "imgs": [
+        "gymshark-relay-seamless-high-rise-leggings--electric-pink--1.webp",
+        "gymshark-relay-seamless-high-rise-leggings--electric-pink--2.webp",
+        "gymshark-relay-seamless-high-rise-leggings--electric-pink--3.webp",
+        "gymshark-relay-seamless-high-rise-leggings--electric-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Performance Pink",
+      "hex": "#AB2468",
+      "imgs": [
+        "gymshark-relay-seamless-high-rise-leggings--performance-pink--1.webp",
+        "gymshark-relay-seamless-high-rise-leggings--performance-pink--2.webp",
+        "gymshark-relay-seamless-high-rise-leggings--performance-pink--3.webp",
+        "gymshark-relay-seamless-high-rise-leggings--performance-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-relay-seamless-high-rise-leggings--cherry-purple--1.webp",
+        "gymshark-relay-seamless-high-rise-leggings--cherry-purple--2.webp",
+        "gymshark-relay-seamless-high-rise-leggings--cherry-purple--3.webp",
+        "gymshark-relay-seamless-high-rise-leggings--cherry-purple--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

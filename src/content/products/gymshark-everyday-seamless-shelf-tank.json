@@ -1,0 +1,93 @@
+{
+  "id": "gymshark-everyday-seamless-shelf-tank",
+  "name": "Everyday Seamless Shelf Tank",
+  "brand": "Gymshark",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 599,
+  "desc": "Tank seamless con bra integrado, suave, ultraligero y de segunda piel. Un básico cómodo y accesible.",
+  "official": "https://www.gymshark.com/products/gymshark-everyday-seamless-shelf-tank-sleeveless-tops-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-everyday-seamless-shelf-tank--black--1.webp",
+        "gymshark-everyday-seamless-shelf-tank--black--2.webp",
+        "gymshark-everyday-seamless-shelf-tank--black--3.webp",
+        "gymshark-everyday-seamless-shelf-tank--black--4.webp"
+      ]
+    },
+    {
+      "n": "Onyx Grey",
+      "hex": "#434144",
+      "imgs": [
+        "gymshark-everyday-seamless-shelf-tank--onyx-grey--1.webp",
+        "gymshark-everyday-seamless-shelf-tank--onyx-grey--2.webp",
+        "gymshark-everyday-seamless-shelf-tank--onyx-grey--3.webp",
+        "gymshark-everyday-seamless-shelf-tank--onyx-grey--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-everyday-seamless-shelf-tank--strength-pink--1.webp",
+        "gymshark-everyday-seamless-shelf-tank--strength-pink--2.webp",
+        "gymshark-everyday-seamless-shelf-tank--strength-pink--3.webp",
+        "gymshark-everyday-seamless-shelf-tank--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Poise Pink",
+      "hex": "#FAAECB",
+      "imgs": [
+        "gymshark-everyday-seamless-shelf-tank--poise-pink--1.webp",
+        "gymshark-everyday-seamless-shelf-tank--poise-pink--2.webp",
+        "gymshark-everyday-seamless-shelf-tank--poise-pink--3.webp",
+        "gymshark-everyday-seamless-shelf-tank--poise-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Espresso Brown",
+      "hex": "#5F3F3F",
+      "imgs": [
+        "gymshark-everyday-seamless-shelf-tank--espresso-brown--1.webp",
+        "gymshark-everyday-seamless-shelf-tank--espresso-brown--2.webp",
+        "gymshark-everyday-seamless-shelf-tank--espresso-brown--3.webp",
+        "gymshark-everyday-seamless-shelf-tank--espresso-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Zone Blue",
+      "hex": "#5C79A1",
+      "imgs": [
+        "gymshark-everyday-seamless-shelf-tank--zone-blue--1.webp",
+        "gymshark-everyday-seamless-shelf-tank--zone-blue--2.webp",
+        "gymshark-everyday-seamless-shelf-tank--zone-blue--3.webp",
+        "gymshark-everyday-seamless-shelf-tank--zone-blue--4.webp"
+      ]
+    },
+    {
+      "n": "Soft White",
+      "hex": "#F4F2E8",
+      "imgs": [
+        "gymshark-everyday-seamless-shelf-tank--soft-white--1.webp",
+        "gymshark-everyday-seamless-shelf-tank--soft-white--2.webp",
+        "gymshark-everyday-seamless-shelf-tank--soft-white--3.webp",
+        "gymshark-everyday-seamless-shelf-tank--soft-white--4.webp"
+      ]
+    },
+    {
+      "n": "Butter Yellow",
+      "hex": "#FBEABF",
+      "imgs": [
+        "gymshark-everyday-seamless-shelf-tank--butter-yellow--1.webp",
+        "gymshark-everyday-seamless-shelf-tank--butter-yellow--2.webp",
+        "gymshark-everyday-seamless-shelf-tank--butter-yellow--3.webp",
+        "gymshark-everyday-seamless-shelf-tank--butter-yellow--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

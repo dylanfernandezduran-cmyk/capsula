@@ -15,6 +15,36 @@
         "gymshark-training-straight-leg-regular-leggings--black--1.webp",
         "gymshark-training-straight-leg-regular-leggings--black--2.webp"
       ]
+    },
+    {
+      "n": "Performance Pink",
+      "hex": "#AB2468",
+      "imgs": [
+        "gymshark-training-straight-leg-regular-leggings--performance-pink--1.webp",
+        "gymshark-training-straight-leg-regular-leggings--performance-pink--2.webp",
+        "gymshark-training-straight-leg-regular-leggings--performance-pink--3.webp",
+        "gymshark-training-straight-leg-regular-leggings--performance-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Haze Pink",
+      "hex": "#D0B3BF",
+      "imgs": [
+        "gymshark-training-straight-leg-regular-leggings--haze-pink--1.webp",
+        "gymshark-training-straight-leg-regular-leggings--haze-pink--2.webp",
+        "gymshark-training-straight-leg-regular-leggings--haze-pink--3.webp",
+        "gymshark-training-straight-leg-regular-leggings--haze-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Tranquil Blue",
+      "hex": "#B4C3E4",
+      "imgs": [
+        "gymshark-training-straight-leg-regular-leggings--tranquil-blue--1.webp",
+        "gymshark-training-straight-leg-regular-leggings--tranquil-blue--2.webp",
+        "gymshark-training-straight-leg-regular-leggings--tranquil-blue--3.webp",
+        "gymshark-training-straight-leg-regular-leggings--tranquil-blue--4.webp"
+      ]
     }
   ],
   "gender": "mujer",

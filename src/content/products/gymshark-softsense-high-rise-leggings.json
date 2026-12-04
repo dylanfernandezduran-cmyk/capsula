@@ -1,0 +1,53 @@
+{
+  "id": "gymshark-softsense-high-rise-leggings",
+  "name": "SoftSense High-Rise Leggings",
+  "brand": "Gymshark",
+  "category": "leggings",
+  "categoryLabel": "Leggings",
+  "price": 799,
+  "desc": "Leggings SoftSense de tiro alto: la tela responde a tu movimiento, sujeta cuando lo necesitas y se mueve contigo.",
+  "official": "https://www.gymshark.com/products/gymshark-softsense-leggings-leggings-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-softsense-high-rise-leggings--black--1.webp",
+        "gymshark-softsense-high-rise-leggings--black--2.webp",
+        "gymshark-softsense-high-rise-leggings--black--3.webp",
+        "gymshark-softsense-high-rise-leggings--black--4.webp"
+      ]
+    },
+    {
+      "n": "Soft Brown",
+      "hex": "#634D48",
+      "imgs": [
+        "gymshark-softsense-high-rise-leggings--soft-brown--1.webp",
+        "gymshark-softsense-high-rise-leggings--soft-brown--2.webp",
+        "gymshark-softsense-high-rise-leggings--soft-brown--3.webp",
+        "gymshark-softsense-high-rise-leggings--soft-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Red",
+      "hex": "#772C37",
+      "imgs": [
+        "gymshark-softsense-high-rise-leggings--cherry-red--1.webp",
+        "gymshark-softsense-high-rise-leggings--cherry-red--2.webp",
+        "gymshark-softsense-high-rise-leggings--cherry-red--3.webp",
+        "gymshark-softsense-high-rise-leggings--cherry-red--4.webp"
+      ]
+    },
+    {
+      "n": "Shadow Blue",
+      "hex": "#464A5B",
+      "imgs": [
+        "gymshark-softsense-high-rise-leggings--shadow-blue--1.webp",
+        "gymshark-softsense-high-rise-leggings--shadow-blue--2.webp",
+        "gymshark-softsense-high-rise-leggings--shadow-blue--3.webp",
+        "gymshark-softsense-high-rise-leggings--shadow-blue--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

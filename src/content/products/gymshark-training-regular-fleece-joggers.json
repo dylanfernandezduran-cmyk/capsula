@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-training-regular-fleece-joggers",
+  "name": "Training Regular Fleece Joggers",
+  "brand": "Gymshark",
+  "category": "pants",
+  "categoryLabel": "Pantalones",
+  "price": 799,
+  "desc": "Joggers de interior afelpado, calientitos y cómodos, con pierna ajustada que favorece.",
+  "official": "https://www.gymshark.com/products/gymshark-training-fleece-joggers-light-grey-core-marl-aw23",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-training-regular-fleece-joggers--black--1.webp",
+        "gymshark-training-regular-fleece-joggers--black--2.webp",
+        "gymshark-training-regular-fleece-joggers--black--3.webp",
+        "gymshark-training-regular-fleece-joggers--black--4.webp"
+      ]
+    },
+    {
+      "n": "Light Grey Marl",
+      "hex": "#B8BCBA",
+      "imgs": [
+        "gymshark-training-regular-fleece-joggers--light-grey-marl--1.webp",
+        "gymshark-training-regular-fleece-joggers--light-grey-marl--2.webp",
+        "gymshark-training-regular-fleece-joggers--light-grey-marl--3.webp",
+        "gymshark-training-regular-fleece-joggers--light-grey-marl--4.webp"
+      ]
+    },
+    {
+      "n": "Haze Pink",
+      "hex": "#D0B3BF",
+      "imgs": [
+        "gymshark-training-regular-fleece-joggers--haze-pink--1.webp",
+        "gymshark-training-regular-fleece-joggers--haze-pink--2.webp",
+        "gymshark-training-regular-fleece-joggers--haze-pink--3.webp",
+        "gymshark-training-regular-fleece-joggers--haze-pink--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

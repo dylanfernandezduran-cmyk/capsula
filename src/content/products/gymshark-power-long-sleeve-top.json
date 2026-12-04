@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-power-long-sleeve-top",
+  "name": "Power Long Sleeve Top",
+  "brand": "Gymshark",
+  "category": "tops",
+  "categoryLabel": "Tops",
+  "price": 599,
+  "desc": "Manga larga Power de corte oversized y hombro caído, para calentar, enfriar o días de descanso.",
+  "official": "https://www.gymshark.com/products/gymshark-power-long-sleeve-top-ls-tops-black-aw25",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-power-long-sleeve-top--black--1.webp",
+        "gymshark-power-long-sleeve-top--black--2.webp",
+        "gymshark-power-long-sleeve-top--black--3.webp",
+        "gymshark-power-long-sleeve-top--black--4.webp"
+      ]
+    },
+    {
+      "n": "Strength Pink",
+      "hex": "#673449",
+      "imgs": [
+        "gymshark-power-long-sleeve-top--strength-pink--1.webp",
+        "gymshark-power-long-sleeve-top--strength-pink--2.webp",
+        "gymshark-power-long-sleeve-top--strength-pink--3.webp",
+        "gymshark-power-long-sleeve-top--strength-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Soft Brown",
+      "hex": "#634D48",
+      "imgs": [
+        "gymshark-power-long-sleeve-top--soft-brown--1.webp",
+        "gymshark-power-long-sleeve-top--soft-brown--2.webp",
+        "gymshark-power-long-sleeve-top--soft-brown--3.webp",
+        "gymshark-power-long-sleeve-top--soft-brown--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

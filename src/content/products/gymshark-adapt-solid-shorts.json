@@ -1,0 +1,83 @@
+{
+  "id": "gymshark-adapt-solid-shorts",
+  "name": "Adapt Solid Shorts",
+  "brand": "Gymshark",
+  "category": "shorts",
+  "categoryLabel": "Shorts",
+  "price": 599,
+  "desc": "Short Adapt en tono liso con frunce suave que realza los glúteos y tiro alto. Para pesas, cardio o el día a día.",
+  "official": "https://www.gymshark.com/products/gymshark-adapt-x-whitney-shorts-shorts-black-aw26",
+  "colors": [
+    {
+      "n": "Black",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-adapt-solid-shorts--black--1.webp",
+        "gymshark-adapt-solid-shorts--black--2.webp",
+        "gymshark-adapt-solid-shorts--black--3.webp",
+        "gymshark-adapt-solid-shorts--black--4.webp"
+      ]
+    },
+    {
+      "n": "Performance Pink",
+      "hex": "#AB2468",
+      "imgs": [
+        "gymshark-adapt-solid-shorts--performance-pink--1.webp",
+        "gymshark-adapt-solid-shorts--performance-pink--2.webp",
+        "gymshark-adapt-solid-shorts--performance-pink--3.webp",
+        "gymshark-adapt-solid-shorts--performance-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Motion Pink",
+      "hex": "#D85E78",
+      "imgs": [
+        "gymshark-adapt-solid-shorts--motion-pink--1.webp",
+        "gymshark-adapt-solid-shorts--motion-pink--2.webp",
+        "gymshark-adapt-solid-shorts--motion-pink--3.webp",
+        "gymshark-adapt-solid-shorts--motion-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Poise Pink",
+      "hex": "#FAAECB",
+      "imgs": [
+        "gymshark-adapt-solid-shorts--poise-pink--1.webp",
+        "gymshark-adapt-solid-shorts--poise-pink--2.webp",
+        "gymshark-adapt-solid-shorts--poise-pink--3.webp",
+        "gymshark-adapt-solid-shorts--poise-pink--4.webp"
+      ]
+    },
+    {
+      "n": "Soft Brown",
+      "hex": "#634D48",
+      "imgs": [
+        "gymshark-adapt-solid-shorts--soft-brown--1.webp",
+        "gymshark-adapt-solid-shorts--soft-brown--2.webp",
+        "gymshark-adapt-solid-shorts--soft-brown--3.webp",
+        "gymshark-adapt-solid-shorts--soft-brown--4.webp"
+      ]
+    },
+    {
+      "n": "Cherry Purple",
+      "hex": "#3D2A30",
+      "imgs": [
+        "gymshark-adapt-solid-shorts--cherry-purple--1.webp",
+        "gymshark-adapt-solid-shorts--cherry-purple--2.webp",
+        "gymshark-adapt-solid-shorts--cherry-purple--3.webp",
+        "gymshark-adapt-solid-shorts--cherry-purple--4.webp"
+      ]
+    },
+    {
+      "n": "Tranquil Blue",
+      "hex": "#B4C3E4",
+      "imgs": [
+        "gymshark-adapt-solid-shorts--tranquil-blue--1.webp",
+        "gymshark-adapt-solid-shorts--tranquil-blue--2.webp",
+        "gymshark-adapt-solid-shorts--tranquil-blue--3.webp",
+        "gymshark-adapt-solid-shorts--tranquil-blue--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gymshark-power-washed-1-2-zip-hoodie",
+  "name": "Power Washed 1/2 Zip Hoodie",
+  "brand": "Gymshark",
+  "category": "hoodies",
+  "categoryLabel": "Sudaderas",
+  "price": 899,
+  "desc": "Sudadera Power con medio cierre, de tela suave y durable con lavado gastado. Logo Gymshark característico.",
+  "official": "https://www.gymshark.com/products/gymshark-power-washed-1-2-zip-hoodie-pullovers-black-aw26",
+  "colors": [
+    {
+      "n": "Black Wash",
+      "hex": "#272729",
+      "imgs": [
+        "gymshark-power-washed-1-2-zip-hoodie--black-wash--1.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--black-wash--2.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--black-wash--3.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--black-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Soft Brown/Wash",
+      "hex": "#634D48",
+      "imgs": [
+        "gymshark-power-washed-1-2-zip-hoodie--soft-brown-wash--1.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--soft-brown-wash--2.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--soft-brown-wash--3.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--soft-brown-wash--4.webp"
+      ]
+    },
+    {
+      "n": "Chalk Beige/Wash",
+      "hex": "#C4B8AF",
+      "imgs": [
+        "gymshark-power-washed-1-2-zip-hoodie--chalk-beige-wash--1.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--chalk-beige-wash--2.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--chalk-beige-wash--3.webp",
+        "gymshark-power-washed-1-2-zip-hoodie--chalk-beige-wash--4.webp"
+      ]
+    }
+  ],
+  "gender": "mujer"
+}
