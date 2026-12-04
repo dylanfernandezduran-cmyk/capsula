@@ -12,6 +12,54 @@ const ACTIVITY_IMG: Record<string, string> = {
   everyday: "everywhere-belt-bag--c0--1.webp",
 };
 
+const SHOP_CATEGORIES: { cat: string; label: string; img: string; contain?: boolean }[] = [
+  { cat: "leggings", label: "Leggings", img: "7-8-high-waist-airlift-legging--black--1.webp" },
+  { cat: "bras", label: "Bras", img: "airlift-intrigue-bra--black--2.webp" },
+  { cat: "sets", label: "Conjuntos", img: "conjunto-softsculpt-precision--navy--1.webp" },
+  { cat: "hoodies", label: "Sudaderas", img: "accolade-crew-vintage-pink-2.webp" },
+  { cat: "pants", label: "Pantalones", img: "groove-black-2.webp" },
+  { cat: "jackets", label: "Chamarras", img: "define-black-1.webp" },
+  { cat: "sneakers", label: "Tenis", img: "on-cloud-6--sand-sand--1.webp", contain: true },
+  { cat: "accesorios", label: "Accesorios", img: "90-s-claw-clip--black--2.webp", contain: true },
+];
+
+export function CategorySection() {
+  return (
+    <section className="py-12 md:py-16" aria-labelledby="comprar-por-categoria">
+      <div className="px-5 md:px-8 flex items-end justify-between mb-6 md:mb-8">
+        <h2 id="comprar-por-categoria" className="display text-2xl md:text-3xl">
+          Compra por categoría
+        </h2>
+        <Link href="/tienda" className="nav-link border-b border-current pb-0.5">
+          Ver todo
+        </Link>
+      </div>
+      <ul className="rail flex gap-3 overflow-x-auto px-5 pb-2 snap-x snap-mandatory md:grid md:grid-cols-8 md:gap-4 md:overflow-visible md:px-8">
+        {SHOP_CATEGORIES.map((c) => {
+          const n = products.filter((p) => p.category === c.cat).length;
+          return (
+            <li key={c.cat} className="w-[38vw] shrink-0 snap-start sm:w-48 md:w-auto">
+              <Link href={`/tienda?cat=${c.cat}`} className="group block">
+                <div className={`relative aspect-[3/4] overflow-hidden ${c.contain ? "bg-[#f5f5f5]" : "bg-rose-pale"}`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={productImage(c.img)}
+                    alt={c.label}
+                    loading="lazy"
+                    className={`h-full w-full transition-transform duration-700 group-hover:scale-[1.04] ${c.contain ? "object-contain p-4" : "object-cover object-top"}`}
+                  />
+                </div>
+                <p className="display text-base md:text-lg mt-2.5">{c.label}</p>
+                <p className="text-xs text-mute">{n} estilos</p>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
 export function Manifesto() {
   return (
     <section className="px-5 md:px-8 py-16 md:py-24 grid md:grid-cols-12 gap-8 border-t border-line">
@@ -22,9 +70,8 @@ export function Manifesto() {
           por las propias marcas, reunidas aquí con independencia y cuidado.
         </p>
         <p className="mt-6 max-w-lg text-sm text-mute leading-relaxed">
-          No somos las marcas que verás en el lookbook, ni estamos afiliados a ellas. Los
-          precios son de esta casa. El checkout es una prueba: no se realiza
-          ningún cobro ni se piden datos de tarjeta.
+          Somos una tienda independiente: no estamos afiliados a las marcas y
+          los precios son de esta casa.
         </p>
       </div>
     </section>

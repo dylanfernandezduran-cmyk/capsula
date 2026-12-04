@@ -2,13 +2,13 @@ import { Hero } from "@/components/Hero";
 import {
   ActivitySection,
   BrandCollections,
-  MoreBrands,
+  CategorySection,
   EdicionSection,
   IconosSection,
   InventoryNote,
   LookCampaign,
   Manifesto,
-  MoodboardSection,
+  MoreBrands,
 } from "@/components/HomeSections";
 
 export default function HomePage() {
@@ -16,13 +16,13 @@ export default function HomePage() {
     <div className="page-enter">
       <InventoryNote />
       <Hero />
+      <CategorySection />
       <IconosSection />
       <LookCampaign />
+      <ActivitySection />
+      <EdicionSection />
       <BrandCollections />
       <MoreBrands />
-      <EdicionSection />
-      <MoodboardSection />
-      <ActivitySection />
       <Manifesto />
     </div>
   );

@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import clsx from "clsx";
 import { AnimatePresence, motion } from "motion/react";
+import { useSearchParams } from "next/navigation";
 import {
   BRANDS,
   CATEGORIES,
@@ -91,6 +92,15 @@ export function CatalogClient({
   const [size, setSize] = useState<SizeFilter>("all");
   const [price, setPrice] = useState<PriceFilter>("all");
   const [open, setOpen] = useState(false);
+  const params = useSearchParams();
+
+  // Búsqueda del menú (?q=) y categorías del inicio (?cat=)
+  useEffect(() => {
+    const qp = params.get("q");
+    const cp = params.get("cat");
+    if (qp !== null) setQ(qp);
+    if (cp && CATEGORIES.some((c) => c.id === cp)) setCat(cp);
+  }, [params]);
 
   const list = useMemo(
     () => applyFilters(q, brand, cat, family, color, size, price),

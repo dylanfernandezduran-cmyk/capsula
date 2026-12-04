@@ -1,11 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { usePathname } from "next/navigation";
+import { useEffect, useState, type FormEvent } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { useStore } from "@/context/StoreProvider";
-import { IconBag, IconClose, IconHeart, IconMenu } from "./icons";
+import { IconClose, IconHeart, IconMenu, IconSearch } from "./icons";
 import {
   MEGA_COLLECTIONS,
   MEGA_SHOP,
@@ -24,12 +24,32 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [mega, setMega] = useState<Mega>(null);
   const [scrolled, setScrolled] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [term, setTerm] = useState("");
+  const router = useRouter();
+
+  function submitSearch(e: FormEvent) {
+    e.preventDefault();
+    const t = term.trim();
+    setSearchOpen(false);
+    router.push(t ? `/tienda?q=${encodeURIComponent(t)}` : "/tienda");
+  }
   const isHome = path === "/" || path === "";
 
   useEffect(() => {
     setOpen(false);
     setMega(null);
+    setSearchOpen(false);
   }, [path]);
+
+  useEffect(() => {
+    if (!searchOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSearchOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [searchOpen]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -61,7 +81,7 @@ export function Header() {
     }
   }, [mega]);
 
-  const onMedia = isHome && !scrolled && !mega && !open;
+  const onMedia = isHome && !scrolled && !mega && !open && !searchOpen;
   const solid = !onMedia;
 
   return (
@@ -119,6 +139,19 @@ export function Header() {
           </Link>
 
           <div className="flex items-center justify-end gap-4 min-w-[40%] md:min-w-0">
+            <button
+              type="button"
+              className="relative p-1 md:p-0 nav-link flex items-center gap-1.5"
+              aria-label="Buscar"
+              aria-expanded={searchOpen}
+              onClick={() => {
+                setMega(null);
+                setSearchOpen((v) => !v);
+              }}
+            >
+              <IconSearch size={18} />
+              <span className="hidden md:inline">Buscar</span>
+            </button>
             <Link href="/favoritos" className="relative nav-link hidden sm:inline" aria-label="Favoritos">
               Favoritos
               {favs.length > 0 && (
@@ -139,6 +172,34 @@ export function Header() {
             </button>
           </div>
         </div>
+
+        <AnimatePresence>
+          {searchOpen && (
+            <motion.div
+              className="absolute inset-x-0 top-full bg-ivory text-chocolate border-t border-line"
+              initial={{ opacity: 0, y: -6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -6 }}
+              transition={{ duration: 0.22 }}
+            >
+              <form onSubmit={submitSearch} className="flex items-center gap-3 px-5 md:px-8 py-5" role="search">
+                <IconSearch size={20} className="text-mute shrink-0" />
+                <input
+                  autoFocus
+                  type="search"
+                  value={term}
+                  onChange={(e) => setTerm(e.target.value)}
+                  placeholder="Busca leggings, bras, sudaderas, una marca…"
+                  aria-label="Buscar en la tienda"
+                  className="flex-1 bg-transparent py-2 text-base outline-none"
+                />
+                <button type="submit" className="btn-ink h-10 px-5 text-[11px] tracking-[0.14em] uppercase">
+                  Buscar
+                </button>
+              </form>
+            </motion.div>
+          )}
+        </AnimatePresence>
 
         <AnimatePresence>
           {mega && (
