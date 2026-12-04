@@ -3,29 +3,33 @@
 import { useLayoutEffect, useRef } from "react";
 import Link from "next/link";
 import gsap from "gsap";
-import { productImage } from "@/lib/paths";
+import { asset } from "@/lib/paths";
 
 /**
- * Portada de campaña: tres fotografías oficiales con prendas del catálogo.
+ * Portada de campaña: tres fotografías oficiales con prendas del catálogo,
+ * con corrección de color común (tono cálido, negros mate) en public/images/hero-campana-*.webp.
  * En celular solo se ve la del centro. Cada panel lleva a su ficha.
  */
 const PANELS = [
   {
-    img: "alo-softsculpt-precision-bra--black--1.webp",
-    href: "/producto/alo-softsculpt-precision-bra",
-    label: "ALO Softsculpt Precision Bra",
+    img: "/images/hero-campana-1.webp",
+    href: "/producto/airbrush-low-rise-7-8-legging",
+    label: "Airbrush Low-Rise 7/8 Legging",
+    pos: "object-[45%_20%]",
     mobile: false,
   },
   {
-    img: "cropped-fan-favorite-full-zip-jacket--olive-tree--3.webp",
-    href: "/producto/cropped-fan-favorite-full-zip-jacket?color=Olive%20Tree",
-    label: "Cropped Fan Favorite Full Zip Jacket",
+    img: "/images/hero-campana-2.webp",
+    href: "/producto/alo-softsculpt-precision-bra",
+    label: "ALO Softsculpt Precision Bra",
+    pos: "object-[50%_15%]",
     mobile: true,
   },
   {
-    img: "airbrush-high-waist-7-8-better-together-legging--candy-heart-pink-white--1.webp",
-    href: "/producto/airbrush-high-waist-7-8-better-together-legging?color=Candy%20Heart%20Pink%2FWhite",
-    label: "Airbrush High-Waist 7/8 Better Together Legging",
+    img: "/images/hero-campana-3.webp",
+    href: "/producto/conjunto-softsculpt-precision?color=Espresso",
+    label: "Conjunto Softsculpt Precision",
+    pos: "object-[72%_20%]",
     mobile: false,
   },
 ] as const;
@@ -77,9 +81,9 @@ export function Hero() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={productImage(p.img)}
+              src={asset(p.img)}
               alt={p.label}
-              className="hero-panel-img absolute inset-0 h-full w-full object-cover object-[50%_20%]"
+              className={`hero-panel-img absolute inset-0 h-full w-full object-cover ${p.pos}`}
               fetchPriority={i === 1 ? "high" : "auto"}
               decoding="async"
             />
