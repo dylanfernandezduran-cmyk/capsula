@@ -8,7 +8,7 @@ import { asset } from "@/lib/paths";
 /**
  * Portada de campaña: tres fotografías oficiales con prendas del catálogo,
  * con corrección de color común (tono cálido, negros mate) en public/images/hero-campana-*.webp.
- * En celular solo se ve la del centro. Cada panel lleva a su ficha.
+ * En celular se muestra una foto propia a la medida del iPhone. Cada panel lleva a su ficha.
  */
 const PANELS = [
   {
@@ -23,7 +23,7 @@ const PANELS = [
     href: "/producto/alo-softsculpt-precision-bra",
     label: "ALO Softsculpt Precision Bra",
     pos: "object-[50%_15%]",
-    mobile: true,
+    mobile: false,
   },
   {
     img: "/images/hero-campana-3.webp",
@@ -72,6 +72,23 @@ export function Hero() {
   return (
     <section className="relative h-dvh min-h-[640px] overflow-hidden bg-chocolate text-[#FAF9F6]">
       <div className="absolute inset-0 grid grid-cols-1 md:grid-cols-3">
+        {/* Celular: foto a la medida del iPhone (1170×2532) */}
+        <Link
+          href="/producto/gymshark-everyday-seamless-shelf-tank?color=Black"
+          aria-label="Ver Everyday Seamless Shelf Tank"
+          className="relative overflow-hidden block md:hidden"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={asset("/images/hero-movil.webp")}
+            alt="Everyday Seamless Shelf Tank"
+            width={1170}
+            height={2532}
+            className="hero-panel-img absolute inset-0 h-full w-full object-cover object-[50%_15%]"
+            fetchPriority="high"
+            decoding="async"
+          />
+        </Link>
         {PANELS.map((p, i) => (
           <Link
             key={p.img}
@@ -84,7 +101,7 @@ export function Hero() {
               src={asset(p.img)}
               alt={p.label}
               className={`hero-panel-img absolute inset-0 h-full w-full object-cover ${p.pos}`}
-              fetchPriority={i === 1 ? "high" : "auto"}
+              loading={i === 1 ? "eager" : "lazy"}
               decoding="async"
             />
           </Link>
