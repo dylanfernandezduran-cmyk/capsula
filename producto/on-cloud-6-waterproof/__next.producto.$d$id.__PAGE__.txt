@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/15d8h_a723s7v.js"
+3:"/_next/static/chunks/0jt7l2hxm7wh2.js"
+4:"/_next/static/chunks/3jb1r5httgn0s.js"
+5:"/_next/static/chunks/3pww3fa3z2vu6.js"
+6:"/_next/static/chunks/0zxi-7tlmrcag.js"
+7:I[30824,["$2","$3","$4","$5","$6"],"Providers"]
+8:I[2971,["$2","$3","$4","$5","$6"],"Header"]
+9:I[18016,["$2","$3","$4","$5","$6"],"CartDrawer"]
+a:I[88543,["$2","$3","$4","$5","$6"],"default"]
+b:I[69968,["$2","$3","$4","$5","$6"],"default"]
+c:I[35234,["$2","$3","$4","$5","$6"],""]
+:HL["/_next/static/chunks/1tkvo6kt0q6pc.css","style"]
+10:X
+14:X
+14:C
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L19","p":"$@1a","v":null,"s":"$10"}}]]
+15:[["children",{"s":{"n":"id","t":"d","k":"on-cloud-6-waterproof","s":[]},"h":96,"d":{"r":"$L16","p":"$@17","v":"$14","s":"$10"},"c":"$Q18"}]]
+11:[["children",{"s":"producto","h":96,"d":{"r":"$L12","p":"$@13","v":"$14","s":"$10"},"c":"$Q15"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1tkvo6kt0q6pc.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/15d8h_a723s7v.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0jt7l2hxm7wh2.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3jb1r5httgn0s.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3pww3fa3z2vu6.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/0zxi-7tlmrcag.js","async":true}]],["$","html",null,{"lang":"es-MX","className":"ODW2ua_variable _3YGJgq_variable ZDi3Ba_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col bg-ivory text-chocolate","children":["$","$L7",null,{"children":[["$","$L8",null,{}],["$","$L9",null,{}],["$","main",null,{"className":"flex-1","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"min-h-[70vh] flex flex-col items-center justify-center px-5 text-center pt-24","children":[["$","p",null,{"className":"label text-mute","children":"Página ausente"}],["$","h1",null,{"className":"display text-3xl md:text-5xl mt-4","children":"No encontramos esta página."}],["$","$Lc",null,{"href":"/","className":"mt-8 label tracking-[0.16em] hover:text-wine","children":"Volver al inicio"}]]}],[]]}]}],["$","footer",null,{"className":"border-t border-line bg-ivory text-chocolate","children":[["$","div",null,{"className":"grid gap-12 px-5 md:px-8 py-16 md:py-24 md:grid-cols-12","children":[["$","div",null,{"className":"md:col-span-6","children":[["$","p",null,{"className":"wordmark text-3xl md:text-4xl","children":"ICONIC CLUB"}],["$","p",null,{"className":"editorial text-lg md:text-xl mt-6 max-w-md leading-snug","children":"Una tienda independiente de prendas auténticas de tus marcas favoritas."}],["$","p",null,{"className":"mt-6 max-w-md text-sm text-mute leading-relaxed","children":"Esta no es la tienda oficial de ninguna de las marcas, ni está afiliada, autorizada o respaldada por ellas. Las fotografías y los nombres de estilo son oficiales de cada marca, usados para identificar mercancía auténtica de reventa. Los precios son de esta casa, no de las marcas."}]]}],["$","div",null,{"className":"md:col-span-3 flex flex-col gap-2","children":[[["$","$Lc","/tienda",{"href":"/tienda","className":"nav-link hover:opacity-50","children":"Tienda"}],["$","$Lc","/pasarela",{"href":"/pasarela","className":"nav-link hover:opacity-50","children":"Lookbook"}],["$","$Lc","/coleccion/iconos",{"href":"/coleccion/iconos","className":"nav-link hover:opacity-50","children":"Iconos"}]],[["$","$Lc","/coleccion/alo",{"href":"/coleccion/alo","className":"nav-link hover:opacity-50","children":"Alo Yoga"}],["$","$Lc","/coleccion/lululemon",{"href":"/coleccion/lululemon","className":"nav-link hover:opacity-50","children":"lululemon"}],["$","$Lc","/coleccion/essentials",{"href":"/coleccion/essentials","className":"nav-link hover:opacity-50","children":"ESSENTIALS"}],["$","$Lc","/coleccion/ugg",{"href":"/coleccion/ugg","className":"nav-link hover:opacity-50","children":"UGG"}],["$","$Lc","/coleccion/gymshark",{"href":"/coleccion/gymshark","className":"nav-link hover:opacity-50","children":"Gymshark"}],["$","$Lc","/coleccion/on",{"href":"/coleccion/on","className":"nav-link hover:opacity-50","children":"On"}],["$","$Lc","/coleccion/crocs",{"href":"/coleccion/crocs","className":"nav-link hover:opacity-50","children":"Crocs"}],["$","$Lc","/coleccion/birkenstock",{"href":"/coleccion/birkenstock","className":"nav-link hover:opacity-50","children":"Birkenstock"}],["$","$Lc","/coleccion/pilates",{"href":"/coleccion/pilates","className":"nav-link hover:opacity-50","children":"Pilates"}],["$","$Lc","/coleccion/tennis",{"href":"/coleccion/tennis","className":"nav-link hover:opacity-50","children":"Tennis"}],["$","$Lc","/coleccion/gym",{"href":"/coleccion/gym","className":"nav-link hover:opacity-50","children":"Gym"}],["$","$Lc","/coleccion/everyday",{"href":"/coleccion/everyday","className":"nav-link hover:opacity-50","children":"Everyday"}],["$","$Lc","/coleccion/edicion",{"href":"/coleccion/edicion","className":"nav-link hover:opacity-50","children":"La edición"}]]]}],"$Ld"]}],"$Le"]}]]}]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":"$L1b","p":"$@1c","v":null,"s":"$10"}},"a":"$@1d","u":"$@1e","b":"KxCcir4QvwEuV572kfAcA"}
+1f:"/_next/static/chunks/22jryohwyrksr.js"
+20:I[57022,["$2","$3","$4","$5","$6","$1f"],"ProductView"]
+21:I[86800,["$2","$3","$4","$5","$6"],"OutletBoundary"]
+22:"$Sreact.suspense"
+24:"ViewportBoundary"
+25:I[86800,["$2","$3","$4","$5","$6"],"$24"]
+26:"MetadataBoundary"
+27:I[86800,["$2","$3","$4","$5","$6"],"$26"]
+28:I[14306,["$2","$3","$4","$5","$6"],"IconMark"]
+d:["$","div",null,{"className":"md:col-span-3 text-sm text-mute leading-relaxed space-y-6","children":[["$","div",null,{"children":[["$","p",null,{"className":"label text-chocolate mb-3","children":"Condiciones"}],["$","ul",null,{"className":"space-y-1 editorial","children":[["$","li",null,{"children":"Envío: por confirmar."}],["$","li",null,{"children":"Devoluciones: por confirmar."}],["$","li",null,{"children":"El checkout es una prueba: no se realiza ningún cobro ni se piden datos de tarjeta."}]]}]]}],["$","div",null,{"children":[["$","p",null,{"className":"label text-chocolate mb-3","children":"Fotografía de portada"}],["$","p",null,{"children":"Estudio de pilates. Las fotografías de producto son oficiales de cada marca."}]]}]]}]
+e:["$","div",null,{"className":"border-t border-line px-5 md:px-8 py-4 flex flex-col md:flex-row gap-2 md:items-center md:justify-between label text-mute","children":[["$","span",null,{"children":"Pedido de prueba · no se realiza ningún cobro"}],["$","span",null,{"children":"Ciudad de México"}]]}]
+12:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}]
+16:["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}]
+19:["$","$1","c",{"children":[["$","$L20",null,{"product":{"id":"on-cloud-6-waterproof","name":"Cloud 6 Waterproof","brand":"On","category":"sneakers","categoryLabel":"Tenis","price":2500,"desc":"Nuestro tenis de diario, listo para la lluvia. Silueta estilizada, amortiguación y membrana impermeable.","official":"https://www.on.com/en-us/products/cloud-6-wp-3wf1005/womens/mauve-zinc-shoes-3WF10053037","colors":[{"n":"Mauve | Zinc","hex":"#D1BDCD","imgs":["on-cloud-6-waterproof--mauve-zinc--1.webp"]},{"n":"Ash | Sable","hex":"#8A7B70","imgs":["on-cloud-6-waterproof--ash-sable--1.webp"]}],"gender":"mujer"}}],[["$","script","script-0",{"src":"/_next/static/chunks/22jryohwyrksr.js","async":true}]],["$","$L21",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]]}]
+1b:["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cloud 6 Waterproof · ICONIC CLUB"}],["$","meta","1",{"name":"description","content":"Cloud 6 Waterproof · On · lookbook independiente, no afiliado a la marca."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L28","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+23:null
+1e:true
+10:300
+10:C
+1d:0
+17:"$undefined"
+13:"$undefined"
+1c:"$undefined"
+1a:"$undefined"
+f:"$undefined"
